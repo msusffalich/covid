@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-11-27
-nodos: 18
+actualizado: 2026-11-28
+nodos: 16
 origen: global-pulse
 ---
 # Tendencia automatica — Iran vs. EE.UU.
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-11-27. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-11-28. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante finales de noviembre de 2026, las tensiones entre Irán y EE.UU. han fluctuado entre episodios de violencia y movimientos diplomáticos inciertos. A pesar de declaraciones optimistas del presidente Trump sobre el fin próximo del conflicto, continúan ataques con drones, amenazas directas a funcionarios estadounidenses y acciones de represalia cibernética, mientras se evidencian impactos humanitarios y ambientales en la región del Golfo Pérsico y Yemen. En paralelo, se observan movimientos militares y desplazamientos estratégicos en respuesta a las amenazas, sin avances concretos en procesos de paz, generando una situación inestable y con expectativas divididas sobre el futuro del conflicto.
+Durante el período, la tensión entre Irán y Estados Unidos ha fluctuado entre episodios de violencia y gestos contradictorios. Se observaron ataques con drones mortales y amenazas directas, además de preocupaciones medioambientales y ciberataques atribuibles a Irán. Sin embargo, también hubo indicios de posibles desescaladas, reflejadas en movimientos diplomáticos y la caída de precios energéticos.
 
 ## Trend summary (EN)
-During late November 2026, tensions between Iran and the U.S. have fluctuated between episodes of violence and uncertain diplomatic moves. Despite President Trump's optimistic statements about a forthcoming end to the conflict, drone attacks, direct threats to U.S. officials, and cyber retaliation persist, alongside humanitarian and environmental impacts in the Persian Gulf and Yemen regions. Meanwhile, military movements and strategic repositioning in response to threats continue without concrete progress in peace efforts, resulting in an unstable situation with divided expectations about the conflict's future.
+During the period, tensions between Iran and the United States fluctuated between episodes of violence and contradictory gestures. Deadly drone attacks and direct threats were observed, alongside environmental concerns and cyberattacks attributed to Iran. However, there were also signs of possible de-escalation, reflected in diplomatic moves and falling energy prices.
 
 > [!note] Estado actual
-> El último reporte destaca un ataque con drones en Kuwait que causó muertes y la declaración de Trump señalando que la guerra con Irán terminará «cuando él quiera.»
+> El estado más reciente muestra un ataque con drones en Kuwait que causó la muerte de dos italianos, mientras el presidente Trump afirmó que la guerra con Irán terminará cuando él quiera.
 
-## Nodos recientes (18 en la ventana)
+## Nodos recientes (16 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-11-27 | 85 | K1 | Dos italianos muertos en ataque con drones en Kuwait; Trump dice |

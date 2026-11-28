@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-11-27
-nodos: 12
+actualizado: 2026-11-28
+nodos: 11
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-11-27. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-11-28. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto en Gaza y en la región de Oriente Medio ha experimentado un aumento en la violencia y tensiones políticas, incluyendo ataques israelíes a aldeas palestinas y el uso de tecnologías de reconocimiento facial para vigilar a la población palestina. Paralelamente, la región enfrenta una grave crisis humanitaria agravada por inundaciones que afectan a miles de desplazados en Gaza, mientras que las tensiones políticas internas en Israel muestran movimientos hacia la formación de un nuevo gobierno. Además, el conflicto más amplio en la región está generando impactos ambientales significativos en el Golfo Pérsico.
+Durante el periodo analizado, el conflicto en Gaza y Oriente Medio se ha intensificado con ataques israelíes en Cisjordania y Gaza, provocando condenas internacionales. Paralelamente, se presentan crisis humanitarias severas en Gaza por inundaciones y el colapso de infraestructura, mientras que Israel avanza en el uso de tecnología de reconocimiento facial para rastrear palestinos y enfrenta un proceso político interno complicado. Además, la guerra en la región afecta el entorno en el Golfo Pérsico y mantiene tensiones geopolíticas relacionadas con recursos energéticos.
 
 ## Trend summary (EN)
-In recent weeks, the conflict in Gaza and the Middle East region has escalated with increased violence and political tensions, including Israeli attacks on Palestinian villages and the use of facial recognition technologies to monitor the Palestinian population. Concurrently, the region faces a severe humanitarian crisis worsened by flooding affecting thousands of displaced people in Gaza, while internal political tensions in Israel indicate moves toward forming a new government. Moreover, the broader regional conflict is causing significant environmental impacts in the Persian Gulf.
+During the analyzed period, the conflict in Gaza and the Middle East has intensified with Israeli attacks in the West Bank and Gaza, prompting international condemnation. Simultaneously, severe humanitarian crises emerge in Gaza due to flooding and infrastructure collapse, while Israel advances in facial recognition technology to track Palestinians and faces a complicated internal political process. Additionally, the regional war impacts the Gulf environment and sustains geopolitical tensions related to energy resources.
 
 > [!note] Estado actual
-> Actualmente, las lluvias intensas han causado graves inundaciones en Gaza, afectando a las comunidades desplazadas, mientras que Israel avanza en la formación de un nuevo gobierno tras elecciones sin mayoría clara.
+> El estado más reciente indica rechazo internacional a la solicitud de Argentina para frenar un proyecto petrolero conjunto británico-israelí en las Malvinas, en un contexto regional de tensión y conflictos prolongados.
 
-## Nodos recientes (12 en la ventana)
+## Nodos recientes (11 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-11-28 | 75 | K1 | Tribunal rechaza solicitud de Argentina para frenar proyecto pet |
 | 2026-11-22 | 80 | K0 | Asentamientos israelíes atacan varias aldeas palestinas en Cisjo |
 | 2026-11-20 | 75 | K1 | Conflicto en Irán provoca contaminación ambiental en el Golfo Pé |
 | 2026-11-18 | 40 | K1 | Perspectiva meteorológica tropical para el Atlántico con baja pr |
@@ -34,7 +35,5 @@ In recent weeks, the conflict in Gaza and the Middle East region has escalated w
 | 2026-11-08 | 57 | K1 | Presidente de Israel encarga a Eisenkot formar nuevo gobierno |
 | 2026-11-08 | 52 | K1 | Inundaciones en Gaza dejan a decenas de miles sin refugio |
 | 2026-11-08 | 50 | K0 | Lluvias intensas inundan campamentos de desplazados en Gaza |
-| 2026-11-07 | 62 | K1 | Lluvias inundan miles de tiendas de desplazados en Gaza |
-| 2026-11-07 | 55 | K0 | Victoria demócrata en EE.UU. podría facilitar coalición opositor |
 
 [[Global Brain — Inicio|← Inicio]]

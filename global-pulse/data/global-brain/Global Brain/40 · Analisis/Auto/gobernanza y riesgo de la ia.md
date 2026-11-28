@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-11-27
+actualizado: 2026-11-28
 nodos: 15
 origen: global-pulse
 ---
@@ -10,20 +10,21 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-11-27. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-11-28. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el enfoque en la gobernanza y riesgos de la inteligencia artificial ha mostrado un aumento en la implementación tecnológica y la expansión rápida, evidenciada por la autorización para desplegar satélites de IA en el espacio y el crecimiento en demanda de ciberseguridad. Paralelamente, emergen preocupaciones por la seguridad y la eficiencia energética, con incidentes de ciberataques y la proyección de un aumento significativo en consumo eléctrico, lo que genera un debate sobre regulaciones y controles, especialmente en la exportación de tecnologías sensibles como los chips de IA a China. La evolución apunta hacia una mayor integración de la IA en infraestructuras críticas y un fuerte impulso hacia alianzas estratégicas y mercados financieros, aunque con desafíos geopolíticos y éticos a resolver.
+Durante el periodo, la gobernanza y riesgos asociados a la IA han evolucionado con un incremento notable en disputas legales y preocupaciones de seguridad cibernética, destacando la demanda de OpenAI contra Apple y un ataque IA a la Comisión Europea. Paralelamente, se observan avances tecnológicos como la autorización para satélites de SpaceX enfocados en IA y colaboraciones estratégicas para aplicaciones éticas y educativas, aunque persisten tensiones geopolíticas y debates sobre regulación en exportación de chips.
 
 ## Trend summary (EN)
-Throughout the period, the focus on AI governance and risks has seen increased technological deployment and rapid expansion, exemplified by the authorization to deploy AI satellites in space and growing demand for cybersecurity. Concurrently, security and energy efficiency concerns arise, highlighted by cyberattack incidents and a projected significant increase in electricity consumption, sparking debates on regulations and controls, particularly regarding the export of sensitive AI technologies like chips to China. The evolution points to deeper AI integration in critical infrastructures and strong pushes towards strategic alliances and financial markets, albeit with geopolitical and ethical challenges to address.
+Over the period, governance and risks related to AI have evolved with notable increases in legal disputes and cybersecurity concerns, highlighted by OpenAI's lawsuit against Apple and an AI-driven attack on the European Commission. At the same time, technological advancements such as approval for SpaceX satellites focused on AI and strategic partnerships for ethical and educational applications have emerged, while geopolitical tensions and debates on chip export regulations persist.
 
 > [!note] Estado actual
-> La última novedad es la autorización a SpaceX para desplegar un millón de satélites dedicados a centros de datos de IA en el espacio, reflejando el avance hacia infraestructuras masivas y distribuidas para inteligencia artificial.
+> OpenAI ha presentado una demanda contra Apple por robo de secretos comerciales, reflejando un aumento en disputas legales dentro del ámbito de la IA.
 
 ## Nodos recientes (15 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-11-28 | 70 | K1 | OpenAI contraataca con demanda contra Apple por robo de secretos |
 | 2026-11-26 | 80 | K2 | EE. UU. autoriza a SpaceX a desplegar un millón de satélites par |
 | 2026-11-24 | 60 | K1 | OpenAI y Cisco presentan Shirudo |
 | 2026-11-20 | 70 | K0 | Google Quantum AI demuestra contextualidad en algoritmos cuántic |
@@ -35,6 +36,5 @@ Throughout the period, the focus on AI governance and risks has seen increased t
 | 2026-11-16 | 55 | K1 | Herramienta de aprendizaje en IA ayuda a estudiantes ciegos en M |
 | 2026-11-15 | 75 | K1 | Nvidia excluida de la agenda de Trump y Xi por crisis de lideraz |
 | 2026-11-12 | 62 | K1 | Escándalo de Huang reaviva presión para endurecer exportación de |
-| 2026-11-11 | 64 | K1 | Anthropic fija precio de su salida a bolsa de 1.3 billones de dó |
 
 [[Global Brain — Inicio|← Inicio]]
