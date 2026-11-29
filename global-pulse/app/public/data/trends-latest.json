@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generado": "2026-11-28T13:50:09.967977+00:00",
+    "generado": "2026-11-29T13:56:02.005917+00:00",
     "ventana_dias": 21,
     "motor": "api",
     "modo": "live"
@@ -14,21 +14,16 @@
       },
       "color": "#E4634F",
       "n_nodos": 16,
-      "ultima_fecha": "2026-11-27",
+      "ultima_fecha": "2026-11-29",
       "resumen": {
-        "es": "Durante el período, la tensión entre Irán y Estados Unidos ha fluctuado entre episodios de violencia y gestos contradictorios. Se observaron ataques con drones mortales y amenazas directas, además de preocupaciones medioambientales y ciberataques atribuibles a Irán. Sin embargo, también hubo indicios de posibles desescaladas, reflejadas en movimientos diplomáticos y la caída de precios energéticos.",
-        "en": "During the period, tensions between Iran and the United States fluctuated between episodes of violence and contradictory gestures. Deadly drone attacks and direct threats were observed, alongside environmental concerns and cyberattacks attributed to Iran. However, there were also signs of possible de-escalation, reflected in diplomatic moves and falling energy prices."
+        "es": "Durante el periodo analizado, el conflicto entre Irán y Estados Unidos junto a sus aliados regionales se ha intensificado, con ataques militares, amenazas estratégicas y repercusiones humanitarias y ambientales en Medio Oriente. Aunque hubo indicios de intentos diplomáticos y cierta distensión en temas energéticos, las acciones militares y amenazas persisten, evidenciando un estancamiento y una escalada simultánea del conflicto. La situación humanitaria en Yemen se agrava y el impacto ambiental en el Golfo Pérsico aumenta, reflejando la multidimensionalidad del enfrentamiento.",
+        "en": "Over the analyzed period, the conflict between Iran and the United States along with regional allies has intensified, featuring military attacks, strategic threats, and humanitarian and environmental repercussions in the Middle East. Despite signs of diplomatic efforts and some easing in energy-related tensions, military actions and threats continue, showing both a stalemate and an escalation simultaneously. The humanitarian situation in Yemen worsens and environmental impact in the Persian Gulf increases, reflecting the multidimensional nature of the confrontation."
       },
       "estado": {
-        "es": "El estado más reciente muestra un ataque con drones en Kuwait que causó la muerte de dos italianos, mientras el presidente Trump afirmó que la guerra con Irán terminará cuando él quiera.",
-        "en": "The most recent status shows a drone attack in Kuwait killing two Italians, while President Trump stated that the war with Iran will end when he wants."
+        "es": "Actualmente, la coalición liderada por Arabia Saudita continúa atacando objetivos hutíes mientras grupos respaldados por Irán amenazan puertos estratégicos, manteniendo activa la tensión en la región.",
+        "en": "Currently, the Saudi-led coalition continues attacking Houthi targets while Iran-backed groups threaten strategic ports, keeping tensions active in the region."
       },
       "serie": [
-        {
-          "fecha": "2026-11-08",
-          "max": 60,
-          "n": 2
-        },
         {
           "fecha": "2026-11-09",
           "max": 55,
@@ -68,9 +63,38 @@
           "fecha": "2026-11-27",
           "max": 85,
           "n": 2
+        },
+        {
+          "fecha": "2026-11-29",
+          "max": 80,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-11-29",
+          "titulo": {
+            "es": "Coalición liderada por Arabia Saudita ataca objetivos hutíes mientras grupo respaldado por Irán amenaza puertos clave",
+            "en": "Saudi-led coalition strikes Houthi targets as Iran-backed group vows to hit key ports"
+          },
+          "impacto": 80,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2026-11-29",
+          "titulo": {
+            "es": "Avance hutí pone en riesgo otro corredor de ayuda en Yemen",
+            "en": "Houthi advance threatens another aid lifeline in Yemen"
+          },
+          "impacto": 75,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
         {
           "fecha": "2026-11-27",
           "titulo": {
@@ -190,30 +214,6 @@
           "kardashev": "K0",
           "url": "https://www.cnbc.com/2026/11/10/iran-fridge-cyberattacks-france.html",
           "fuente": "CNBC"
-        },
-        {
-          "fecha": "2026-11-10",
-          "titulo": {
-            "es": "Brent cae bajo $90 por primera vez desde agosto ante esperanzas de desescalada en Irán",
-            "en": "Brent crude falls below $90 for first time since August on Iran de-escalation hopes"
-          },
-          "impacto": 64,
-          "categoria": "recursos",
-          "kardashev": "K0",
-          "url": "https://www.cnbc.com/2026/11/10/oil-prices-trump-iran.html",
-          "fuente": "CNBC"
-        },
-        {
-          "fecha": "2026-11-10",
-          "titulo": {
-            "es": "EE.UU. retira aviones de otra base británica por presuntas amenazas de Irán",
-            "en": "US moves aircraft from second UK base over threat from Iran"
-          },
-          "impacto": 63,
-          "categoria": "geopolitica",
-          "kardashev": "K0",
-          "url": "https://elpais.com/internacional/2026-11-10/estados-unidos-retira-sus-aviones-de-otra-base-del-reino-unido-por-presuntas-amenazas-de-iran.html",
-          "fuente": "El País"
         }
       ]
     },
@@ -224,22 +224,17 @@
         "en": "Russia vs. Ukraine"
       },
       "color": "#7C6FE4",
-      "n_nodos": 30,
+      "n_nodos": 28,
       "ultima_fecha": "2026-11-26",
       "resumen": {
-        "es": "Durante el periodo, el conflicto entre Rusia y Ucrania ha escalado tanto en confrontaciones directas como en repercusiones internacionales. Se observa un aumento en ataques con drones que impactan territorios fuera de Ucrania, junto a crecientes tensiones en Europa, sobre todo en Polonia y Estonia, que complican la unidad y las respuestas europeas. Al mismo tiempo, Rusia está intentando dividir a Europa mediante acuerdos bilaterales, mientras que la UE muestra desacuerdos internos sobre la ayuda financiera a Ucrania.",
-        "en": "During this period, the conflict between Russia and Ukraine has escalated in both direct confrontations and international ramifications. There is an increase in drone attacks affecting territories beyond Ukraine, along with rising tensions in Europe, especially in Poland and Estonia, complicating unity and European responses. Meanwhile, Russia seeks to divide Europe through bilateral agreements, while the EU faces internal disagreements over financial aid to Ukraine."
+        "es": "Durante el período analizado, el conflicto entre Rusia y Ucrania se ha intensificado y ampliado geográficamente, con ataques de drones y misiles que afectan no solo a Ucrania sino también a territorios vecinos como Libia y Polonia. Paralelamente, la guerra ha generado profundas pérdidas humanas en Rusia y tensiones políticas dentro de la Unión Europea respecto al apoyo financiero a Ucrania, así como intentos rusos de debilitar la unidad europea mediante pactos bilaterales. La cumbre de APEC con líderes globales también marcó un momento de diálogo en medio del conflicto, aunque persisten las hostilidades y acusaciones cruzadas entre países.",
+        "en": "During the analyzed period, the Russia-Ukraine conflict has escalated and geographically expanded, with drone and missile attacks affecting not only Ukraine but also neighboring territories such as Libya and Poland. Meanwhile, the war has caused significant human losses in Russia and political tensions within the European Union regarding financial support for Ukraine, alongside Russian attempts to weaken European unity through bilateral pacts. The APEC summit featuring global leaders also represented a moment of dialogue amidst the conflict, though hostilities and mutual accusations continue."
       },
       "estado": {
-        "es": "El estado más reciente refleja una profunda división en la UE sobre la ayuda económica a Ucrania, mientras las tensiones en Europa continúan elevándose debido a incidentes relacionados con el conflicto.",
-        "en": "The most recent status reflects a deep division in the EU regarding financial aid to Ukraine, while tensions in Europe continue to rise due to conflict-related incidents."
+        "es": "Actualmente, los líderes de la UE están divididos sobre la ayuda financiera a Ucrania mientras el conflicto se extiende y provoca incidentes internacionales.",
+        "en": "Currently, EU leaders remain divided over financial aid to Ukraine as the conflict expands and triggers international incidents."
       },
       "serie": [
-        {
-          "fecha": "2026-11-08",
-          "max": 55,
-          "n": 2
-        },
         {
           "fecha": "2026-11-09",
           "max": 55,
@@ -465,22 +460,17 @@
         "en": "Gaza & Middle East"
       },
       "color": "#C75FA8",
-      "n_nodos": 11,
-      "ultima_fecha": "2026-11-28",
+      "n_nodos": 9,
+      "ultima_fecha": "2026-11-29",
       "resumen": {
-        "es": "Durante el periodo analizado, el conflicto en Gaza y Oriente Medio se ha intensificado con ataques israelíes en Cisjordania y Gaza, provocando condenas internacionales. Paralelamente, se presentan crisis humanitarias severas en Gaza por inundaciones y el colapso de infraestructura, mientras que Israel avanza en el uso de tecnología de reconocimiento facial para rastrear palestinos y enfrenta un proceso político interno complicado. Además, la guerra en la región afecta el entorno en el Golfo Pérsico y mantiene tensiones geopolíticas relacionadas con recursos energéticos.",
-        "en": "During the analyzed period, the conflict in Gaza and the Middle East has intensified with Israeli attacks in the West Bank and Gaza, prompting international condemnation. Simultaneously, severe humanitarian crises emerge in Gaza due to flooding and infrastructure collapse, while Israel advances in facial recognition technology to track Palestinians and faces a complicated internal political process. Additionally, the regional war impacts the Gulf environment and sustains geopolitical tensions related to energy resources."
+        "es": "Durante este periodo, la situación en Gaza y Oriente Medio se ha deteriorado con aumentos en la violencia y problemas humanitarios, como ataques a aldeas palestinas y colapsos infraestructura que agravan la crisis. Además, las tensiones políticas internas en Israel han impedido la formación de un gobierno de unidad, mientras que el conflicto se extiende ambientalmente hacia el Golfo Pérsico. Por otra parte, la comunidad internacional ha condenado ataques en Gaza y sigue sin resolverse disputas territoriales, evidenciando una dinámica compleja y sin avances significativos hacia la paz.",
+        "en": "During this period, the situation in Gaza and the Middle East has worsened with increased violence and humanitarian issues, such as attacks on Palestinian villages and infrastructure collapse worsening the crisis. Additionally, internal political tensions in Israel have hindered the formation of a unity government, while the conflict's environmental impact extends to the Persian Gulf. Meanwhile, the international community has condemned attacks in Gaza and territorial disputes remain unresolved, reflecting a complex dynamic with no significant progress towards peace."
       },
       "estado": {
-        "es": "El estado más reciente indica rechazo internacional a la solicitud de Argentina para frenar un proyecto petrolero conjunto británico-israelí en las Malvinas, en un contexto regional de tensión y conflictos prolongados.",
-        "en": "The most recent status indicates international rejection of Argentina's request to halt a joint British-Israeli oil project in the Falklands, within a regional context of ongoing tension and conflict."
+        "es": "Las conversaciones para formar un gobierno de unidad en Israel concluyeron sin acuerdos, mientras la violencia y las tensiones en Gaza y Oriente Medio continúan intensas.",
+        "en": "Talks to form a unity government in Israel ended without agreements, while violence and tensions in Gaza and the Middle East remain intense."
       },
       "serie": [
-        {
-          "fecha": "2026-11-08",
-          "max": 57,
-          "n": 3
-        },
         {
           "fecha": "2026-11-09",
           "max": 55,
@@ -520,9 +510,26 @@
           "fecha": "2026-11-28",
           "max": 75,
           "n": 1
+        },
+        {
+          "fecha": "2026-11-29",
+          "max": 85,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-11-29",
+          "titulo": {
+            "es": "Reunión sin acuerdos para formar un gobierno de unidad nacional en Israel entre Eisenkot y Netanyahu",
+            "en": "Unity government talks between Eisenkot and Netanyahu in Israel end without agreement"
+          },
+          "impacto": 85,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/medio-oriente/20261129-concluye-sin-acuerdos-la-reuni%C3%B3n-entre-eisenkot-y-netanyahu-para-formar-un-gobierno-de-unidad-nacional",
+          "fuente": "France 24"
+        },
         {
           "fecha": "2026-11-28",
           "titulo": {
@@ -618,42 +625,6 @@
           "kardashev": "K1",
           "url": "https://www.aljazeera.com/news/2026/11/9/gaza-authorities-slam-global-inaction-after-mudslide-kills-five-people?traffic_source=rss",
           "fuente": "Al Jazeera"
-        },
-        {
-          "fecha": "2026-11-08",
-          "titulo": {
-            "es": "Presidente de Israel encarga a Eisenkot formar nuevo gobierno",
-            "en": "Israel's president tasks Eisenkot with forming new government"
-          },
-          "impacto": 57,
-          "categoria": "geopolitica",
-          "kardashev": "K1",
-          "url": "https://www.bbc.co.uk/news/articles/cmy8367lj5xlo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News"
-        },
-        {
-          "fecha": "2026-11-08",
-          "titulo": {
-            "es": "Inundaciones en Gaza dejan a decenas de miles sin refugio",
-            "en": "Floods in Gaza leave tens of thousands without shelter"
-          },
-          "impacto": 52,
-          "categoria": "demografia",
-          "kardashev": "K1",
-          "url": "https://www.aljazeera.com/news/2026/11/8/floods-in-gaza-leave-tens-of-thousands-without-shelter?traffic_source=rss",
-          "fuente": "Al Jazeera"
-        },
-        {
-          "fecha": "2026-11-08",
-          "titulo": {
-            "es": "Lluvias intensas inundan campamentos de desplazados en Gaza",
-            "en": "Heavy rains flood displaced persons' camps in Gaza"
-          },
-          "impacto": 50,
-          "categoria": "demografia",
-          "kardashev": "K0",
-          "url": "https://www.france24.com/es/video/20261108-gaza-bajo-el-agua-desplazados-intentan-salvar-lo-poco-que-queda-de-sus-tiendas-inundadas",
-          "fuente": "France 24"
         }
       ]
     },
@@ -664,22 +635,17 @@
         "en": "AI governance & risk"
       },
       "color": "#3D9BE4",
-      "n_nodos": 15,
-      "ultima_fecha": "2026-11-28",
+      "n_nodos": 16,
+      "ultima_fecha": "2026-11-29",
       "resumen": {
-        "es": "Durante el periodo, la gobernanza y riesgos asociados a la IA han evolucionado con un incremento notable en disputas legales y preocupaciones de seguridad cibernética, destacando la demanda de OpenAI contra Apple y un ataque IA a la Comisión Europea. Paralelamente, se observan avances tecnológicos como la autorización para satélites de SpaceX enfocados en IA y colaboraciones estratégicas para aplicaciones éticas y educativas, aunque persisten tensiones geopolíticas y debates sobre regulación en exportación de chips.",
-        "en": "Over the period, governance and risks related to AI have evolved with notable increases in legal disputes and cybersecurity concerns, highlighted by OpenAI's lawsuit against Apple and an AI-driven attack on the European Commission. At the same time, technological advancements such as approval for SpaceX satellites focused on AI and strategic partnerships for ethical and educational applications have emerged, while geopolitical tensions and debates on chip export regulations persist."
+        "es": "Durante este periodo, la gobernanza y riesgo de la inteligencia artificial han evolucionado con presiones intensas sobre infraestructuras físicas, legales y de ciberseguridad. Se observa un creciente debate ambiental y laboral alrededor de la construcción de centros de datos, junto a iniciativas regulatorias que buscan acelerar permisos en sectores clave. A su vez, surgen conflictos legales entre grandes actores tecnológicos y evidencias de riesgos como ciberataques que comprometen datos sensibles, mientras las demandas energéticas y las alianzas estratégicas enfatizan la creciente importancia del control y uso responsable de la IA.",
+        "en": "Throughout this period, AI governance and risk have evolved amid significant pressures on physical infrastructures, legal frameworks, and cybersecurity. There is an increasing environmental and labor debate around data center construction, alongside regulatory efforts to expedite permits in key sectors. Simultaneously, legal conflicts among major tech players and evidence of risks such as cyberattacks compromising sensitive data have emerged, while energy demands and strategic partnerships highlight the growing importance of responsible AI control and usage."
       },
       "estado": {
-        "es": "OpenAI ha presentado una demanda contra Apple por robo de secretos comerciales, reflejando un aumento en disputas legales dentro del ámbito de la IA.",
-        "en": "OpenAI has filed a lawsuit against Apple for theft of trade secrets, reflecting a rise in legal disputes within the AI domain."
+        "es": "El caso más reciente muestra que Google detuvo la construcción ilegal de un centro de datos de IA en Bélgica ante preocupaciones ambientales y regulatorias.",
+        "en": "The most recent development shows Google halted illegal construction of an AI data center in Belgium amid environmental and regulatory concerns."
       },
       "serie": [
-        {
-          "fecha": "2026-11-08",
-          "max": 50,
-          "n": 1
-        },
         {
           "fecha": "2026-11-10",
           "max": 62,
@@ -729,9 +695,38 @@
           "fecha": "2026-11-28",
           "max": 70,
           "n": 1
+        },
+        {
+          "fecha": "2026-11-29",
+          "max": 65,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-11-29",
+          "titulo": {
+            "es": "Google detiene construcción ilegal de centro de datos de IA en Bélgica",
+            "en": "Google halts 'illegal construction' of Belgian AI data centre"
+          },
+          "impacto": 65,
+          "categoria": "tecnologia",
+          "kardashev": "K1",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
+        {
+          "fecha": "2026-11-29",
+          "titulo": {
+            "es": "El auge de centros de datos de IA presiona la mano de obra en la construcción en EE.UU.",
+            "en": "AI data center boom strains construction labor across the U.S."
+          },
+          "impacto": 60,
+          "categoria": "tecnologia",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+          "fuente": "CNBC"
+        },
         {
           "fecha": "2026-11-28",
           "titulo": {
@@ -851,30 +846,6 @@
           "kardashev": "K1",
           "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/what-teenagers-really-think-about-online-safety-and-ai/",
           "fuente": "Google"
-        },
-        {
-          "fecha": "2026-11-15",
-          "titulo": {
-            "es": "Nvidia excluida de la agenda de Trump y Xi por crisis de liderazgo",
-            "en": "US excludes Nvidia from Trump and Xi agenda amid leadership crisis"
-          },
-          "impacto": 75,
-          "categoria": "tecnologia",
-          "kardashev": "K1",
-          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261114-ee-uu-excluye-a-nvidia-de-la-agenda-de-trump-y-xi-mientras-empleados-presionan-por-el-regreso-de-jensen-huang",
-          "fuente": "France 24"
-        },
-        {
-          "fecha": "2026-11-12",
-          "titulo": {
-            "es": "Escándalo de Huang reaviva presión para endurecer exportación de chips de IA a China",
-            "en": "Huang affair fuels push to tighten AI chip export controls to China"
-          },
-          "impacto": 62,
-          "categoria": "tecnologia",
-          "kardashev": "K1",
-          "url": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-congress-resign-ai-chips.html",
-          "fuente": "CNBC"
         }
       ]
     },
@@ -885,22 +856,17 @@
         "en": "Climate impact"
       },
       "color": "#3FA65C",
-      "n_nodos": 49,
-      "ultima_fecha": "2026-11-28",
+      "n_nodos": 46,
+      "ultima_fecha": "2026-11-29",
       "resumen": {
-        "es": "Durante el periodo, el tema del impacto climático mostró una creciente preocupación por los récords históricos de temperaturas globales que superaron los 2°C sobre niveles preindustriales, evidenciando un posible agravamiento del calentamiento global. Paralelamente, la COP31 concluyó sin acuerdos debido a divisiones en torno al abandono de los combustibles fósiles, reflejando un estancamiento en las negociaciones internacionales. Se observaron también eventos climáticos preocupantes como mareas récord que causaron cierre de playas e inundaciones en California, mientras algunas regiones destinan fondos para adaptarse al aumento del nivel del mar.",
-        "en": "During the period, the climate impact topic showed increasing concern over historic global temperature records surpassing 2°C above pre-industrial levels, indicating a potential worsening of global warming. Meanwhile, COP31 ended without agreements due to divisions around fossil fuel phase-out, reflecting a deadlock in international negotiations. Concerning climate events such as record tides leading to beach closures and flooding in California were also reported, while some regions allocated funds to adapt to sea-level rise."
+        "es": "Durante el período, la atención se centró en el fracaso de la COP31 para alcanzar acuerdos significativos sobre la eliminación de combustibles fósiles, evidenciando divisiones clave en la comunidad internacional. Simultáneamente, ocurrieron registros históricos de temperaturas globales que superaron los 2°C respecto a niveles preindustriales, junto con impactos climáticos visibles como mareas récord y medidas de adaptación en zonas costeras. En contraste, se mantiene una baja actividad ciclónica en el Atlántico para la semana siguiente, mitigando riesgos inmediatos en esa región.",
+        "en": "During the period, focus was on the failure of COP31 to reach significant agreements on phasing out fossil fuels, highlighting key divisions within the international community. At the same time, historic global temperature records exceeding 2°C above pre-industrial levels were noted, alongside visible climate impacts such as record tides and adaptation measures in coastal areas. In contrast, low tropical cyclone activity is expected in the Atlantic in the coming week, reducing immediate risks in that region."
       },
       "estado": {
-        "es": "Actualmente, no se esperan ciclones tropicales en el Atlántico durante los próximos siete días, mientras persisten las preocupaciones sobre el calentamiento global y la falta de acuerdos internacionales efectivos.",
-        "en": "Currently, no tropical cyclones are expected in the Atlantic over the next seven days, while concerns about global warming and lack of effective international agreements persist."
+        "es": "Actualmente, no se esperan ciclones tropicales en el Atlántico para los próximos siete días, mientras persisten preocupaciones sobre el calentamiento global y la falta de acuerdos climáticos globales.",
+        "en": "Currently, no tropical cyclones are expected in the Atlantic over the next seven days, while concerns about global warming and lack of global climate agreements persist."
       },
       "serie": [
-        {
-          "fecha": "2026-11-08",
-          "max": 65,
-          "n": 4
-        },
         {
           "fecha": "2026-11-09",
           "max": 60,
@@ -990,14 +956,19 @@
           "fecha": "2026-11-28",
           "max": 40,
           "n": 1
+        },
+        {
+          "fecha": "2026-11-29",
+          "max": 40,
+          "n": 1
         }
       ],
       "nodos": [
         {
-          "fecha": "2026-11-28",
+          "fecha": "2026-11-29",
           "titulo": {
-            "es": "No se esperan ciclones tropicales en el Atlántico los próximos 7 días",
-            "en": "No tropical cyclone formation expected in the Atlantic over the next 7 days"
+            "es": "No se espera formación de ciclones tropicales en el Atlántico en los próximos 7 días",
+            "en": "No tropical cyclone formation expected in the Atlantic for the next 7 days"
           },
           "impacto": 40,
           "categoria": "clima",
@@ -1006,12 +977,12 @@
           "fuente": "NOAA · Centro Nacional de Huracanes"
         },
         {
-          "fecha": "2026-11-27",
+          "fecha": "2026-11-28",
           "titulo": {
-            "es": "No se espera formación de ciclones tropicales en el Atlántico Norte en los próximos 7 días",
-            "en": "No tropical cyclone formation expected in the North Atlantic for the next 7 days"
+            "es": "No se esperan ciclones tropicales en el Atlántico los próximos 7 días",
+            "en": "No tropical cyclone formation expected in the Atlantic over the next 7 days"
           },
-          "impacto": 20,
+          "impacto": 40,
           "categoria": "clima",
           "kardashev": "K1",
           "url": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc",
@@ -1146,22 +1117,17 @@
         "en": "Global economy"
       },
       "color": "#E4A11B",
-      "n_nodos": 50,
+      "n_nodos": 45,
       "ultima_fecha": "2026-11-28",
       "resumen": {
-        "es": "Durante el periodo analizado, la economía global mostró una marcada tensión por disputas comerciales y geopolíticas que impactan directamente en los precios del petróleo y las relaciones internacionales. Se evidenció un aumento en la imposición de aranceles por parte de Estados Unidos y una respuesta firme de China, mientras que conflictos en Medio Oriente y el rechazo a detener proyectos petroleros en zonas en disputa contribuyeron a la volatilidad energética. Al mismo tiempo, la COP31 terminó sin acuerdos, reflejando un estancamiento en la acción climática global, mientras que decisiones financieras en bancos centrales buscan mitigar riesgos económicos.",
-        "en": "During the analyzed period, the global economy exhibited significant tension due to trade disputes and geopolitical conflicts impacting oil prices and international relations. US tariff hikes and China's firm response stood out, alongside Middle Eastern conflicts and the rejection of halting petroleum projects in disputed areas, contributing to energy market volatility. Meanwhile, COP31 concluded without agreements, indicating a stall in global climate action, as central bank decisions aim to mitigate economic risks."
+        "es": "Durante el periodo, la economía global ha estado marcada por tensiones comerciales significativas entre Estados Unidos, China y la Unión Europea debido a nuevos aranceles que han escalado las disputas comerciales. Al mismo tiempo, la volatilidad en los precios del petróleo aumentó como consecuencia de ataques en Medio Oriente y debates sin consenso en la COP31 sobre la transición energética. A nivel financiero, existen esfuerzos para mantener la estabilidad mediante reuniones en bancos centrales, mientras que empresas como Nvidia y SpaceX muestran movimientos relevantes en el mercado bursátil.",
+        "en": "During the period, the global economy has been characterized by significant trade tensions between the United States, China, and the European Union due to new tariffs escalating trade disputes. Simultaneously, oil price volatility increased due to attacks in the Middle East and a lack of consensus at COP31 on energy transition. On the financial side, efforts to maintain stability are underway through central bank meetings, while companies like Nvidia and SpaceX show notable stock market movements."
       },
       "estado": {
-        "es": "El estado más reciente muestra un rechazo internacional a las demandas argentinas sobre exploración petrolera en Malvinas, manteniendo la disputa energética y geopolítica vigente.",
-        "en": "The most recent state shows an international rejection of Argentina's claims regarding oil exploration in the Falklands, keeping the energy and geopolitical dispute ongoing."
+        "es": "El tribunal internacional negó la solicitud de Argentina para frenar el proyecto petrolero británico en Malvinas, mientras continúan las tensiones comerciales y la volatilidad en los mercados energéticos.",
+        "en": "The international tribunal rejected Argentina's request to halt the British oil project in the Falklands, while trade tensions and energy market volatility persist."
       },
       "serie": [
-        {
-          "fecha": "2026-11-08",
-          "max": 50,
-          "n": 5
-        },
         {
           "fecha": "2026-11-09",
           "max": 70,
