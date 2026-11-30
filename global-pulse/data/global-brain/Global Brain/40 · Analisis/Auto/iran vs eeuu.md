@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-11-29
-nodos: 16
+actualizado: 2026-11-30
+nodos: 14
 origen: global-pulse
 ---
 # Tendencia automatica — Iran vs. EE.UU.
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-11-29. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-11-30. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, el conflicto entre Irán y Estados Unidos junto a sus aliados regionales se ha intensificado, con ataques militares, amenazas estratégicas y repercusiones humanitarias y ambientales en Medio Oriente. Aunque hubo indicios de intentos diplomáticos y cierta distensión en temas energéticos, las acciones militares y amenazas persisten, evidenciando un estancamiento y una escalada simultánea del conflicto. La situación humanitaria en Yemen se agrava y el impacto ambiental en el Golfo Pérsico aumenta, reflejando la multidimensionalidad del enfrentamiento.
+Durante el periodo, el conflicto entre Irán y Estados Unidos se mantiene tenso, con hostilidades activas en Medio Oriente, especialmente en Yemen, donde ataques y avances de grupos armados respaldados por Irán ponen en riesgo corredores humanitarios y puertos estratégicos. Simultáneamente, se reportan amenazas directas, ataques con drones y ciberataques atribuidos a Irán, mientras Estados Unidos mantiene una postura firme, rechazando acuerdos y reforzando medidas de seguridad para sus funcionarios.
 
 ## Trend summary (EN)
-Over the analyzed period, the conflict between Iran and the United States along with regional allies has intensified, featuring military attacks, strategic threats, and humanitarian and environmental repercussions in the Middle East. Despite signs of diplomatic efforts and some easing in energy-related tensions, military actions and threats continue, showing both a stalemate and an escalation simultaneously. The humanitarian situation in Yemen worsens and environmental impact in the Persian Gulf increases, reflecting the multidimensional nature of the confrontation.
+During the period, tensions between Iran and the United States remain high, with active hostilities in the Middle East, particularly in Yemen, where attacks and advances by Iran-backed armed groups threaten humanitarian corridors and strategic ports. Simultaneously, direct threats, drone attacks, and cyberattacks attributed to Iran are reported, while the US maintains a firm stance, rejecting deals and reinforcing security measures for its officials.
 
 > [!note] Estado actual
-> Actualmente, la coalición liderada por Arabia Saudita continúa atacando objetivos hutíes mientras grupos respaldados por Irán amenazan puertos estratégicos, manteniendo activa la tensión en la región.
+> Actualmente, el conflicto sigue activo con ataques recientes de la coalición saudí contra objetivos hutíes y la continua amenaza de ataques iraníes a puertos clave.
 
-## Nodos recientes (16 en la ventana)
+## Nodos recientes (14 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-11-29 | 80 | K0 | Coalición liderada por Arabia Saudita ataca objetivos hutíes mie |

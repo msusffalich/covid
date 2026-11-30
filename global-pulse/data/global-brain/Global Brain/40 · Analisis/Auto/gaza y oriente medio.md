@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-11-29
-nodos: 9
+actualizado: 2026-11-30
+nodos: 8
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-11-29. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-11-30. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, la situación en Gaza y Oriente Medio se ha deteriorado con aumentos en la violencia y problemas humanitarios, como ataques a aldeas palestinas y colapsos infraestructura que agravan la crisis. Además, las tensiones políticas internas en Israel han impedido la formación de un gobierno de unidad, mientras que el conflicto se extiende ambientalmente hacia el Golfo Pérsico. Por otra parte, la comunidad internacional ha condenado ataques en Gaza y sigue sin resolverse disputas territoriales, evidenciando una dinámica compleja y sin avances significativos hacia la paz.
+Durante el periodo observado, el conflicto en Oriente Medio muestra una escalada en tensiones políticas y militares, con Israel enfrentando tanto violencia en territorios palestinos como dificultades internas para formar un gobierno de unidad. Al mismo tiempo, la región experimenta impacto ambiental negativo por enfrentamientos en el Golfo Pérsico y presiones internacionales por ataques en Gaza, evidenciando un contexto inestable con consecuencias humanitarias y políticas complejas.
 
 ## Trend summary (EN)
-During this period, the situation in Gaza and the Middle East has worsened with increased violence and humanitarian issues, such as attacks on Palestinian villages and infrastructure collapse worsening the crisis. Additionally, internal political tensions in Israel have hindered the formation of a unity government, while the conflict's environmental impact extends to the Persian Gulf. Meanwhile, the international community has condemned attacks in Gaza and territorial disputes remain unresolved, reflecting a complex dynamic with no significant progress towards peace.
+During the observed period, the Middle East conflict displays escalating political and military tensions, with Israel facing violence in Palestinian territories alongside challenges in forming a unity government. Concurrently, the region suffers environmental damage due to clashes in the Persian Gulf and international criticism over attacks in Gaza, illustrating an unstable context with complex humanitarian and political repercussions.
 
 > [!note] Estado actual
-> Las conversaciones para formar un gobierno de unidad en Israel concluyeron sin acuerdos, mientras la violencia y las tensiones en Gaza y Oriente Medio continúan intensas.
+> Las conversaciones para un gobierno de unidad nacional en Israel concluyeron sin acuerdo, mientras continúan los ataques y tensiones en Gaza y Cisjordania.
 
-## Nodos recientes (9 en la ventana)
+## Nodos recientes (8 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-11-29 | 85 | K1 | Reunión sin acuerdos para formar un gobierno de unidad nacional  |
@@ -32,6 +32,5 @@ During this period, the situation in Gaza and the Middle East has worsened with 
 | 2026-11-16 | 85 | K0 | Israel sube millones de fotos a plataforma de reconocimiento fac |
 | 2026-11-15 | 80 | K0 | Países árabes y la UE condenan ataques israelíes al hospital Nas |
 | 2026-11-11 | 48 | K1 | Colapso de infraestructura en Gaza deja a residentes indefensos  |
-| 2026-11-09 | 55 | K1 | Deslizamiento de tierra mata a cinco personas en campamento de d |
 
 [[Global Brain — Inicio|← Inicio]]

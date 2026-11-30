@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-11-29
-nodos: 46
+actualizado: 2026-11-30
+nodos: 41
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-11-29. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-11-30. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, la atención se centró en el fracaso de la COP31 para alcanzar acuerdos significativos sobre la eliminación de combustibles fósiles, evidenciando divisiones clave en la comunidad internacional. Simultáneamente, ocurrieron registros históricos de temperaturas globales que superaron los 2°C respecto a niveles preindustriales, junto con impactos climáticos visibles como mareas récord y medidas de adaptación en zonas costeras. En contraste, se mantiene una baja actividad ciclónica en el Atlántico para la semana siguiente, mitigando riesgos inmediatos en esa región.
+Durante este periodo, el tema del impacto climático mostró una evolución marcada por un fuerte recordatorio del calentamiento global, con seis días consecutivos de temperaturas 2°C por encima de niveles preindustriales, indicando una posible aceleración del cambio climático. Sin embargo, las negociaciones en la COP31 concluyeron sin un acuerdo importante sobre la eliminación de combustibles fósiles, reflejando un estancamiento político en la lucha contra el cambio climático. Paralelamente, se reportaron impactos inmediatos como cierres de playas por mareas récord y esfuerzos de adaptación costera en Inglaterra, mientras que en el Atlántico no se prevé formación de ciclones tropicales a corto plazo.
 
 ## Trend summary (EN)
-During the period, focus was on the failure of COP31 to reach significant agreements on phasing out fossil fuels, highlighting key divisions within the international community. At the same time, historic global temperature records exceeding 2°C above pre-industrial levels were noted, alongside visible climate impacts such as record tides and adaptation measures in coastal areas. In contrast, low tropical cyclone activity is expected in the Atlantic in the coming week, reducing immediate risks in that region.
+During this period, the climate impact topic showed an evolution marked by a strong reminder of global warming, with six consecutive days of temperatures 2°C above pre-industrial levels, indicating a possible acceleration of climate change. However, the COP31 negotiations ended without a significant agreement on fossil fuel phase-out, reflecting political stagnation in the fight against climate change. Meanwhile, immediate impacts such as beach closures due to record tides and coastal adaptation efforts in England were reported, while no tropical cyclones are expected in the Atlantic in the short term.
 
 > [!note] Estado actual
-> Actualmente, no se esperan ciclones tropicales en el Atlántico para los próximos siete días, mientras persisten preocupaciones sobre el calentamiento global y la falta de acuerdos climáticos globales.
+> Actualmente, no se esperan ciclones tropicales en el Atlántico en los próximos 7 días, mientras persisten preocupaciones por temperaturas globales elevadas y falta de acuerdos climáticos internacionales.
 
-## Nodos recientes (46 en la ventana)
+## Nodos recientes (41 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-11-29 | 40 | K1 | No se espera formación de ciclones tropicales en el Atlántico en |

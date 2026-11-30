@@ -1,39 +1,39 @@
 {
   "meta": {
     "schema": "2.0",
-    "fecha": "2026-11-29",
-    "generado": "2026-11-29T13:55:38.893697+00:00",
+    "fecha": "2026-11-30",
+    "generado": "2026-11-30T16:21:45.146292+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
-      "nodos": 10,
-      "verificados": 10,
-      "piezas_ingeridas": 141,
+      "nodos": 4,
+      "verificados": 4,
+      "piezas_ingeridas": 180,
       "canales_consultados": 46,
       "canales_disponibles": 38,
-      "documentos_recientes": 201
+      "documentos_recientes": 297
     },
     "descargo": "",
-    "corte": "2026-11-29T13:50:58.264386+00:00",
-    "reporte_sha256": "1b22f68bba1ba21162db56bf01831a64f9345abf20c11f27ad7e7f2aed2d2f31",
-    "estado": "análisis pendiente",
+    "corte": "2026-11-30T16:19:07.117503+00:00",
+    "reporte_sha256": "83e3229c0f1d0571df314190e33773ecf18a01bd74793ceb46a8f5436a7e592a",
+    "estado": "completo",
     "politica_fuentes": "mixta-v1",
-    "reporte_archivo": "2026-11-29 — Pulso.md"
+    "reporte_archivo": "2026-11-30 — Pulso.md"
   },
   "nodos": [
     {
       "titulo": {
-        "es": "No se espera formación de ciclones tropicales en el Atlántico en los próximos 7 días",
-        "en": "No tropical cyclone formation expected in the Atlantic for the next 7 days"
+        "es": "Hubble estudia galaxia similar a la Vía Láctea",
+        "en": "Hubble Studies Galaxy Similar to Milky Way"
       },
       "sintesis": {
-        "es": "El Centro Nacional de Huracanes (NOAA) informa que no se espera formación de ciclones tropicales en el Atlántico, Mar Caribe y Golfo de América durante la próxima semana.",
-        "en": "The National Hurricane Center (NOAA) reports no tropical cyclone formation expected in the Atlantic, Caribbean Sea, and Gulf of America in the next week."
+        "es": "Imagen del telescopio espacial Hubble muestra la galaxia NGC 4394, con brazos espirales y barra galáctica similar a la Vía Láctea, publicada por NASA el 24 de noviembre de 2026.",
+        "en": "Hubble Space Telescope image shows galaxy NGC 4394 with spiral arms and galactic bar resembling the Milky Way, released by NASA on Nov 24, 2026."
       },
-      "categoria": "clima",
+      "categoria": "tecnologia",
       "actores": [
-        "Centro Nacional de Huracanes",
-        "NOAA"
+        "NASA",
+        "ESA"
       ],
       "geo": {
         "lat": 0.0,
@@ -42,75 +42,35 @@
       },
       "impacto": 40,
       "fuentes": [
-        "ev_1922f3f40d"
+        "ev_8ee9824aed"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_1922f3f40d",
-          "titulo": "Atlantic Tropical Weather Outlook",
-          "url": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc",
-          "fuente": "NOAA · Centro Nacional de Huracanes",
-          "fecha": "Sun, 29 Nov 2026 11:19:42 GMT",
+          "id": "ev_8ee9824aed",
+          "titulo": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+          "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+          "fuente": "NASA",
+          "fecha": "Mon, 30 Nov 2026 05:05:00 +0000",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-11-29_0000",
-      "fecha": "2026-11-29",
-      "kardashev": "K1",
-      "relaciones": []
+      "id": "nd_2026-11-30_0000",
+      "fecha": "2026-11-30",
+      "kardashev": "K3",
+      "relaciones": [
+        "nd_2026-11-30_0002"
+      ]
     },
     {
       "titulo": {
-        "es": "Ministra británica advierte riesgo de más ciberataques tras hackeo al Departamento de Trabajo y Pensiones",
-        "en": "UK minister warns of risk of more cyber-attacks after DWP hack"
+        "es": "Google implementa control para excluir historial de búsqueda del entrenamiento de IA",
+        "en": "Google Rolls Out Control to Exclude Search History from AI Training"
       },
       "sintesis": {
-        "es": "Lucy Powell, ministra británica, advierte que podría haber más ataques cibernéticos tras el hackeo al Departamento de Trabajo y Pensiones, que afecta servicios de pensiones y beneficios.",
-        "en": "UK minister Lucy Powell warns of potential increased cyber-attacks following hack of Department of Work and Pensions affecting pension and benefit services."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "Lucy Powell",
-        "Departamento de Trabajo y Pensiones"
-      ],
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "region": "Rusia"
-      },
-      "impacto": 60,
-      "fuentes": [
-        "ev_8f51960a64"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/6322e8a1c7ec4329709ed004e549a95bbf5ffe6d/789_0_6359_5087/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=27b027eceb60e907ad0e65f5d540ea32"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_8f51960a64",
-          "titulo": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-          "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-          "fuente": "The Guardian",
-          "fecha": "Sun, 29 Nov 2026 11:15:05 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-11-29_0001",
-      "fecha": "2026-11-29",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Google detiene construcción ilegal de centro de datos de IA en Bélgica",
-        "en": "Google halts 'illegal construction' of Belgian AI data centre"
-      },
-      "sintesis": {
-        "es": "Google paraliza la construcción ilegal de un centro de datos de inteligencia artificial en Bélgica, en medio de una creciente oposición global a estas infraestructuras por preocupaciones ambientales.",
-        "en": "Google halts illegal construction of AI data centre in Belgium amid growing global backlash over environmental concerns related to data centres."
+        "es": "Google lanza una configuración que permite a usuarios optar por no incluir su historial de búsqueda, Maps y compras en el entrenamiento de IA, según su blog oficial del 30 de noviembre de 2026.",
+        "en": "Google introduces a setting allowing users to opt out of including their Search, Maps, and Shopping history in AI training, per official blog on Nov 30, 2026."
       },
       "categoria": "tecnologia",
       "actores": [
@@ -121,323 +81,163 @@
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 65,
+      "impacto": 50,
       "fuentes": [
-        "ev_4edefbe376"
+        "ev_d092b064ec"
       ],
       "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg"
+        "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_4edefbe376",
-          "titulo": "Google halts 'illegal construction' of Belgian AI data centre",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "fecha": "Sun, 29 Nov 2026 02:28:05 GMT",
+          "id": "ev_d092b064ec",
+          "titulo": "We're rolling out a new model training control for Search Services History.",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "fuente": "Google",
+          "fecha": "Mon, 30 Nov 2026 15:00:00 +0000",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-11-29_0002",
-      "fecha": "2026-11-29",
+      "id": "nd_2026-11-30_0001",
+      "fecha": "2026-11-30",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "El auge de centros de datos de IA presiona la mano de obra en la construcción en EE.UU.",
-        "en": "AI data center boom strains construction labor across the U.S."
+        "es": "Lanzamiento de carga científica de NASA a la Estación Espacial Internacional",
+        "en": "NASA Science Cargo Launches to ISS"
       },
       "sintesis": {
-        "es": "El auge de la construcción de centros de datos para inteligencia artificial en EE.UU. está afectando la economía local, generando tanto impactos positivos como negativos en la mano de obra.",
-        "en": "The boom in AI data center construction in the U.S. impacts local economies with both positive and negative effects on construction labor supply."
+        "es": "NASA lanza misión CRS-25 con la nave Cygnus XL transportando 11,000 libras de carga científica y suministros a la Estación Espacial Internacional, comunicado del 29 de noviembre de 2026.",
+        "en": "NASA launches CRS-25 mission with Cygnus XL spacecraft carrying 11,000 pounds of scientific cargo and supplies to ISS, announced Nov 29, 2026."
       },
       "categoria": "tecnologia",
       "actores": [
-        "CNBC"
+        "NASA",
+        "Northrop Grumman"
       ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 60,
+      "impacto": 40,
       "fuentes": [
-        "ev_0730c3899d"
+        "ev_d465ca24b5"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_0730c3899d",
-          "titulo": "AI data center boom strains construction labor across the U.S.",
-          "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-          "fuente": "CNBC",
-          "fecha": "Sat, 28 Nov 2026 14:00:01 GMT",
+          "id": "ev_d465ca24b5",
+          "titulo": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+          "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+          "fuente": "NASA",
+          "fecha": "Sun, 29 Nov 2026 20:17:39 +0000",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-11-29_0003",
-      "fecha": "2026-11-29",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Intervención de Trump en Nvidia aumenta su patrimonio personal en 15 millones de dólares",
-        "en": "Trump's Nvidia intervention increases his personal wealth by $15 million"
-      },
-      "sintesis": {
-        "es": "Donald Trump presionó para que Jensen Huang fuera reinstalado CEO de Nvidia, lo que aumentó el valor de mercado de la empresa y su riqueza personal en 15 millones de dólares.",
-        "en": "Donald Trump pressured Nvidia's board to reinstate Jensen Huang as CEO, boosting the company's market value and Trump's personal wealth by $15 million."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "Donald Trump",
-        "Nvidia",
-        "Jensen Huang"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_5406aa8185"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=140&quality=85&auto=format&fit=max&s=afab7a805ce8671e9f7c2bf8858fb64b"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_5406aa8185",
-          "titulo": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
-          "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
-          "fuente": "The Guardian",
-          "fecha": "Sun, 29 Nov 2026 11:00:06 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-11-29_0004",
-      "fecha": "2026-11-29",
+      "id": "nd_2026-11-30_0002",
+      "fecha": "2026-11-30",
       "kardashev": "K2",
-      "relaciones": []
+      "relaciones": [
+        "nd_2026-11-30_0000"
+      ]
     },
     {
       "titulo": {
-        "es": "Comienza juicio en la CPI contra ex presidente filipino Rodrigo Duterte por crímenes contra la humanidad",
-        "en": "Philippine ex-president Rodrigo Duterte's ICC trial begins over crimes against humanity"
+        "es": "Amazon presenta procesador de texto y hojas de cálculo con IA para competir con Microsoft",
+        "en": "Amazon Unveils AI-powered Word Processor and Spreadsheet Apps to Challenge Microsoft"
       },
       "sintesis": {
-        "es": "Rodrigo Duterte, ex presidente de Filipinas, inicia juicio en la Corte Penal Internacional por crímenes contra la humanidad relacionados con su 'guerra contra las drogas' que causó miles de muertes.",
-        "en": "Rodrigo Duterte, former Philippine president, begins trial at ICC for crimes against humanity linked to his 'war on drugs' that resulted in thousands of deaths."
+        "es": "Amazon anuncia aplicaciones alternativas a Word y Excel con funcionalidades IA, buscando competir con Microsoft Azure, según nota de prensa del 30 de noviembre de 2026.",
+        "en": "Amazon announces AI-powered alternatives to Word and Excel aiming to challenge Microsoft Azure, per press release Nov 30, 2026."
       },
-      "categoria": "geopolitica",
+      "categoria": "tecnologia",
       "actores": [
-        "Rodrigo Duterte",
-        "Corte Penal Internacional"
+        "Amazon",
+        "Microsoft"
       ],
       "geo": {
-        "lat": 12.9,
-        "lon": 121.8,
-        "region": "Sudeste Asiatico"
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
       },
-      "impacto": 85,
+      "impacto": 45,
       "fuentes": [
-        "ev_192a721da6"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/d876e405d879c692e26f165e93db79428b084124/691_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=bbd5c4ec64bdcb314e23d557ba797332"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_192a721da6",
-          "titulo": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-          "fuente": "The Guardian",
-          "fecha": "Sun, 29 Nov 2026 04:00:04 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-11-29_0005",
-      "fecha": "2026-11-29",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Coalición liderada por Arabia Saudita ataca objetivos hutíes mientras grupo respaldado por Irán amenaza puertos clave",
-        "en": "Saudi-led coalition strikes Houthi targets as Iran-backed group vows to hit key ports"
-      },
-      "sintesis": {
-        "es": "La coalición liderada por Arabia Saudita ataca objetivos hutíes, mientras el grupo respaldado por Irán amenaza con atacar puertos estratégicos, manteniendo el conflicto activo en Medio Oriente.",
-        "en": "Saudi-led coalition strikes Houthi targets as Iran-backed group threatens key ports, continuing the simmering conflict in the Middle East."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Coalición liderada por Arabia Saudita",
-        "Hutíes"
-      ],
-      "geo": {
-        "lat": 32.4,
-        "lon": 53.7,
-        "region": "Oriente Medio"
-      },
-      "impacto": 80,
-      "fuentes": [
-        "ev_0cfc9fa455"
+        "ev_b8078346b4"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_0cfc9fa455",
-          "titulo": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-          "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+          "id": "ev_b8078346b4",
+          "titulo": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+          "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
           "fuente": "CNBC",
-          "fecha": "Sun, 29 Nov 2026 13:36:33 GMT",
+          "fecha": "Mon, 30 Nov 2026 08:01:01 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-11-29_0006",
-      "fecha": "2026-11-29",
-      "kardashev": "K0",
-      "relaciones": [
-        "nd_2026-11-29_0007"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "Avance hutí pone en riesgo otro corredor de ayuda en Yemen",
-        "en": "Houthi advance threatens another aid lifeline in Yemen"
-      },
-      "sintesis": {
-        "es": "El avance de los hutíes sobre Aden, capital interina y centro humanitario de Yemen, podría poner en riesgo el flujo de ayuda vital en la crisis del país.",
-        "en": "Houthis' advance on Aden, Yemen’s interim capital and aid hub, could threaten humanitarian aid lifeline amid ongoing conflict."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Hutíes"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_9564ee1cc5"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_9564ee1cc5",
-          "titulo": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
-          "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "fecha": "Sun, 29 Nov 2026 13:12:25 +0000",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-11-29_0007",
-      "fecha": "2026-11-29",
-      "kardashev": "K0",
-      "relaciones": [
-        "nd_2026-11-29_0006"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "Reunión sin acuerdos para formar un gobierno de unidad nacional en Israel entre Eisenkot y Netanyahu",
-        "en": "Unity government talks between Eisenkot and Netanyahu in Israel end without agreement"
-      },
-      "sintesis": {
-        "es": "Las conversaciones entre Gadi Eisenkot y Benjamin Netanyahu en Israel para formar un gobierno de unidad nacional concluyen sin avances ni acuerdos.",
-        "en": "Talks between Gadi Eisenkot and Benjamin Netanyahu to form a unity government in Israel end with no progress or agreement."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Gadi Eisenkot",
-        "Benjamin Netanyahu"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 85,
-      "fuentes": [
-        "ev_3e6177590b"
-      ],
-      "imagenes": [
-        "https://s.france24.com/media/display/47cd10dc-ebf6-11f1-becd-f9cf020caef6/w:1024/p:16x9/AP26321816334773.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_3e6177590b",
-          "titulo": "Concluye sin acuerdos la reunión entre Eisenkot y Netanyahu para formar un Gobierno de unidad nacional",
-          "url": "https://www.france24.com/es/medio-oriente/20261129-concluye-sin-acuerdos-la-reuni%C3%B3n-entre-eisenkot-y-netanyahu-para-formar-un-gobierno-de-unidad-nacional",
-          "fuente": "France 24",
-          "fecha": "Sun, 29 Nov 2026 13:27:45 GMT",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-11-29_0008",
-      "fecha": "2026-11-29",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Victoria, Australia, tiene un cambio histórico con la derrota del Partido Laborista tras 12 años",
-        "en": "Victoria, Australia, sees historic change as Labor Party suffers defeat after 12 years"
-      },
-      "sintesis": {
-        "es": "El partido Laborista perdió las elecciones en Victoria, Australia, tras 12 años en el poder, dando lugar a un gobierno de coalición liderado por el Partido Liberal.",
-        "en": "Labor Party in Victoria, Australia, loses after 12 years in power, with a Liberal-led coalition taking government."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Partido Laborista",
-        "Partido Liberal"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_a0a32de4bf"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/57e3ff960b307cbe3bc4da75a47e6db970ec8897/1162_0_6576_5261/master/6576.jpg?width=140&quality=85&auto=format&fit=max&s=7c345001a6d43728deec52c76662b859"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_a0a32de4bf",
-          "titulo": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
-          "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-          "fuente": "The Guardian",
-          "fecha": "Sun, 29 Nov 2026 06:39:26 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-11-29_0009",
-      "fecha": "2026-11-29",
+      "id": "nd_2026-11-30_0003",
+      "fecha": "2026-11-30",
       "kardashev": "K1",
       "relaciones": []
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-11-29\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"geopolitica\"]\nlugares: [\"Abilene, Texas\", \"Aden\", \"Atlántico\", \"Australia\", \"Bélgica\", \"Estados Unidos\", \"Filipinas\", \"Golfo de América\", \"Israel\", \"La Haya, Países Bajos\", \"Mar Caribe\", \"Medio Oriente\", \"Reino Unido\", \"Victoria\", \"Yemen\"]\npaises: [\"Arabia Saudita\", \"Australia\", \"Bélgica\", \"Estados Unidos\", \"Filipinas\", \"Irán\", \"Israel\", \"Países Bajos\", \"Reino Unido\", \"Yemen\"]\nentidades: [\"Benjamin Netanyahu\", \"CNBC\", \"Centro Nacional de Huracanes\", \"Coalición liderada por Arabia Saudita\", \"Corte Penal Internacional\", \"Departamento de Trabajo y Pensiones\", \"Donald Trump\", \"Gadi Eisenkot\", \"Google\", \"Hutíes\", \"Jensen Huang\", \"Lucy Powell\", \"NOAA\", \"Nvidia\", \"Partido Laborista\", \"Partido Liberal\", \"Rodrigo Duterte\"]\ntemas: [\"Seguridad regional\", \"ayuda internacional\", \"cambios políticos\", \"centros de datos\", \"ciberataques\", \"ciclones tropicales\", \"clima\", \"conflicto\", \"corrupción política\", \"crisis humanitaria\", \"derechos humanos\", \"elecciones\", \"gobierno\", \"guerra contra las drogas\", \"inteligencia artificial\", \"justicia internacional\", \"mano de obra\", \"medio ambiente\", \"mercado bursátil\", \"política\", \"seguridad informática\", \"servicios públicos\"]\nbucles_activos: []\ncorte: \"2026-11-29T13:50:58.264386+00:00\"\ninicio_ventana: \"2026-11-28T13:50:58.264386+00:00\"\nestado: \"análisis pendiente\"\n---\n\n# Pulso Global — 2026-11-29\n\n## Resumen del día\n\nanálisis pendiente\n\nVentana de 24 horas hasta 2026-11-29T13:50:58.264386+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, esa, usda, dw-es, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_1922f3f40d\"></a>\n1. No se espera formación de ciclones tropicales en el Atlántico en los próximos 7 días — El Centro Nacional de Huracanes (NOAA) informa que no se espera formación de ciclones tropicales en el Atlántico, Mar Caribe y Golfo de América durante la próxima semana. — [NOAA · Centro Nacional de Huracanes, Sun, 29 Nov 2026 11:19:42 GMT](https://www.nhc.noaa.gov/gtwo.php?basin=atlc) · oficial.\n\n## 2. Tecnología\n\n<a id=\"ev_8f51960a64\"></a>\n1. Ministra británica advierte riesgo de más ciberataques tras hackeo al Departamento de Trabajo y Pensiones — Lucy Powell, ministra británica, advierte que podría haber más ataques cibernéticos tras el hackeo al Departamento de Trabajo y Pensiones, que afecta servicios de pensiones y beneficios. — [The Guardian, Sun, 29 Nov 2026 11:15:05 GMT](https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack) · medio.\n\n<a id=\"ev_4edefbe376\"></a>\n2. Google detiene construcción ilegal de centro de datos de IA en Bélgica — Google paraliza la construcción ilegal de un centro de datos de inteligencia artificial en Bélgica, en medio de una creciente oposición global a estas infraestructuras por preocupaciones ambientales. — [BBC News, Sun, 29 Nov 2026 02:28:05 GMT](https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_0730c3899d\"></a>\n3. El auge de centros de datos de IA presiona la mano de obra en la construcción en EE.UU. — El auge de la construcción de centros de datos para inteligencia artificial en EE.UU. está afectando la economía local, generando tanto impactos positivos como negativos en la mano de obra. — [CNBC, Sat, 28 Nov 2026 14:00:01 GMT](https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html) · medio.\n\n<a id=\"ev_5406aa8185\"></a>\n4. Intervención de Trump en Nvidia aumenta su patrimonio personal en 15 millones de dólares — Donald Trump presionó para que Jensen Huang fuera reinstalado CEO de Nvidia, lo que aumentó el valor de mercado de la empresa y su riqueza personal en 15 millones de dólares. — [The Guardian, Sun, 29 Nov 2026 11:00:06 GMT](https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang) · medio.\n\n## 3. Recursos Naturales\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 4. Cadenas de Suministro\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 5. Geopolítica\n\n<a id=\"ev_192a721da6\"></a>\n1. Comienza juicio en la CPI contra ex presidente filipino Rodrigo Duterte por crímenes contra la humanidad — Rodrigo Duterte, ex presidente de Filipinas, inicia juicio en la Corte Penal Internacional por crímenes contra la humanidad relacionados con su 'guerra contra las drogas' que causó miles de muertes. — [The Guardian, Sun, 29 Nov 2026 04:00:04 GMT](https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs) · medio.\n\n<a id=\"ev_0cfc9fa455\"></a>\n2. Coalición liderada por Arabia Saudita ataca objetivos hutíes mientras grupo respaldado por Irán amenaza puertos clave — La coalición liderada por Arabia Saudita ataca objetivos hutíes, mientras el grupo respaldado por Irán amenaza con atacar puertos estratégicos, manteniendo el conflicto activo en Medio Oriente. — [CNBC, Sun, 29 Nov 2026 13:36:33 GMT](https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html) · medio.\n\n<a id=\"ev_9564ee1cc5\"></a>\n3. Avance hutí pone en riesgo otro corredor de ayuda en Yemen — El avance de los hutíes sobre Aden, capital interina y centro humanitario de Yemen, podría poner en riesgo el flujo de ayuda vital en la crisis del país. — [Al Jazeera, Sun, 29 Nov 2026 13:12:25 +0000](https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss) · medio.\n\n<a id=\"ev_3e6177590b\"></a>\n4. Reunión sin acuerdos para formar un gobierno de unidad nacional en Israel entre Eisenkot y Netanyahu — Las conversaciones entre Gadi Eisenkot y Benjamin Netanyahu en Israel para formar un gobierno de unidad nacional concluyen sin avances ni acuerdos. — [France 24, Sun, 29 Nov 2026 13:27:45 GMT](https://www.france24.com/es/medio-oriente/20261129-concluye-sin-acuerdos-la-reuni%C3%B3n-entre-eisenkot-y-netanyahu-para-formar-un-gobierno-de-unidad-nacional) · medio.\n\n<a id=\"ev_a0a32de4bf\"></a>\n5. Victoria, Australia, tiene un cambio histórico con la derrota del Partido Laborista tras 12 años — El partido Laborista perdió las elecciones en Victoria, Australia, tras 12 años en el poder, dando lugar a un gobierno de coalición liderado por el Partido Liberal. — [The Guardian, Sun, 29 Nov 2026 06:39:26 GMT](https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb) · medio.\n\n## 6. Finanzas y Seguros\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 7. Demografía y Migraciones\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\nanálisis pendiente\n\n### Flujos\n\n- Presión Climática: análisis pendiente\n- Palanca Geopolítica: análisis pendiente\n- Flujos de Recursos: análisis pendiente\n- Flujos Cibernéticos y de Datos: análisis pendiente\n\n### Bucles críticos\n\n- Escasez de Recursos: análisis pendiente\n- Armamentización de la Cadena de Suministro: análisis pendiente\n- Impacto Societal y Financiero: análisis pendiente\n\n## Señales a vigilar\n\nanálisis pendiente\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Disponible | 0 | 2026-11-24T19:25:33+00:00 |\n| OpenAI | oficial | Disponible | 0 | 2026-11-24T13:00:00+00:00 |\n| NASA | oficial | Disponible | 1 | 2026-11-29T05:05:00+00:00 |\n| CISA | oficial | Disponible | 0 | 2026-11-27T12:00:00+00:00 |\n| EIA | oficial | Disponible | 0 | 2026-11-27T14:00:00+00:00 |\n| FAO | oficial | Disponible | 0 | 2026-11-27T12:00:00+00:00 |\n| OMC | oficial | Disponible | 0 | 2026-11-25T00:00:00+00:00 |\n| ONU | oficial | Disponible | 0 | 2026-11-28T12:00:00+00:00 |\n| Reserva Federal | oficial | Disponible | 0 | 2026-11-25T20:00:00+00:00 |\n| BCE | oficial | Disponible | 0 | 2026-11-28T08:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU (inglés) | oficial | Disponible | 0 | 2026-11-28T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Disponible | 0 | Sin fecha verificable |\n| Google | oficial | Disponible | 0 | 2026-11-26T18:00:00+00:00 |\n| Microsoft | oficial | Disponible | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Disponible | 0 | 2026-11-27T12:33:00+00:00 |\n| Apple | oficial | Disponible | 0 | Sin fecha verificable |\n| NIST | oficial | Disponible | 0 | 2026-11-19T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | No disponible | 0 | Sin fecha verificable |\n| NOAA NCEI | oficial | Disponible | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Disponible | 1 | 2026-11-30T23:19:42+00:00 |\n| NASA · Comunicados | oficial | Disponible | 1 | 2026-11-29T05:05:00+00:00 |\n| Departamento de Agricultura de EE. UU. | oficial | No disponible | 0 | Sin fecha verificable |\n| Comisión Europea · Comercio | oficial | Disponible | 0 | 2026-11-25T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Disponible | 0 | 2026-11-25T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Disponible | 0 | 2026-11-26T15:00:00+00:00 |\n| Banco de Japón | oficial | Disponible | 0 | 2026-11-27T05:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Disponible | 0 | 2026-11-19T15:01:36+00:00 |\n| BBC News | medio | Disponible | 15 | 2026-11-29T12:51:56+00:00 |\n| BBC Mundo | medio | Disponible | 7 | 2026-11-29T11:56:15+00:00 |\n| CNN | medio | Disponible | 59 | 2026-11-29T13:49:22.054000+00:00 |\n| Deutsche Welle | medio | No disponible | 0 | Sin fecha verificable |\n| France 24 | medio | Disponible | 24 | 2026-11-29T13:36:26+00:00 |\n| The Guardian | medio | Disponible | 27 | 2026-11-29T13:16:20+00:00 |\n| Al Jazeera | medio | Disponible | 25 | 2026-11-29T13:30:00+00:00 |\n| El País | medio | Disponible | 10 | 2026-11-29T04:40:00+00:00 |\n| CNBC | medio | Disponible | 9 | 2026-11-29T13:36:33+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Disponible | 0 | 2026-11-04T09:13:55+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Disponible | 10 | 2026-11-29T13:34:00+00:00 |\n| The Guardian · Medio ambiente | medio | Disponible | 4 | 2026-11-29T08:00:04+00:00 |\n| BBC · Tecnología | medio | Disponible | 1 | 2026-11-28T16:01:09+00:00 |\n| BBC · Economía | medio | Disponible | 7 | 2026-11-29T10:42:17+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-11-29\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"geopolitica\"]\nlugares: [\"Abilene, Texas\", \"Aden\", \"Atlántico\", \"Australia\", \"Bélgica\", \"Estados Unidos\", \"Filipinas\", \"Golfo de América\", \"Israel\", \"La Haya, Países Bajos\", \"Mar Caribe\", \"Medio Oriente\", \"Reino Unido\", \"Victoria\", \"Yemen\"]\npaises: [\"Arabia Saudita\", \"Australia\", \"Bélgica\", \"Estados Unidos\", \"Filipinas\", \"Irán\", \"Israel\", \"Países Bajos\", \"Reino Unido\", \"Yemen\"]\nentidades: [\"Benjamin Netanyahu\", \"CNBC\", \"Centro Nacional de Huracanes\", \"Coalición liderada por Arabia Saudita\", \"Corte Penal Internacional\", \"Departamento de Trabajo y Pensiones\", \"Donald Trump\", \"Gadi Eisenkot\", \"Google\", \"Hutíes\", \"Jensen Huang\", \"Lucy Powell\", \"NOAA\", \"Nvidia\", \"Partido Laborista\", \"Partido Liberal\", \"Rodrigo Duterte\"]\ntemas: [\"Seguridad regional\", \"ayuda internacional\", \"cambios políticos\", \"centros de datos\", \"ciberataques\", \"ciclones tropicales\", \"clima\", \"conflicto\", \"corrupción política\", \"crisis humanitaria\", \"derechos humanos\", \"elecciones\", \"gobierno\", \"guerra contra las drogas\", \"inteligencia artificial\", \"justicia internacional\", \"mano de obra\", \"medio ambiente\", \"mercado bursátil\", \"política\", \"seguridad informática\", \"servicios públicos\"]\nbucles_activos: []\ncorte: \"2026-11-29T13:50:58.264386+00:00\"\ninicio_ventana: \"2026-11-28T13:50:58.264386+00:00\"\nestado: \"análisis pendiente\"\n```\n",
-  "nexo": null,
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-11-30\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"tecnologia\"]\nlugares: []\npaises: []\nentidades: [\"Amazon\", \"ESA\", \"Google\", \"Microsoft\", \"NASA\", \"Northrop Grumman\"]\ntemas: [\"astronomía\", \"ciencia\", \"exploración espacial\", \"inteligencia artificial\", \"privacidad\", \"productividad\"]\nbucles_activos: []\ncorte: \"2026-11-30T16:19:07.117503+00:00\"\ninicio_ventana: \"2026-11-29T16:19:07.117503+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-11-30\n\n## Resumen del día\n\nLa NASA publicó una imagen del telescopio espacial Hubble mostrando la galaxia NGC 4394, similar a la Vía Láctea.\nGoogle implementó una nueva configuración para que usuarios excluyan su historial de búsqueda del entrenamiento de IA.\nNASA lanzó la misión CRS-25 para transportar carga científica a la Estación Espacial Internacional.\nAmazon anunció aplicaciones de procesamiento de texto y hojas de cálculo con IA para competir con Microsoft.\nNo se reportaron novedades oficiales verificables en las demás dimensiones en las últimas 24 horas.\n\nVentana de 24 horas hasta 2026-11-30T16:19:07.117503+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, esa, usda, dw-es, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 2. Tecnología\n\n<a id=\"ev_8ee9824aed\"></a>\n1. Hubble estudia galaxia similar a la Vía Láctea — Imagen del telescopio espacial Hubble muestra la galaxia NGC 4394, con brazos espirales y barra galáctica similar a la Vía Láctea, publicada por NASA el 24 de noviembre de 2026. — [NASA, Mon, 30 Nov 2026 05:05:00 +0000](https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/) · oficial.\n\n<a id=\"ev_d092b064ec\"></a>\n2. Google implementa control para excluir historial de búsqueda del entrenamiento de IA — Google lanza una configuración que permite a usuarios optar por no incluir su historial de búsqueda, Maps y compras en el entrenamiento de IA, según su blog oficial del 30 de noviembre de 2026. — [Google, Mon, 30 Nov 2026 15:00:00 +0000](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) · oficial.\n\n<a id=\"ev_d465ca24b5\"></a>\n3. Lanzamiento de carga científica de NASA a la Estación Espacial Internacional — NASA lanza misión CRS-25 con la nave Cygnus XL transportando 11,000 libras de carga científica y suministros a la Estación Espacial Internacional, comunicado del 29 de noviembre de 2026. — [NASA, Sun, 29 Nov 2026 20:17:39 +0000](https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/) · oficial.\n\n<a id=\"ev_b8078346b4\"></a>\n4. Amazon presenta procesador de texto y hojas de cálculo con IA para competir con Microsoft — Amazon anuncia aplicaciones alternativas a Word y Excel con funcionalidades IA, buscando competir con Microsoft Azure, según nota de prensa del 30 de noviembre de 2026. — [CNBC, Mon, 30 Nov 2026 08:01:01 GMT](https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html) · medio.\n\n## 3. Recursos Naturales\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 4. Cadenas de Suministro\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 5. Geopolítica\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 6. Finanzas y Seguros\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 7. Demografía y Migraciones\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Sin movimiento verificado hoy\n- Flujos de Recursos: Sin movimiento verificado hoy\n- Flujos Cibernéticos y de Datos: Sin movimiento verificado hoy\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Sin movimiento verificado hoy\n- Impacto Societal y Financiero: Sin movimiento verificado hoy\n\n## Señales a vigilar\n\nSin señales adicionales verificadas.\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Disponible | 0 | 2026-11-24T19:25:33+00:00 |\n| OpenAI | oficial | Disponible | 0 | 2026-11-24T13:00:00+00:00 |\n| NASA | oficial | Disponible | 4 | 2026-11-30T16:16:57+00:00 |\n| CISA | oficial | Disponible | 0 | 2026-11-27T12:00:00+00:00 |\n| EIA | oficial | Disponible | 1 | 2026-11-30T14:00:00+00:00 |\n| FAO | oficial | Disponible | 0 | 2026-11-27T12:00:00+00:00 |\n| OMC | oficial | Disponible | 0 | 2026-11-27T00:00:00+00:00 |\n| ONU | oficial | Disponible | 0 | 2026-11-28T12:00:00+00:00 |\n| Reserva Federal | oficial | Disponible | 0 | 2026-11-25T20:00:00+00:00 |\n| BCE | oficial | Disponible | 2 | 2026-11-30T14:30:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU (inglés) | oficial | Disponible | 3 | 2026-11-30T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Disponible | 0 | Sin fecha verificable |\n| Google | oficial | Disponible | 1 | 2026-11-30T15:00:00+00:00 |\n| Microsoft | oficial | Disponible | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Disponible | 1 | 2026-11-30T06:28:34+00:00 |\n| Apple | oficial | Disponible | 0 | Sin fecha verificable |\n| NIST | oficial | Disponible | 0 | 2026-11-19T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | No disponible | 0 | Sin fecha verificable |\n| NOAA NCEI | oficial | Disponible | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Disponible | 1 | 2026-12-01T23:14:48+00:00 |\n| NASA · Comunicados | oficial | Disponible | 4 | 2026-11-30T16:16:57+00:00 |\n| Departamento de Agricultura de EE. UU. | oficial | No disponible | 0 | Sin fecha verificable |\n| Comisión Europea · Comercio | oficial | Disponible | 0 | 2026-11-25T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Disponible | 0 | 2026-11-25T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Disponible | 1 | 2026-11-30T09:30:00+00:00 |\n| Banco de Japón | oficial | Disponible | 0 | 2026-11-30T08:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Disponible | 0 | 2026-11-19T15:01:36+00:00 |\n| BBC News | medio | Disponible | 23 | 2026-11-30T15:46:43+00:00 |\n| BBC Mundo | medio | Disponible | 10 | 2026-11-30T13:23:41+00:00 |\n| CNN | medio | Disponible | 104 | 2026-11-30T16:11:00+00:00 |\n| Deutsche Welle | medio | No disponible | 0 | Sin fecha verificable |\n| France 24 | medio | Disponible | 23 | 2026-11-30T15:55:42+00:00 |\n| The Guardian | medio | Disponible | 26 | 2026-11-30T16:06:50+00:00 |\n| Al Jazeera | medio | Disponible | 25 | 2026-11-30T15:35:47+00:00 |\n| El País | medio | Disponible | 9 | 2026-11-30T15:09:10+00:00 |\n| CNBC | medio | Disponible | 23 | 2026-11-30T16:12:00+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Disponible | 0 | 2026-11-04T09:13:55+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Disponible | 10 | 2026-11-30T16:02:00+00:00 |\n| The Guardian · Medio ambiente | medio | Disponible | 9 | 2026-11-30T13:01:53+00:00 |\n| BBC · Tecnología | medio | Disponible | 2 | 2026-11-30T16:09:37+00:00 |\n| BBC · Economía | medio | Disponible | 15 | 2026-11-30T16:04:08+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-11-30\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"tecnologia\"]\nlugares: []\npaises: []\nentidades: [\"Amazon\", \"ESA\", \"Google\", \"Microsoft\", \"NASA\", \"Northrop Grumman\"]\ntemas: [\"astronomía\", \"ciencia\", \"exploración espacial\", \"inteligencia artificial\", \"privacidad\", \"productividad\"]\nbucles_activos: []\ncorte: \"2026-11-30T16:19:07.117503+00:00\"\ninicio_ventana: \"2026-11-29T16:19:07.117503+00:00\"\nestado: \"completo\"\n```\n",
+  "nexo": {
+    "resumen": [
+      "La NASA publicó una imagen del telescopio espacial Hubble mostrando la galaxia NGC 4394, similar a la Vía Láctea.",
+      "Google implementó una nueva configuración para que usuarios excluyan su historial de búsqueda del entrenamiento de IA.",
+      "NASA lanzó la misión CRS-25 para transportar carga científica a la Estación Espacial Internacional.",
+      "Amazon anunció aplicaciones de procesamiento de texto y hojas de cálculo con IA para competir con Microsoft.",
+      "No se reportaron novedades oficiales verificables en las demás dimensiones en las últimas 24 horas."
+    ],
+    "flujos": {
+      "Presión Climática": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      },
+      "Palanca Geopolítica": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      },
+      "Flujos de Recursos": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      },
+      "Flujos Cibernéticos y de Datos": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      }
+    },
+    "bucles": {
+      "Escasez de Recursos": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      },
+      "Armamentización de la Cadena de Suministro": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      },
+      "Impacto Societal y Financiero": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      }
+    },
+    "senales": [],
+    "correcciones": []
+  },
   "cobertura": {
     "noaa": {
       "ok": true,
@@ -463,8 +263,8 @@
       "fuente": "NASA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-29T05:05:00+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-11-30T16:16:57+00:00",
+      "recientes": 4
     },
     "cisa": {
       "ok": true,
@@ -477,12 +277,12 @@
     },
     "eia": {
       "ok": true,
-      "piezas": 33,
+      "piezas": 34,
       "fuente": "EIA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-27T14:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-11-30T14:00:00+00:00",
+      "recientes": 1
     },
     "fao": {
       "ok": true,
@@ -499,7 +299,7 @@
       "fuente": "OMC",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-25T00:00:00+00:00",
+      "ultima_publicacion": "2026-11-27T00:00:00+00:00",
       "recientes": 0
     },
     "un": {
@@ -526,8 +326,8 @@
       "fuente": "BCE",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-28T08:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-11-30T14:30:00+00:00",
+      "recientes": 2
     },
     "imf": {
       "ok": false,
@@ -562,8 +362,8 @@
       "fuente": "ONU (inglés)",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-28T12:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-11-30T12:00:00+00:00",
+      "recientes": 3
     },
     "consilium": {
       "ok": true,
@@ -580,8 +380,8 @@
       "fuente": "Google",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-26T18:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-11-30T15:00:00+00:00",
+      "recientes": 1
     },
     "microsoft": {
       "ok": true,
@@ -598,8 +398,8 @@
       "fuente": "Meta",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-27T12:33:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-11-30T06:28:34+00:00",
+      "recientes": 1
     },
     "apple": {
       "ok": true,
@@ -643,7 +443,7 @@
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-30T23:19:42+00:00",
+      "ultima_publicacion": "2026-12-01T23:14:48+00:00",
       "recientes": 1
     },
     "nasa-releases": {
@@ -652,8 +452,8 @@
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-29T05:05:00+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-11-30T16:16:57+00:00",
+      "recientes": 4
     },
     "usda": {
       "ok": false,
@@ -688,16 +488,16 @@
       "fuente": "Banco de Inglaterra",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-26T15:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-11-30T09:30:00+00:00",
+      "recientes": 1
     },
     "boj": {
       "ok": true,
-      "piezas": 47,
+      "piezas": 50,
       "fuente": "Banco de Japón",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-27T05:00:00+00:00",
+      "ultima_publicacion": "2026-11-30T08:00:00+00:00",
       "recientes": 0
     },
     "census": {
@@ -711,12 +511,12 @@
     },
     "bbc-world": {
       "ok": true,
-      "piezas": 21,
+      "piezas": 25,
       "fuente": "BBC News",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T12:51:56+00:00",
-      "recientes": 15
+      "ultima_publicacion": "2026-11-30T15:46:43+00:00",
+      "recientes": 23
     },
     "bbc-mundo": {
       "ok": true,
@@ -724,17 +524,17 @@
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T11:56:15+00:00",
-      "recientes": 7
+      "ultima_publicacion": "2026-11-30T13:23:41+00:00",
+      "recientes": 10
     },
     "cnn": {
       "ok": true,
-      "piezas": 169,
+      "piezas": 187,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T13:49:22.054000+00:00",
-      "recientes": 59
+      "ultima_publicacion": "2026-11-30T16:11:00+00:00",
+      "recientes": 104
     },
     "dw-es": {
       "ok": false,
@@ -751,8 +551,8 @@
       "fuente": "France 24",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T13:36:26+00:00",
-      "recientes": 24
+      "ultima_publicacion": "2026-11-30T15:55:42+00:00",
+      "recientes": 23
     },
     "guardian": {
       "ok": true,
@@ -760,8 +560,8 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T13:16:20+00:00",
-      "recientes": 27
+      "ultima_publicacion": "2026-11-30T16:06:50+00:00",
+      "recientes": 26
     },
     "aljazeera": {
       "ok": true,
@@ -769,17 +569,17 @@
       "fuente": "Al Jazeera",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T13:30:00+00:00",
+      "ultima_publicacion": "2026-11-30T15:35:47+00:00",
       "recientes": 25
     },
     "elpais": {
       "ok": true,
-      "piezas": 23,
+      "piezas": 24,
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T04:40:00+00:00",
-      "recientes": 10
+      "ultima_publicacion": "2026-11-30T15:09:10+00:00",
+      "recientes": 9
     },
     "cnbc": {
       "ok": true,
@@ -787,8 +587,8 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T13:36:33+00:00",
-      "recientes": 9
+      "ultima_publicacion": "2026-11-30T16:12:00+00:00",
+      "recientes": 23
     },
     "reuters": {
       "ok": false,
@@ -823,7 +623,7 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T13:34:00+00:00",
+      "ultima_publicacion": "2026-11-30T16:02:00+00:00",
       "recientes": 10
     },
     "guardian-environment": {
@@ -832,8 +632,8 @@
       "fuente": "The Guardian · Medio ambiente",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T08:00:04+00:00",
-      "recientes": 4
+      "ultima_publicacion": "2026-11-30T13:01:53+00:00",
+      "recientes": 9
     },
     "bbc-tech": {
       "ok": true,
@@ -841,17 +641,17 @@
       "fuente": "BBC · Tecnología",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-28T16:01:09+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-11-30T16:09:37+00:00",
+      "recientes": 2
     },
     "bbc-business": {
       "ok": true,
-      "piezas": 54,
+      "piezas": 53,
       "fuente": "BBC · Economía",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-11-29T10:42:17+00:00",
-      "recientes": 7
+      "ultima_publicacion": "2026-11-30T16:04:08+00:00",
+      "recientes": 15
     }
   }
 }

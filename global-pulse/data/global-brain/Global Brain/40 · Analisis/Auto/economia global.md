@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-11-29
-nodos: 45
+actualizado: 2026-11-30
+nodos: 42
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-11-29. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-11-30. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la economía global ha estado marcada por tensiones comerciales significativas entre Estados Unidos, China y la Unión Europea debido a nuevos aranceles que han escalado las disputas comerciales. Al mismo tiempo, la volatilidad en los precios del petróleo aumentó como consecuencia de ataques en Medio Oriente y debates sin consenso en la COP31 sobre la transición energética. A nivel financiero, existen esfuerzos para mantener la estabilidad mediante reuniones en bancos centrales, mientras que empresas como Nvidia y SpaceX muestran movimientos relevantes en el mercado bursátil.
+Durante el periodo, la economía global ha estado marcada por tensiones comerciales crecientes, especialmente entre EE.UU. y China, con nuevos aranceles y advertencias de represalias. Paralelamente, la volatilidad en los mercados energéticos aumentó debido a conflictos en Medio Oriente y disputas en torno a la exploración petrolera en las Malvinas. Además, se observan dificultades en la cooperación internacional climática, reflejadas en el fracaso de la COP31 para alcanzar acuerdos sobre combustibles fósiles y financiamiento climático.
 
 ## Trend summary (EN)
-During the period, the global economy has been characterized by significant trade tensions between the United States, China, and the European Union due to new tariffs escalating trade disputes. Simultaneously, oil price volatility increased due to attacks in the Middle East and a lack of consensus at COP31 on energy transition. On the financial side, efforts to maintain stability are underway through central bank meetings, while companies like Nvidia and SpaceX show notable stock market movements.
+During the period, the global economy has been characterized by escalating trade tensions, particularly between the U.S. and China, with new tariffs and warnings of retaliations. Meanwhile, market volatility increased due to Middle East conflicts and disputes over oil exploration in the Falklands. Additionally, challenges in international climate cooperation were evident, as COP31 failed to reach agreements on fossil fuels and climate financing.
 
 > [!note] Estado actual
-> El tribunal internacional negó la solicitud de Argentina para frenar el proyecto petrolero británico en Malvinas, mientras continúan las tensiones comerciales y la volatilidad en los mercados energéticos.
+> El estado más reciente señala un rechazo judicial a la solicitud de Argentina para detener un proyecto petrolero en las Malvinas, reflejando la persistencia de conflictos geopolíticos que influyen en la economía global.
 
-## Nodos recientes (45 en la ventana)
+## Nodos recientes (42 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-11-28 | 75 | K1 | Tribunal rechaza solicitud de Argentina para frenar proyecto pet |
