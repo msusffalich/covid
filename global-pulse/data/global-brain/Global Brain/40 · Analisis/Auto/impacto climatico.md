@@ -2,28 +2,31 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-11-30
-nodos: 41
+actualizado: 2026-12-01
+nodos: 42
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-11-30. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-01. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, el tema del impacto climático mostró una evolución marcada por un fuerte recordatorio del calentamiento global, con seis días consecutivos de temperaturas 2°C por encima de niveles preindustriales, indicando una posible aceleración del cambio climático. Sin embargo, las negociaciones en la COP31 concluyeron sin un acuerdo importante sobre la eliminación de combustibles fósiles, reflejando un estancamiento político en la lucha contra el cambio climático. Paralelamente, se reportaron impactos inmediatos como cierres de playas por mareas récord y esfuerzos de adaptación costera en Inglaterra, mientras que en el Atlántico no se prevé formación de ciclones tropicales a corto plazo.
+Durante el periodo analizado, el impacto climático ha mostrado una intensificación significativa manifestada en récords de temperatura global y fenómenos meteorológicos extremos como El Niño y fuertes tormentas en California. A pesar del aumento de los eventos extremos y preocupaciones evidentes sobre el calentamiento global, las negociaciones internacionales en la COP31 fracasaron en alcanzar consensos cruciales para la eliminación de combustibles fósiles, profundizando las divisiones en la lucha global contra el cambio climático. Paralelamente, hay esfuerzos locales y gubernamentales para adaptarse a los impactos, como inversiones en protección costera y medidas de emergencia ante inundaciones.
 
 ## Trend summary (EN)
-During this period, the climate impact topic showed an evolution marked by a strong reminder of global warming, with six consecutive days of temperatures 2°C above pre-industrial levels, indicating a possible acceleration of climate change. However, the COP31 negotiations ended without a significant agreement on fossil fuel phase-out, reflecting political stagnation in the fight against climate change. Meanwhile, immediate impacts such as beach closures due to record tides and coastal adaptation efforts in England were reported, while no tropical cyclones are expected in the Atlantic in the short term.
+During the analyzed period, climate impact showed significant intensification with global temperature records and extreme weather events such as El Niño and severe storms in California. Despite the rising extreme events and clear concerns about global warming, the COP31 international negotiations failed to reach key agreements for phasing out fossil fuels, underscoring divisions in the global fight against climate change. At the same time, local and governmental efforts are underway to adapt to impacts, including investments in coastal protection and emergency responses to flooding.
 
 > [!note] Estado actual
-> Actualmente, no se esperan ciclones tropicales en el Atlántico en los próximos 7 días, mientras persisten preocupaciones por temperaturas globales elevadas y falta de acuerdos climáticos internacionales.
+> El estado más reciente refleja un El Niño seis veces más probable e intenso, con tormentas graves en California y una COP31 que terminó sin acuerdo sobre combustibles fósiles.
 
-## Nodos recientes (41 en la ventana)
+## Nodos recientes (42 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-01 | 85 | K1 | El calentamiento global hace que el actual fenómeno de El Niño s |
+| 2026-12-01 | 80 | K1 | Tormenta potente causa inundaciones y rescates en el sur de Cali |
+| 2026-12-01 | 75 | K1 | Varias personas atrapadas en aguas de inundación durante torment |
 | 2026-11-29 | 40 | K1 | No se espera formación de ciclones tropicales en el Atlántico en |
 | 2026-11-28 | 40 | K1 | No se esperan ciclones tropicales en el Atlántico los próximos 7 |
 | 2026-11-26 | 85 | K1 | Mundo registra seis días consecutivos con temperaturas 2°C por e |
@@ -33,8 +36,5 @@ During this period, the climate impact topic showed an evolution marked by a str
 | 2026-11-24 | 85 | K1 | COP31 sin acuerdo: el petróleo tumba la cumbre del clima |
 | 2026-11-24 | 70 | K0 | Campañistas urgen al gobierno australiano a rechazar expansión d |
 | 2026-11-23 | 85 | K1 | Fracaso de la COP31 por desacuerdos sobre combustibles fósiles |
-| 2026-11-22 | 85 | K0 | COP31 al borde de cerrar sin acuerdo tras rechazo de la UE por o |
-| 2026-11-22 | 80 | K1 | Crisis en COP31 refleja estancamiento en acciones climáticas |
-| 2026-11-22 | 60 | K1 | Sistema de baja presión no tropical genera condiciones peligrosa |
 
 [[Global Brain — Inicio|← Inicio]]

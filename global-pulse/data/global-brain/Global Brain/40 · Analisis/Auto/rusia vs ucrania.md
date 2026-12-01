@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-11-30
-nodos: 26
+actualizado: 2026-12-01
+nodos: 24
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-11-30. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-01. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este período, el conflicto entre Rusia y Ucrania muestra una escalada en ataques con drones y misiles, afectando no solo a esas naciones sino también extendiéndose a terceros países como Libia, Estonia y Polonia. Además, la guerra genera divisiones políticas dentro de la Unión Europea respecto al apoyo financiero a Ucrania, mientras Rusia intenta debilitar la unidad europea mediante pactos bilaterales y acusaciones hacia países vecinos. Las pérdidas humanas en Rusia alcanzan cifras significativas, destacando la gravedad prolongada del conflicto.
+Durante este periodo, el conflicto entre Rusia y Ucrania continúa escalando con ataques militares que se extienden más allá de Ucrania, incluyendo incursiones con drones en Libia y en aguas internacionales cerca de Finlandia. Rusia enfrenta grandes pérdidas humanas y despliega estrategias para dividir a Europa mediante pactos bilaterales, mientras que la Unión Europea muestra tensiones internas al negociar la ayuda financiera a Ucrania. Además, eventos internacionales clave como la cumbre histórica en APEC sugieren intentos diplomáticos en medio de la crisis.
 
 ## Trend summary (EN)
-During this period, the conflict between Russia and Ukraine escalates with drone and missile attacks impacting not only those countries but also extending to third nations such as Libya, Estonia, and Poland. Additionally, the war causes political divisions within the European Union over financial support to Ukraine, while Russia seeks to weaken European unity through bilateral non-aggression pacts and accusations toward neighboring countries. Russian human losses reach substantial figures, underscoring the prolonged severity of the conflict.
+During this period, the conflict between Russia and Ukraine continues escalating with military attacks extending beyond Ukraine, including drone strikes in Libya and international waters near Finland. Russia faces significant human losses and employs strategies to divide Europe through bilateral pacts, while the European Union experiences internal tensions negotiating financial aid for Ukraine. Additionally, key international events like the historic APEC summit indicate diplomatic efforts amid the crisis.
 
 > [!note] Estado actual
-> Actualmente, la Unión Europea enfrenta profundas divisiones internas sobre la asistencia a Ucrania, mientras las hostilidades militares continúan extendiéndose y generando tensiones en la región y más allá.
+> Actualmente, la Unión Europea está dividida sobre el apoyo financiero a Ucrania, mientras el conflicto se intensifica con ataques de alta tecnología y tensiones geopolíticas en aumento.
 
-## Nodos recientes (26 en la ventana)
+## Nodos recientes (24 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-11-26 | 75 | K1 | Líderes de la UE distanciados en la cumbre sobre el presupuesto  |

@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-11-30
-nodos: 16
+actualizado: 2026-12-01
+nodos: 15
 origen: global-pulse
 ---
 # Tendencia automatica — Gobernanza y riesgo de la IA
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-11-30. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-01. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la gobernanza y el riesgo de la inteligencia artificial han mostrado una evolución marcada por tensiones entre el desarrollo acelerado de infraestructuras y los desafíos regulatorios, ambientales y de seguridad. Las acciones legales entre grandes empresas evidencian una competencia intensa, mientras que las preocupaciones sobre el impacto energético y los ciberataques están impulsando reformas y nuevas alianzas estratégicas. También se observa un impulso hacia soluciones inclusivas y abiertas, señalando un enfoque diversificado en la gestión del riesgo y el aprovechamiento de la IA.
+Durante este período, la gobernanza y el riesgo asociados a la inteligencia artificial han cobrado gran relevancia, evidenciándose mediante incidentes legales, como la demanda de OpenAI a Apple y la paralización por parte de Google de una construcción ilegal de un centro de datos de IA en Bélgica. Al mismo tiempo, se observa una intensa expansión de infraestructuras para IA, incluyendo el despliegue de satélites de SpaceX y el aumento previsto del consumo eléctrico de centros de datos, lo que genera preocupaciones ambientales y sociales. La regulación avanza con reformas para agilizar permisos, mientras que la integración de la IA en sectores como seguridad y periodismo crece, aunque también surgen riesgos de seguridad, como el ciberataque con IA a la Comisión Europea.
 
 ## Trend summary (EN)
-Throughout the period, AI governance and risk have evolved amid tensions between rapid infrastructure development and regulatory, environmental, and security challenges. Legal disputes among major companies highlight intense competition, while concerns about energy impact and cyberattacks are driving reforms and new strategic partnerships. There is also a push towards inclusive and open solutions, reflecting a diversified approach to risk management and AI utilization.
+During this period, governance and risks related to artificial intelligence have gained significant prominence, highlighted by legal incidents such as OpenAI's lawsuit against Apple and Google's halt of illegal AI data center construction in Belgium. Simultaneously, there is intense expansion of AI infrastructure, including SpaceX's satellite deployment and the anticipated doubling of data center electricity consumption, raising environmental and social concerns. Regulatory progress is seen with reforms to expedite permits, while AI integration in sectors like security and journalism expands, alongside emerging security risks exemplified by an AI-enabled cyberattack on the European Commission.
 
 > [!note] Estado actual
-> El caso más reciente revela que Google detuvo la construcción ilegal de un centro de datos de IA en Bélgica en respuesta a las crecientes preocupaciones ambientales y regulatorias.
+> Actualmente, la construcción ilegal del centro de datos de IA de Google en Bélgica ha sido detenida, reflejando la creciente atención a los riesgos regulatorios y ambientales asociados a la expansión de infraestructuras de inteligencia artificial.
 
-## Nodos recientes (16 en la ventana)
+## Nodos recientes (15 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-11-29 | 65 | K1 | Google detiene construcción ilegal de centro de datos de IA en B |
