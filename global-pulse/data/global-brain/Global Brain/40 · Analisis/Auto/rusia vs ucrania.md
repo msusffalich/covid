@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, la guerra entre Rusia y Ucrania evidencia una escalada tanto en sus dimensiones militares como en el impacto político y social. Los enfrentamientos se extienden más allá de Ucrania, con ataques con drones en Libia y el golfo de Finlandia, mientras tensiones crecientes entre Rusia y países vecinos como Estonia y Polonia exacerban el conflicto, incluso generando preocupaciones sobre su posible ampliación. A nivel internacional, se observan divisiones en la Unión Europea respecto a la ayuda financiera a Ucrania, y Rusia intenta aislar a países europeos para debilitar la defensa colectiva.
+Durante este período, el conflicto entre Rusia y Ucrania se ha intensificado y expandido geográficamente, con ataques con drones que alcanzan más allá de las fronteras ucranianas, incluyendo Libia y el golfo de Finlandia. Internamente, Rusia enfrenta pérdidas significativas mientras busca desestabilizar la unidad europea mediante pactos bilaterales, mientras que la UE muestra divisiones sobre la ayuda financiera a Ucrania. Paralelamente, tensiones en países vecinos como Polonia y Estonia aumentan, lo que eleva el riesgo de una escalada regional.
 
 ## Trend summary (EN)
-During the period, the war between Russia and Ukraine shows escalation in both military scope and political and social impact. Conflicts extend beyond Ukraine, with drone attacks in Libya and the Gulf of Finland, while rising tensions between Russia and neighboring countries such as Estonia and Poland exacerbate the conflict, raising concerns about possible expansion. Internationally, divisions emerge within the European Union over financial aid to Ukraine, and Russia seeks to isolate European countries to weaken collective defense.
+During this period, the Russia-Ukraine conflict has intensified and geographically expanded, with drone attacks reaching beyond Ukrainian borders, including Libya and the Gulf of Finland. Internally, Russia faces significant casualties while attempting to destabilize European unity through bilateral pacts, while the EU shows divisions over financial aid to Ukraine. Meanwhile, tensions in neighboring countries like Poland and Estonia escalate, raising the risk of a broader regional escalation.
 
 > [!note] Estado actual
-> Los líderes de la Unión Europea permanecen divididos sobre el préstamo de 45 mil millones de euros para Ucrania, mientras la guerra continúa con ataques y tensiones en diversas regiones.
+> Actualmente, la guerra involucra ataques transnacionales y provoca tensiones diplomáticas y militares crecientes, mientras la Unión Europea debate divisivamente sobre el apoyo económico a Ucrania.
 
 ## Nodos recientes (20 en la ventana)
 | Fecha | Impacto | K | Nodo |

@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, la economía global ha mostrado una mayor tensión comercial, marcada por la imposición de nuevos aranceles por parte de Estados Unidos y la respuesta desafiante de China, incrementando la incertidumbre en los mercados. Al mismo tiempo, los precios del petróleo se han elevado debido a conflictos en Medio Oriente, mientras que movimientos financieros significativos destacan en empresas como SpaceX y Bloom Energy, reflejando dinámicas importantes en sectores clave. Paralelamente, acciones judiciales y políticas energéticas ponen en evidencia disputas geopolíticas y dependencia energética en regiones específicas.
+Durante el periodo, la economía global ha estado marcada por crecientes tensiones comerciales debido a la imposición de nuevos aranceles por parte de Estados Unidos y las respuestas de China, elevando la incertidumbre en los mercados internacionales. Además, factores geopolíticos como ataques en Medio Oriente han aumentado los precios del petróleo, mientras que desarrollos legislativos y acuerdos comerciales tecnológicos, como el posible trato entre Bloom Energy y SpaceX, muestran dinámicas mixtas entre riesgos y oportunidades económicas. La estabilidad financiera sigue siendo un foco para bancos centrales en medio de estos desafíos.
 
 ## Trend summary (EN)
-During this period, the global economy has exhibited increased trade tensions, highlighted by new tariffs imposed by the United States and China's assertive responses, raising market uncertainty. Simultaneously, oil prices have risen due to conflicts in the Middle East, while significant financial movements in companies like SpaceX and Bloom Energy reflect notable dynamics in key sectors. Meanwhile, judicial and energy policies reveal geopolitical disputes and energy dependence in specific regions.
+During the period, the global economy has been characterized by escalating trade tensions due to new tariffs imposed by the United States and China's retaliatory warnings, increasing uncertainty in international markets. Furthermore, geopolitical factors such as attacks in the Middle East have driven up oil prices, while legislative developments and technological commercial agreements, like the potential deal between Bloom Energy and SpaceX, exhibit mixed dynamics between risks and economic opportunities. Financial stability remains a focus for central banks amid these challenges.
 
 > [!note] Estado actual
-> Actualmente, el escenario económico global está marcado por persistentes tensiones comerciales entre Estados Unidos y sus socios, alzas en precios del petróleo y noticias relevantes en sectores tecnológicos y energéticos.
+> La situación más reciente destaca la aprobación legislativa en EE.UU. para reforzar la transparencia y posible impacto legal, junto al aumento bursátil de Bloom Energy por un acuerdo potencial con SpaceX.
 
 ## Nodos recientes (34 en la ventana)
 | Fecha | Impacto | K | Nodo |

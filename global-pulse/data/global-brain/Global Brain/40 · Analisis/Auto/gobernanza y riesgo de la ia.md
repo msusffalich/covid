@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, la gobernanza y los riesgos asociados a la inteligencia artificial han evolucionado hacia un enfoque complejo que abarca desde innovaciones tecnológicas y alianzas estratégicas para mejorar la seguridad y el periodismo, hasta desafíos regulatorios, litigios importantes y preocupaciones ambientales. Se observa una aceleración en la implementación de infraestructuras, como centros de datos tradicionales y satélites en el espacio, que generan debatidos impactos sociales, económicos y de sostenibilidad, mientras surgen incidentes de seguridad cibernética que ponen en evidencia vulnerabilidades relevantes. Este escenario refleja una dinámica creciente entre avances disruptivos, marcos regulatorios y riesgos inherentes, que perfilan un futuro en el que la gobernanza será clave para balancear beneficios y amenazas de la IA.
+Durante el periodo, la gobernanza y riesgos asociados a la inteligencia artificial evolucionaron en torno a la regulación, seguridad y sostenibilidad ambiental, con acciones destacadas como la aprobación de proyectos espaciales para centros de datos de IA, demandas legales por protección de secretos comerciales y alertas por el impacto energético de estas infraestructuras. Se observa un aumento en la colaboración entre empresas para fortalecer la seguridad y la automatización, mientras crecen preocupaciones por la construcción ilegal y ciberataques vinculados a IA.
 
 ## Trend summary (EN)
-During this period, AI governance and associated risks have evolved into a complex landscape involving technological innovations and strategic partnerships aimed at enhancing security and journalism, alongside regulatory challenges, significant litigations, and environmental concerns. There is an acceleration in the deployment of infrastructures, such as traditional data centers and space-based satellites, which bring debated social, economic, and sustainability impacts, while cybersecurity incidents reveal critical vulnerabilities. This scenario reflects a growing dynamic between disruptive advances, regulatory frameworks, and inherent risks, shaping a future where governance will be crucial to balance the benefits and threats of AI.
+During the period, governance and risks related to artificial intelligence evolved around regulation, security, and environmental sustainability, highlighted by approvals of space-based AI data centers, legal actions over trade secret protections, and warnings about energy impacts. There is an increasing trend of collaborations to enhance security and automation, alongside growing concerns about illegal construction and AI-related cyberattacks.
 
 > [!note] Estado actual
-> Recientemente, la tendencia apunta a una intensificación en la implementación de infraestructuras avanzadas y acciones legales vinculadas a la inteligencia artificial, mientras se enfrenta a la presión regulatoria y preocupaciones sobre seguridad y medio ambiente.
+> La situación más reciente destaca el lanzamiento de NightFalcon por Intuit y OpenAI para asegurar flujos de trabajo complejos mediante automatización y capacidades cibernéticas.
 
 ## Nodos recientes (15 en la ventana)
 | Fecha | Impacto | K | Nodo |

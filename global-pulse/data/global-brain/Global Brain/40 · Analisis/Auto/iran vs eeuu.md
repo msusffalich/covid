@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el conflicto en Yemen entre fuerzas gubernamentales y hutíes respaldados por Irán ha escalado con ataques a civiles y ciudades clave, afectando el flujo de ayuda humanitaria y agravando la crisis regional. Paralelamente, Estados Unidos mantiene una postura firme contra Irán, con declaraciones del presidente Trump que enfatizan la voluntad de continuar la confrontación sin necesidad de acuerdos, mientras el Golfo Pérsico sufre contaminación ambiental producto de las hostilidades. La situación sugiere una intensificación del conflicto prolongado con impactos tanto militares como humanitarios y ambientales en Medio Oriente.
+Durante las últimas semanas, el conflicto entre Irán y EE.UU. ha continuado escalando, con ataques y tensiones en varias regiones de Medio Oriente, especialmente en Yemen y el Golfo Pérsico. Las hostilidades han impactado tanto en el ámbito militar, con ataques a civiles y avances territoriales, como en el ambiental, por la contaminación causada en el Estrecho de Hormuz. Las declaraciones de líderes estadounidenses reflejan una postura firme sin apertura clara hacia acuerdos, mientras la crisis humanitaria y la inseguridad regional persisten.
 
 ## Trend summary (EN)
-Throughout the period, the conflict in Yemen between government forces and Iran-backed Houthis has escalated with attacks on civilians and key cities, disrupting humanitarian aid flows and worsening the regional crisis. Meanwhile, the United States maintains a firm stance against Iran, with President Trump's statements emphasizing the desire to continue confrontation without the need for agreements, while the Persian Gulf suffers environmental pollution as a consequence of the hostilities. The situation indicates an intensification of the prolonged conflict with military, humanitarian, and environmental impacts in the Middle East.
+In recent weeks, the conflict between Iran and the U.S. has escalated with attacks and tensions across various Middle East regions, especially in Yemen and the Persian Gulf. The hostilities have affected both military aspects, with attacks on civilians and territorial advances, and environmental concerns due to pollution in the Strait of Hormuz. U.S. leaders' statements indicate a firm stance without clear openness to agreements, while the humanitarian crisis and regional insecurity persist.
 
 > [!note] Estado actual
-> El conflicto continúa activo y tenso, con enfrentamientos en Yemen y declaraciones contundentes de EE.UU. sobre Irán, mientras se registran daños ambientales en el Golfo Pérsico.
+> Actualmente, el conflicto sigue activo con ataques en Yemen y tensiones en el Golfo Pérsico, y no se vislumbra una resolución inmediata.
 
 ## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |

@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este período, el impacto climático muestra un aumento en eventos extremos vinculados al calentamiento global, como la intensificación del fenómeno de El Niño y temperaturas récord históricas que superan los 2°C sobre niveles preindustriales. Sin embargo, mientras las condiciones climáticas adversas afectan regiones como California y el Atlántico, las negociaciones internacionales, como la COP31, enfrentan obstáculos para avanzar en acuerdos vinculantes, principalmente por diferencias sobre la continuidad del uso de combustibles fósiles. Paralelamente, se observan esfuerzos locales de adaptación, como la inversión en defensas costeras en Inglaterra.
+Durante el periodo, el impacto climático se ha manifestado en fenómenos extremos más probables e intensos como El Niño y tormentas fuertes con inundaciones, junto con récords históricos de temperaturas globales por encima de niveles preindustriales. A pesar de estos eventos, avances en adaptaciones locales se registran, aunque la política climática global muestra estancamiento, evidenciado en el fracaso de acuerdos en la COP31 por desacuerdos sobre combustibles fósiles. La atención se desplaza a la urgente necesidad de reducir emisiones y aumentar inversiones para mitigar riesgos costeros y eventos extremos.
 
 ## Trend summary (EN)
-During this period, climate impact reveals an increase in extreme events linked to global warming, such as the intensification of the El Niño phenomenon and historic temperature records exceeding 2°C above pre-industrial levels. While adverse weather conditions affect regions like California and the Atlantic, international negotiations like COP31 face hurdles in reaching binding agreements, mainly due to disagreements over fossil fuel use. Concurrently, local adaptation efforts, like funding for coastal defenses in England, are being implemented.
+Throughout the period, climate impact has manifested in more likely and intense extreme events such as El Niño and powerful storms causing floods, alongside historic global temperature records above pre-industrial levels. Despite these events, local adaptation progress is noted, yet global climate policy remains stalled, as seen in the failure of agreements at COP31 due to fossil fuel disagreements. The focus shifts to the urgent need to reduce emissions and increase investments to mitigate coastal risks and extreme events.
 
 > [!note] Estado actual
-> Actualmente, el enfoque climático está marcado por temperaturas globales récord, eventos climáticos extremos y un estancamiento en los acuerdos internacionales climáticos debido a la persistencia del debate sobre los combustibles fósiles.
+> El estado más reciente indica que la temporada oficial de huracanes en el Atlántico se mantiene del 1 de junio al 30 de noviembre, sin formación ciclónica inmediata esperada, pero con fenómenos climáticos intensificados debido al calentamiento global.
 
 ## Nodos recientes (38 en la ventana)
 | Fecha | Impacto | K | Nodo |
