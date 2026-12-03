@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la gobernanza y riesgos asociados a la inteligencia artificial evolucionaron en torno a la regulación, seguridad y sostenibilidad ambiental, con acciones destacadas como la aprobación de proyectos espaciales para centros de datos de IA, demandas legales por protección de secretos comerciales y alertas por el impacto energético de estas infraestructuras. Se observa un aumento en la colaboración entre empresas para fortalecer la seguridad y la automatización, mientras crecen preocupaciones por la construcción ilegal y ciberataques vinculados a IA.
+Durante el periodo, la gobernanza y el riesgo de la inteligencia artificial han evolucionado hacia un enfoque multidimensional que incluye innovación tecnológica, litigios sobre propiedad intelectual, impactos ambientales y energéticos, además de preocupaciones en ciberseguridad y regulaciones aceleradas. Se observa una creciente colaboración entre grandes empresas tecnológicas para asegurar y optimizar el uso de la IA, mientras que gobiernos y organizaciones intensifican medidas para gestionar riesgos asociados, tales como ataques cibernéticos y control de infraestructuras físicas. Este avance trae también tensiones, como demandas entre empresas y desafíos en el impacto laboral y medioambiental, indicando una tendencia hacia una regulación más estricta y búsqueda de soluciones sostenibles.
 
 ## Trend summary (EN)
-During the period, governance and risks related to artificial intelligence evolved around regulation, security, and environmental sustainability, highlighted by approvals of space-based AI data centers, legal actions over trade secret protections, and warnings about energy impacts. There is an increasing trend of collaborations to enhance security and automation, alongside growing concerns about illegal construction and AI-related cyberattacks.
+Over the period, governance and risks of artificial intelligence have evolved into a multidimensional focus encompassing technological innovation, intellectual property litigation, environmental and energy impacts, as well as cybersecurity concerns and expedited regulation. There is a growing collaboration among major tech companies to secure and optimize the use of AI, while governments and organizations intensify measures to manage associated risks such as cyber attacks and infrastructure control. This progress also brings tensions, including inter-company lawsuits and challenges in labor and environmental impact, indicating a trend toward stricter regulation and pursuit of sustainable solutions.
 
 > [!note] Estado actual
-> La situación más reciente destaca el lanzamiento de NightFalcon por Intuit y OpenAI para asegurar flujos de trabajo complejos mediante automatización y capacidades cibernéticas.
+> El último estado refleja una alianza estratégica entre LVMH y OpenAI para promover el periodismo con IA, evidenciando la expansión del uso ético y colaborativo de la tecnología en diferentes sectores.
 
 ## Nodos recientes (15 en la ventana)
 | Fecha | Impacto | K | Nodo |

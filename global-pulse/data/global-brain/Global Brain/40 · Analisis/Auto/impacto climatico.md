@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el impacto climático se ha manifestado en fenómenos extremos más probables e intensos como El Niño y tormentas fuertes con inundaciones, junto con récords históricos de temperaturas globales por encima de niveles preindustriales. A pesar de estos eventos, avances en adaptaciones locales se registran, aunque la política climática global muestra estancamiento, evidenciado en el fracaso de acuerdos en la COP31 por desacuerdos sobre combustibles fósiles. La atención se desplaza a la urgente necesidad de reducir emisiones y aumentar inversiones para mitigar riesgos costeros y eventos extremos.
+Durante este período, el impacto del cambio climático se ha manifestado a través de fenómenos extremos más intensos y frecuentes, como el aumento de la probabilidad de El Niño y tormentas severas que causan inundaciones significativas. Aunque algunas regiones no esperan actividad ciclónica inmediata, las temperaturas récord y el fracaso de negociaciones internacionales en la COP31 reflejan desafíos persistentes para mitigar el calentamiento global y adaptarse a sus efectos, incluyendo medidas de protección costera y controversias sobre el uso de combustibles fósiles. En conjunto, la tendencia actual muestra una aceleración del calentamiento con impactos crecientes y dificultades para alcanzar consensos globales efectivos.
 
 ## Trend summary (EN)
-Throughout the period, climate impact has manifested in more likely and intense extreme events such as El Niño and powerful storms causing floods, alongside historic global temperature records above pre-industrial levels. Despite these events, local adaptation progress is noted, yet global climate policy remains stalled, as seen in the failure of agreements at COP31 due to fossil fuel disagreements. The focus shifts to the urgent need to reduce emissions and increase investments to mitigate coastal risks and extreme events.
+During this period, the impact of climate change has been evident through more intense and frequent extreme events, such as an increased probability of El Niño and severe storms causing significant flooding. While some regions do not expect immediate cyclonic activity, record temperatures and the lack of agreement at COP31 highlight ongoing challenges in mitigating global warming and adapting to its effects, including coastal protection measures and controversies surrounding fossil fuel use. Overall, the current trend points to an accelerating warming with increasing impacts and difficulties in achieving effective global consensus.
 
 > [!note] Estado actual
-> El estado más reciente indica que la temporada oficial de huracanes en el Atlántico se mantiene del 1 de junio al 30 de noviembre, sin formación ciclónica inmediata esperada, pero con fenómenos climáticos intensificados debido al calentamiento global.
+> Actualmente, el clima global muestra temperaturas récord y fenómenos extremos intensificados mientras persisten divisiones internacionales sobre acciones climáticas efectivas.
 
 ## Nodos recientes (38 en la ventana)
 | Fecha | Impacto | K | Nodo |

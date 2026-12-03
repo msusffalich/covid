@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Irán y EE.UU. ha continuado escalando, con ataques y tensiones en varias regiones de Medio Oriente, especialmente en Yemen y el Golfo Pérsico. Las hostilidades han impactado tanto en el ámbito militar, con ataques a civiles y avances territoriales, como en el ambiental, por la contaminación causada en el Estrecho de Hormuz. Las declaraciones de líderes estadounidenses reflejan una postura firme sin apertura clara hacia acuerdos, mientras la crisis humanitaria y la inseguridad regional persisten.
+Durante el periodo analizado, el conflicto en Yemen se intensificó con continuos enfrentamientos entre fuerzas gubernamentales y los hutíes apoyados por Irán, que han provocado crisis humanitarias y amenazas a corredores de ayuda vitales. Paralelamente, Estados Unidos mantiene una postura firme sin buscar acuerdos con Irán, mientras la región del Golfo Pérsico sufre impactos ambientales significativos debido a las hostilidades. Los ataques con drones y los ataques a objetivos estratégicos evidencian una escalada que continúa afectando tanto la estabilidad regional como los intereses internacionales.
 
 ## Trend summary (EN)
-In recent weeks, the conflict between Iran and the U.S. has escalated with attacks and tensions across various Middle East regions, especially in Yemen and the Persian Gulf. The hostilities have affected both military aspects, with attacks on civilians and territorial advances, and environmental concerns due to pollution in the Strait of Hormuz. U.S. leaders' statements indicate a firm stance without clear openness to agreements, while the humanitarian crisis and regional insecurity persist.
+During the analyzed period, the conflict in Yemen intensified with ongoing clashes between government forces and Iran-backed Houthis, causing humanitarian crises and threats to vital aid corridors. Meanwhile, the United States holds a firm stance without seeking agreements with Iran, while the Persian Gulf region suffers significant environmental impacts due to hostilities. Drone attacks and strikes on strategic targets highlight an escalation that continues to affect both regional stability and international interests.
 
 > [!note] Estado actual
-> Actualmente, el conflicto sigue activo con ataques en Yemen y tensiones en el Golfo Pérsico, y no se vislumbra una resolución inmediata.
+> El estado más reciente muestra que las fuerzas gubernamentales yemeníes han intensificado sus ataques contra los hutíes, manteniendo el conflicto activo en la región.
 
 ## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |
