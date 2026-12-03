@@ -3973,5 +3973,90 @@
   ],
   "politica_fuentes": "mixta-v1",
   "hechos_listos": true,
-  "error_analisis": "flujos/Flujos Cibernéticos y de Datos: movimiento sin texto o sin citas de dos dimensiones permitidas distintas"
+  "analisis": {
+    "resumen": [
+      "NOAA confirma la temporada oficial de huracanes en el Atlántico del 1 de junio al 30 de noviembre.",
+      "Un astronauta de NASA instala el último panel solar IROSA en la Estación Espacial Internacional aumentando la potencia en más de 160 kW.",
+      "Lanzan dispositivos y software tecnológicos como Muse Charm para creatividad y NightFalcon para ciberseguridad.",
+      "El rover Curiosity continúa investigando capas geológicas en Marte, aportando a la exploración espacial.",
+      "Sin novedades oficiales verificables en Recursos Naturales, Cadenas de Suministro, Geopolítica, Finanzas ni Demografía en este reporte."
+    ],
+    "flujos": {
+      "Presión Climática": {
+        "estado": "Con movimiento",
+        "texto": "La confirmación de la temporada oficial de huracanes (dimensión Clima) coincide con avances tecnológicos en energía solar en la Estación Espacial Internacional y lanzamiento de dispositivos de IA, reflejando interacción entre presión climática y respuestas tecnológicas.",
+        "hechos": [
+          "ev_6fc6f39551",
+          "ev_b672b60b0e",
+          "ev_ee6f9e57de",
+          "ev_eabcb2c785",
+          "ev_53fd511ec6",
+          "ev_568d11d495"
+        ]
+      },
+      "Palanca Geopolítica": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      },
+      "Flujos de Recursos": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      },
+      "Flujos Cibernéticos y de Datos": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      }
+    },
+    "bucles": {
+      "Escasez de Recursos": {
+        "estado": "Con movimiento",
+        "texto": "La temporada de huracanes (Clima) y la instalación de paneles solares en la EEI junto con innovaciones en IA y exploración espacial (Tecnología) muestran la dinámica del bucle donde la escasez y el cambio climático impulsan innovaciones tecnológicas.",
+        "hechos": [
+          "ev_6fc6f39551",
+          "ev_b672b60b0e",
+          "ev_ee6f9e57de",
+          "ev_eabcb2c785",
+          "ev_53fd511ec6",
+          "ev_568d11d495"
+        ]
+      },
+      "Armamentización de la Cadena de Suministro": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      },
+      "Impacto Societal y Financiero": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
+      }
+    },
+    "senales": [
+      {
+        "texto": "Potencial aumento en el uso de tecnologías IA y espaciales para mitigar efectos climáticos severos.",
+        "hechos": [
+          "ev_b672b60b0e"
+        ]
+      },
+      {
+        "texto": "Creciente interés en dispositivos tecnológicos para creatividad y automatización de seguridad cibernética.",
+        "hechos": [
+          "ev_ee6f9e57de",
+          "ev_eabcb2c785"
+        ]
+      },
+      {
+        "texto": "Desarrollo continuo de exploración espacial con foco en Marte y la EEI.",
+        "hechos": [
+          "ev_568d11d495",
+          "ev_b672b60b0e"
+        ]
+      }
+    ],
+    "correcciones": []
+  },
+  "publicado": true
 }

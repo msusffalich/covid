@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, la tensión en Gaza y Oriente Medio ha escalado significativamente, manifestándose en ataques violentos de colonos israelíes contra comunidades palestinas y lugares religiosos, junto al uso creciente de tecnología de reconocimiento facial para monitorear a palestinos. Paralelamente, los esfuerzos políticos en Israel para formar un gobierno de unidad nacional han fracasado, mientras que la región enfrenta impactos ambientales y diplomáticos relacionados con conflictos más amplios, incluyendo la guerra en Irán y la protesta internacional por operaciones militares en Gaza.
+Durante las últimas semanas, ha habido un aumento en las tensiones y violencia en Cisjordania, con incidentes violentos protagonizados por colonos israelíes contra comunidades palestinas y lugares religiosos. Paralelamente, las negociaciones internas en Israel para formar un gobierno de unidad no han avanzado, mientras que a nivel regional, el conflicto en Irán está afectando el medio ambiente en el Golfo Pérsico. La comunidad internacional, incluyendo países árabes y la UE, mantiene una postura crítica ante los ataques israelíes en Gaza, específicamente en infraestructuras civiles como hospitales, reflejando una escalada compleja y multifacética en Oriente Medio.
 
 ## Trend summary (EN)
-During this period, tensions in Gaza and the Middle East have significantly escalated, manifested by violent attacks from Israeli settlers against Palestinian communities and religious sites, alongside increased use of facial recognition technology to monitor Palestinians. Meanwhile, political efforts in Israel to form a national unity government have failed, while the region faces environmental and diplomatic impacts tied to broader conflicts, including the war in Iran and international condemnation of military operations in Gaza.
+In recent weeks, tensions and violence in the West Bank have escalated, with Israeli settlers committing violent attacks against Palestinian communities and religious sites. Simultaneously, internal negotiations in Israel to form a unity government have stalled, while regional conflict in Iran is causing environmental damage in the Persian Gulf. The international community, including Arab countries and the EU, remains critical of Israeli attacks in Gaza, particularly on civilian infrastructure such as hospitals, reflecting a complex and multifaceted escalation in the Middle East.
 
 > [!note] Estado actual
-> Los incidentes recientes destacan una escalada en violencia y vigilancia, con ataques a comunidades palestinas y fallos en las negociaciones políticas israelíes.
+> Recientes ataques de colonos israelíes y críticas internacionales subrayan una escalada continua en la violencia y tensiones en Cisjordania y Gaza.
 
 ## Nodos recientes (8 en la ventana)
 | Fecha | Impacto | K | Nodo |

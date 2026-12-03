@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, el impacto del cambio climático se ha manifestado en temperaturas récord que superan los 2 °C por encima de niveles preindustriales, incrementando eventos climáticos extremos como tormentas e inundaciones en California, y haciendo más probable e intenso el fenómeno de El Niño. Paralelamente, la temporada de huracanes en el Atlántico se mantiene oficial, aunque sin formación ciclónica reciente, mientras que las negociaciones internacionales como la COP31 fracasan debido a desacuerdos sobre combustibles fósiles, evidenciando la dificultad para alcanzar consensos que mitiguen el cambio climático. Además, algunos gobiernos comienzan a aplicar fondos para la adaptación en zonas costeras vulnerables.
+Durante este período, el impacto climático muestra un aumento en eventos extremos vinculados al calentamiento global, como la intensificación del fenómeno de El Niño y temperaturas récord históricas que superan los 2°C sobre niveles preindustriales. Sin embargo, mientras las condiciones climáticas adversas afectan regiones como California y el Atlántico, las negociaciones internacionales, como la COP31, enfrentan obstáculos para avanzar en acuerdos vinculantes, principalmente por diferencias sobre la continuidad del uso de combustibles fósiles. Paralelamente, se observan esfuerzos locales de adaptación, como la inversión en defensas costeras en Inglaterra.
 
 ## Trend summary (EN)
-During this period, the impact of climate change has been evident with record temperatures exceeding 2°C above pre-industrial levels, increasing extreme weather events such as storms and floods in California, and making the El Niño phenomenon more likely and intense. Meanwhile, the official Atlantic hurricane season remains, though recent cyclone formation has been absent. International negotiations like COP31 ended without agreement due to fossil fuel disputes, highlighting challenges in reaching consensus to mitigate climate change. Additionally, some governments have started allocating funds for adaptation in vulnerable coastal areas.
+During this period, climate impact reveals an increase in extreme events linked to global warming, such as the intensification of the El Niño phenomenon and historic temperature records exceeding 2°C above pre-industrial levels. While adverse weather conditions affect regions like California and the Atlantic, international negotiations like COP31 face hurdles in reaching binding agreements, mainly due to disagreements over fossil fuel use. Concurrently, local adaptation efforts, like funding for coastal defenses in England, are being implemented.
 
 > [!note] Estado actual
-> El fenómeno de El Niño es actualmente seis veces más probable e intenso debido al calentamiento global, y continúan las advertencias y medidas frente a eventos climáticos extremos y riesgos costeros.
+> Actualmente, el enfoque climático está marcado por temperaturas globales récord, eventos climáticos extremos y un estancamiento en los acuerdos internacionales climáticos debido a la persistencia del debate sobre los combustibles fósiles.
 
 ## Nodos recientes (38 en la ventana)
 | Fecha | Impacto | K | Nodo |

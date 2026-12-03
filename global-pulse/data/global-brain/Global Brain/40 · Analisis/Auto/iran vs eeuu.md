@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este período, el conflicto entre Irán y Estados Unidos se intensificó, con enfrentamientos indirectos en Yemen y el Golfo Pérsico donde fuerzas respaldadas por Irán y coaliciones lideradas por Arabia Saudita se enfrentan, aumentando la inestabilidad regional y afectando el flujo de ayuda humanitaria. La retórica de Estados Unidos, especialmente del presidente Trump, se mantuvo firme, rechazando negociaciones y advirtiendo sobre la conclusión del conflicto a su voluntad.
+Durante el periodo, el conflicto en Yemen entre fuerzas gubernamentales y hutíes respaldados por Irán ha escalado con ataques a civiles y ciudades clave, afectando el flujo de ayuda humanitaria y agravando la crisis regional. Paralelamente, Estados Unidos mantiene una postura firme contra Irán, con declaraciones del presidente Trump que enfatizan la voluntad de continuar la confrontación sin necesidad de acuerdos, mientras el Golfo Pérsico sufre contaminación ambiental producto de las hostilidades. La situación sugiere una intensificación del conflicto prolongado con impactos tanto militares como humanitarios y ambientales en Medio Oriente.
 
 ## Trend summary (EN)
-During this period, the conflict between Iran and the United States escalated through indirect engagements in Yemen and the Persian Gulf where Iran-backed forces and Saudi-led coalitions clashed, increasing regional instability and impacting humanitarian aid flows. U.S. rhetoric, particularly from President Trump, remained firm, rejecting negotiations and asserting the war would end on his terms.
+Throughout the period, the conflict in Yemen between government forces and Iran-backed Houthis has escalated with attacks on civilians and key cities, disrupting humanitarian aid flows and worsening the regional crisis. Meanwhile, the United States maintains a firm stance against Iran, with President Trump's statements emphasizing the desire to continue confrontation without the need for agreements, while the Persian Gulf suffers environmental pollution as a consequence of the hostilities. The situation indicates an intensification of the prolonged conflict with military, humanitarian, and environmental impacts in the Middle East.
 
 > [!note] Estado actual
-> El conflicto sigue activo con ataques continuos y tensiones políticas sin indicios de desescalada.
+> El conflicto continúa activo y tenso, con enfrentamientos en Yemen y declaraciones contundentes de EE.UU. sobre Irán, mientras se registran daños ambientales en el Golfo Pérsico.
 
 ## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |
