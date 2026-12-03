@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-03",
-  "corte": "2026-12-03T15:54:53.336909+00:00",
-  "inicio_ventana": "2026-12-02T15:54:53.336909+00:00",
+  "corte": "2026-12-03T16:25:56.700506+00:00",
+  "inicio_ventana": "2026-12-02T16:25:56.700506+00:00",
   "cobertura": {
     "noaa": {
       "ok": true,
@@ -9,8 +9,8 @@
       "fuente": "NOAA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-02T16:45:23+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-02T21:20:29+00:00",
+      "recientes": 2
     },
     "openai": {
       "ok": true,
@@ -41,16 +41,16 @@
     },
     "eia": {
       "ok": true,
-      "piezas": 14,
+      "piezas": 15,
       "fuente": "EIA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-02T14:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-03T14:00:00+00:00",
+      "recientes": 1
     },
     "fao": {
       "ok": true,
-      "piezas": 22,
+      "piezas": 21,
       "fuente": "FAO",
       "tipo": "oficial",
       "error": "",
@@ -91,7 +91,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-02T17:30:00+00:00",
-      "recientes": 2
+      "recientes": 1
     },
     "imf": {
       "ok": false,
@@ -145,7 +145,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-02T17:00:00+00:00",
-      "recientes": 4
+      "recientes": 2
     },
     "microsoft": {
       "ok": true,
@@ -184,13 +184,13 @@
       "recientes": 0
     },
     "esa": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 15,
       "fuente": "Agencia Espacial Europea",
       "tipo": "oficial",
-      "error": "HTTP Error 404: Not Found",
-      "ultima_publicacion": null,
-      "recientes": 0
+      "error": "",
+      "ultima_publicacion": "2026-12-03T14:02:49+00:00",
+      "recientes": 1
     },
     "noaa-ncei": {
       "ok": true,
@@ -207,7 +207,7 @@
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:50:28+00:00",
+      "ultima_publicacion": "2026-12-03T16:20:21+00:00",
       "recientes": 1
     },
     "nasa-releases": {
@@ -216,16 +216,16 @@
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-03T07:56:43+00:00",
-      "recientes": 8
+      "ultima_publicacion": "2026-12-03T15:40:36+00:00",
+      "recientes": 9
     },
     "usda": {
-      "ok": false,
-      "piezas": 0,
-      "fuente": "Departamento de Agricultura de EE. UU.",
+      "ok": true,
+      "piezas": 393,
+      "fuente": "USDA · Estadísticas Agrícolas (NASS)",
       "tipo": "oficial",
-      "error": "HTTP Error 403: Forbidden",
-      "ultima_publicacion": null,
+      "error": "",
+      "ultima_publicacion": "2026-12-01T05:00:00+00:00",
       "recientes": 0
     },
     "ec-trade": {
@@ -280,7 +280,7 @@
       "tipo": "medio",
       "error": "",
       "ultima_publicacion": "2026-12-03T15:17:53+00:00",
-      "recientes": 24
+      "recientes": 23
     },
     "bbc-mundo": {
       "ok": true,
@@ -288,26 +288,26 @@
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:16:24+00:00",
-      "recientes": 13
+      "ultima_publicacion": "2026-12-03T16:24:18+00:00",
+      "recientes": 14
     },
     "cnn": {
       "ok": true,
-      "piezas": 244,
+      "piezas": 236,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:48:27.010000+00:00",
-      "recientes": 83
+      "ultima_publicacion": "2026-12-03T16:06:13.047000+00:00",
+      "recientes": 86
     },
     "dw-es": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 26,
       "fuente": "Deutsche Welle",
       "tipo": "medio",
-      "error": "syntax error: line 1, column 0",
-      "ultima_publicacion": null,
-      "recientes": 0
+      "error": "",
+      "ultima_publicacion": "2026-12-03T16:07:00+00:00",
+      "recientes": 18
     },
     "france24": {
       "ok": true,
@@ -324,8 +324,8 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:39:28+00:00",
-      "recientes": 35
+      "ultima_publicacion": "2026-12-03T16:07:41+00:00",
+      "recientes": 34
     },
     "aljazeera": {
       "ok": true,
@@ -333,7 +333,7 @@
       "fuente": "Al Jazeera",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:35:08+00:00",
+      "ultima_publicacion": "2026-12-03T15:53:12+00:00",
       "recientes": 25
     },
     "elpais": {
@@ -342,8 +342,8 @@
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:42:57+00:00",
-      "recientes": 13
+      "ultima_publicacion": "2026-12-03T16:03:45+00:00",
+      "recientes": 14
     },
     "cnbc": {
       "ok": true,
@@ -351,7 +351,7 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:49:33+00:00",
+      "ultima_publicacion": "2026-12-03T16:24:42+00:00",
       "recientes": 30
     },
     "reuters": {
@@ -377,7 +377,7 @@
       "piezas": 0,
       "fuente": "Agencia EFE",
       "tipo": "agencia",
-      "error": "HTTP Error 500: Internal Server Error",
+      "error": "HTTP Error 403: Forbidden",
       "ultima_publicacion": null,
       "recientes": 0
     },
@@ -387,7 +387,7 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:45:00+00:00",
+      "ultima_publicacion": "2026-12-03T16:15:00+00:00",
       "recientes": 10
     },
     "guardian-environment": {
@@ -406,7 +406,7 @@
       "tipo": "medio",
       "error": "",
       "ultima_publicacion": "2026-12-03T14:55:41+00:00",
-      "recientes": 8
+      "recientes": 7
     },
     "bbc-business": {
       "ok": true,
@@ -415,15 +415,47 @@
       "tipo": "medio",
       "error": "",
       "ultima_publicacion": "2026-12-03T15:17:00+00:00",
-      "recientes": 18
+      "recientes": 17
     }
   },
   "piezas": [
     {
+      "titulo": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+      "cuerpo": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+      "fecha_pub": "Thu, 03 Dec 2026 16:24:42 GMT",
+      "imagen": "",
+      "fuente": "CNBC",
+      "fuente_id": "cnbc",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_4301334696",
+      "texto_norm": "trump administration proposes first definition for ultraprocessed foods, new school lunch rules hhs and usda proposed the first uniform federal research definition for ultraprocessed food.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "\"Un misterio casi místico\": los significados ocultos de \"La gran ola\", la icónica obra de Hokusai",
+      "cuerpo": "Las otras estampas que Hokusai dedicó al monte Fuji ofrecen pistas para entender el papel de la montaña y de los remeros que luchan contra el oleaje en su obra más célebre.",
+      "url": "https://www.bbc.com/mundo/articles/ck0538m1jemlo?at_medium=RSS&at_campaign=rss",
+      "fecha_pub": "Thu, 03 Dec 2026 16:24:18 GMT",
+      "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6154/live/75fff080-edbf-11f1-99b6-a35a62fa4264.jpg",
+      "fuente": "BBC Mundo",
+      "fuente_id": "bbc-mundo",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_c0f738b53d",
+      "texto_norm": "\"un misterio casi mistico\": los significados ocultos de \"la gran ola\", la iconica obra de hokusai las otras estampas que hokusai dedico al monte fuji ofrecen pistas para entender el papel de la montana y de los remeros que luchan contra el oleaje en su obra mas celebre.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
       "titulo": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "cuerpo": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
-      "fecha_pub": "Thu, 03 Dec 2026 15:50:28 GMT",
+      "fecha_pub": "Thu, 03 Dec 2026 16:20:21 GMT",
       "imagen": "",
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "fuente_id": "noaa-nhc",
@@ -436,10 +468,42 @@
       "fuente_transversal": false
     },
     {
+      "titulo": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "cuerpo": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
+      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "fecha_pub": "Thu, 03 Dec 2026 16:18:43 GMT",
+      "imagen": "",
+      "fuente": "CNBC",
+      "fuente_id": "cnbc",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_224942443f",
+      "texto_norm": "gold jumps almost 3% as bitcoin slides on latest encryption panic gold rallied thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "cuerpo": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "fecha_pub": "Thu, 03 Dec 2026 16:15:00 GMT",
+      "imagen": "https://images.mktw.net/im-88187690",
+      "fuente": "MarketWatch",
+      "fuente_id": "marketwatch",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_42c54941fe",
+      "texto_norm": "‘it was 8 years of torture’: my sister emptied my parents’ $1.8 million estate. she did it so easily. “she had unmonitored access to their entire estate but denied taking anything.”",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
       "titulo": "Major crypto political donors lend Trump Media $450 million to help repay debt",
       "cuerpo": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
       "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "fecha_pub": "Thu, 03 Dec 2026 15:49:33 GMT",
+      "fecha_pub": "Thu, 03 Dec 2026 16:13:18 GMT",
       "imagen": "",
       "fuente": "CNBC",
       "fuente_id": "cnbc",
@@ -447,6 +511,294 @@
       "recolectado": "",
       "id": "ev_32f4bbc882",
       "texto_norm": "major crypto political donors lend trump media $450 million to help repay debt coinbase and blockchain.com collectively lent trump media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary",
+      "cuerpo": "Trump insists he’s ‘very happy’ with Hegseth after reports the president was seeking a new Pentagon head Donald Trump has insisted he is “VERY HAPPY” with his defense secretary, Pete Hegseth , vehemently denying a report that he was considering possible replacements. “The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT,” the US president wrote on his Truth Social platform after the Washington Post reported that he had asked aides and allies about potential replacements. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pete-hegseth-replacement-rumors",
+      "fecha_pub": "Thu, 03 Dec 2026 16:07:41 GMT",
+      "imagen": "https://i.guim.co.uk/img/media/361263af52d7ff4fd2ca0251434093d9bdafcdfd/107_0_4065_3252/master/4065.jpg?width=140&quality=85&auto=format&fit=max&s=df841dd672b6b56e305965f99846c538",
+      "fuente": "The Guardian",
+      "fuente_id": "guardian",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_80880a6dd7",
+      "texto_norm": "trump denies ‘false’ report he wants to replace hegseth as us defense secretary trump insists he’s ‘very happy’ with hegseth after reports the president was seeking a new pentagon head donald trump has insisted he is “very happy” with his defense secretary, pete hegseth , vehemently denying a report that he was considering possible replacements. “the statement made by the fake news washington post that i am looking to replace pete hegseth is false and completely without merit,” the us president wrote on his truth social platform after the washington post reported that he had asked aides and allies about potential replacements. continue reading...",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+      "cuerpo": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
+      "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+      "fecha_pub": "Thu, 03 Dec 2026 16:07:28 GMT",
+      "imagen": "",
+      "fuente": "CNBC",
+      "fuente_id": "cnbc",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_187e49f619",
+      "texto_norm": "michael saylor’s strategy plummets as security scare sends bitcoin far below company's purchase levels the latest bitcoin rout has investors on high alert that strategy's financing cycle could soon enter a danger zone.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Creta, al límite por llegada masiva de migrantes de Libia",
+      "cuerpo": "La isla griega de Creta se convierte cada vez más en un punto clave de la migración procedente de Libia. La controversia sobre la creación de nuevos centros de acogida divide a políticos y residentes.",
+      "url": "https://www.dw.com/es/creta-al-límite-por-llegada-masiva-de-migrantes-de-libia/a-80131061?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T16:07:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_2406ea990d",
+      "texto_norm": "creta, al limite por llegada masiva de migrantes de libia la isla griega de creta se convierte cada vez mas en un punto clave de la migracion procedente de libia. la controversia sobre la creacion de nuevos centros de acogida divide a politicos y residentes.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Chairman rushes Huang through end of opening statement",
+      "cuerpo": "",
+      "url": "https://www.cnn.com/2026/12/03/politics/video/scott-rushes-huang-through-opening-statement",
+      "fecha_pub": "2026-12-03T16:06:13.047Z",
+      "imagen": "",
+      "fuente": "CNN",
+      "fuente_id": "cnn",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_676eb12b7d",
+      "texto_norm": "chairman rushes huang through end of opening statement ",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Le Pen cuestiona la alianza francoalemana y apuesta por una minoría de bloqueo para cambiar la UE",
+      "cuerpo": "La líder de la extrema derecha francesa avisa de que no cederá al “chantaje” de Berlín si llega al Elíseo el año que viene",
+      "url": "https://elpais.com/internacional/2026-12-03/le-pen-cuestiona-alianza-franco-alemana-y-apuesta-por-una-minoria-de-bloqueo-para-cambiar-la-ue.html",
+      "fecha_pub": "Thu, 03 Dec 2026 16:03:45 GMT",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/53TB4TPSEZMOXO65TPAR2QAEWE.jpg?auth=429283726d7ebc016e9ade40f74f5fe641f6c72186983b05a23e8638350f2ae7",
+      "fuente": "El País",
+      "fuente_id": "elpais",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_0f3c506467",
+      "texto_norm": "le pen cuestiona la alianza francoalemana y apuesta por una minoria de bloqueo para cambiar la ue la lider de la extrema derecha francesa avisa de que no cedera al “chantaje” de berlin si llega al eliseo el ano que viene",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
+      "cuerpo": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+      "fecha_pub": "Thu, 03 Dec 2026 16:03:18 GMT",
+      "imagen": "https://i.guim.co.uk/img/media/0bcd5cd548bea22ef3c185b422e461113ccde41c/867_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=b37154f6ebc989c5d0b7815be4a0a5d4",
+      "fuente": "The Guardian",
+      "fuente_id": "guardian",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_900417f53c",
+      "texto_norm": "russia’s kyiv attacks ‘have potential to escalate’, germany’s defence minister warns – europe live comments from boris pistorius come after the kyiv embassies of both germany and uk were damaged by russian attacks elsewhere, the leaders of spain’s people’s party and vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the socialist prime minister, pedro sanchez. pp’s leader and most likely future prime minister alberto nunez feijoo and vox’s santiago abascal agreed on establishing “a small negotiating team ... to look into the policy details that are to guide the new administration.” continue reading...",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Victoria’s Secret to wind down operations of Adore Me brand",
+      "cuerpo": "Victoria's Secret has announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands.",
+      "url": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
+      "fecha_pub": "Thu, 03 Dec 2026 16:03:07 GMT",
+      "imagen": "",
+      "fuente": "CNBC",
+      "fuente_id": "cnbc",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_5ba5f83779",
+      "texto_norm": "victoria’s secret to wind down operations of adore me brand victoria's secret has announced it will wind down its adore me brand to focus on its victoria's secret and pink brands.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "‘It was not a lie,’ Warren reminds Huang he’s under oath in testy exchange about chip diversion",
+      "cuerpo": "",
+      "url": "https://www.cnn.com/2026/12/03/politics/video/cnn-jensen-huang-nvidia-testimony-warren-senate-digvid",
+      "fecha_pub": "2026-12-03T16:02:09.562Z",
+      "imagen": "",
+      "fuente": "CNN",
+      "fuente_id": "cnn",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_7163b7b236",
+      "texto_norm": "‘it was not a lie,’ warren reminds huang he’s under oath in testy exchange about chip diversion ",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Extreme weather cost EU more than twice as much this summer, study says",
+      "cuerpo": "Research estimates short-term damages from heat, drought and floods rose from £43bn in 2025 to £112bn in 2026 Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than double the amount in 2025. Heat , drought and floods hit the EU’s overall economic output by an estimated 0.66%, according to the study published on Thursday. Because the costs of extreme weather accumulate, the annual loss is projected to reach €304bn by 2030, or 1.8% of the EU’s gross value added (GVA). Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
+      "fecha_pub": "Thu, 03 Dec 2026 16:00:19 GMT",
+      "imagen": "https://i.guim.co.uk/img/media/c4bd7da589268e26445f41e50ecc80b2a8dcc2a4/615_0_6119_4898/master/6119.jpg?width=140&quality=85&auto=format&fit=max&s=1ee8743c0bed32757163631527f25a82",
+      "fuente": "The Guardian",
+      "fuente_id": "guardian",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_6f42c659b3",
+      "texto_norm": "extreme weather cost eu more than twice as much this summer, study says research estimates short-term damages from heat, drought and floods rose from £43bn in 2025 to £112bn in 2026 extreme weather this summer cost the eu more than €112bn (£93bn), research co-authored with the european central bank has found, more than double the amount in 2025. heat , drought and floods hit the eu’s overall economic output by an estimated 0.66%, according to the study published on thursday. because the costs of extreme weather accumulate, the annual loss is projected to reach €304bn by 2030, or 1.8% of the eu’s gross value added (gva). continue reading...",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Burnham to end ban on Catholic and Jewish PMs advising monarch on Church of England appointments",
+      "cuerpo": "New law expected to come into effect ending ‘historical injustice’ after prime minister refuses to renounce faith UK politics live – latest updates For all new prime ministers, their formal appointment in an audience with the monarch carries with it an enormous weight of history. But when Andy Burnham met King Charles at Buckingham Palace this summer, the moment was particularly symbolic. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/03/andy-burnham-end-ban-catholic-jewish-prime-ministers-advising-monarch-church-of-england-appointments",
+      "fecha_pub": "Thu, 03 Dec 2026 16:00:19 GMT",
+      "imagen": "https://i.guim.co.uk/img/media/588e67d23a53bec6a3feafb5e0a7d98d3a290edd/876_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7a3fdfa08919be77b33d6675cd61515b",
+      "fuente": "The Guardian",
+      "fuente_id": "guardian",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_3b05071701",
+      "texto_norm": "burnham to end ban on catholic and jewish pms advising monarch on church of england appointments new law expected to come into effect ending ‘historical injustice’ after prime minister refuses to renounce faith uk politics live – latest updates for all new prime ministers, their formal appointment in an audience with the monarch carries with it an enormous weight of history. but when andy burnham met king charles at buckingham palace this summer, the moment was particularly symbolic. continue reading...",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "The NFL playoff race is about to hit high gear. Here’s what to watch this week",
+      "cuerpo": "",
+      "url": "https://www.cnn.com/2026/12/03/sport/nfl-what-to-watch-week-13",
+      "fecha_pub": "2026-12-03T16:00:15.514Z",
+      "imagen": "",
+      "fuente": "CNN",
+      "fuente_id": "cnn",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_bb9b6c1ffb",
+      "texto_norm": "the nfl playoff race is about to hit high gear. here’s what to watch this week ",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Jensen Huang says he believes Nvidia chips are smuggled as lawmakers grill CEO on national security issues – live",
+      "cuerpo": "Huang didn’t say which entities might be responsible for chip smuggling, but says it’s ‘important’ for Nvidia to work with US government to protect ‘national security across the entire supply chain’ Sign up for the Breaking News US email The Senate banking committee where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "fecha_pub": "Thu, 03 Dec 2026 16:00:09 GMT",
+      "imagen": "https://i.guim.co.uk/img/media/26fa4249e740f8990cb5d17129a35eb045272263/1259_0_6743_5394/master/6743.jpg?width=140&quality=85&auto=format&fit=max&s=4b1f83242f715966e457fc507e7f945e",
+      "fuente": "The Guardian",
+      "fuente_id": "guardian",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_f432969b50",
+      "texto_norm": "jensen huang says he believes nvidia chips are smuggled as lawmakers grill ceo on national security issues – live huang didn’t say which entities might be responsible for chip smuggling, but says it’s ‘important’ for nvidia to work with us government to protect ‘national security across the entire supply chain’ sign up for the breaking news us email the senate banking committee where jensen huang is facing lawmakers for the first time publicly since he was reinstated as nvidia ceo has begun. huang will be questioned about his relationship with a suspected chinese asset, how nvidia chips have ended up in china, and whether the company fully complied with us export controls. continue reading...",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "cuerpo": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "fecha_pub": "Thu, 03 Dec 2026 16:00:00 GMT",
+      "imagen": "https://images.mktw.net/im-13795157",
+      "fuente": "MarketWatch",
+      "fuente_id": "marketwatch",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_e0993b92ae",
+      "texto_norm": "warren buffett found 3 ‘magic beans’ to grow your wealth. i find them invaluable. the oracle of omaha famously liked fast food, but he took a slow approach to finance.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Two £36m donations to Reform UK came days before rules were tightened",
+      "cuerpo": "Cap on overseas contributors applies to those moving back to Britain after 25 March 2026, potentially covering Christopher Harborne and Ben Delo UK politics live – latest updates Nigel Farage’s Reform UK was given £72m by two billionaire crypto-donors in early July – days before the government announced tighter rules on its £100,000 foreign donor cap. It had been thought the two mega-donations of £36m were handed over by Christopher Harborne and Ben Delo in September, after it was clear that all political donors since March would need to have been resident in the UK for a calendar year to avoid the cap. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/03/two-36m-donations-reform-uk-days-before-rules-tightened",
+      "fecha_pub": "Thu, 03 Dec 2026 15:59:56 GMT",
+      "imagen": "https://i.guim.co.uk/img/media/b3634e8ba00fed5170ae47ae8481061bec98daa1/198_0_3349_2681/master/3349.jpg?width=140&quality=85&auto=format&fit=max&s=1253b9f07b3c9babf3b794384215abd8",
+      "fuente": "The Guardian",
+      "fuente_id": "guardian",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_09eb281743",
+      "texto_norm": "two £36m donations to reform uk came days before rules were tightened cap on overseas contributors applies to those moving back to britain after 25 march 2026, potentially covering christopher harborne and ben delo uk politics live – latest updates nigel farage’s reform uk was given £72m by two billionaire crypto-donors in early july – days before the government announced tighter rules on its £100,000 foreign donor cap. it had been thought the two mega-donations of £36m were handed over by christopher harborne and ben delo in september, after it was clear that all political donors since march would need to have been resident in the uk for a calendar year to avoid the cap. continue reading...",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "AI, quantum computing and encryption security explained",
+      "cuerpo": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+      "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+      "fecha_pub": "Thu, 03 Dec 2026 15:59:54 GMT",
+      "imagen": "",
+      "fuente": "CNBC",
+      "fuente_id": "cnbc",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_cb49dcf948",
+      "texto_norm": "ai, quantum computing and encryption security explained cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. let's break down what's happened and what it all means.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "US lawmakers grill Nvidia’s Jensen Huang over affair with alleged Chinese spy",
+      "cuerpo": "Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concerns Jensen Huang testimony – live Jensen Huang, the CEO of Nvidia, said he was “deeply sorry” as he testified publicly for the first time since becoming embroiled in what US intelligence believes to be an international espionage scandal. After a closed-door session earlier this week, Huang attended an open hearing in Washington on Thursday – where he was accused by lawmakers of lying, and urged to deliver candid explanations of what happened. He claimed he “did not see clearly enough, until recently” his company’s “place in geopolitics”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+      "fecha_pub": "Thu, 03 Dec 2026 15:57:12 GMT",
+      "imagen": "https://i.guim.co.uk/img/media/347912958f01cf8f4d5290c145b93711bf98a1b4/1054_1063_3021_2416/master/3021.jpg?width=140&quality=85&auto=format&fit=max&s=2436e55452c7e629ee141c4b1d92319b",
+      "fuente": "The Guardian",
+      "fuente_id": "guardian",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_7cfd824f89",
+      "texto_norm": "us lawmakers grill nvidia’s jensen huang over affair with alleged chinese spy senate testimony comes after house lawmakers accused huang of ‘willful blindness’ to national security concerns jensen huang testimony – live jensen huang, the ceo of nvidia, said he was “deeply sorry” as he testified publicly for the first time since becoming embroiled in what us intelligence believes to be an international espionage scandal. after a closed-door session earlier this week, huang attended an open hearing in washington on thursday – where he was accused by lawmakers of lying, and urged to deliver candid explanations of what happened. he claimed he “did not see clearly enough, until recently” his company’s “place in geopolitics”. continue reading...",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
+      "cuerpo": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisions Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now. In their opening speeches, Farage and Yusuf set out claims that rejoining the EU could lead to two million people they described as “small boat migrants” coming to Britain. A country-by-country analysis of how the top 20 nations represented in small boat crossings has found that by 2036 there will be 10.6 million residents of Europe, eligible for citizenship, who were born in one of these small boats nations. Of these 10.6m, on the basis of current trends, it is expected that at least 9m would attain EU citizenship, giving them the absolute right to migrate to the UK and immediately begin to access the welfare state and the NHS on an equal basis to British citizens. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+      "fecha_pub": "Thu, 03 Dec 2026 15:54:09 GMT",
+      "imagen": "https://i.guim.co.uk/img/media/6b74e62c3ca7e659f014b677beeca7a167233d31/0_0_6254_5003/master/6254.jpg?width=140&quality=85&auto=format&fit=max&s=005407cde49959ff47243313ec055abd",
+      "fuente": "The Guardian",
+      "fuente_id": "guardian",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_daae6dc54a",
+      "texto_norm": "farage tells zia yusuf ‘i’m the boss’ after claim ex-tories in reform uk are banned from devising migration policy – uk politics live reform leader rebukes his home affairs spokesman for having previous claim that former tories were banned from policy decisions nigel farage , the reform uk leader, and zia yusuf , the party’s home affairs spokesperson, are holding a press conference now. in their opening speeches, farage and yusuf set out claims that rejoining the eu could lead to two million people they described as “small boat migrants” coming to britain. a country-by-country analysis of how the top 20 nations represented in small boat crossings has found that by 2036 there will be 10.6 million residents of europe, eligible for citizenship, who were born in one of these small boats nations. of these 10.6m, on the basis of current trends, it is expected that at least 9m would attain eu citizenship, giving them the absolute right to migrate to the uk and immediately begin to access the welfare state and the nhs on an equal basis to british citizens. continue reading...",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt",
+      "cuerpo": "Netanyahu may be running out of political lifelines, but Israeli opposition still faces hurdles.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
+      "fecha_pub": "Thu, 03 Dec 2026 15:53:12 +0000",
+      "imagen": "",
+      "fuente": "Al Jazeera",
+      "fuente_id": "aljazeera",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_52a4f04767",
+      "texto_norm": "bennett’s demands backfire in israel, leaving netanyahu’s future in doubt netanyahu may be running out of political lifelines, but israeli opposition still faces hurdles.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -484,6 +836,38 @@
       "fuente_transversal": true
     },
     {
+      "titulo": "La ultraderecha europea podría perder millones en fondos de la UE",
+      "cuerpo": "Expertos de la UE acusan a miembros neerlandeses y polacos del partido ultraderechista Europa de las Naciones Soberanas de vulnerar valores comunitarios. La formación, que incluye a la AfD alemana, arriesga millones.",
+      "url": "https://www.dw.com/es/la-ultraderecha-europea-podría-perder-millones-en-fondos-de-la-ue/a-80133086?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T15:47:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_4ccf1a863e",
+      "texto_norm": "la ultraderecha europea podria perder millones en fondos de la ue expertos de la ue acusan a miembros neerlandeses y polacos del partido ultraderechista europa de las naciones soberanas de vulnerar valores comunitarios. la formacion, que incluye a la afd alemana, arriesga millones.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Record hospital admissions for flu put NHS under strain in England",
+      "cuerpo": "Hospitals were treating 3,834 people a day last week, with 139 people in intensive care, the highest numbers for the time of year since records began Flu has left more people than ever in hospital in England for the time of year, putting the NHS under intense strain as winter bites. An average of 3,834 people a day were being treated in hospital last week as a result of the viral infection, the highest number for the last week of November since records began in 2022 and more than double the 1,718 of last year. That means about 4% of the NHS’s general and acute beds are filled by someone with flu. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/03/hospital-admissions-flu-england-twice-as-high-compared-with-last-year-nhs",
+      "fecha_pub": "Thu, 03 Dec 2026 15:46:43 GMT",
+      "imagen": "https://i.guim.co.uk/img/media/ffa2f519f81aa55dafd07b19825529bfa37d146e/148_0_5232_4187/master/5232.jpg?width=140&quality=85&auto=format&fit=max&s=a738d07c71a5678d7f373b4e8188a0c6",
+      "fuente": "The Guardian",
+      "fuente_id": "guardian",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_7897455007",
+      "texto_norm": "record hospital admissions for flu put nhs under strain in england hospitals were treating 3,834 people a day last week, with 139 people in intensive care, the highest numbers for the time of year since records began flu has left more people than ever in hospital in england for the time of year, putting the nhs under intense strain as winter bites. an average of 3,834 people a day were being treated in hospital last week as a result of the viral infection, the highest number for the last week of november since records began in 2022 and more than double the 1,718 of last year. that means about 4% of the nhs’s general and acute beds are filled by someone with flu. continue reading...",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
       "titulo": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
       "cuerpo": "“The paucity of her personal details makes it impossible to stand in judgment.”",
       "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
@@ -516,6 +900,22 @@
       "fuente_transversal": true
     },
     {
+      "titulo": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
+      "cuerpo": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss",
+      "fecha_pub": "Thu, 03 Dec 2026 15:42:21 +0000",
+      "imagen": "",
+      "fuente": "Al Jazeera",
+      "fuente_id": "aljazeera",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_13f6881be7",
+      "texto_norm": "trump denies planning to fire ‘smart’ and ‘tough’ defence secretary hegseth us president says report is ‘false and completely without merit’ as pentagon chief faces mounting scrutiny.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
       "titulo": "Astronaut Installs IROSA",
       "cuerpo": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
       "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
@@ -543,22 +943,6 @@
       "recolectado": "",
       "id": "ev_d05dd03fed",
       "texto_norm": "eu accuses meta of failing to protect users of its sites from scam ads european commission says facebook and instagram owner has left users exposed to ‘risk of severe financial losses’ eu authorities have accused the owner of facebook and instagram of failing to crack down on scam ads that were said to have left users on its sites exposed to “a risk of severe financial losses”. the european commission said meta was in breach of the eu’s digital services act (dsa) over alleged failings to protect users from scammers. continue reading...",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Jensen Huang says he believes Nvidia chips are smuggled as lawmakers grill CEO on national security issues – live",
-      "cuerpo": "Republican senator says hearing will try to determine ‘who knew what and when’ while Democrat says ‘these lies are not accidental’ amid concerns Nvidia CEO’s affair created a national security risk for the US Sign up for the Breaking News US email The Senate banking committee where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-      "fecha_pub": "Thu, 03 Dec 2026 15:38:11 GMT",
-      "imagen": "https://i.guim.co.uk/img/media/26fa4249e740f8990cb5d17129a35eb045272263/1259_0_6743_5394/master/6743.jpg?width=140&quality=85&auto=format&fit=max&s=4b1f83242f715966e457fc507e7f945e",
-      "fuente": "The Guardian",
-      "fuente_id": "guardian",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_f432969b50",
-      "texto_norm": "jensen huang says he believes nvidia chips are smuggled as lawmakers grill ceo on national security issues – live republican senator says hearing will try to determine ‘who knew what and when’ while democrat says ‘these lies are not accidental’ amid concerns nvidia ceo’s affair created a national security risk for the us sign up for the breaking news us email the senate banking committee where jensen huang is facing lawmakers for the first time publicly since he was reinstated as nvidia ceo has begun. huang will be questioned about his relationship with a suspected chinese asset, how nvidia chips have ended up in china, and whether the company fully complied with us export controls. continue reading...",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -612,8 +996,8 @@
       "fuente_transversal": true
     },
     {
-      "titulo": "Russian embassy demands release of state journalist allegedly detained by ICE",
-      "cuerpo": "Embassy says DHS agents detained Mikhail Akinchenko, a journalist for Russian broadcaster Channel One The Russian embassy in Washington has demanded the “immediate release” of a correspondent for one of its state television broadcasters, who it claimed was detained by US Department of Homeland Security (DHS) agents on Wednesday. In a statement , the Russian embassy said DHS agents had detained Mikhail Akinchenko, a journalist for Russian broadcaster Channel One, adding that it is “investigating” the “circumstances of the incident and is in contact with the journalist’s relatives”. Continue reading...",
+      "titulo": "Russian embassy demands release of journalist allegedly detained by ICE",
+      "cuerpo": "Embassy says DHS agents detained Mikhail Akinchenko, a journalist for Russian state broadcaster Channel One The Russian embassy in Washington has demanded the “immediate release” of a correspondent for one of its state television broadcasters, who it claimed was detained by US Department of Homeland Security (DHS) agents on Wednesday. In a statement , the Russian embassy said DHS agents had detained Mikhail Akinchenko, a journalist for the Russian broadcaster Channel One, adding that it was “investigating” the “circumstances of the incident and is in contact with the journalist’s relatives”. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
       "fecha_pub": "Thu, 03 Dec 2026 15:33:38 GMT",
       "imagen": "https://i.guim.co.uk/img/media/19a7a8da1e77b8c5026948084fa62c888b4d7b26/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=4cb500c8181fdcabc9b6d7f1d7da6776",
@@ -621,8 +1005,8 @@
       "fuente_id": "guardian",
       "idioma": "en",
       "recolectado": "",
-      "id": "ev_fd95e18173",
-      "texto_norm": "russian embassy demands release of state journalist allegedly detained by ice embassy says dhs agents detained mikhail akinchenko, a journalist for russian broadcaster channel one the russian embassy in washington has demanded the “immediate release” of a correspondent for one of its state television broadcasters, who it claimed was detained by us department of homeland security (dhs) agents on wednesday. in a statement , the russian embassy said dhs agents had detained mikhail akinchenko, a journalist for russian broadcaster channel one, adding that it is “investigating” the “circumstances of the incident and is in contact with the journalist’s relatives”. continue reading...",
+      "id": "ev_d5b444b49d",
+      "texto_norm": "russian embassy demands release of journalist allegedly detained by ice embassy says dhs agents detained mikhail akinchenko, a journalist for russian state broadcaster channel one the russian embassy in washington has demanded the “immediate release” of a correspondent for one of its state television broadcasters, who it claimed was detained by us department of homeland security (dhs) agents on wednesday. in a statement , the russian embassy said dhs agents had detained mikhail akinchenko, a journalist for the russian broadcaster channel one, adding that it was “investigating” the “circumstances of the incident and is in contact with the journalist’s relatives”. continue reading...",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -692,22 +1076,6 @@
       "fuente_transversal": true
     },
     {
-      "titulo": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
-      "cuerpo": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-      "fecha_pub": "Thu, 03 Dec 2026 15:21:48 GMT",
-      "imagen": "https://i.guim.co.uk/img/media/0bcd5cd548bea22ef3c185b422e461113ccde41c/867_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=b37154f6ebc989c5d0b7815be4a0a5d4",
-      "fuente": "The Guardian",
-      "fuente_id": "guardian",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_900417f53c",
-      "texto_norm": "russia’s kyiv attacks ‘have potential to escalate’, germany’s defence minister warns – europe live comments from boris pistorius come after the kyiv embassies of both germany and uk were damaged by russian attacks elsewhere, the leaders of spain’s people’s party and vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the socialist prime minister, pedro sanchez. pp’s leader and most likely future prime minister alberto nunez feijoo and vox’s santiago abascal agreed on establishing “a small negotiating team ... to look into the policy details that are to guide the new administration.” continue reading...",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
       "titulo": "Russia strikes shopping centre in third day in a row of attacks on Kyiv",
       "cuerpo": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Europe live – latest updates Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the capital and elsewhere in attacks that killed five and led to 19 being taken to hospital for treatment. The roof of the Oasis mall above a central lobby in the Obolon district was hit before 9am, killing four and injuring 26, according to the city’s police, in a Russian strike that was not preceded by an air-raid warning. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
@@ -751,22 +1119,6 @@
       "recolectado": "",
       "id": "ev_fedfb75bc2",
       "texto_norm": "netanyahu’s hold on power hinges on the anti-arab sentiment he stoked ",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "US lawmakers grill Nvidia’s Jensen Huang over affair with alleged Chinese spy",
-      "cuerpo": "Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concerns Jensen Huang, the CEO of Nvidia, said he was “deeply sorry” as he testified publicly for the first time since becoming embroiled in what US intelligence believes to be an international espionage scandal. After a closed-door session earlier this week, Huang attended an open hearing in Washington on Thursday – where he claimed he “did not see clearly enough, until recently” his company’s “place in geopolitics”. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-      "fecha_pub": "Thu, 03 Dec 2026 15:17:08 GMT",
-      "imagen": "https://i.guim.co.uk/img/media/347912958f01cf8f4d5290c145b93711bf98a1b4/1054_1063_3021_2416/master/3021.jpg?width=140&quality=85&auto=format&fit=max&s=2436e55452c7e629ee141c4b1d92319b",
-      "fuente": "The Guardian",
-      "fuente_id": "guardian",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_7cfd824f89",
-      "texto_norm": "us lawmakers grill nvidia’s jensen huang over affair with alleged chinese spy senate testimony comes after house lawmakers accused huang of ‘willful blindness’ to national security concerns jensen huang, the ceo of nvidia, said he was “deeply sorry” as he testified publicly for the first time since becoming embroiled in what us intelligence believes to be an international espionage scandal. after a closed-door session earlier this week, huang attended an open hearing in washington on thursday – where he claimed he “did not see clearly enough, until recently” his company’s “place in geopolitics”. continue reading...",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -879,22 +1231,6 @@
       "recolectado": "",
       "id": "ev_4810d1fcf5",
       "texto_norm": "huang comparece ante el senado estadounidense por relacion extramarital con presunta espia china el ceo de nvidia, jensen huang, comparecera ante el senado de estados unidos dos dias despues de haber sido interrogado por casi 12 horas a puerta cerrada, una sesion en la que los legisladores le acusaron de mostrarse \"evasivo\". la institucion busca respuestas sobre como los chips especializados en inteligencia artificial de la empresa terminaron en china en medio de los senalamientos contra el magnate por tener una relacion extramarital con una presunta espia china.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
-      "cuerpo": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisions Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now. In their opening speeches, Farage and Yusuf set out claims that rejoining the EU could lead to two million people they described as “small boat migrants” coming to Britain. A country-by-country analysis of how the top 20 nations represented in small boat crossings has found that by 2036 there will be 10.6 million residents of Europe, eligible for citizenship, who were born in one of these small boats nations. Of these 10.6m, on the basis of current trends, it is expected that at least 9m would attain EU citizenship, giving them the absolute right to migrate to the UK and immediately begin to access the welfare state and the NHS on an equal basis to British citizens. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
-      "fecha_pub": "Thu, 03 Dec 2026 15:07:41 GMT",
-      "imagen": "https://i.guim.co.uk/img/media/6b74e62c3ca7e659f014b677beeca7a167233d31/0_0_6254_5003/master/6254.jpg?width=140&quality=85&auto=format&fit=max&s=005407cde49959ff47243313ec055abd",
-      "fuente": "The Guardian",
-      "fuente_id": "guardian",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_daae6dc54a",
-      "texto_norm": "farage tells zia yusuf ‘i’m the boss’ after claim ex-tories in reform uk are banned from devising migration policy – uk politics live reform leader rebukes his home affairs spokesman for having previous claim that former tories were banned from policy decisions nigel farage , the reform uk leader, and zia yusuf , the party’s home affairs spokesperson, are holding a press conference now. in their opening speeches, farage and yusuf set out claims that rejoining the eu could lead to two million people they described as “small boat migrants” coming to britain. a country-by-country analysis of how the top 20 nations represented in small boat crossings has found that by 2036 there will be 10.6 million residents of europe, eligible for citizenship, who were born in one of these small boats nations. of these 10.6m, on the basis of current trends, it is expected that at least 9m would attain eu citizenship, giving them the absolute right to migrate to the uk and immediately begin to access the welfare state and the nhs on an equal basis to british citizens. continue reading...",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -1124,6 +1460,22 @@
       "fuente_transversal": true
     },
     {
+      "titulo": "¿Puede Musk unir Tesla y SpaceX en un solo gigante tecnológico?",
+      "cuerpo": "La posible fusión entre SpaceX y Tesla crearía un gigante tecnológico valorado en 3,4 billones de dólares. Sin embargo, la operación plantea dudas sobre el poder de Musk y despierta inquietudes geopolíticas.",
+      "url": "https://www.dw.com/es/¿puede-musk-unir-tesla-y-spacex-en-un-solo-gigante-tecnológico/a-80132260?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T14:55:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_781ea2386f",
+      "texto_norm": "¿puede musk unir tesla y spacex en un solo gigante tecnologico? la posible fusion entre spacex y tesla crearia un gigante tecnologico valorado en 3,4 billones de dolares. sin embargo, la operacion plantea dudas sobre el poder de musk y despierta inquietudes geopoliticas.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
       "titulo": "Thousands missing after Nepal’s catastrophic August floods officially declared dead",
       "cuerpo": "",
       "url": "https://www.cnn.com/2026/12/03/asia/nepal-floods-missing-declared-dead-intl",
@@ -1151,22 +1503,6 @@
       "recolectado": "",
       "id": "ev_0bf7285be6",
       "texto_norm": "electricity grid operator boss resigns as government backs fresh leadership the government says it supports the decision by neso's board that fresh leadership was needed",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Muslim peer decries decision to hide women behind screens at university Islamic society talk",
-      "cuerpo": "Experts say seating arrangements at Bristol event may breach UK equality laws and reinforce harmful and inaccurate stereotypes A leading Muslim peer has warned that a university Islamic society event where female attenders were segregated behind screens may have breached equality law, echoing concerns raised by other women’s rights campaigners. Shaista Gohir said she was shocked by the seating arrangements at the University of the West of England (UWE) event in Bristol, and that they reinforced harmful stereotypes about the religion at a time of rising anti-Muslim hostility. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/03/muslim-peer-decries-decision-to-hide-women-behind-screens-at-university-islamic-society-talk",
-      "fecha_pub": "Thu, 03 Dec 2026 14:50:58 GMT",
-      "imagen": "https://i.guim.co.uk/img/media/969c5743e27f4109e87272508338e8f0ae6beea0/1900_132_4779_3826/master/4779.jpg?width=140&quality=85&auto=format&fit=max&s=bb211bfa67c06bbfb1e9937f8a64015b",
-      "fuente": "The Guardian",
-      "fuente_id": "guardian",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_6f3cec29d6",
-      "texto_norm": "muslim peer decries decision to hide women behind screens at university islamic society talk experts say seating arrangements at bristol event may breach uk equality laws and reinforce harmful and inaccurate stereotypes a leading muslim peer has warned that a university islamic society event where female attenders were segregated behind screens may have breached equality law, echoing concerns raised by other women’s rights campaigners. shaista gohir said she was shocked by the seating arrangements at the university of the west of england (uwe) event in bristol, and that they reinforced harmful stereotypes about the religion at a time of rising anti-muslim hostility. continue reading...",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -1204,38 +1540,6 @@
       "fuente_transversal": true
     },
     {
-      "titulo": "AI and quantum computing raise encryption risks: What you need to know",
-      "cuerpo": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
-      "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
-      "fecha_pub": "Thu, 03 Dec 2026 14:45:31 GMT",
-      "imagen": "",
-      "fuente": "CNBC",
-      "fuente_id": "cnbc",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_a6da6fc7f4",
-      "texto_norm": "ai and quantum computing raise encryption risks: what you need to know cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. let's break down what's happened and what it all means.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Man guilty of witness intimidation against woman at Manchester rape trial",
-      "cuerpo": "Richard Jackson admitted offence against woman drugged by husband then allegedly raped by other men A man has been convicted of witness intimidation after he called a woman who was drugged and raped by her husband a “lying bitch” inside a court building. Richard Jackson, 35, was arrested at Minshull Street crown court in Manchester on Friday after the incident, which can now be reported after restrictions were lifted by a judge at Manchester magistrates court. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/03/man-guilty-witness-intimidation-manchester-rape-trial",
-      "fecha_pub": "Thu, 03 Dec 2026 14:44:08 GMT",
-      "imagen": "https://i.guim.co.uk/img/media/eb8090bd03693a9d3b37784dd4e80de8d43f3ccb/96_0_1328_1062/master/1328.jpg?width=140&quality=85&auto=format&fit=max&s=eb699e0d469d17672dd74db2a2464661",
-      "fuente": "The Guardian",
-      "fuente_id": "guardian",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_9f051a783b",
-      "texto_norm": "man guilty of witness intimidation against woman at manchester rape trial richard jackson admitted offence against woman drugged by husband then allegedly raped by other men a man has been convicted of witness intimidation after he called a woman who was drugged and raped by her husband a “lying bitch” inside a court building. richard jackson, 35, was arrested at minshull street crown court in manchester on friday after the incident, which can now be reported after restrictions were lifted by a judge at manchester magistrates court. continue reading...",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
       "titulo": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
       "cuerpo": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
       "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
@@ -1247,6 +1551,22 @@
       "recolectado": "",
       "id": "ev_6153975e1c",
       "texto_norm": "nvidia’s chips helped train a chinese satellite’s ai. then iran used it to attack the u.s. nvidia chips were used to train an iranian-owned satellite's ai, according to documents reviewed by cnbc. the satellite targeted u.s. military bases.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "La idea finlandesa que reduce el estrés: ver cachorros 24 horas al día",
+      "cuerpo": "Millones de personas en todo el mundo siguen en directo, las 24 horas del día, la vida de seis cachorros finlandeses mientras crecen. ¿Por qué atraen tanto los videos en los que apenas pasa nada?",
+      "url": "https://www.dw.com/es/la-idea-finlandesa-que-reduce-el-estrés-ver-cachorros-24-horas-al-día/a-80131266?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T14:42:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_7738ac7395",
+      "texto_norm": "la idea finlandesa que reduce el estres: ver cachorros 24 horas al dia millones de personas en todo el mundo siguen en directo, las 24 horas del dia, la vida de seis cachorros finlandeses mientras crecen. ¿por que atraen tanto los videos en los que apenas pasa nada?",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -1268,49 +1588,17 @@
       "fuente_transversal": true
     },
     {
-      "titulo": "Gold jumps 2% as bitcoin slides on latest encryption panic",
-      "cuerpo": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
-      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-      "fecha_pub": "Thu, 03 Dec 2026 14:40:08 GMT",
-      "imagen": "",
-      "fuente": "CNBC",
-      "fuente_id": "cnbc",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_cd82c6f956",
-      "texto_norm": "gold jumps 2% as bitcoin slides on latest encryption panic gold rallied thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Rapid growth in children’s homes in England attracting ‘shady world’ of criminal gangs",
-      "cuerpo": "Hundreds of children continue to live in illegal, unregistered homes without safeguards, Ofsted finds The rapid growth in children’s homes in England is attracting a “shady world” of profiteers, money launderers and criminal gangs as operators and staff, according to findings by the sector’s watchdog. Ofsted, which is responsible for inspecting children’s homes funded by local authorities, said hundreds of children in England “continue to live in illegal, unregistered children’s homes, without the safeguards and independent oversight meant to keep them safe”. Continue reading...",
-      "url": "https://www.theguardian.com/education/2026/dec/03/childrens-homes-illegal-england-criminal-gangs-ofsted",
-      "fecha_pub": "Thu, 03 Dec 2026 14:39:38 GMT",
-      "imagen": "https://i.guim.co.uk/img/media/17052718b449f24288dd7cdbaa8dd313d377cc62/538_0_5423_4338/master/5423.jpg?width=140&quality=85&auto=format&fit=max&s=0935e2c360dd6be7e7558181674d688e",
-      "fuente": "The Guardian",
-      "fuente_id": "guardian",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_4ea0734d15",
-      "texto_norm": "rapid growth in children’s homes in england attracting ‘shady world’ of criminal gangs hundreds of children continue to live in illegal, unregistered homes without safeguards, ofsted finds the rapid growth in children’s homes in england is attracting a “shady world” of profiteers, money launderers and criminal gangs as operators and staff, according to findings by the sector’s watchdog. ofsted, which is responsible for inspecting children’s homes funded by local authorities, said hundreds of children in england “continue to live in illegal, unregistered children’s homes, without the safeguards and independent oversight meant to keep them safe”. continue reading...",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "El CEO de Nvidia comparece ante el Senado de EE. UU. por el posible desvío de chips a China",
-      "cuerpo": "Jensen Huang responderá este jueves ante el Comité Bancario del Senado estadounidense por las sospechas de que chips de Nvidia destinados al desarrollo de inteligencia artificial fueron desviados a China, en medio de una investigación del Congreso sobre los controles de exportación. La comparecencia se produce dos días después de que el empresario declarara durante once horas ante legisladores de la Cámara de Representantes.",
+      "titulo": "En vivo: el CEO de Nvidia admite que se contrabandean chips sensibles al extranjero en su primer testimonio público",
+      "cuerpo": "Jensen Huang, de Nvidia, admitió el jueves que las computadoras que llevaban los chips de la compañía estaban siendo sacadas de contrabando de Estados Unidos. Hizo esta admisión ante el Comité Bancario del Senado, su primer testimonio público desde que fue derrocado y luego reinstalado como director ejecutivo por su aventura con una presunta espía china.",
       "url": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261203-el-ceo-de-nvidia-comparece-ante-el-senado-de-ee-uu-por-el-posible-desv%C3%ADo-de-chips-a-china",
       "fecha_pub": "Thu, 03 Dec 2026 14:34:48 GMT",
-      "imagen": "https://s.france24.com/media/display/2ec503fe-ee7d-11f1-b643-7347ce762d59/w:1024/p:16x9/3121b13ad8a7c7590843b8008abb96432a88a320.jpg",
+      "imagen": "https://s.france24.com/media/display/af76294c-ef31-11f1-bb5a-bb901a9e300d/w:1024/p:16x9/618339638117bf2c2b9074861c98311f2059ee40.jpg",
       "fuente": "France 24",
       "fuente_id": "france24",
       "idioma": "es",
       "recolectado": "",
-      "id": "ev_a477a6f20f",
-      "texto_norm": "el ceo de nvidia comparece ante el senado de ee. uu. por el posible desvio de chips a china jensen huang respondera este jueves ante el comite bancario del senado estadounidense por las sospechas de que chips de nvidia destinados al desarrollo de inteligencia artificial fueron desviados a china, en medio de una investigacion del congreso sobre los controles de exportacion. la comparecencia se produce dos dias despues de que el empresario declarara durante once horas ante legisladores de la camara de representantes.",
+      "id": "ev_d4bd337630",
+      "texto_norm": "en vivo: el ceo de nvidia admite que se contrabandean chips sensibles al extranjero en su primer testimonio publico jensen huang, de nvidia, admitio el jueves que las computadoras que llevaban los chips de la compania estaban siendo sacadas de contrabando de estados unidos. hizo esta admision ante el comite bancario del senado, su primer testimonio publico desde que fue derrocado y luego reinstalado como director ejecutivo por su aventura con una presunta espia china.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -1359,6 +1647,22 @@
       "recolectado": "",
       "id": "ev_22621e2604",
       "texto_norm": "bitcoin plunges 13% as quantum security worries grow cryptocurrencies are built on cryptography. the industry has been concerned about advancements in ai or quantum computing that could undermine that.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Bundesliga femenina: problemas en casa antes de la Copa del Mundo",
+      "cuerpo": "A seis meses del torneo en Brasil, el fútbol femenino alemán se enfrenta a una cruda realidad: apenas 4,5 millones de euros procedentes de los derechos audiovisuales y una cobertura en abierto cada vez más reducida.",
+      "url": "https://www.dw.com/es/bundesliga-femenina-problemas-en-casa-antes-de-la-copa-del-mundo/a-80131362?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T14:32:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_f7d7ad774c",
+      "texto_norm": "bundesliga femenina: problemas en casa antes de la copa del mundo a seis meses del torneo en brasil, el futbol femenino aleman se enfrenta a una cruda realidad: apenas 4,5 millones de euros procedentes de los derechos audiovisuales y una cobertura en abierto cada vez mas reducida.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -1556,6 +1860,22 @@
       "fuente_transversal": true
     },
     {
+      "titulo": "Hera’s asteroid shows its crater face",
+      "cuerpo": "The outsize asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission. The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid Didymos, was turned into a flattened crater by NASA’s DART spacecraft colliding with it in 2022.",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+      "fecha_pub": "Thu, 03 Dec 2026 15:02:49 +0100",
+      "imagen": "",
+      "fuente": "Agencia Espacial Europea",
+      "fuente_id": "esa",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_d63beea5ea",
+      "texto_norm": "hera’s asteroid shows its crater face the outsize asteroid crater due to a spacecraft impact is picked out in shadow in this image from the european space agency’s hera mission. the entire side of the smaller asteroid, dimorphos, facing the larger asteroid didymos, was turned into a flattened crater by nasa’s dart spacecraft colliding with it in 2022.",
+      "fuente_dimension": "tecnologia",
+      "fuente_tipo": "oficial",
+      "fuente_transversal": false
+    },
+    {
       "titulo": "Delta blames ‘brief’ IT disruption for morning flight delays",
       "cuerpo": "The setback follows recent technology issues to befall the airline industry and a rare ground stop across the US Delta Air Lines blamed a “brief” IT outage for a succession of flight delays nationwide on Thursday morning, but insisted that services were returning to normal. The incident appeared unrelated to other, recent technology issues to befall the airline industry, including one on 13 November that prompted a rare ground stop across the entire US with thousands of flights canceled or delayed. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/03/delta-flight-delays",
@@ -1668,6 +1988,38 @@
       "fuente_transversal": false
     },
     {
+      "titulo": "Natural gas generation set summer record as renewables gained market share",
+      "cuerpo": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand.",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "fecha_pub": "Thu, 3 Dec 2026  09:00:00 EST",
+      "imagen": "",
+      "fuente": "EIA",
+      "fuente_id": "eia",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_11d4391bf9",
+      "texto_norm": "natural gas generation set summer record as renewables gained market share u.s. electric power sector generation reached a record high this summer (june–september), in part because record-high temperatures led to increased space cooling demand. increases in generation from natural gas and renewables met the elevated demand.",
+      "fuente_dimension": "recursos",
+      "fuente_tipo": "oficial",
+      "fuente_transversal": false
+    },
+    {
+      "titulo": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+      "cuerpo": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
+      "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+      "fecha_pub": "Thu, 03 Dec 2026 13:58:20 GMT",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d79e/live/c9a76d10-ef24-11f1-99a1-253766e7ad8b.jpg",
+      "fuente": "BBC News",
+      "fuente_id": "bbc-world",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_3834e85445",
+      "texto_norm": "senegal families mourn after more than 100 dead in migrant boat tragedy families in senegal tell the bbc of their grief after the overcrowded boat carrying migrants ran aground off the coast of mauritania.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
       "titulo": "Macrojuicio contra las maras en El Salvador: ¿se consolida el modelo Bukele?",
       "cuerpo": "En medio de una audiencia masiva contra 563 cabecillas y pandilleros de Barrio 18 en el CECOT -acusados de más de 14.000 delitos entre 2012 y 2026 bajo un régimen de excepción vigente por más de cuatro años y medio-, el debate gira en torno a si se consolida el modelo de seguridad de Nayib Bukele, por qué su réplica enfrenta límites fuera de El Salvador y qué impacto tiene en el Estado de derecho y los derechos humanos ante el horizonte electoral de 2027. Lo analizamos en El Debate de France 24.",
       "url": "https://www.france24.com/es/programas/el-debate/20261203-macrojuicio-contra-las-maras-en-el-salvador-se-consolida-el-modelo-bukele",
@@ -1727,22 +2079,6 @@
       "recolectado": "",
       "id": "ev_c728a411e3",
       "texto_norm": "several syrian soldiers killed in ‘military exercise’ in saudi arabia saudi defence ministry spokesperson says the officers were killed during a 'joint naval exercise'.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
-      "cuerpo": "The U.S. stock market has rebounded after a huge selloff and the economy is growing at a surprisingly fast pace. Now the Federal Reserve would like to see a “Goldilocks” November jobs report that allows the Fed to keep its focus on fighting inflation.",
-      "url": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
-      "fecha_pub": "Thu, 03 Dec 2026 13:53:00 GMT",
-      "imagen": "https://images.mktw.net/im-08290280",
-      "fuente": "MarketWatch",
-      "fuente_id": "marketwatch",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_1dcf5a12cc",
-      "texto_norm": "the fed is ready to raise interest rates. could the november jobs report throw a curveball? the u.s. stock market has rebounded after a huge selloff and the economy is growing at a surprisingly fast pace. now the federal reserve would like to see a “goldilocks” november jobs report that allows the fed to keep its focus on fighting inflation.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -1812,22 +2148,6 @@
       "fuente_transversal": true
     },
     {
-      "titulo": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "cuerpo": "“I’ve read that this strategy is not always as successful as it sounds.”",
-      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "fecha_pub": "Thu, 03 Dec 2026 13:45:00 GMT",
-      "imagen": "https://images.mktw.net/im-90868481",
-      "fuente": "MarketWatch",
-      "fuente_id": "marketwatch",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_d93b2a0bf5",
-      "texto_norm": "i have a $700,000 investment account. my adviser wants me to sell my mutual funds and start tax-loss harvesting. is that wise? “i’ve read that this strategy is not always as successful as it sounds.”",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
       "titulo": "Apple was one of Warren Buffett's best investments. Here's what made it special",
       "cuerpo": "Warren Buffett's unlikely bet on Apple made the legendary investor a cool $150 billion, making it one of his most memorable moves.",
       "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
@@ -1871,22 +2191,6 @@
       "recolectado": "",
       "id": "ev_2b6777d0a9",
       "texto_norm": "alemania convoca al embajador ruso tras el ataque que dano su sede diplomatica en kiev la legacion germana sufrio desperfectos tras la explosion de un dron, en un bombardeo en el que fallecieron una veintena de civiles",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Rafter whose ill-fated trip during LA storm prompted huge rescue faces legal threat",
-      "cuerpo": "Los Angeles officials seek to recover costs and explore other options after individual rescued by air ambulance The Los Angeles fire department has threatened legal recourse against an individual who prompted a huge rescue effort following an ill-conceived rafting trip down a city river during Tuesday’s powerful storm. Jake Hillhouse, a content creator, recorded a video showing him jump with a raft into the murky, fast-moving Los Angeles river. The typically placid waterway swelled as Los Angeles county was doused by heavy rain. The raft appeared to capsize in the video, with Hillhouse appearing on camera in the water without the vessel. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-      "fecha_pub": "Thu, 03 Dec 2026 13:30:51 GMT",
-      "imagen": "https://i.guim.co.uk/img/media/263fa64bd41dd5f99d16657549637d0134576c0b/48_0_3285_2628/master/3285.jpg?width=140&quality=85&auto=format&fit=max&s=ffc02d11f66ac75bdc39608a9a493bb9",
-      "fuente": "The Guardian",
-      "fuente_id": "guardian",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_995f1aa656",
-      "texto_norm": "rafter whose ill-fated trip during la storm prompted huge rescue faces legal threat los angeles officials seek to recover costs and explore other options after individual rescued by air ambulance the los angeles fire department has threatened legal recourse against an individual who prompted a huge rescue effort following an ill-conceived rafting trip down a city river during tuesday’s powerful storm. jake hillhouse, a content creator, recorded a video showing him jump with a raft into the murky, fast-moving los angeles river. the typically placid waterway swelled as los angeles county was doused by heavy rain. the raft appeared to capsize in the video, with hillhouse appearing on camera in the water without the vessel. continue reading...",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -1940,33 +2244,17 @@
       "fuente_transversal": true
     },
     {
-      "titulo": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
-      "cuerpo": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air defense support.",
-      "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
-      "fecha_pub": "Thu, 03 Dec 2026 13:05:21 GMT",
+      "titulo": "India: temor a una reforma electoral a la medida de Modi",
+      "cuerpo": "La reforma electoral de Modi genera temores de manipulación de las circunscripciones en favor del partido gobernante.",
+      "url": "https://www.dw.com/es/india-temor-a-una-reforma-electoral-a-la-medida-de-modi/a-80124087?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T13:15:00Z",
       "imagen": "",
-      "fuente": "CNBC",
-      "fuente_id": "cnbc",
-      "idioma": "en",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
       "recolectado": "",
-      "id": "ev_de3fb7c9ee",
-      "texto_norm": "russia urges foreign diplomats to leave kyiv after strikes damage german embassy, uk envoy residence russia urged foreign governments to evacuate their diplomatic missions from kyiv, as ukraine called on allies to speed up air defense support.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
-      "cuerpo": "Online safety commissioner says abusive behaviour is disturbing and has no place in Australian workplaces – yet only 15% of incidents are reported Get our breaking news email , free app or daily news podcast Workers who have been spied on by their bosses via cameras, or harassed by co-workers using group chats, are among the one-in-three Australians who say they have experienced technology-facilitated abuse in the past three years, the eSafety commissioner has found. The national survey of 2,127 Australian workers found bullying and harassment was the most common form of abuse (23%), followed by monitoring/surveillance (15%), tech-facilitated sexual harassment (15%) and online hate (8%). Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
-      "fecha_pub": "Thu, 03 Dec 2026 13:01:51 GMT",
-      "imagen": "https://i.guim.co.uk/img/media/f73fc6cee38dd27f3ef79c79c4183668138f9c7a/300_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=22e1b536777051bfbe6b97894afcc20c",
-      "fuente": "The Guardian",
-      "fuente_id": "guardian",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_c069b5256b",
-      "texto_norm": "fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, esafety finds online safety commissioner says abusive behaviour is disturbing and has no place in australian workplaces – yet only 15% of incidents are reported get our breaking news email , free app or daily news podcast workers who have been spied on by their bosses via cameras, or harassed by co-workers using group chats, are among the one-in-three australians who say they have experienced technology-facilitated abuse in the past three years, the esafety commissioner has found. the national survey of 2,127 australian workers found bullying and harassment was the most common form of abuse (23%), followed by monitoring/surveillance (15%), tech-facilitated sexual harassment (15%) and online hate (8%). continue reading...",
+      "id": "ev_fe03a90605",
+      "texto_norm": "india: temor a una reforma electoral a la medida de modi la reforma electoral de modi genera temores de manipulacion de las circunscripciones en favor del partido gobernante.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -1988,22 +2276,6 @@
       "fuente_transversal": true
     },
     {
-      "titulo": "What will happen to Warren Buffett’s $158 billion fortune?",
-      "cuerpo": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
-      "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
-      "fecha_pub": "Thu, 03 Dec 2026 12:59:57 GMT",
-      "imagen": "",
-      "fuente": "CNBC",
-      "fuente_id": "cnbc",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_3540ce78a2",
-      "texto_norm": "what will happen to warren buffett’s $158 billion fortune? warren buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
       "titulo": "El PP y Vox abren las negociaciones para formar Gobierno en España tras su mayoría parlamentaria",
       "cuerpo": "El líder del Partido Popular (PP), Alberto Núñez Feijóo, y el presidente de Vox, Santiago Abascal, iniciaron las conversaciones para definir las condiciones de un nuevo Gobierno en España, después de que ambas formaciones sumaran una mayoría absoluta en las elecciones generales del domingo. Los dos partidos acordaron crear un equipo negociador reducido que trabajará en el programa del futuro Ejecutivo, aunque todavía deben resolver cuánto poder estará dispuesto a compartir el PP con la ultraderecha.",
       "url": "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria",
@@ -2020,7 +2292,23 @@
       "fuente_transversal": true
     },
     {
-      "titulo": "Cyber security and quantum warning - how worried should we be?",
+      "titulo": "Tecnológicas piden adoptar criptografía postcuántica frente a la IA",
+      "cuerpo": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan las directrices del Gobierno de EE. UU. para adoptar algoritmos de los estándares de criptografía postcuántica (PQC) ante la IA cuántica.",
+      "url": "https://www.dw.com/es/tecnológicas-piden-adoptar-criptografía-postcuántica-frente-a-la-ia/a-80129242?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T12:50:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_eaf4c75bdf",
+      "texto_norm": "tecnologicas piden adoptar criptografia postcuantica frente a la ia amazon, anthropic, apple, cloudflare, google, microsoft, openai y oracle respaldan las directrices del gobierno de ee. uu. para adoptar algoritmos de los estandares de criptografia postcuantica (pqc) ante la ia cuantica.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "What is the threat to online security and how worried should we be?",
       "cuerpo": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
       "fecha_pub": "Thu, 03 Dec 2026 12:48:28 GMT",
@@ -2029,8 +2317,8 @@
       "fuente_id": "bbc-tech",
       "idioma": "en",
       "recolectado": "",
-      "id": "ev_d375341fa0",
-      "texto_norm": "cyber security and quantum warning - how worried should we be? the us government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "id": "ev_0f61638c5b",
+      "texto_norm": "what is the threat to online security and how worried should we be? the us government warns firms should upgrade their cyber-security in response to advances in technology.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -2191,22 +2479,6 @@
       "recolectado": "",
       "id": "ev_d63a78b5b0",
       "texto_norm": "\"las empresas no estan preparadas\": como la menopausia lleva a mujeres latinoamericanas a dejar sus empleos en la cima de sus carreras \"no es el embarazo sino la menopausia donde las mujeres dejan de trabajar\", nos dice una trabajadora. y la realidad es que ignorar la menopausia tiene un costo economico.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
-      "cuerpo": "Norway has ousted the chair of the Nobel Peace Prize committee, Jørgen Watne Frydnes, in an unprecedented move.",
-      "url": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
-      "fecha_pub": "Thu, 03 Dec 2026 12:09:32 GMT",
-      "imagen": "",
-      "fuente": "CNBC",
-      "fuente_id": "cnbc",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_84d641080c",
-      "texto_norm": "nobel peace prize chair removed after unprecedented snub by norwegian government norway has ousted the chair of the nobel peace prize committee, jørgen watne frydnes, in an unprecedented move.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -2376,7 +2648,7 @@
       "cuerpo": "Buffett deja una fortuna estimada en US$157.000 millones y sus tres hijos heredarán solo una fracción.",
       "url": "https://www.bbc.com/mundo/articles/cm93rn6enwleo?at_medium=RSS&at_campaign=rss",
       "fecha_pub": "Thu, 03 Dec 2026 11:58:39 GMT",
-      "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a21/live/7246ea60-ef23-11f1-a5b7-a96ac3aee114.jpg",
+      "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e256/live/a209fc50-ef33-11f1-a793-e34931e6e386.jpg",
       "fuente": "BBC Mundo",
       "fuente_id": "bbc-mundo",
       "idioma": "es",
@@ -2484,22 +2756,6 @@
       "fuente_transversal": true
     },
     {
-      "titulo": "North Korea’s taekwondo added to UNESCO’s Intangible Cultural Heritage list",
-      "cuerpo": "The North Korean version of the martial art has emphasised its traditional martial arts roots.",
-      "url": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss",
-      "fecha_pub": "Thu, 03 Dec 2026 11:21:51 +0000",
-      "imagen": "",
-      "fuente": "Al Jazeera",
-      "fuente_id": "aljazeera",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_c5dfc94892",
-      "texto_norm": "north korea’s taekwondo added to unesco’s intangible cultural heritage list the north korean version of the martial art has emphasised its traditional martial arts roots.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
       "titulo": "Vatican anti-abuse body accuses Catholic Church of ‘gaslighting’ victims",
       "cuerpo": "",
       "url": "https://www.cnn.com/2026/12/03/europe/vatican-sex-abuse-leo-teresa-intl",
@@ -2527,54 +2783,6 @@
       "recolectado": "",
       "id": "ev_8000bef45b",
       "texto_norm": "us supreme court divided over bans on assault-style rifles used in many mass shootings the nine justices are hearing arguments about whether bans on rifles like the ar-15s, which have been used in recent mass shootings, are constitutional.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Jensen Huang faces lawmakers in high-stakes public hearing",
-      "cuerpo": "",
-      "url": "https://www.cnn.com/2026/12/03/politics/live-news/nvidia-jensen-huang-congress-testimony",
-      "fecha_pub": "2026-12-03T11:02:41.047Z",
-      "imagen": "",
-      "fuente": "CNN",
-      "fuente_id": "cnn",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_141846e47b",
-      "texto_norm": "jensen huang faces lawmakers in high-stakes public hearing ",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "RFK Jr. is planning to unleash his MAHA agenda — with the blessing of Stephen Miller",
-      "cuerpo": "",
-      "url": "https://www.cnn.com/2026/12/03/politics/rfk-kennedy-maha-miller",
-      "fecha_pub": "2026-12-03T11:00:15.308Z",
-      "imagen": "",
-      "fuente": "CNN",
-      "fuente_id": "cnn",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_86a042d509",
-      "texto_norm": "rfk jr. is planning to unleash his maha agenda — with the blessing of stephen miller ",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Can Iran break the US economic blockade using the regional ECO group?",
-      "cuerpo": "Iran eyes stronger economic ties with neighbours via ECO to offset maritime trade disruptions caused by US restrictions.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss",
-      "fecha_pub": "Thu, 03 Dec 2026 10:46:53 +0000",
-      "imagen": "",
-      "fuente": "Al Jazeera",
-      "fuente_id": "aljazeera",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_9d7c888e79",
-      "texto_norm": "can iran break the us economic blockade using the regional eco group? iran eyes stronger economic ties with neighbours via eco to offset maritime trade disruptions caused by us restrictions.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -2628,17 +2836,33 @@
       "fuente_transversal": true
     },
     {
-      "titulo": "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption",
-      "cuerpo": "",
-      "url": "https://www.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl",
-      "fecha_pub": "2026-12-03T10:34:24.338Z",
+      "titulo": "Berlín convoca a embajador ruso por daños a embajada alemana en Kiev",
+      "cuerpo": "Durante un ataque ruso, un dron se estrelló en las inmediaciones de la embajada de Alemania en Kiev. El Gobierno alemán reacciona con una señal diplomática.",
+      "url": "https://www.dw.com/es/berlín-convoca-a-embajador-ruso-por-daños-a-embajada-alemana-en-kiev/a-80127084?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T10:38:00Z",
       "imagen": "",
-      "fuente": "CNN",
-      "fuente_id": "cnn",
-      "idioma": "en",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
       "recolectado": "",
-      "id": "ev_ffa5f41c95",
-      "texto_norm": "‘do not ignore this’: world’s biggest tech, ai firms urge adoption of advanced encryption ",
+      "id": "ev_ede02d312d",
+      "texto_norm": "berlin convoca a embajador ruso por danos a embajada alemana en kiev durante un ataque ruso, un dron se estrello en las inmediaciones de la embajada de alemania en kiev. el gobierno aleman reacciona con una senal diplomatica.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Japón y China despliegan patrullas aéreas, cazas y acusaciones mutuas",
+      "cuerpo": "Japón y China movilizaron mutuamente aviones de combate, entre acusaciones de \"provocaciones\" cerca de la costa japonesa y en aguas disputadas.",
+      "url": "https://www.dw.com/es/japón-y-china-despliegan-patrullas-aéreas-cazas-y-acusaciones-mutuas/a-80126044?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T10:21:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_3fe0c63497",
+      "texto_norm": "japon y china despliegan patrullas aereas, cazas y acusaciones mutuas japon y china movilizaron mutuamente aviones de combate, entre acusaciones de \"provocaciones\" cerca de la costa japonesa y en aguas disputadas.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -2729,12 +2953,28 @@
       "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "fecha_pub": "Thu, 03 Dec 2026 09:48:56 GMT",
       "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
-      "fuente": "BBC News",
-      "fuente_id": "bbc-world",
+      "fuente": "BBC · Tecnología",
+      "fuente_id": "bbc-tech",
       "idioma": "en",
       "recolectado": "",
       "id": "ev_4ae78b8360",
       "texto_norm": "what we've learned and what we still don't know as jensen huang appears for public hearing the nvidia boss is set to be questioned again by us lawmakers on thursday - this time at a livestreamed public hearing.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Un \"éxito rotundo\": China confirma el fin de la visita de Kim Jong-un",
+      "cuerpo": "China dio por concluida la visita del líder norcoreano, Kim Jong-un, tras dos días de conversaciones con el presidente chino, Xi Jinping, y dispuesta a impulsar las relaciones bilaterales \"a un nivel más alto\".",
+      "url": "https://www.dw.com/es/un-éxito-rotundo-china-confirma-el-fin-de-la-visita-de-kim-jong-un/a-80126080?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T09:41:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_ae7e7b7f04",
+      "texto_norm": "un \"exito rotundo\": china confirma el fin de la visita de kim jong-un china dio por concluida la visita del lider norcoreano, kim jong-un, tras dos dias de conversaciones con el presidente chino, xi jinping, y dispuesta a impulsar las relaciones bilaterales \"a un nivel mas alto\".",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -2751,6 +2991,22 @@
       "recolectado": "",
       "id": "ev_e3b26a31e0",
       "texto_norm": "nepal confirms thousands more deaths from august floods grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Indonesia anuncia hallazgo de millonarias reservas de tierras raras",
+      "cuerpo": "Según el presidente Prabowo Subianto, Indonesia descubrió el mes pasado nuevos yacimientos de tierras raras valorados en más de 200.000 millones de dólares. No dio detalles sobre el hallazgo o el cálculo del valor.",
+      "url": "https://www.dw.com/es/indonesia-anuncia-hallazgo-de-millonarias-reservas-de-tierras-raras/a-80126047?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T09:22:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_47beea82ee",
+      "texto_norm": "indonesia anuncia hallazgo de millonarias reservas de tierras raras segun el presidente prabowo subianto, indonesia descubrio el mes pasado nuevos yacimientos de tierras raras valorados en mas de 200.000 millones de dolares. no dio detalles sobre el hallazgo o el calculo del valor.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -2783,6 +3039,22 @@
       "recolectado": "",
       "id": "ev_4f66168b58",
       "texto_norm": "noruega destituye al presidente del comite del nobel de la paz tras tres anos en el cargo el partido laborista se oponia a la continuidad de jorgen watne frydnes por su polemico papel al frente de la sociedad que controla la isla de utoya, segun la prensa local",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "El Niño más intenso jamás observado se extenderá probablemente a mayo, alerta la ONU",
+      "cuerpo": "Con una intensidad sin precedentes, se espera que El Niño alcance su punto máximo entre diciembre y enero, y se extienda hasta marzo, o incluso hasta mayo, advirtió la ONU.",
+      "url": "https://www.dw.com/es/el-niño-más-intenso-jamás-observado-se-extenderá-probablemente-a-mayo-alerta-la-onu/a-80126043?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-03T08:45:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_596f13d8a4",
+      "texto_norm": "el nino mas intenso jamas observado se extendera probablemente a mayo, alerta la onu con una intensidad sin precedentes, se espera que el nino alcance su punto maximo entre diciembre y enero, y se extienda hasta marzo, o incluso hasta mayo, advirtio la onu.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -3029,7 +3301,7 @@
     },
     {
       "titulo": "Fewer than 10% of British farms were inspected last year, sparking fresh fears for animal welfare",
-      "cuerpo": "Research by Animal Law Foundation finds only 34 farms were prosecuted despite more than 1,400 breaching legislation More than 90% of British farms were not inspected by authorities last year, according to a new report that warns that the current welfare system is failing animals. Researchers for the Animal Law Foundation (ALF) found that when visits did take place, one in four (1,442, or 25.6%) were found to be breaching legislation. Continue reading...",
+      "cuerpo": "Research by Animal Law Foundation finds only 24 farms were prosecuted despite more than 1,400 breaching legislation More than 90% of British farms were not inspected by authorities last year, according to a new report that warns that the current welfare system is failing animals. Researchers for the Animal Law Foundation (ALF) found that when visits did take place, one in four (1,442, or 25.6%) were found to be breaching legislation. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/03/farming-agriculture-animal-welfare-law-inspections",
       "fecha_pub": "Thu, 03 Dec 2026 06:00:43 GMT",
       "imagen": "https://i.guim.co.uk/img/media/8e3713f6fd09ebac115b495a84d424644b8f5ce7/936_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=295b2c61d149fceda0b72c9ac02281c5",
@@ -3038,7 +3310,7 @@
       "idioma": "en",
       "recolectado": "",
       "id": "ev_01d1b09eff",
-      "texto_norm": "fewer than 10% of british farms were inspected last year, sparking fresh fears for animal welfare research by animal law foundation finds only 34 farms were prosecuted despite more than 1,400 breaching legislation more than 90% of british farms were not inspected by authorities last year, according to a new report that warns that the current welfare system is failing animals. researchers for the animal law foundation (alf) found that when visits did take place, one in four (1,442, or 25.6%) were found to be breaching legislation. continue reading...",
+      "texto_norm": "fewer than 10% of british farms were inspected last year, sparking fresh fears for animal welfare research by animal law foundation finds only 24 farms were prosecuted despite more than 1,400 breaching legislation more than 90% of british farms were not inspected by authorities last year, according to a new report that warns that the current welfare system is failing animals. researchers for the animal law foundation (alf) found that when visits did take place, one in four (1,442, or 25.6%) were found to be breaching legislation. continue reading...",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -3240,7 +3512,7 @@
       "cuerpo": "Vast bridge offers animals safe passage over one of America’s busiest roadways – and is already being used On a sunny Wednesday afternoon, a group of environmentalists, journalists and state officials gathered above a busy 10-lane freeway north of Los Angeles. Though the traffic lay just a few feet below, it was hard to hear the roar of cars. The setting was quiet, even idyllic, as a ribbon was cut to officially open the Wallis Annenberg wildlife crossing. The bridge is the largest and most advanced of its kind in the world. It’s the culmination of a years-long effort to connect two parts of the Santa Monica mountain range bisected by one of the nation’s busiest roadways, allowing wildlife – from the region’s famous mountain lions to coyotes and insects – safe passage across a concrete river of cars. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
       "fecha_pub": "Thu, 03 Dec 2026 01:31:42 GMT",
-      "imagen": "https://i.guim.co.uk/img/media/e0584725d2e006916b462626876ae5e815b60a8f/288_0_1720_1377/master/1720.jpg?width=140&quality=85&auto=format&fit=max&s=c9048aee77ed748b1a97e8f3dd8e74ba",
+      "imagen": "https://i.guim.co.uk/img/media/473ed08fb596f205581cf5febaa7e8577f9b755e/472_0_5413_4333/master/5413.jpg?width=140&quality=85&auto=format&fit=max&s=65f5b1b09da54874a082fe529c63a86c",
       "fuente": "The Guardian · Medio ambiente",
       "fuente_id": "guardian-environment",
       "idioma": "en",
@@ -3263,6 +3535,22 @@
       "recolectado": "",
       "id": "ev_7529f377b2",
       "texto_norm": "hospitals, schools and power plants to be banned from paying hacker ransoms publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Malawi motorists spend days in queues as shortages drive up prices",
+      "cuerpo": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
+      "fecha_pub": "Thu, 03 Dec 2026 00:31:39 GMT",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bf1/live/1c9f5240-ee25-11f1-99a1-253766e7ad8b.jpg",
+      "fuente": "BBC News",
+      "fuente_id": "bbc-world",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_e73dfe3f47",
+      "texto_norm": "malawi motorists spend days in queues as shortages drive up prices malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -3330,22 +3618,6 @@
       "fuente_dimension": "finanzas",
       "fuente_tipo": "oficial",
       "fuente_transversal": false
-    },
-    {
-      "titulo": "Rubio warns Ukraine war risks spreading into other countries",
-      "cuerpo": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "fecha_pub": "Wed, 02 Dec 2026 23:41:16 GMT",
-      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
-      "fuente": "BBC News",
-      "fuente_id": "bbc-world",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_ec00a329db",
-      "texto_norm": "rubio warns ukraine war risks spreading into other countries the us secretary of state was speaking at a nato summit in brussels, as concern mounts among allies that hostile actions could be spreading on nato territory.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
     },
     {
       "titulo": "Por qué aprobaron quitarle el nombre del actor John Wayne a un aeropuerto en California (y cuál fue la reacción de Trump)",
@@ -3444,6 +3716,22 @@
       "fuente_transversal": true
     },
     {
+      "titulo": "NOAA advances the future of fire detection",
+      "cuerpo": "NOAA advances the future of fire detection Next-Generation Fire System strengthens wildfire monitoring and forecasting December 3, 2026 A firefighter sprays water on a burning home after the Norte Fire moved through the area on October 16, 2026 in San Juan Capistrano, California. At the time, the Norte Fire had burned nearly 500 acres and destroyed multiple structures in a matter of hours, as high winds had pushed it into neighborhoods. (Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires. This transition from research to operations ensures the continued delivery of cutting-edge satellite products for the early detection and near-continuous tracking and monitoring of wildfires. Using NOAA’s cloud computing technology, NGFS products – including information on heat locations and fire intensity – are rapidly integrated into NOAA National Weather Service operations. Near-real-time NGFS products are also available to the broader user community via the NESDIS Wildland Fire Data Portal . “Satellites are",
+      "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+      "fecha_pub": "Wed, 02 Dec 2026 21:20:29 +0000",
+      "imagen": "",
+      "fuente": "NOAA",
+      "fuente_id": "noaa",
+      "idioma": "en",
+      "recolectado": "",
+      "id": "ev_4872add409",
+      "texto_norm": "noaa advances the future of fire detection noaa advances the future of fire detection next-generation fire system strengthens wildfire monitoring and forecasting december 3, 2026 a firefighter sprays water on a burning home after the norte fire moved through the area on october 16, 2026 in san juan capistrano, california. at the time, the norte fire had burned nearly 500 acres and destroyed multiple structures in a matter of hours, as high winds had pushed it into neighborhoods. (image credit: justin sullivan/getty images) download image after several years of successful development and testing, noaa's next generation fire system (ngfs) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires. this transition from research to operations ensures the continued delivery of cutting-edge satellite products for the early detection and near-continuous tracking and monitoring of wildfires. using noaa’s cloud computing technology, ngfs products – including information on heat locations and fire intensity – are rapidly integrated into noaa national weather service operations. near-real-time ngfs products are also available to the broader user community via the nesdis wildland fire data portal . “satellites are",
+      "fuente_dimension": "clima",
+      "fuente_tipo": "oficial",
+      "fuente_transversal": false
+    },
+    {
       "titulo": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
       "cuerpo": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission. The evening began with remarks from […]",
       "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
@@ -3458,6 +3746,22 @@
       "fuente_dimension": "tecnologia",
       "fuente_tipo": "oficial",
       "fuente_transversal": false
+    },
+    {
+      "titulo": "Esta es la lección que nos brinda el pintor Claude Monet, a un siglo de su muerte",
+      "cuerpo": "Un siglo después de la muerte del \"padre del impresionismo\", la obra de Monet todavía tiene mucho que enseñarnos. El pintor también vivió en una época de cambios tecnológicos y sociales.",
+      "url": "https://www.dw.com/es/esta-es-la-lección-que-nos-brinda-el-pintor-claude-monet-a-un-siglo-de-su-muerte/a-80123733?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-02T20:05:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_5edd7e8d17",
+      "texto_norm": "esta es la leccion que nos brinda el pintor claude monet, a un siglo de su muerte un siglo despues de la muerte del \"padre del impresionismo\", la obra de monet todavia tiene mucho que ensenarnos. el pintor tambien vivio en una epoca de cambios tecnologicos y sociales.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
     },
     {
       "titulo": "The demand for frontier intelligence",
@@ -3492,6 +3796,38 @@
       "fuente_transversal": false
     },
     {
+      "titulo": "Johan Wadephul tras ataque frente a la Embajada de Alemania en Kiev: \"No nos dejaremos intimidar\"",
+      "cuerpo": "El ministro alemán de Exteriores dejó claro que seguirá apoyando a Ucrania, después del ataque ruso que ha alcanzado parcialmente a la Embajada de Alemania en Ucrania y aseguró que todo el personal está sano y salvo.",
+      "url": "https://www.dw.com/es/johan-wadephul-tras-ataque-frente-a-la-embajada-de-alemania-en-kiev-no-nos-dejaremos-intimidar/a-80123750?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-02T19:06:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_3b2413cb47",
+      "texto_norm": "johan wadephul tras ataque frente a la embajada de alemania en kiev: \"no nos dejaremos intimidar\" el ministro aleman de exteriores dejo claro que seguira apoyando a ucrania, despues del ataque ruso que ha alcanzado parcialmente a la embajada de alemania en ucrania y aseguro que todo el personal esta sano y salvo.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Vaca Muerta y el gran desafío argentino: ¿puede una megainversión transformar la economía?",
+      "cuerpo": "El megaproyecto liderado por YPF promete impulsar las exportaciones de gas y el ingreso de divisas a Argentina. Especialistas consultados por DW señalan que aún persisten dudas sobre su viabilidad y su impacto económico.",
+      "url": "https://www.dw.com/es/vaca-muerta-y-el-gran-desafío-argentino-¿puede-una-megainversión-transformar-la-economía/a-80122574?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-02T18:50:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_20d48ba1d1",
+      "texto_norm": "vaca muerta y el gran desafio argentino: ¿puede una megainversion transformar la economia? el megaproyecto liderado por ypf promete impulsar las exportaciones de gas y el ingreso de divisas a argentina. especialistas consultados por dw senalan que aun persisten dudas sobre su viabilidad y su impacto economico.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
       "titulo": "EPA to hold paraquat roundtable with RFK Jr over Parkinson’s link concerns",
       "cuerpo": "Agency says event aims to explore health concerns around the controversial herbicide widely used by farmers The US Environmental Protection Agency (EPA) is planning to hold its long-promised paraquat “roundtable” this week, in a move the agency says is aimed at exploring health concerns around the controversial herbicide, which is widely used by farmers but has been scientifically linked to Parkinson’s disease. The event is to be held Thursday at 11am ET at EPA headquarters in Washington DC, according to invitations circulated by the agency to various individuals. The EPA has not publicly announced the event – despite pledging “radical transparency” – and did not respond to requests for details about the event. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/02/trump-epa-roundtable-rfk-jr-paraquat-herbicide-parkinsons-disease",
@@ -3503,6 +3839,22 @@
       "recolectado": "",
       "id": "ev_27ca236fbf",
       "texto_norm": "epa to hold paraquat roundtable with rfk jr over parkinson’s link concerns agency says event aims to explore health concerns around the controversial herbicide widely used by farmers the us environmental protection agency (epa) is planning to hold its long-promised paraquat “roundtable” this week, in a move the agency says is aimed at exploring health concerns around the controversial herbicide, which is widely used by farmers but has been scientifically linked to parkinson’s disease. the event is to be held thursday at 11am et at epa headquarters in washington dc, according to invitations circulated by the agency to various individuals. the epa has not publicly announced the event – despite pledging “radical transparency” – and did not respond to requests for details about the event. continue reading...",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
+      "titulo": "Alemania: más críticas por planes de centro de deportación en Ruanda",
+      "cuerpo": "El centro de retorno es un proyecto piloto dentro del \"giro en la política migratoria\" del Gobierno alemán, que está generando una fuerte resistencia por parte de diversas organizaciones y del ámbito político.",
+      "url": "https://www.dw.com/es/alemania-más-críticas-por-planes-de-centro-de-deportación-en-ruanda/a-80122016?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-02T18:31:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_7cbf67d543",
+      "texto_norm": "alemania: mas criticas por planes de centro de deportacion en ruanda el centro de retorno es un proyecto piloto dentro del \"giro en la politica migratoria\" del gobierno aleman, que esta generando una fuerte resistencia por parte de diversas organizaciones y del ambito politico.",
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
@@ -3538,6 +3890,22 @@
       "fuente_dimension": "tecnologia",
       "fuente_tipo": "oficial",
       "fuente_transversal": false
+    },
+    {
+      "titulo": "Spotify Wrapped: ¿Qué fue lo que escucharon los alemanes este 2026?",
+      "cuerpo": "El resumen anual de Spotify revela lo más escuchado de 2026: Linkin Park y \"Mr. Brightside\" se llevan el primer lugar en Alemania, mientras Bad Bunny repite como el artista y álbum más reproducido a nivel mundial.",
+      "url": "https://www.dw.com/es/spotify-wrapped-¿qué-fue-lo-que-escucharon-los-alemanes-este-2026/a-80122687?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-02T18:09:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_3f1708fc0c",
+      "texto_norm": "spotify wrapped: ¿que fue lo que escucharon los alemanes este 2026? el resumen anual de spotify revela lo mas escuchado de 2026: linkin park y \"mr. brightside\" se llevan el primer lugar en alemania, mientras bad bunny repite como el artista y album mas reproducido a nivel mundial.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
     },
     {
       "titulo": "Build Your Facebook Dating Profile With Instagram",
@@ -3684,6 +4052,22 @@
       "fuente_transversal": false
     },
     {
+      "titulo": "Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea",
+      "cuerpo": "El evento, que reúne a casi un millar de empresarios, busca \"hacer realidad\" el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de mañana en Montevideo.",
+      "url": "https://www.dw.com/es/se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-mercosur-y-la-unión-europea/a-80121904?maca=spa-rss-sp-all-1122-rdf",
+      "fecha_pub": "2026-12-02T16:43:00Z",
+      "imagen": "",
+      "fuente": "Deutsche Welle",
+      "fuente_id": "dw-es",
+      "idioma": "es",
+      "recolectado": "",
+      "id": "ev_0a345f9b9f",
+      "texto_norm": "se celebra en punta del este, uruguay, el primer foro empresarial del mercosur y la union europea el evento, que reune a casi un millar de empresarios, busca \"hacer realidad\" el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de manana en montevideo.",
+      "fuente_dimension": "geopolitica",
+      "fuente_tipo": "medio",
+      "fuente_transversal": true
+    },
+    {
       "titulo": "La denuncia de abusos sexuales de la escritora Ximena Santaolalla contra su poderoso padrastro que genera indignación en México",
       "cuerpo": "El caso ha sacado a la luz un drama que, solo en el país norteamericano, afecta a más de 5,4 millones de niños al año, según datos de la OCDE.",
       "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
@@ -3714,70 +4098,6 @@
       "fuente_dimension": "geopolitica",
       "fuente_tipo": "medio",
       "fuente_transversal": true
-    },
-    {
-      "titulo": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "cuerpo": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "fecha_pub": "Wed, 02 Dec 2026 16:12:07 GMT",
-      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
-      "fuente": "BBC · Tecnología",
-      "fuente_id": "bbc-tech",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_cc0230dd7d",
-      "texto_norm": "republicans say huang was evasive in testimony and had 'wilful blindness' in china spy scandal the nvidia ceo was questioned by lawmakers for about 12 hours and is meeting with the house intelligence panel on wednesday.",
-      "fuente_dimension": "geopolitica",
-      "fuente_tipo": "medio",
-      "fuente_transversal": true
-    },
-    {
-      "titulo": "Philip R. Lane: Interview with Die Zeit",
-      "cuerpo": "",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-      "fecha_pub": "Wed, 02 Dec 2026 17:00:00 +0100",
-      "imagen": "",
-      "fuente": "BCE",
-      "fuente_id": "ecb",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_5fd7b5782e",
-      "texto_norm": "philip r. lane: interview with die zeit ",
-      "fuente_dimension": "finanzas",
-      "fuente_tipo": "oficial",
-      "fuente_transversal": false
-    },
-    {
-      "titulo": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-      "cuerpo": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
-      "fecha_pub": "Wed, 02 Dec 2026 16:00:00 +0000",
-      "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/691A1676.max-600x600.format-webp.webp",
-      "fuente": "Google",
-      "fuente_id": "google",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_9adc91b080",
-      "texto_norm": "we’re announcing new energy, infrastructure, and community investments in columbia county, georgia. google is investing $17 billion in a new georgia data center campus. see how this project creates thousands of jobs and funds local energy programs.",
-      "fuente_dimension": "tecnologia",
-      "fuente_tipo": "oficial",
-      "fuente_transversal": false
-    },
-    {
-      "titulo": "6 tips to stay safe online and spot modern advertising scams",
-      "cuerpo": "Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.",
-      "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
-      "fecha_pub": "Wed, 02 Dec 2026 16:00:00 +0000",
-      "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_copy.max-600x600.format-webp.webp",
-      "fuente": "Google",
-      "fuente_id": "google",
-      "idioma": "en",
-      "recolectado": "",
-      "id": "ev_b5636b79d0",
-      "texto_norm": "6 tips to stay safe online and spot modern advertising scams learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from google.",
-      "fuente_dimension": "tecnologia",
-      "fuente_tipo": "oficial",
-      "fuente_transversal": false
     }
   ],
   "hechos": [
@@ -3785,215 +4105,476 @@
       "id": "ev_6fc6f39551",
       "dimension": "clima",
       "titulo": {
-        "es": "Temporada de huracanes en el Atlántico va del 1 de junio al 30 de noviembre",
-        "en": "Atlantic hurricane season runs from June 1st through November 30th"
+        "es": "Temporada de huracanes en el Atlántico finalizó el 30 de noviembre",
+        "en": "Atlantic hurricane season ended on November 30"
       },
       "sintesis": {
-        "es": "La NOAA confirma que la temporada oficial de huracanes en el Atlántico abarca desde el 1 de junio hasta el 30 de noviembre.",
-        "en": "NOAA confirms the official Atlantic hurricane season spans from June 1st to November 30th."
+        "es": "La temporada de huracanes del Atlántico abarcó del 1 de junio al 30 de noviembre, concluyendo oficialmente según NOAA.",
+        "en": "The Atlantic hurricane season ran from June 1st through November 30th, officially ending according to NOAA."
       },
-      "impacto": 40,
+      "impacto": 30,
       "lugares": [
         "Atlántico"
       ],
-      "paises": [],
+      "paises": [
+        "Varios"
+      ],
       "entidades": [
-        "NOAA Centro Nacional de Huracanes"
+        "NOAA · Centro Nacional de Huracanes"
       ],
       "temas": [
         "huracanes",
-        "temporada climática"
+        "temporada",
+        "clima_extremo"
       ],
       "referencia": {
         "fuente": "NOAA · Centro Nacional de Huracanes",
         "url": "https://www.nhc.noaa.gov/",
-        "fecha_pub": "Thu, 03 Dec 2026 15:50:28 GMT",
+        "fecha_pub": "Thu, 03 Dec 2026 16:20:21 GMT",
         "tipo": "oficial"
       }
     },
     {
-      "id": "ev_b672b60b0e",
-      "dimension": "tecnologia",
+      "id": "ev_4872add409",
+      "dimension": "clima",
       "titulo": {
-        "es": "Astronauta instala último panel solar IROSA en la Estación Espacial Internacional",
-        "en": "Astronaut installs final IROSA solar panel on International Space Station"
+        "es": "NOAA avanza en la detección futura de incendios forestales",
+        "en": "NOAA advances the future of fire detection"
       },
       "sintesis": {
-        "es": "El astronauta de la NASA Anil Menon instaló el último panel solar IROSA aumentando la potencia disponible de la EEI en más de 160 kW.",
-        "en": "NASA astronaut Anil Menon installed the final IROSA solar panel, boosting the ISS power capacity by over 160 kW."
+        "es": "El sistema NGFS de NOAA se utiliza 24/7 para detectar incendios forestales más rápidamente, integrándose en operaciones del Servicio Meteorológico Nacional.",
+        "en": "NOAA's Next Generation Fire System (NGFS) is now operational 24/7 to detect wildfires more rapidly, integrating with the National Weather Service."
       },
-      "impacto": 65,
+      "impacto": 60,
       "lugares": [
-        "Estación Espacial Internacional"
+        "California"
       ],
       "paises": [
         "Estados Unidos"
       ],
       "entidades": [
-        "NASA",
-        "CSA"
+        "NOAA"
       ],
       "temas": [
-        "energía solar",
-        "espacio",
-        "paneles solares"
+        "incendios",
+        "detección",
+        "tecnología_climática"
       ],
       "referencia": {
-        "fuente": "NASA",
-        "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-        "fecha_pub": "Thu, 03 Dec 2026 15:40:36 +0000",
+        "fuente": "NOAA",
+        "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+        "fecha_pub": "Wed, 02 Dec 2026 21:20:29 +0000",
         "tipo": "oficial"
       }
     },
     {
-      "id": "ev_ee6f9e57de",
-      "dimension": "tecnologia",
+      "id": "ev_11d4391bf9",
+      "dimension": "recursos",
       "titulo": {
-        "es": "Muse Charm, el primer dispositivo para comunicarse con tu musa, ya a la venta",
-        "en": "Muse Charm, the first device made just for your muse, now available for purchase"
+        "es": "Generación récord de gas natural en EE.UU. con aumento de renovables en verano",
+        "en": "US natural gas generation hit summer record as renewables gain market share"
       },
       "sintesis": {
-        "es": "Muse Charm, dispositivo que ayuda a comunicarse con la musa, ya está disponible para compra en tiendas Muse y Meta Lab.",
-        "en": "Muse Charm, a device that helps you talk to your muse, is now available for purchase at Muse and Meta Lab stores."
+        "es": "La generación eléctrica en EE.UU. alcanzó un récord en verano por altas temperaturas, impulsada por gas natural y renovables para cubrir demanda.",
+        "en": "U.S. electric power sector generation set a record this summer due to high temperatures, with increases from natural gas and renewables meeting demand."
+      },
+      "impacto": 50,
+      "lugares": [
+        "Estados Unidos"
+      ],
+      "paises": [
+        "Estados Unidos"
+      ],
+      "entidades": [
+        "EIA"
+      ],
+      "temas": [
+        "generación_energía",
+        "gas_natural",
+        "energía_renovable"
+      ],
+      "referencia": {
+        "fuente": "EIA",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+        "fecha_pub": "Thu, 3 Dec 2026  09:00:00 EST",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "ev_ee95bfa28b",
+      "dimension": "recursos",
+      "titulo": {
+        "es": "FAO lanza política de inclusión para personas con discapacidad en sistemas agroalimentarios",
+        "en": "FAO launches Disability Inclusion Policy for more inclusive agrifood systems"
+      },
+      "sintesis": {
+        "es": "La FAO lanza una política para incluir a personas con discapacidad en sistemas agroalimentarios más inclusivos y equitativos.",
+        "en": "FAO launches a policy to promote inclusion of persons with disabilities within more inclusive agrifood systems."
+      },
+      "impacto": 50,
+      "lugares": [],
+      "paises": [],
+      "entidades": [
+        "FAO"
+      ],
+      "temas": [
+        "inclusión",
+        "discapacidad",
+        "agronegocios"
+      ],
+      "referencia": {
+        "fuente": "FAO",
+        "url": "https://www.fao.org/newsroom/detail/fao-launches-disability-inclusion-policy-to-build-more-inclusive-agrifood-systems/en",
+        "fecha_pub": "Thu, 03 Dec 2026 12:00:00 Z",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "ev_88780f89df",
+      "dimension": "recursos",
+      "titulo": {
+        "es": "FAO urge acción contra compactación de suelos para proteger producción de alimentos",
+        "en": "FAO urges action on soil compaction to protect food production"
+      },
+      "sintesis": {
+        "es": "La FAO llama a tomar medidas urgentes contra la compactación del suelo para asegurar la producción alimentaria sostenible.",
+        "en": "FAO calls for urgent action to address soil compaction in order to secure sustainable food production."
+      },
+      "impacto": 45,
+      "lugares": [],
+      "paises": [],
+      "entidades": [
+        "FAO"
+      ],
+      "temas": [
+        "suelo",
+        "agricultura",
+        "producción_alimentos"
+      ],
+      "referencia": {
+        "fuente": "FAO",
+        "url": "https://www.fao.org/newsroom/detail/fao-urges-action-on-soil-compaction-to-protect-food-production/en",
+        "fecha_pub": "Thu, 03 Dec 2026 12:00:00 Z",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "ev_1c61e75f2c",
+      "dimension": "finanzas",
+      "titulo": {
+        "es": "Basilea revisa normas prudenciales para exposiciones bancarias a criptoactivos",
+        "en": "Basel Committee reviews prudential standard for banks' cryptoasset exposures"
+      },
+      "sintesis": {
+        "es": "El Comité de Basilea sigue revisando estándares prudenciales para exposiciones bancarias en criptoactivos, con actualización prevista para 2027.",
+        "en": "The Basel Committee continues reviewing prudential standards for banks' cryptoasset exposures, with an update due in early 2027."
       },
       "impacto": 40,
       "lugares": [],
       "paises": [],
       "entidades": [
-        "Muse",
-        "Meta Lab"
+        "Banco de Pagos Internacionales"
       ],
       "temas": [
-        "dispositivo",
-        "IA",
-        "creatividad"
+        "criptoactivos",
+        "banca",
+        "regulación"
       ],
       "referencia": {
-        "fuente": "Meta",
-        "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-        "fecha_pub": "Thu, 03 Dec 2026 14:00:27 +0000",
+        "fuente": "Banco de Pagos Internacionales",
+        "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+        "fecha_pub": "2026-12-03T00:00:00Z",
         "tipo": "oficial"
       }
     },
     {
-      "id": "ev_eabcb2c785",
-      "dimension": "tecnologia",
+      "id": "ev_43f8b9cfea",
+      "dimension": "geopolitica",
       "titulo": {
-        "es": "Intuit y OpenAI lanzan NightFalcon para asegurar flujos de trabajo complejos",
-        "en": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+        "es": "Muere Warren Buffett a los 96 años",
+        "en": "Warren Buffett dies at age 96"
       },
       "sintesis": {
-        "es": "NightFalcon combina contexto empresarial de Intuit con capacidades cibernéticas de OpenAI para automatizar investigaciones y guiar remedios.",
-        "en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+        "es": "Warren Buffett, inversionista y filántropo, falleció pacíficamente a los 96 años, generando conmoción mundial.",
+        "en": "Warren Buffett, investor and philanthropist, died peacefully at age 96, causing worldwide shock and admiration."
       },
-      "impacto": 60,
+      "impacto": 70,
       "lugares": [],
       "paises": [
         "Estados Unidos"
       ],
       "entidades": [
-        "Intuit",
-        "OpenAI"
+        "Mercado financiero"
       ],
       "temas": [
-        "ciberseguridad",
-        "automatización"
+        "finanzas",
+        "inversiones",
+        "filantropía"
       ],
       "referencia": {
-        "fuente": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/intuit",
-        "fecha_pub": "Thu, 03 Dec 2026 14:00:00 GMT",
-        "tipo": "oficial"
+        "fuente": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+        "fecha_pub": "Thu, 03 Dec 2026 14:58:49 GMT",
+        "tipo": "medio"
       }
     },
     {
-      "id": "ev_53fd511ec6",
-      "dimension": "tecnologia",
+      "id": "ev_f432969b50",
+      "dimension": "geopolitica",
       "titulo": {
-        "es": "Primera reclamación de tierras en EE. UU. modelada en cuadrícula rectangular del Gran Llanura",
-        "en": "America’s First Homestead Claim"
+        "es": "Jensen Huang enfrenta cuestionamientos en Senado de EE.UU. por controvertida relación",
+        "en": "Jensen Huang grilled in US Senate over controversial relationship"
       },
       "sintesis": {
-        "es": "La cuadrícula rectangular en partes de las Grandes Llanuras de EE. UU. deriva en parte de la Ley de Asentamientos de 1862.",
-        "en": "Rectangular grid in parts of the U.S. Great Plains stems partly from Homestead Act of 1862."
+        "es": "El CEO de Nvidia enfrenta duras preguntas sobre su relación con presunta espía china y el contrabando de chips a China.",
+        "en": "Nvidia CEO faces tough questions over relationship with suspected Chinese spy and chip smuggling to China."
       },
-      "impacto": 30,
+      "impacto": 75,
       "lugares": [
-        "Grandes Llanuras",
+        "Washington",
+        "Estados Unidos"
+      ],
+      "paises": [
+        "Estados Unidos",
+        "China"
+      ],
+      "entidades": [
+        "Nvidia",
+        "Senado de Estados Unidos"
+      ],
+      "temas": [
+        "tecnologia",
+        "seguridad_nacional",
+        "exportaciones"
+      ],
+      "referencia": {
+        "fuente": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+        "fecha_pub": "Thu, 03 Dec 2026 16:00:09 GMT",
+        "tipo": "medio"
+      }
+    },
+    {
+      "id": "ev_6153975e1c",
+      "dimension": "geopolitica",
+      "titulo": {
+        "es": "Chips de Nvidia usados para entrenar IA de satélite iraní que atacó a EE.UU.",
+        "en": "Nvidia chips helped train AI for Iranian satellite used to attack U.S."
+      },
+      "sintesis": {
+        "es": "Documentos revelan que chips Nvidia se usaron en IA de satélite iraní que atacó bases militares estadounidenses.",
+        "en": "Documents reveal Nvidia chips were used in AI for an Iranian satellite that attacked U.S. military bases."
+      },
+      "impacto": 80,
+      "lugares": [
+        "Irán",
+        "Estados Unidos"
+      ],
+      "paises": [
+        "Irán",
+        "Estados Unidos"
+      ],
+      "entidades": [
+        "Nvidia"
+      ],
+      "temas": [
+        "tecnologia",
+        "defensa",
+        "espionaje"
+      ],
+      "referencia": {
+        "fuente": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+        "fecha_pub": "Thu, 03 Dec 2026 14:43:28 GMT",
+        "tipo": "medio"
+      }
+    },
+    {
+      "id": "ev_3ec5069b4a",
+      "dimension": "geopolitica",
+      "titulo": {
+        "es": "Reservas de petróleo en EE.UU. alcanzan mínimo en más de 40 años",
+        "en": "US oil reserves hit lowest level in over four decades"
+      },
+      "sintesis": {
+        "es": "Las reservas de petróleo de EE.UU. cayeron a 270.5 millones de barriles, nivel más bajo en 40 años.",
+        "en": "US oil reserves fell to 270.5 million barrels, the lowest in over 40 years."
+      },
+      "impacto": 70,
+      "lugares": [
         "Estados Unidos"
       ],
       "paises": [
         "Estados Unidos"
       ],
-      "entidades": [
-        "NASA"
-      ],
+      "entidades": [],
       "temas": [
-        "asentamientos",
-        "historia"
+        "petróleo",
+        "reservas",
+        "energía"
       ],
       "referencia": {
-        "fuente": "NASA",
-        "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-        "fecha_pub": "Thu, 03 Dec 2026 05:01:00 +0000",
-        "tipo": "oficial"
+        "fuente": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss",
+        "fecha_pub": "Thu, 03 Dec 2026 15:10:21 +0000",
+        "tipo": "medio"
       }
     },
     {
-      "id": "ev_568d11d495",
-      "dimension": "tecnologia",
+      "id": "ev_9003cba409",
+      "dimension": "geopolitica",
       "titulo": {
-        "es": "Curiosity investiga capas de buttes en Marte",
-        "en": "Curiosity Blog, Sols 5077-5083: Investigating the Layers"
+        "es": "Rusia bombardea centro comercial en Kiev durante tercer día consecutivo",
+        "en": "Russia bombs shopping centre in Kyiv for third consecutive day"
       },
       "sintesis": {
-        "es": "El rover Curiosity dedicó tiempo a fotografiar buttes estratificados y capturar panorámicas para contexto en Marte.",
-        "en": "Curiosity rover spent time imaging stratified buttes and capturing panoramas for context on Mars."
+        "es": "Ataques rusos matan cinco personas y causan heridos en centros comerciales y otras zonas de Kiev.",
+        "en": "Russian attacks kill five and injure others in shopping centres and other areas in Kyiv."
       },
-      "impacto": 50,
+      "impacto": 85,
       "lugares": [
-        "Marte"
+        "Kiev"
       ],
-      "paises": [],
+      "paises": [
+        "Ucrania",
+        "Rusia"
+      ],
       "entidades": [
-        "NASA",
-        "Johns Hopkins University"
+        "Policía de Kiev"
       ],
       "temas": [
-        "exploración espacial",
-        "geología marciana"
+        "conflicto",
+        "ataques",
+        "Ucrania"
       ],
       "referencia": {
-        "fuente": "NASA",
-        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-        "fecha_pub": "Thu, 03 Dec 2026 07:12:31 +0000",
-        "tipo": "oficial"
+        "fuente": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+        "fecha_pub": "Thu, 03 Dec 2026 15:20:28 GMT",
+        "tipo": "medio"
+      }
+    },
+    {
+      "id": "ev_2406ea990d",
+      "dimension": "demografia",
+      "titulo": {
+        "es": "Creta al límite por llegada masiva de migrantes de Libia",
+        "en": "Crete overwhelmed by massive influx of migrants from Libya"
+      },
+      "sintesis": {
+        "es": "La isla de Creta se vuelve punto clave de migración desde Libia, dividiendo a políticos y residentes sobre centros de acogida.",
+        "en": "Crete becomes key migration point from Libya, causing political and community divisions over new reception centers."
+      },
+      "impacto": 70,
+      "lugares": [
+        "Creta"
+      ],
+      "paises": [
+        "Grecia",
+        "Libia"
+      ],
+      "entidades": [],
+      "temas": [
+        "migración",
+        "refugiados",
+        "política_migratoria"
+      ],
+      "referencia": {
+        "fuente": "Deutsche Welle",
+        "url": "https://www.dw.com/es/creta-al-límite-por-llegada-masiva-de-migrantes-de-libia/a-80131061?maca=spa-rss-sp-all-1122-rdf",
+        "fecha_pub": "2026-12-03T16:07:00Z",
+        "tipo": "medio"
+      }
+    },
+    {
+      "id": "ev_7e97db683b",
+      "dimension": "demografia",
+      "titulo": {
+        "es": "Más venezolanos regresan a su país que emigran, según la OIM",
+        "en": "More Venezuelans return home than emigrate, says IOM"
+      },
+      "sintesis": {
+        "es": "Por segundo año consecutivo, la OIM reporta que más venezolanos vuelven a Venezuela que los que emigran.",
+        "en": "For the second consecutive year, IOM reports more Venezuelans return to Venezuela than leave it."
+      },
+      "impacto": 60,
+      "lugares": [
+        "Venezuela"
+      ],
+      "paises": [
+        "Venezuela"
+      ],
+      "entidades": [
+        "OIM"
+      ],
+      "temas": [
+        "migración",
+        "retornos",
+        "américa_latina"
+      ],
+      "referencia": {
+        "fuente": "BBC Mundo",
+        "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
+        "fecha_pub": "Thu, 03 Dec 2026 15:16:24 GMT",
+        "tipo": "medio"
+      }
+    },
+    {
+      "id": "ev_3834e85445",
+      "dimension": "demografia",
+      "titulo": {
+        "es": "Familias en Senegal lamentan muerte de más de 100 migrantes en naufragio",
+        "en": "Families in Senegal mourn over 100 migrant deaths in boat tragedy"
+      },
+      "sintesis": {
+        "es": "Un barco con migrantes se hundió cerca de Mauritania, causando más de 100 muertes según familiares en Senegal.",
+        "en": "A migrant boat sank off Mauritania coast, killing over 100, according to Senegalese families."
+      },
+      "impacto": 80,
+      "lugares": [
+        "Senegal",
+        "Mauritania"
+      ],
+      "paises": [
+        "Senegal",
+        "Mauritania"
+      ],
+      "entidades": [],
+      "temas": [
+        "migración",
+        "tragedia",
+        "áfrica"
+      ],
+      "referencia": {
+        "fuente": "BBC News",
+        "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+        "fecha_pub": "Thu, 03 Dec 2026 13:58:20 GMT",
+        "tipo": "medio"
       }
     }
   ],
   "politica_fuentes": "mixta-v1",
+  "fuentes_revision": "bbd5cf65581e",
   "hechos_listos": true,
-  "publicado": true,
   "analisis": {
     "resumen": [
-      "La NOAA confirma oficialmente que la temporada de huracanes en el Atlántico va del 1 de junio al 30 de noviembre.",
-      "La NASA instala el último panel solar IROSA en la Estación Espacial Internacional, aumentando su capacidad energética.",
-      "Muse y Meta Lab lanzan Muse Charm, un dispositivo para facilitar la comunicación creativa con inteligencia artificial.",
-      "Intuit y OpenAI presentan NightFalcon para automatizar investigaciones de ciberseguridad.",
-      "El rover Curiosity realiza estudios geológicos en Marte capturando imágenes de buttes estratificados."
+      "La temporada de huracanes en el Atlántico concluyó oficialmente el 30 de noviembre, según NOAA.",
+      "EE.UU. registró generación récord de gas natural en verano, impulsada por altas temperaturas y renovables.",
+      "Ataques rusos continúan en Kiev por tercer día consecutivo, causando víctimas.",
+      "Mueren más de 100 migrantes en naufragio cerca de Mauritania; Creta enfrenta masiva llegada de migrantes de Libia.",
+      "CEO de Nvidia enfrenta cuestionamientos en EE.UU. por presunta relación con espía china y uso de chips en satélites iraníes que atacaron a EE.UU."
     ],
     "flujos": {
       "Presión Climática": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "Los eventos climáticos y tecnológicos con impacto en recursos naturales se evidencian en la finalización oficial de la temporada de huracanes y la detección avanzada de incendios forestales por NOAA, además del récord de generación de gas natural y renovables en EE.UU., mostrando interacción entre clima y recursos.",
+        "hechos": [
+          "ev_6fc6f39551",
+          "ev_4872add409",
+          "ev_11d4391bf9"
+        ]
       },
       "Palanca Geopolítica": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
-      },
-      "Flujos Cibernéticos y de Datos": {
         "estado": "Sin movimiento verificado hoy",
         "texto": "",
         "hechos": []
@@ -4002,18 +4583,39 @@
         "estado": "Sin movimiento verificado hoy",
         "texto": "",
         "hechos": []
+      },
+      "Flujos Cibernéticos y de Datos": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
       }
     },
     "bucles": {
       "Escasez de Recursos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "Los retos climáticos como la temporada de huracanes y detección de incendios se combinan con la presión en recursos naturales y energéticos, destacando la generación récord en EE.UU. y preocupaciones de la FAO sobre suelos y agricultura, demostrando el ciclo de presión entre clima y recursos.",
+        "hechos": [
+          "ev_6fc6f39551",
+          "ev_4872add409",
+          "ev_11d4391bf9",
+          "ev_ee95bfa28b",
+          "ev_88780f89df"
+        ]
       },
       "Impacto Societal y Financiero": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "El impacto socioeconómico se refleja en migraciones masivas en Creta y tragedias en el mar, junto con movimientos financieros indicados por la regulación bancaria de criptoactivos y la muerte de Warren Buffett, todos en un contexto geopolítico tenso y conflictivo.",
+        "hechos": [
+          "ev_1c61e75f2c",
+          "ev_43f8b9cfea",
+          "ev_f432969b50",
+          "ev_6153975e1c",
+          "ev_3ec5069b4a",
+          "ev_9003cba409",
+          "ev_2406ea990d",
+          "ev_7e97db683b",
+          "ev_3834e85445"
+        ]
       },
       "Armamentización de la Cadena de Suministro": {
         "estado": "Sin movimiento verificado hoy",
@@ -4023,19 +4625,38 @@
     },
     "senales": [
       {
-        "texto": "Posible evolución en dispositivos de IA para creatividad con Muse Charm, impulsando nuevas aplicaciones creativas en tecnología e innovación.",
+        "texto": "Posible aumento de tensiones geopolíticas por uso de tecnología avanzada en conflictos, tras revelación de chips Nvidia usados en satélites iraníes que atacaron bases estadounidenses.",
         "hechos": [
-          "ev_ee6f9e57de"
+          "ev_6153975e1c"
         ]
       },
       {
-        "texto": "Incremento en la capacidad energética de la EEI con instalación de paneles solares podría incentivar futuras misiones espaciales con energía renovable.",
+        "texto": "Atención a la crisis migratoria y política en Creta por llegada masiva de migrantes desde Libia, que podría intensificar disputas locales y regionales.",
         "hechos": [
-          "ev_b672b60b0e"
+          "ev_2406ea990d"
+        ]
+      },
+      {
+        "texto": "Monitorear la gestión y respuesta ante incendios forestales con tecnología de detección avanzada implementada por NOAA, que influirá en manejo de riesgos climáticos.",
+        "hechos": [
+          "ev_4872add409"
+        ]
+      },
+      {
+        "texto": "Seguimiento a la evolución del conflicto en Ucrania, con ataques continuos que afectan la estabilidad regional y bienes civiles.",
+        "hechos": [
+          "ev_9003cba409"
+        ]
+      },
+      {
+        "texto": "Evolución de regulaciones bancarias sobre criptoactivos, que podrían impactar mercados financieros y riesgos asociados.",
+        "hechos": [
+          "ev_1c61e75f2c"
         ]
       }
     ],
     "correcciones": []
   },
-  "analisis_revision": "evidence-audit-v1"
+  "analisis_revision": "evidence-audit-v1",
+  "publicado": true
 }

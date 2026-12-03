@@ -3,7 +3,7 @@ titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
 actualizado: 2026-12-03
-nodos: 38
+nodos: 39
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
@@ -13,18 +13,19 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este período, el impacto del cambio climático se ha manifestado a través de fenómenos extremos más intensos y frecuentes, como el aumento de la probabilidad de El Niño y tormentas severas que causan inundaciones significativas. Aunque algunas regiones no esperan actividad ciclónica inmediata, las temperaturas récord y el fracaso de negociaciones internacionales en la COP31 reflejan desafíos persistentes para mitigar el calentamiento global y adaptarse a sus efectos, incluyendo medidas de protección costera y controversias sobre el uso de combustibles fósiles. En conjunto, la tendencia actual muestra una aceleración del calentamiento con impactos crecientes y dificultades para alcanzar consensos globales efectivos.
+Durante el período, los eventos climáticos extremos, como la intensificación del fenómeno de El Niño y tormentas severas en California, han destacado la creciente influencia del calentamiento global. Se observa un aumento en la monitorización y detección temprana de incendios forestales mediante tecnología avanzada, mientras continúan los debates estancados sobre el petróleo en cumbres climáticas internacionales. Además, se han registrado temperaturas globales consistentemente por encima de los niveles preindustriales, lo que refleja una aceleración preocupante del cambio climático.
 
 ## Trend summary (EN)
-During this period, the impact of climate change has been evident through more intense and frequent extreme events, such as an increased probability of El Niño and severe storms causing significant flooding. While some regions do not expect immediate cyclonic activity, record temperatures and the lack of agreement at COP31 highlight ongoing challenges in mitigating global warming and adapting to its effects, including coastal protection measures and controversies surrounding fossil fuel use. Overall, the current trend points to an accelerating warming with increasing impacts and difficulties in achieving effective global consensus.
+Over the period, extreme climate events such as the intensified El Niño phenomenon and severe storms in California have underscored the growing influence of global warming. There has been an increase in monitoring and early detection of wildfires through advanced technology, while stalled debates on fossil fuels continue at international climate summits. Furthermore, consistently above-preindustrial global temperatures have been recorded, reflecting a concerning acceleration of climate change.
 
 > [!note] Estado actual
-> Actualmente, el clima global muestra temperaturas récord y fenómenos extremos intensificados mientras persisten divisiones internacionales sobre acciones climáticas efectivas.
+> El estado más reciente muestra avances en la detección temprana de incendios forestales por parte de NOAA, mientras la temporada de huracanes ha finalizado oficialmente sin ciclones tropicales activos en el Atlántico.
 
-## Nodos recientes (38 en la ventana)
+## Nodos recientes (39 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
-| 2026-12-03 | 40 | K1 | Temporada de huracanes en el Atlántico va del 1 de junio al 30 d |
+| 2026-12-03 | 60 | K1 | NOAA avanza en la detección futura de incendios forestales |
+| 2026-12-03 | 30 | K1 | Temporada de huracanes en el Atlántico finalizó el 30 de noviemb |
 | 2026-12-01 | 85 | K1 | El calentamiento global hace que el actual fenómeno de El Niño s |
 | 2026-12-01 | 80 | K1 | Tormenta potente causa inundaciones y rescates en el sur de Cali |
 | 2026-12-01 | 75 | K1 | Varias personas atrapadas en aguas de inundación durante torment |
@@ -35,6 +36,5 @@ During this period, the impact of climate change has been evident through more i
 | 2026-11-25 | 85 | K1 | Cierre de playas en California debido a mareas récord y riesgo d |
 | 2026-11-25 | 60 | K0 | Zonas costeras en Inglaterra con riesgo de erosión recibirán £11 |
 | 2026-11-24 | 85 | K1 | COP31 sin acuerdo: el petróleo tumba la cumbre del clima |
-| 2026-11-24 | 70 | K0 | Campañistas urgen al gobierno australiano a rechazar expansión d |
 
 [[Global Brain — Inicio|← Inicio]]

@@ -2,20 +2,20 @@
   "meta": {
     "schema": "2.0",
     "fecha": "2026-12-03",
-    "generado": "2026-12-03T16:12:03.712436+00:00",
+    "generado": "2026-12-03T16:27:44.711079+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
-      "nodos": 6,
-      "verificados": 6,
-      "piezas_ingeridas": 210,
+      "nodos": 14,
+      "verificados": 14,
+      "piezas_ingeridas": 230,
       "canales_consultados": 46,
-      "canales_disponibles": 38,
-      "documentos_recientes": 331
+      "canales_disponibles": 41,
+      "documentos_recientes": 351
     },
     "descargo": "",
-    "corte": "2026-12-03T15:54:53.336909+00:00",
-    "reporte_sha256": "f29d67345330ca5ba50040fe91cf972020324429cb35142939876835b45809c1",
+    "corte": "2026-12-03T16:25:56.700506+00:00",
+    "reporte_sha256": "d22cff0b3209be3f599e42e8b8c13072b0379ea345ca3cc8d56f120fb1cd4228",
     "estado": "completo",
     "politica_fuentes": "mixta-v1",
     "reporte_archivo": "2026-12-03 — Pulso.md"
@@ -23,23 +23,23 @@
   "nodos": [
     {
       "titulo": {
-        "es": "Temporada de huracanes en el Atlántico va del 1 de junio al 30 de noviembre",
-        "en": "Atlantic hurricane season runs from June 1st through November 30th"
+        "es": "Temporada de huracanes en el Atlántico finalizó el 30 de noviembre",
+        "en": "Atlantic hurricane season ended on November 30"
       },
       "sintesis": {
-        "es": "La NOAA confirma que la temporada oficial de huracanes en el Atlántico abarca desde el 1 de junio hasta el 30 de noviembre.",
-        "en": "NOAA confirms the official Atlantic hurricane season spans from June 1st to November 30th."
+        "es": "La temporada de huracanes del Atlántico abarcó del 1 de junio al 30 de noviembre, concluyendo oficialmente según NOAA.",
+        "en": "The Atlantic hurricane season ran from June 1st through November 30th, officially ending according to NOAA."
       },
       "categoria": "clima",
       "actores": [
-        "NOAA Centro Nacional de Huracanes"
+        "NOAA · Centro Nacional de Huracanes"
       ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 40,
+      "impacto": 30,
       "fuentes": [
         "ev_6fc6f39551"
       ],
@@ -51,7 +51,7 @@
           "titulo": "The Atlantic hurricane season runs from June 1st through November 30th.",
           "url": "https://www.nhc.noaa.gov/",
           "fuente": "NOAA · Centro Nacional de Huracanes",
-          "fecha": "Thu, 03 Dec 2026 15:50:28 GMT",
+          "fecha": "Thu, 03 Dec 2026 16:20:21 GMT",
           "idioma": "en"
         }
       ],
@@ -62,100 +62,16 @@
     },
     {
       "titulo": {
-        "es": "Astronauta instala último panel solar IROSA en la Estación Espacial Internacional",
-        "en": "Astronaut installs final IROSA solar panel on International Space Station"
+        "es": "NOAA avanza en la detección futura de incendios forestales",
+        "en": "NOAA advances the future of fire detection"
       },
       "sintesis": {
-        "es": "El astronauta de la NASA Anil Menon instaló el último panel solar IROSA aumentando la potencia disponible de la EEI en más de 160 kW.",
-        "en": "NASA astronaut Anil Menon installed the final IROSA solar panel, boosting the ISS power capacity by over 160 kW."
+        "es": "El sistema NGFS de NOAA se utiliza 24/7 para detectar incendios forestales más rápidamente, integrándose en operaciones del Servicio Meteorológico Nacional.",
+        "en": "NOAA's Next Generation Fire System (NGFS) is now operational 24/7 to detect wildfires more rapidly, integrating with the National Weather Service."
       },
-      "categoria": "tecnologia",
+      "categoria": "clima",
       "actores": [
-        "NASA",
-        "CSA"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 65,
-      "fuentes": [
-        "ev_b672b60b0e"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_b672b60b0e",
-          "titulo": "Astronaut Installs IROSA",
-          "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-          "fuente": "NASA",
-          "fecha": "Thu, 03 Dec 2026 15:40:36 +0000",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-03_0001",
-      "fecha": "2026-12-03",
-      "kardashev": "K2",
-      "relaciones": [
-        "nd_2026-12-03_0004",
-        "nd_2026-12-03_0005"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "Muse Charm, el primer dispositivo para comunicarse con tu musa, ya a la venta",
-        "en": "Muse Charm, the first device made just for your muse, now available for purchase"
-      },
-      "sintesis": {
-        "es": "Muse Charm, dispositivo que ayuda a comunicarse con la musa, ya está disponible para compra en tiendas Muse y Meta Lab.",
-        "en": "Muse Charm, a device that helps you talk to your muse, is now available for purchase at Muse and Meta Lab stores."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "Muse",
-        "Meta Lab"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 40,
-      "fuentes": [
-        "ev_ee6f9e57de"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_ee6f9e57de",
-          "titulo": "Meet Muse Charm, the First Device Made Just for Your Muse",
-          "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-          "fuente": "Meta",
-          "fecha": "Thu, 03 Dec 2026 14:00:27 +0000",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-03_0002",
-      "fecha": "2026-12-03",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Intuit y OpenAI lanzan NightFalcon para asegurar flujos de trabajo complejos",
-        "en": "Intuit and OpenAI build NightFalcon to secure complex workflows"
-      },
-      "sintesis": {
-        "es": "NightFalcon combina contexto empresarial de Intuit con capacidades cibernéticas de OpenAI para automatizar investigaciones y guiar remedios.",
-        "en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "Intuit",
-        "OpenAI"
+        "NOAA"
       ],
       "geo": {
         "lat": 0.0,
@@ -164,80 +80,37 @@
       },
       "impacto": 60,
       "fuentes": [
-        "ev_eabcb2c785"
+        "ev_4872add409"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_eabcb2c785",
-          "titulo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "url": "https://openai.com/business/customer-stories/intuit",
-          "fuente": "OpenAI",
-          "fecha": "Thu, 03 Dec 2026 14:00:00 GMT",
+          "id": "ev_4872add409",
+          "titulo": "NOAA advances the future of fire detection",
+          "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+          "fuente": "NOAA",
+          "fecha": "Wed, 02 Dec 2026 21:20:29 +0000",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-03_0003",
+      "id": "nd_2026-12-03_0001",
       "fecha": "2026-12-03",
-      "kardashev": "K0",
+      "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Primera reclamación de tierras en EE. UU. modelada en cuadrícula rectangular del Gran Llanura",
-        "en": "America’s First Homestead Claim"
+        "es": "Generación récord de gas natural en EE.UU. con aumento de renovables en verano",
+        "en": "US natural gas generation hit summer record as renewables gain market share"
       },
       "sintesis": {
-        "es": "La cuadrícula rectangular en partes de las Grandes Llanuras de EE. UU. deriva en parte de la Ley de Asentamientos de 1862.",
-        "en": "Rectangular grid in parts of the U.S. Great Plains stems partly from Homestead Act of 1862."
+        "es": "La generación eléctrica en EE.UU. alcanzó un récord en verano por altas temperaturas, impulsada por gas natural y renovables para cubrir demanda.",
+        "en": "U.S. electric power sector generation set a record this summer due to high temperatures, with increases from natural gas and renewables meeting demand."
       },
-      "categoria": "tecnologia",
+      "categoria": "recursos",
       "actores": [
-        "NASA"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 30,
-      "fuentes": [
-        "ev_53fd511ec6"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_53fd511ec6",
-          "titulo": "America’s First Homestead Claim",
-          "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-          "fuente": "NASA",
-          "fecha": "Thu, 03 Dec 2026 05:01:00 +0000",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-03_0004",
-      "fecha": "2026-12-03",
-      "kardashev": "K0",
-      "relaciones": [
-        "nd_2026-12-03_0001",
-        "nd_2026-12-03_0005"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "Curiosity investiga capas de buttes en Marte",
-        "en": "Curiosity Blog, Sols 5077-5083: Investigating the Layers"
-      },
-      "sintesis": {
-        "es": "El rover Curiosity dedicó tiempo a fotografiar buttes estratificados y capturar panorámicas para contexto en Marte.",
-        "en": "Curiosity rover spent time imaging stratified buttes and capturing panoramas for context on Mars."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "NASA",
-        "Johns Hopkins University"
+        "EIA"
       ],
       "geo": {
         "lat": 0.0,
@@ -246,50 +119,486 @@
       },
       "impacto": 50,
       "fuentes": [
-        "ev_568d11d495"
+        "ev_11d4391bf9"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_568d11d495",
-          "titulo": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-          "fuente": "NASA",
-          "fecha": "Thu, 03 Dec 2026 07:12:31 +0000",
+          "id": "ev_11d4391bf9",
+          "titulo": "Natural gas generation set summer record as renewables gained market share",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+          "fuente": "EIA",
+          "fecha": "Thu, 3 Dec 2026  09:00:00 EST",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0002",
+      "fecha": "2026-12-03",
+      "kardashev": "K2",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "FAO lanza política de inclusión para personas con discapacidad en sistemas agroalimentarios",
+        "en": "FAO launches Disability Inclusion Policy for more inclusive agrifood systems"
+      },
+      "sintesis": {
+        "es": "La FAO lanza una política para incluir a personas con discapacidad en sistemas agroalimentarios más inclusivos y equitativos.",
+        "en": "FAO launches a policy to promote inclusion of persons with disabilities within more inclusive agrifood systems."
+      },
+      "categoria": "recursos",
+      "actores": [
+        "FAO"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 50,
+      "fuentes": [
+        "ev_ee95bfa28b"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_ee95bfa28b",
+          "titulo": "FAO launches Disability Inclusion Policy to build more inclusive agrifood systems",
+          "url": "https://www.fao.org/newsroom/detail/fao-launches-disability-inclusion-policy-to-build-more-inclusive-agrifood-systems/en",
+          "fuente": "FAO",
+          "fecha": "Thu, 03 Dec 2026 12:00:00 Z",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0003",
+      "fecha": "2026-12-03",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-03_0004"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "FAO urge acción contra compactación de suelos para proteger producción de alimentos",
+        "en": "FAO urges action on soil compaction to protect food production"
+      },
+      "sintesis": {
+        "es": "La FAO llama a tomar medidas urgentes contra la compactación del suelo para asegurar la producción alimentaria sostenible.",
+        "en": "FAO calls for urgent action to address soil compaction in order to secure sustainable food production."
+      },
+      "categoria": "recursos",
+      "actores": [
+        "FAO"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 45,
+      "fuentes": [
+        "ev_88780f89df"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_88780f89df",
+          "titulo": "FAO urges action on soil compaction to protect food production",
+          "url": "https://www.fao.org/newsroom/detail/fao-urges-action-on-soil-compaction-to-protect-food-production/en",
+          "fuente": "FAO",
+          "fecha": "Thu, 03 Dec 2026 12:00:00 Z",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0004",
+      "fecha": "2026-12-03",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-03_0003"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Basilea revisa normas prudenciales para exposiciones bancarias a criptoactivos",
+        "en": "Basel Committee reviews prudential standard for banks' cryptoasset exposures"
+      },
+      "sintesis": {
+        "es": "El Comité de Basilea sigue revisando estándares prudenciales para exposiciones bancarias en criptoactivos, con actualización prevista para 2027.",
+        "en": "The Basel Committee continues reviewing prudential standards for banks' cryptoasset exposures, with an update due in early 2027."
+      },
+      "categoria": "finanzas",
+      "actores": [
+        "Banco de Pagos Internacionales"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 40,
+      "fuentes": [
+        "ev_1c61e75f2c"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_1c61e75f2c",
+          "titulo": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
+          "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+          "fuente": "Banco de Pagos Internacionales",
+          "fecha": "2026-12-03T00:00:00Z",
           "idioma": "en"
         }
       ],
       "id": "nd_2026-12-03_0005",
       "fecha": "2026-12-03",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Muere Warren Buffett a los 96 años",
+        "en": "Warren Buffett dies at age 96"
+      },
+      "sintesis": {
+        "es": "Warren Buffett, inversionista y filántropo, falleció pacíficamente a los 96 años, generando conmoción mundial.",
+        "en": "Warren Buffett, investor and philanthropist, died peacefully at age 96, causing worldwide shock and admiration."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Mercado financiero"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_43f8b9cfea"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_43f8b9cfea",
+          "titulo": "Warren Buffett mourned as far more than a great investor",
+          "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+          "fuente": "CNBC",
+          "fecha": "Thu, 03 Dec 2026 14:58:49 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0006",
+      "fecha": "2026-12-03",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Jensen Huang enfrenta cuestionamientos en Senado de EE.UU. por controvertida relación",
+        "en": "Jensen Huang grilled in US Senate over controversial relationship"
+      },
+      "sintesis": {
+        "es": "El CEO de Nvidia enfrenta duras preguntas sobre su relación con presunta espía china y el contrabando de chips a China.",
+        "en": "Nvidia CEO faces tough questions over relationship with suspected Chinese spy and chip smuggling to China."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Nvidia",
+        "Senado de Estados Unidos"
+      ],
+      "geo": {
+        "lat": 35.9,
+        "lon": 104.2,
+        "region": "Asia Oriental"
+      },
+      "impacto": 75,
+      "fuentes": [
+        "ev_f432969b50"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/26fa4249e740f8990cb5d17129a35eb045272263/1259_0_6743_5394/master/6743.jpg?width=140&quality=85&auto=format&fit=max&s=4b1f83242f715966e457fc507e7f945e"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_f432969b50",
+          "titulo": "Jensen Huang says he believes Nvidia chips are smuggled as lawmakers grill CEO on national security issues – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+          "fuente": "The Guardian",
+          "fecha": "Thu, 03 Dec 2026 16:00:09 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0007",
+      "fecha": "2026-12-03",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-03_0008"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Chips de Nvidia usados para entrenar IA de satélite iraní que atacó a EE.UU.",
+        "en": "Nvidia chips helped train AI for Iranian satellite used to attack U.S."
+      },
+      "sintesis": {
+        "es": "Documentos revelan que chips Nvidia se usaron en IA de satélite iraní que atacó bases militares estadounidenses.",
+        "en": "Documents reveal Nvidia chips were used in AI for an Iranian satellite that attacked U.S. military bases."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Nvidia"
+      ],
+      "geo": {
+        "lat": 32.4,
+        "lon": 53.7,
+        "region": "Oriente Medio"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_6153975e1c"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_6153975e1c",
+          "titulo": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+          "fuente": "CNBC",
+          "fecha": "Thu, 03 Dec 2026 14:43:28 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0008",
+      "fecha": "2026-12-03",
       "kardashev": "K2",
       "relaciones": [
-        "nd_2026-12-03_0001",
-        "nd_2026-12-03_0004"
+        "nd_2026-12-03_0007"
       ]
+    },
+    {
+      "titulo": {
+        "es": "Reservas de petróleo en EE.UU. alcanzan mínimo en más de 40 años",
+        "en": "US oil reserves hit lowest level in over four decades"
+      },
+      "sintesis": {
+        "es": "Las reservas de petróleo de EE.UU. cayeron a 270.5 millones de barriles, nivel más bajo en 40 años.",
+        "en": "US oil reserves fell to 270.5 million barrels, the lowest in over 40 years."
+      },
+      "categoria": "geopolitica",
+      "actores": [],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_3ec5069b4a"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_3ec5069b4a",
+          "titulo": "US oil reserve hits lowest level in more than four decades",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "fecha": "Thu, 03 Dec 2026 15:10:21 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0009",
+      "fecha": "2026-12-03",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Rusia bombardea centro comercial en Kiev durante tercer día consecutivo",
+        "en": "Russia bombs shopping centre in Kyiv for third consecutive day"
+      },
+      "sintesis": {
+        "es": "Ataques rusos matan cinco personas y causan heridos en centros comerciales y otras zonas de Kiev.",
+        "en": "Russian attacks kill five and injure others in shopping centres and other areas in Kyiv."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Policía de Kiev"
+      ],
+      "geo": {
+        "lat": 48.4,
+        "lon": 31.2,
+        "region": "Europa del Este"
+      },
+      "impacto": 85,
+      "fuentes": [
+        "ev_9003cba409"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/9c22c7d65ea006718807e991feb077b4d867b80a/0_0_4516_3613/master/4516.jpg?width=140&quality=85&auto=format&fit=max&s=78e83d0f7dfea9051c755b5a848e5b14"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_9003cba409",
+          "titulo": "Russia strikes shopping centre in third day in a row of attacks on Kyiv",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+          "fuente": "The Guardian",
+          "fecha": "Thu, 03 Dec 2026 15:20:28 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0010",
+      "fecha": "2026-12-03",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Creta al límite por llegada masiva de migrantes de Libia",
+        "en": "Crete overwhelmed by massive influx of migrants from Libya"
+      },
+      "sintesis": {
+        "es": "La isla de Creta se vuelve punto clave de migración desde Libia, dividiendo a políticos y residentes sobre centros de acogida.",
+        "en": "Crete becomes key migration point from Libya, causing political and community divisions over new reception centers."
+      },
+      "categoria": "demografia",
+      "actores": [],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_2406ea990d"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_2406ea990d",
+          "titulo": "Creta, al límite por llegada masiva de migrantes de Libia",
+          "url": "https://www.dw.com/es/creta-al-límite-por-llegada-masiva-de-migrantes-de-libia/a-80131061?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle",
+          "fecha": "2026-12-03T16:07:00Z",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-03_0011",
+      "fecha": "2026-12-03",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Más venezolanos regresan a su país que emigran, según la OIM",
+        "en": "More Venezuelans return home than emigrate, says IOM"
+      },
+      "sintesis": {
+        "es": "Por segundo año consecutivo, la OIM reporta que más venezolanos vuelven a Venezuela que los que emigran.",
+        "en": "For the second consecutive year, IOM reports more Venezuelans return to Venezuela than leave it."
+      },
+      "categoria": "demografia",
+      "actores": [
+        "OIM"
+      ],
+      "geo": {
+        "lat": 6.4,
+        "lon": -66.6,
+        "region": "Sudamerica"
+      },
+      "impacto": 60,
+      "fuentes": [
+        "ev_7e97db683b"
+      ],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cbca/live/4b15d650-ed8d-11f1-97fd-45a1fb62e199.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_7e97db683b",
+          "titulo": "Por segundo año consecutivo, más venezolanos regresan a su país de los que emigran, según la OIM",
+          "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC Mundo",
+          "fecha": "Thu, 03 Dec 2026 15:16:24 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-03_0012",
+      "fecha": "2026-12-03",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Familias en Senegal lamentan muerte de más de 100 migrantes en naufragio",
+        "en": "Families in Senegal mourn over 100 migrant deaths in boat tragedy"
+      },
+      "sintesis": {
+        "es": "Un barco con migrantes se hundió cerca de Mauritania, causando más de 100 muertes según familiares en Senegal.",
+        "en": "A migrant boat sank off Mauritania coast, killing over 100, according to Senegalese families."
+      },
+      "categoria": "demografia",
+      "actores": [],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_3834e85445"
+      ],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d79e/live/c9a76d10-ef24-11f1-99a1-253766e7ad8b.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_3834e85445",
+          "titulo": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+          "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "fecha": "Thu, 03 Dec 2026 13:58:20 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0013",
+      "fecha": "2026-12-03",
+      "kardashev": "K1",
+      "relaciones": []
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-03\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\"]\nlugares: [\"Atlántico\", \"Estación Espacial Internacional\", \"Estados Unidos\", \"Grandes Llanuras\", \"Marte\"]\npaises: [\"Estados Unidos\"]\nentidades: [\"CSA\", \"Intuit\", \"Johns Hopkins University\", \"Meta Lab\", \"Muse\", \"NASA\", \"NOAA Centro Nacional de Huracanes\", \"OpenAI\"]\ntemas: [\"IA\", \"asentamientos\", \"automatización\", \"ciberseguridad\", \"creatividad\", \"dispositivo\", \"energía solar\", \"espacio\", \"exploración espacial\", \"geología marciana\", \"historia\", \"huracanes\", \"paneles solares\", \"temporada climática\"]\nbucles_activos: []\ncorte: \"2026-12-03T15:54:53.336909+00:00\"\ninicio_ventana: \"2026-12-02T15:54:53.336909+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-03\n\n## Resumen del día\n\nLa NOAA confirma oficialmente que la temporada de huracanes en el Atlántico va del 1 de junio al 30 de noviembre.\nLa NASA instala el último panel solar IROSA en la Estación Espacial Internacional, aumentando su capacidad energética.\nMuse y Meta Lab lanzan Muse Charm, un dispositivo para facilitar la comunicación creativa con inteligencia artificial.\nIntuit y OpenAI presentan NightFalcon para automatizar investigaciones de ciberseguridad.\nEl rover Curiosity realiza estudios geológicos en Marte capturando imágenes de buttes estratificados.\n\nVentana de 24 horas hasta 2026-12-03T15:54:53.336909+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, esa, usda, dw-es, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_6fc6f39551\"></a>\n1. Temporada de huracanes en el Atlántico va del 1 de junio al 30 de noviembre — La NOAA confirma que la temporada oficial de huracanes en el Atlántico abarca desde el 1 de junio hasta el 30 de noviembre. — [NOAA · Centro Nacional de Huracanes, Thu, 03 Dec 2026 15:50:28 GMT](https://www.nhc.noaa.gov/) · oficial.\n\n## 2. Tecnología\n\n<a id=\"ev_b672b60b0e\"></a>\n1. Astronauta instala último panel solar IROSA en la Estación Espacial Internacional — El astronauta de la NASA Anil Menon instaló el último panel solar IROSA aumentando la potencia disponible de la EEI en más de 160 kW. — [NASA, Thu, 03 Dec 2026 15:40:36 +0000](https://www.nasa.gov/image-article/astronaut-installs-irosa/) · oficial.\n\n<a id=\"ev_ee6f9e57de\"></a>\n2. Muse Charm, el primer dispositivo para comunicarse con tu musa, ya a la venta — Muse Charm, dispositivo que ayuda a comunicarse con la musa, ya está disponible para compra en tiendas Muse y Meta Lab. — [Meta, Thu, 03 Dec 2026 14:00:27 +0000](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) · oficial.\n\n<a id=\"ev_eabcb2c785\"></a>\n3. Intuit y OpenAI lanzan NightFalcon para asegurar flujos de trabajo complejos — NightFalcon combina contexto empresarial de Intuit con capacidades cibernéticas de OpenAI para automatizar investigaciones y guiar remedios. — [OpenAI, Thu, 03 Dec 2026 14:00:00 GMT](https://openai.com/business/customer-stories/intuit) · oficial.\n\n<a id=\"ev_53fd511ec6\"></a>\n4. Primera reclamación de tierras en EE. UU. modelada en cuadrícula rectangular del Gran Llanura — La cuadrícula rectangular en partes de las Grandes Llanuras de EE. UU. deriva en parte de la Ley de Asentamientos de 1862. — [NASA, Thu, 03 Dec 2026 05:01:00 +0000](https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/) · oficial.\n\n<a id=\"ev_568d11d495\"></a>\n5. Curiosity investiga capas de buttes en Marte — El rover Curiosity dedicó tiempo a fotografiar buttes estratificados y capturar panorámicas para contexto en Marte. — [NASA, Thu, 03 Dec 2026 07:12:31 +0000](https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/) · oficial.\n\n## 3. Recursos Naturales\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 4. Cadenas de Suministro\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 5. Geopolítica\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 6. Finanzas y Seguros\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 7. Demografía y Migraciones\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Sin movimiento verificado hoy\n- Flujos de Recursos: Sin movimiento verificado hoy\n- Flujos Cibernéticos y de Datos: Sin movimiento verificado hoy\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Sin movimiento verificado hoy\n- Impacto Societal y Financiero: Sin movimiento verificado hoy\n\n## Señales a vigilar\n\n- Posible evolución en dispositivos de IA para creatividad con Muse Charm, impulsando nuevas aplicaciones creativas en tecnología e innovación. [ev_ee6f9e57de](#ev_ee6f9e57de)\n- Incremento en la capacidad energética de la EEI con instalación de paneles solares podría incentivar futuras misiones espaciales con energía renovable. [ev_b672b60b0e](#ev_b672b60b0e)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Disponible | 1 | 2026-12-02T16:45:23+00:00 |\n| OpenAI | oficial | Disponible | 3 | 2026-12-03T14:00:00+00:00 |\n| NASA | oficial | Disponible | 9 | 2026-12-03T15:40:36+00:00 |\n| CISA | oficial | Disponible | 0 | 2026-12-02T12:00:00+00:00 |\n| EIA | oficial | Disponible | 0 | 2026-12-02T14:00:00+00:00 |\n| FAO | oficial | Disponible | 2 | 2026-12-03T12:00:00+00:00 |\n| OMC | oficial | Disponible | 0 | 2026-11-30T00:00:00+00:00 |\n| ONU | oficial | Disponible | 0 | 2026-12-02T12:00:00+00:00 |\n| Reserva Federal | oficial | Disponible | 0 | 2026-12-01T21:00:00+00:00 |\n| BCE | oficial | Disponible | 2 | 2026-12-02T17:30:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU (inglés) | oficial | Disponible | 4 | 2026-12-03T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Disponible | 0 | Sin fecha verificable |\n| Google | oficial | Disponible | 4 | 2026-12-02T17:00:00+00:00 |\n| Microsoft | oficial | Disponible | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Disponible | 2 | 2026-12-03T14:00:27+00:00 |\n| Apple | oficial | Disponible | 0 | Sin fecha verificable |\n| NIST | oficial | Disponible | 0 | 2026-12-02T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | No disponible | 0 | Sin fecha verificable |\n| NOAA NCEI | oficial | Disponible | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Disponible | 1 | 2026-12-03T15:50:28+00:00 |\n| NASA · Comunicados | oficial | Disponible | 8 | 2026-12-03T07:56:43+00:00 |\n| Departamento de Agricultura de EE. UU. | oficial | No disponible | 0 | Sin fecha verificable |\n| Comisión Europea · Comercio | oficial | Disponible | 0 | 2026-11-25T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Disponible | 1 | 2026-12-03T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Disponible | 0 | 2026-12-01T13:17:16+00:00 |\n| Banco de Japón | oficial | Disponible | 0 | 2026-12-02T23:50:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Disponible | 0 | 2026-11-17T16:19:12+00:00 |\n| BBC News | medio | Disponible | 24 | 2026-12-03T15:17:53+00:00 |\n| BBC Mundo | medio | Disponible | 13 | 2026-12-03T15:16:24+00:00 |\n| CNN | medio | Disponible | 83 | 2026-12-03T15:48:27.010000+00:00 |\n| Deutsche Welle | medio | No disponible | 0 | Sin fecha verificable |\n| France 24 | medio | Disponible | 24 | 2026-12-03T15:08:08+00:00 |\n| The Guardian | medio | Disponible | 35 | 2026-12-03T15:39:28+00:00 |\n| Al Jazeera | medio | Disponible | 25 | 2026-12-03T15:35:08+00:00 |\n| El País | medio | Disponible | 13 | 2026-12-03T15:42:57+00:00 |\n| CNBC | medio | Disponible | 30 | 2026-12-03T15:49:33+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Disponible | 0 | 2026-11-04T09:13:55+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Disponible | 10 | 2026-12-03T15:45:00+00:00 |\n| The Guardian · Medio ambiente | medio | Disponible | 11 | 2026-12-03T13:01:50+00:00 |\n| BBC · Tecnología | medio | Disponible | 8 | 2026-12-03T14:55:41+00:00 |\n| BBC · Economía | medio | Disponible | 18 | 2026-12-03T15:17:00+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-03\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\"]\nlugares: [\"Atlántico\", \"Estación Espacial Internacional\", \"Estados Unidos\", \"Grandes Llanuras\", \"Marte\"]\npaises: [\"Estados Unidos\"]\nentidades: [\"CSA\", \"Intuit\", \"Johns Hopkins University\", \"Meta Lab\", \"Muse\", \"NASA\", \"NOAA Centro Nacional de Huracanes\", \"OpenAI\"]\ntemas: [\"IA\", \"asentamientos\", \"automatización\", \"ciberseguridad\", \"creatividad\", \"dispositivo\", \"energía solar\", \"espacio\", \"exploración espacial\", \"geología marciana\", \"historia\", \"huracanes\", \"paneles solares\", \"temporada climática\"]\nbucles_activos: []\ncorte: \"2026-12-03T15:54:53.336909+00:00\"\ninicio_ventana: \"2026-12-02T15:54:53.336909+00:00\"\nestado: \"completo\"\n```\n",
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-03\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"recursos\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Atlántico\", \"California\", \"Creta\", \"Estados Unidos\", \"Irán\", \"Kiev\", \"Mauritania\", \"Senegal\", \"Venezuela\", \"Washington\"]\npaises: [\"China\", \"Estados Unidos\", \"Grecia\", \"Irán\", \"Libia\", \"Mauritania\", \"Rusia\", \"Senegal\", \"Ucrania\", \"Varios\", \"Venezuela\"]\nentidades: [\"Banco de Pagos Internacionales\", \"EIA\", \"FAO\", \"Mercado financiero\", \"NOAA\", \"NOAA · Centro Nacional de Huracanes\", \"Nvidia\", \"OIM\", \"Policía de Kiev\", \"Senado de Estados Unidos\"]\ntemas: [\"Ucrania\", \"agricultura\", \"agronegocios\", \"américa_latina\", \"ataques\", \"banca\", \"clima_extremo\", \"conflicto\", \"criptoactivos\", \"defensa\", \"detección\", \"discapacidad\", \"energía\", \"energía_renovable\", \"espionaje\", \"exportaciones\", \"filantropía\", \"finanzas\", \"gas_natural\", \"generación_energía\", \"huracanes\", \"incendios\", \"inclusión\", \"inversiones\", \"migración\", \"petróleo\", \"política_migratoria\", \"producción_alimentos\", \"refugiados\", \"regulación\", \"reservas\", \"retornos\", \"seguridad_nacional\", \"suelo\", \"tecnologia\", \"tecnología_climática\", \"temporada\", \"tragedia\", \"áfrica\"]\nbucles_activos: [\"Escasez de Recursos\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-03T16:25:56.700506+00:00\"\ninicio_ventana: \"2026-12-02T16:25:56.700506+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-03\n\n## Resumen del día\n\nLa temporada de huracanes en el Atlántico concluyó oficialmente el 30 de noviembre, según NOAA.\nEE.UU. registró generación récord de gas natural en verano, impulsada por altas temperaturas y renovables.\nAtaques rusos continúan en Kiev por tercer día consecutivo, causando víctimas.\nMueren más de 100 migrantes en naufragio cerca de Mauritania; Creta enfrenta masiva llegada de migrantes de Libia.\nCEO de Nvidia enfrenta cuestionamientos en EE.UU. por presunta relación con espía china y uso de chips en satélites iraníes que atacaron a EE.UU.\n\nVentana de 24 horas hasta 2026-12-03T16:25:56.700506+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_6fc6f39551\"></a>\n1. Temporada de huracanes en el Atlántico finalizó el 30 de noviembre — La temporada de huracanes del Atlántico abarcó del 1 de junio al 30 de noviembre, concluyendo oficialmente según NOAA. — [NOAA · Centro Nacional de Huracanes, Thu, 03 Dec 2026 16:20:21 GMT](https://www.nhc.noaa.gov/) · oficial.\n\n<a id=\"ev_4872add409\"></a>\n2. NOAA avanza en la detección futura de incendios forestales — El sistema NGFS de NOAA se utiliza 24/7 para detectar incendios forestales más rápidamente, integrándose en operaciones del Servicio Meteorológico Nacional. — [NOAA, Wed, 02 Dec 2026 21:20:29 +0000](https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection) · oficial.\n\n## 2. Tecnología\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_11d4391bf9\"></a>\n1. Generación récord de gas natural en EE.UU. con aumento de renovables en verano — La generación eléctrica en EE.UU. alcanzó un récord en verano por altas temperaturas, impulsada por gas natural y renovables para cubrir demanda. — [EIA, Thu, 3 Dec 2026  09:00:00 EST](https://www.eia.gov/todayinenergy/detail.php?id=68564) · oficial.\n\n<a id=\"ev_ee95bfa28b\"></a>\n2. FAO lanza política de inclusión para personas con discapacidad en sistemas agroalimentarios — La FAO lanza una política para incluir a personas con discapacidad en sistemas agroalimentarios más inclusivos y equitativos. — [FAO, Thu, 03 Dec 2026 12:00:00 Z](https://www.fao.org/newsroom/detail/fao-launches-disability-inclusion-policy-to-build-more-inclusive-agrifood-systems/en) · oficial.\n\n<a id=\"ev_88780f89df\"></a>\n3. FAO urge acción contra compactación de suelos para proteger producción de alimentos — La FAO llama a tomar medidas urgentes contra la compactación del suelo para asegurar la producción alimentaria sostenible. — [FAO, Thu, 03 Dec 2026 12:00:00 Z](https://www.fao.org/newsroom/detail/fao-urges-action-on-soil-compaction-to-protect-food-production/en) · oficial.\n\n## 4. Cadenas de Suministro\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 5. Geopolítica\n\n<a id=\"ev_43f8b9cfea\"></a>\n1. Muere Warren Buffett a los 96 años — Warren Buffett, inversionista y filántropo, falleció pacíficamente a los 96 años, generando conmoción mundial. — [CNBC, Thu, 03 Dec 2026 14:58:49 GMT](https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html) · medio.\n\n<a id=\"ev_f432969b50\"></a>\n2. Jensen Huang enfrenta cuestionamientos en Senado de EE.UU. por controvertida relación — El CEO de Nvidia enfrenta duras preguntas sobre su relación con presunta espía china y el contrabando de chips a China. — [The Guardian, Thu, 03 Dec 2026 16:00:09 GMT](https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates) · medio.\n\n<a id=\"ev_6153975e1c\"></a>\n3. Chips de Nvidia usados para entrenar IA de satélite iraní que atacó a EE.UU. — Documentos revelan que chips Nvidia se usaron en IA de satélite iraní que atacó bases militares estadounidenses. — [CNBC, Thu, 03 Dec 2026 14:43:28 GMT](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html) · medio.\n\n<a id=\"ev_3ec5069b4a\"></a>\n4. Reservas de petróleo en EE.UU. alcanzan mínimo en más de 40 años — Las reservas de petróleo de EE.UU. cayeron a 270.5 millones de barriles, nivel más bajo en 40 años. — [Al Jazeera, Thu, 03 Dec 2026 15:10:21 +0000](https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss) · medio.\n\n<a id=\"ev_9003cba409\"></a>\n5. Rusia bombardea centro comercial en Kiev durante tercer día consecutivo — Ataques rusos matan cinco personas y causan heridos en centros comerciales y otras zonas de Kiev. — [The Guardian, Thu, 03 Dec 2026 15:20:28 GMT](https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_1c61e75f2c\"></a>\n1. Basilea revisa normas prudenciales para exposiciones bancarias a criptoactivos — El Comité de Basilea sigue revisando estándares prudenciales para exposiciones bancarias en criptoactivos, con actualización prevista para 2027. — [Banco de Pagos Internacionales, 2026-12-03T00:00:00Z](https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures) · oficial.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_2406ea990d\"></a>\n1. Creta al límite por llegada masiva de migrantes de Libia — La isla de Creta se vuelve punto clave de migración desde Libia, dividiendo a políticos y residentes sobre centros de acogida. — [Deutsche Welle, 2026-12-03T16:07:00Z](https://www.dw.com/es/creta-al-límite-por-llegada-masiva-de-migrantes-de-libia/a-80131061?maca=spa-rss-sp-all-1122-rdf) · medio.\n\n<a id=\"ev_7e97db683b\"></a>\n2. Más venezolanos regresan a su país que emigran, según la OIM — Por segundo año consecutivo, la OIM reporta que más venezolanos vuelven a Venezuela que los que emigran. — [BBC Mundo, Thu, 03 Dec 2026 15:16:24 GMT](https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_3834e85445\"></a>\n3. Familias en Senegal lamentan muerte de más de 100 migrantes en naufragio — Un barco con migrantes se hundió cerca de Mauritania, causando más de 100 muertes según familiares en Senegal. — [BBC News, Thu, 03 Dec 2026 13:58:20 GMT](https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Con movimiento — Los eventos climáticos y tecnológicos con impacto en recursos naturales se evidencian en la finalización oficial de la temporada de huracanes y la detección avanzada de incendios forestales por NOAA, además del récord de generación de gas natural y renovables en EE.UU., mostrando interacción entre clima y recursos. [ev_6fc6f39551](#ev_6fc6f39551) [ev_4872add409](#ev_4872add409) [ev_11d4391bf9](#ev_11d4391bf9)\n- Palanca Geopolítica: Sin movimiento verificado hoy\n- Flujos de Recursos: Sin movimiento verificado hoy\n- Flujos Cibernéticos y de Datos: Sin movimiento verificado hoy\n\n### Bucles críticos\n\n- Escasez de Recursos: Con movimiento — Los retos climáticos como la temporada de huracanes y detección de incendios se combinan con la presión en recursos naturales y energéticos, destacando la generación récord en EE.UU. y preocupaciones de la FAO sobre suelos y agricultura, demostrando el ciclo de presión entre clima y recursos. [ev_6fc6f39551](#ev_6fc6f39551) [ev_4872add409](#ev_4872add409) [ev_11d4391bf9](#ev_11d4391bf9) [ev_ee95bfa28b](#ev_ee95bfa28b) [ev_88780f89df](#ev_88780f89df)\n- Armamentización de la Cadena de Suministro: Sin movimiento verificado hoy\n- Impacto Societal y Financiero: Con movimiento — El impacto socioeconómico se refleja en migraciones masivas en Creta y tragedias en el mar, junto con movimientos financieros indicados por la regulación bancaria de criptoactivos y la muerte de Warren Buffett, todos en un contexto geopolítico tenso y conflictivo. [ev_1c61e75f2c](#ev_1c61e75f2c) [ev_43f8b9cfea](#ev_43f8b9cfea) [ev_f432969b50](#ev_f432969b50) [ev_6153975e1c](#ev_6153975e1c) [ev_3ec5069b4a](#ev_3ec5069b4a) [ev_9003cba409](#ev_9003cba409) [ev_2406ea990d](#ev_2406ea990d) [ev_7e97db683b](#ev_7e97db683b) [ev_3834e85445](#ev_3834e85445)\n\n## Señales a vigilar\n\n- Posible aumento de tensiones geopolíticas por uso de tecnología avanzada en conflictos, tras revelación de chips Nvidia usados en satélites iraníes que atacaron bases estadounidenses. [ev_6153975e1c](#ev_6153975e1c)\n- Atención a la crisis migratoria y política en Creta por llegada masiva de migrantes desde Libia, que podría intensificar disputas locales y regionales. [ev_2406ea990d](#ev_2406ea990d)\n- Monitorear la gestión y respuesta ante incendios forestales con tecnología de detección avanzada implementada por NOAA, que influirá en manejo de riesgos climáticos. [ev_4872add409](#ev_4872add409)\n- Seguimiento a la evolución del conflicto en Ucrania, con ataques continuos que afectan la estabilidad regional y bienes civiles. [ev_9003cba409](#ev_9003cba409)\n- Evolución de regulaciones bancarias sobre criptoactivos, que podrían impactar mercados financieros y riesgos asociados. [ev_1c61e75f2c](#ev_1c61e75f2c)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Disponible | 2 | 2026-12-02T21:20:29+00:00 |\n| OpenAI | oficial | Disponible | 3 | 2026-12-03T14:00:00+00:00 |\n| NASA | oficial | Disponible | 9 | 2026-12-03T15:40:36+00:00 |\n| CISA | oficial | Disponible | 0 | 2026-12-02T12:00:00+00:00 |\n| EIA | oficial | Disponible | 1 | 2026-12-03T14:00:00+00:00 |\n| FAO | oficial | Disponible | 2 | 2026-12-03T12:00:00+00:00 |\n| OMC | oficial | Disponible | 0 | 2026-11-30T00:00:00+00:00 |\n| ONU | oficial | Disponible | 0 | 2026-12-02T12:00:00+00:00 |\n| Reserva Federal | oficial | Disponible | 0 | 2026-12-01T21:00:00+00:00 |\n| BCE | oficial | Disponible | 1 | 2026-12-02T17:30:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU (inglés) | oficial | Disponible | 4 | 2026-12-03T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Disponible | 0 | Sin fecha verificable |\n| Google | oficial | Disponible | 2 | 2026-12-02T17:00:00+00:00 |\n| Microsoft | oficial | Disponible | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Disponible | 2 | 2026-12-03T14:00:27+00:00 |\n| Apple | oficial | Disponible | 0 | Sin fecha verificable |\n| NIST | oficial | Disponible | 0 | 2026-12-02T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Disponible | 1 | 2026-12-03T14:02:49+00:00 |\n| NOAA NCEI | oficial | Disponible | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Disponible | 1 | 2026-12-03T16:20:21+00:00 |\n| NASA · Comunicados | oficial | Disponible | 9 | 2026-12-03T15:40:36+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Disponible | 0 | 2026-12-01T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Disponible | 0 | 2026-11-25T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Disponible | 1 | 2026-12-03T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Disponible | 0 | 2026-12-01T13:17:16+00:00 |\n| Banco de Japón | oficial | Disponible | 0 | 2026-12-02T23:50:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Disponible | 0 | 2026-11-17T16:19:12+00:00 |\n| BBC News | medio | Disponible | 23 | 2026-12-03T15:17:53+00:00 |\n| BBC Mundo | medio | Disponible | 14 | 2026-12-03T16:24:18+00:00 |\n| CNN | medio | Disponible | 86 | 2026-12-03T16:06:13.047000+00:00 |\n| Deutsche Welle | medio | Disponible | 18 | 2026-12-03T16:07:00+00:00 |\n| France 24 | medio | Disponible | 24 | 2026-12-03T15:08:08+00:00 |\n| The Guardian | medio | Disponible | 34 | 2026-12-03T16:07:41+00:00 |\n| Al Jazeera | medio | Disponible | 25 | 2026-12-03T15:53:12+00:00 |\n| El País | medio | Disponible | 14 | 2026-12-03T16:03:45+00:00 |\n| CNBC | medio | Disponible | 30 | 2026-12-03T16:24:42+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Disponible | 0 | 2026-11-04T09:13:55+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Disponible | 10 | 2026-12-03T16:15:00+00:00 |\n| The Guardian · Medio ambiente | medio | Disponible | 11 | 2026-12-03T13:01:50+00:00 |\n| BBC · Tecnología | medio | Disponible | 7 | 2026-12-03T14:55:41+00:00 |\n| BBC · Economía | medio | Disponible | 17 | 2026-12-03T15:17:00+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-03\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"recursos\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Atlántico\", \"California\", \"Creta\", \"Estados Unidos\", \"Irán\", \"Kiev\", \"Mauritania\", \"Senegal\", \"Venezuela\", \"Washington\"]\npaises: [\"China\", \"Estados Unidos\", \"Grecia\", \"Irán\", \"Libia\", \"Mauritania\", \"Rusia\", \"Senegal\", \"Ucrania\", \"Varios\", \"Venezuela\"]\nentidades: [\"Banco de Pagos Internacionales\", \"EIA\", \"FAO\", \"Mercado financiero\", \"NOAA\", \"NOAA · Centro Nacional de Huracanes\", \"Nvidia\", \"OIM\", \"Policía de Kiev\", \"Senado de Estados Unidos\"]\ntemas: [\"Ucrania\", \"agricultura\", \"agronegocios\", \"américa_latina\", \"ataques\", \"banca\", \"clima_extremo\", \"conflicto\", \"criptoactivos\", \"defensa\", \"detección\", \"discapacidad\", \"energía\", \"energía_renovable\", \"espionaje\", \"exportaciones\", \"filantropía\", \"finanzas\", \"gas_natural\", \"generación_energía\", \"huracanes\", \"incendios\", \"inclusión\", \"inversiones\", \"migración\", \"petróleo\", \"política_migratoria\", \"producción_alimentos\", \"refugiados\", \"regulación\", \"reservas\", \"retornos\", \"seguridad_nacional\", \"suelo\", \"tecnologia\", \"tecnología_climática\", \"temporada\", \"tragedia\", \"áfrica\"]\nbucles_activos: [\"Escasez de Recursos\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-03T16:25:56.700506+00:00\"\ninicio_ventana: \"2026-12-02T16:25:56.700506+00:00\"\nestado: \"completo\"\n```\n",
   "nexo": {
     "resumen": [
-      "La NOAA confirma oficialmente que la temporada de huracanes en el Atlántico va del 1 de junio al 30 de noviembre.",
-      "La NASA instala el último panel solar IROSA en la Estación Espacial Internacional, aumentando su capacidad energética.",
-      "Muse y Meta Lab lanzan Muse Charm, un dispositivo para facilitar la comunicación creativa con inteligencia artificial.",
-      "Intuit y OpenAI presentan NightFalcon para automatizar investigaciones de ciberseguridad.",
-      "El rover Curiosity realiza estudios geológicos en Marte capturando imágenes de buttes estratificados."
+      "La temporada de huracanes en el Atlántico concluyó oficialmente el 30 de noviembre, según NOAA.",
+      "EE.UU. registró generación récord de gas natural en verano, impulsada por altas temperaturas y renovables.",
+      "Ataques rusos continúan en Kiev por tercer día consecutivo, causando víctimas.",
+      "Mueren más de 100 migrantes en naufragio cerca de Mauritania; Creta enfrenta masiva llegada de migrantes de Libia.",
+      "CEO de Nvidia enfrenta cuestionamientos en EE.UU. por presunta relación con espía china y uso de chips en satélites iraníes que atacaron a EE.UU."
     ],
     "flujos": {
       "Presión Climática": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "Los eventos climáticos y tecnológicos con impacto en recursos naturales se evidencian en la finalización oficial de la temporada de huracanes y la detección avanzada de incendios forestales por NOAA, además del récord de generación de gas natural y renovables en EE.UU., mostrando interacción entre clima y recursos.",
+        "hechos": [
+          "ev_6fc6f39551",
+          "ev_4872add409",
+          "ev_11d4391bf9"
+        ]
       },
       "Palanca Geopolítica": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
-      },
-      "Flujos Cibernéticos y de Datos": {
         "estado": "Sin movimiento verificado hoy",
         "texto": "",
         "hechos": []
@@ -298,18 +607,39 @@
         "estado": "Sin movimiento verificado hoy",
         "texto": "",
         "hechos": []
+      },
+      "Flujos Cibernéticos y de Datos": {
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
       }
     },
     "bucles": {
       "Escasez de Recursos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "Los retos climáticos como la temporada de huracanes y detección de incendios se combinan con la presión en recursos naturales y energéticos, destacando la generación récord en EE.UU. y preocupaciones de la FAO sobre suelos y agricultura, demostrando el ciclo de presión entre clima y recursos.",
+        "hechos": [
+          "ev_6fc6f39551",
+          "ev_4872add409",
+          "ev_11d4391bf9",
+          "ev_ee95bfa28b",
+          "ev_88780f89df"
+        ]
       },
       "Impacto Societal y Financiero": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "El impacto socioeconómico se refleja en migraciones masivas en Creta y tragedias en el mar, junto con movimientos financieros indicados por la regulación bancaria de criptoactivos y la muerte de Warren Buffett, todos en un contexto geopolítico tenso y conflictivo.",
+        "hechos": [
+          "ev_1c61e75f2c",
+          "ev_43f8b9cfea",
+          "ev_f432969b50",
+          "ev_6153975e1c",
+          "ev_3ec5069b4a",
+          "ev_9003cba409",
+          "ev_2406ea990d",
+          "ev_7e97db683b",
+          "ev_3834e85445"
+        ]
       },
       "Armamentización de la Cadena de Suministro": {
         "estado": "Sin movimiento verificado hoy",
@@ -319,15 +649,33 @@
     },
     "senales": [
       {
-        "texto": "Posible evolución en dispositivos de IA para creatividad con Muse Charm, impulsando nuevas aplicaciones creativas en tecnología e innovación.",
+        "texto": "Posible aumento de tensiones geopolíticas por uso de tecnología avanzada en conflictos, tras revelación de chips Nvidia usados en satélites iraníes que atacaron bases estadounidenses.",
         "hechos": [
-          "ev_ee6f9e57de"
+          "ev_6153975e1c"
         ]
       },
       {
-        "texto": "Incremento en la capacidad energética de la EEI con instalación de paneles solares podría incentivar futuras misiones espaciales con energía renovable.",
+        "texto": "Atención a la crisis migratoria y política en Creta por llegada masiva de migrantes desde Libia, que podría intensificar disputas locales y regionales.",
         "hechos": [
-          "ev_b672b60b0e"
+          "ev_2406ea990d"
+        ]
+      },
+      {
+        "texto": "Monitorear la gestión y respuesta ante incendios forestales con tecnología de detección avanzada implementada por NOAA, que influirá en manejo de riesgos climáticos.",
+        "hechos": [
+          "ev_4872add409"
+        ]
+      },
+      {
+        "texto": "Seguimiento a la evolución del conflicto en Ucrania, con ataques continuos que afectan la estabilidad regional y bienes civiles.",
+        "hechos": [
+          "ev_9003cba409"
+        ]
+      },
+      {
+        "texto": "Evolución de regulaciones bancarias sobre criptoactivos, que podrían impactar mercados financieros y riesgos asociados.",
+        "hechos": [
+          "ev_1c61e75f2c"
         ]
       }
     ],
@@ -340,8 +688,8 @@
       "fuente": "NOAA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-02T16:45:23+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-02T21:20:29+00:00",
+      "recientes": 2
     },
     "openai": {
       "ok": true,
@@ -372,16 +720,16 @@
     },
     "eia": {
       "ok": true,
-      "piezas": 14,
+      "piezas": 15,
       "fuente": "EIA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-02T14:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-03T14:00:00+00:00",
+      "recientes": 1
     },
     "fao": {
       "ok": true,
-      "piezas": 22,
+      "piezas": 21,
       "fuente": "FAO",
       "tipo": "oficial",
       "error": "",
@@ -422,7 +770,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-02T17:30:00+00:00",
-      "recientes": 2
+      "recientes": 1
     },
     "imf": {
       "ok": false,
@@ -476,7 +824,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-02T17:00:00+00:00",
-      "recientes": 4
+      "recientes": 2
     },
     "microsoft": {
       "ok": true,
@@ -515,13 +863,13 @@
       "recientes": 0
     },
     "esa": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 15,
       "fuente": "Agencia Espacial Europea",
       "tipo": "oficial",
-      "error": "HTTP Error 404: Not Found",
-      "ultima_publicacion": null,
-      "recientes": 0
+      "error": "",
+      "ultima_publicacion": "2026-12-03T14:02:49+00:00",
+      "recientes": 1
     },
     "noaa-ncei": {
       "ok": true,
@@ -538,7 +886,7 @@
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:50:28+00:00",
+      "ultima_publicacion": "2026-12-03T16:20:21+00:00",
       "recientes": 1
     },
     "nasa-releases": {
@@ -547,16 +895,16 @@
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-03T07:56:43+00:00",
-      "recientes": 8
+      "ultima_publicacion": "2026-12-03T15:40:36+00:00",
+      "recientes": 9
     },
     "usda": {
-      "ok": false,
-      "piezas": 0,
-      "fuente": "Departamento de Agricultura de EE. UU.",
+      "ok": true,
+      "piezas": 393,
+      "fuente": "USDA · Estadísticas Agrícolas (NASS)",
       "tipo": "oficial",
-      "error": "HTTP Error 403: Forbidden",
-      "ultima_publicacion": null,
+      "error": "",
+      "ultima_publicacion": "2026-12-01T05:00:00+00:00",
       "recientes": 0
     },
     "ec-trade": {
@@ -611,7 +959,7 @@
       "tipo": "medio",
       "error": "",
       "ultima_publicacion": "2026-12-03T15:17:53+00:00",
-      "recientes": 24
+      "recientes": 23
     },
     "bbc-mundo": {
       "ok": true,
@@ -619,26 +967,26 @@
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:16:24+00:00",
-      "recientes": 13
+      "ultima_publicacion": "2026-12-03T16:24:18+00:00",
+      "recientes": 14
     },
     "cnn": {
       "ok": true,
-      "piezas": 244,
+      "piezas": 236,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:48:27.010000+00:00",
-      "recientes": 83
+      "ultima_publicacion": "2026-12-03T16:06:13.047000+00:00",
+      "recientes": 86
     },
     "dw-es": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 26,
       "fuente": "Deutsche Welle",
       "tipo": "medio",
-      "error": "syntax error: line 1, column 0",
-      "ultima_publicacion": null,
-      "recientes": 0
+      "error": "",
+      "ultima_publicacion": "2026-12-03T16:07:00+00:00",
+      "recientes": 18
     },
     "france24": {
       "ok": true,
@@ -655,8 +1003,8 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:39:28+00:00",
-      "recientes": 35
+      "ultima_publicacion": "2026-12-03T16:07:41+00:00",
+      "recientes": 34
     },
     "aljazeera": {
       "ok": true,
@@ -664,7 +1012,7 @@
       "fuente": "Al Jazeera",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:35:08+00:00",
+      "ultima_publicacion": "2026-12-03T15:53:12+00:00",
       "recientes": 25
     },
     "elpais": {
@@ -673,8 +1021,8 @@
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:42:57+00:00",
-      "recientes": 13
+      "ultima_publicacion": "2026-12-03T16:03:45+00:00",
+      "recientes": 14
     },
     "cnbc": {
       "ok": true,
@@ -682,7 +1030,7 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:49:33+00:00",
+      "ultima_publicacion": "2026-12-03T16:24:42+00:00",
       "recientes": 30
     },
     "reuters": {
@@ -708,7 +1056,7 @@
       "piezas": 0,
       "fuente": "Agencia EFE",
       "tipo": "agencia",
-      "error": "HTTP Error 500: Internal Server Error",
+      "error": "HTTP Error 403: Forbidden",
       "ultima_publicacion": null,
       "recientes": 0
     },
@@ -718,7 +1066,7 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-03T15:45:00+00:00",
+      "ultima_publicacion": "2026-12-03T16:15:00+00:00",
       "recientes": 10
     },
     "guardian-environment": {
@@ -737,7 +1085,7 @@
       "tipo": "medio",
       "error": "",
       "ultima_publicacion": "2026-12-03T14:55:41+00:00",
-      "recientes": 8
+      "recientes": 7
     },
     "bbc-business": {
       "ok": true,
@@ -746,7 +1094,7 @@
       "tipo": "medio",
       "error": "",
       "ultima_publicacion": "2026-12-03T15:17:00+00:00",
-      "recientes": 18
+      "recientes": 17
     }
   }
 }

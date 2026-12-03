@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, la situación en Gaza y Oriente Medio se ha deteriorado debido a continuos ataques de colonos israelíes en Cisjordania y acciones militares en Gaza, generando condenas internacionales y aumentando las tensiones entre comunidades. Simultáneamente, las negociaciones políticas internas en Israel para un gobierno de unidad no avanzan, mientras que el uso de tecnología de vigilancia masiva por parte del ejército israelí intensifica el control sobre palestinos. Además, el conflicto regional se extiende al Golfo Pérsico con contaminación ambiental asociada a enfrentamientos entre Estados Unidos, Israel e Irán.
+Durante el periodo, la situación en Gaza y Cisjordania ha mostrado un aumento en la violencia y las tensiones, manifestadas en ataques de colonos israelíes contra comunidades palestinas y activos religiosos, así como en acciones militares que afectan infraestructura civil como hospitales. Además, las conversaciones políticas internas israelíes no avanzan hacia una solución de unidad, mientras que el conflicto regional más amplio, incluyendo el enfrentamiento con Irán, ha provocado impactos medioambientales negativos en la región del Golfo Pérsico. La controversia también se extiende a la esfera tecnológica y legal, con el uso de reconocimiento facial para rastrear palestinos y disputas sobre recursos naturales en territorios en disputa.
 
 ## Trend summary (EN)
-During the period, the situation in Gaza and the Middle East has worsened due to continued attacks by Israeli settlers in the West Bank and military actions in Gaza, drawing international condemnation and escalating tensions between communities. Meanwhile, internal political negotiations in Israel towards a unity government have stalled, while the Israeli military's use of mass surveillance technology increases control over Palestinians. Additionally, the regional conflict extends to the Persian Gulf with environmental contamination linked to clashes between the United States, Israel, and Iran.
+During this period, the situation in Gaza and the West Bank has seen an escalation in violence and tensions, evidenced by Israeli settlers attacking Palestinian communities and religious sites, along with military actions impacting civilian infrastructure like hospitals. Additionally, internal Israeli political talks have stalled with no progress towards unity, while the broader regional conflict, including confrontations with Iran, has caused environmental damage in the Persian Gulf area. Controversy also extends to technological and legal realms, with the use of facial recognition to track Palestinians and disputes over natural resources in contested territories.
 
 > [!note] Estado actual
-> Los ataques de colonos israelíes en Cisjordania, sumados al aumento del control mediante reconocimiento facial y la falta de acuerdos políticos en Israel, mantienen alta la tensión en la región.
+> El estado más reciente refleja una escalada en los ataques de colonos israelíes contra iglesias y vehículos en Cisjordania, indicando un aumento de la violencia local.
 
 ## Nodos recientes (8 en la ventana)
 | Fecha | Impacto | K | Nodo |
