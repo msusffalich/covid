@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-12-01
-nodos: 12
+actualizado: 2026-12-03
+nodos: 9
 origen: global-pulse
 ---
 # Tendencia automatica — Iran vs. EE.UU.
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-01. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las semanas analizadas, la situación entre Irán y EE.UU. se ha mantenido tensa con episodios violentos, especialmente en Yemen, donde los enfrentamientos entre fuerzas hutíes respaldadas por Irán y la coalición liderada por Arabia Saudita han escalado, afectando puerto estratégicos y flujos humanitarios. Mientras tanto, Estados Unidos mantiene una postura firme con declaraciones de su presidente y medidas de seguridad para altos funcionarios, en un contexto de influencia regional y ambiental negativo en el Golfo Pérsico. A pesar de ciertos intentos diplomáticos, no hay avances claros hacia la resolución del conflicto.
+Durante este período, el conflicto entre Irán y Estados Unidos se intensificó, con enfrentamientos indirectos en Yemen y el Golfo Pérsico donde fuerzas respaldadas por Irán y coaliciones lideradas por Arabia Saudita se enfrentan, aumentando la inestabilidad regional y afectando el flujo de ayuda humanitaria. La retórica de Estados Unidos, especialmente del presidente Trump, se mantuvo firme, rechazando negociaciones y advirtiendo sobre la conclusión del conflicto a su voluntad.
 
 ## Trend summary (EN)
-Over the analyzed weeks, the situation between Iran and the U.S. has remained tense with violent incidents, especially in Yemen, where clashes between Iran-backed Houthi forces and the Saudi-led coalition have escalated, impacting strategic ports and humanitarian aid flows. Meanwhile, the U.S. maintains a firm stance with presidential statements and security measures for top officials, amid regional influence and environmental harm in the Persian Gulf. Despite some diplomatic attempts, no clear progress toward conflict resolution is evident.
+During this period, the conflict between Iran and the United States escalated through indirect engagements in Yemen and the Persian Gulf where Iran-backed forces and Saudi-led coalitions clashed, increasing regional instability and impacting humanitarian aid flows. U.S. rhetoric, particularly from President Trump, remained firm, rejecting negotiations and asserting the war would end on his terms.
 
 > [!note] Estado actual
-> En diciembre de 2026, el conflicto continúa con intensos combates en Yemen y declaraciones de alto perfil desde Estados Unidos sin avances diplomáticos significativos.
+> El conflicto sigue activo con ataques continuos y tensiones políticas sin indicios de desescalada.
 
-## Nodos recientes (12 en la ventana)
+## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-01 | 75 | K1 | Fuerzas gubernamentales yemeníes atacan territorio controlado po |
@@ -33,8 +33,5 @@ Over the analyzed weeks, the situation between Iran and the U.S. has remained te
 | 2026-11-21 | 50 | K1 | Vida en la ciudad sitiada yemení de Taiz |
 | 2026-11-20 | 75 | K1 | Conflicto en Irán provoca contaminación ambiental en el Golfo Pé |
 | 2026-11-12 | 55 | K1 | Trump dice que EE. UU. 'no necesita un acuerdo' con Irán |
-| 2026-11-11 | 65 | K1 | Enviados de Trump viajarán a Moscú tras conversaciones de paz si |
-| 2026-11-11 | 60 | K1 | Secretario del Tesoro de EE.UU. Bessent se traslada a base milit |
-| 2026-11-11 | 40 | K1 | Precios de energía caen por distensión en tensiones con Irán, má |
 
 [[Global Brain — Inicio|← Inicio]]

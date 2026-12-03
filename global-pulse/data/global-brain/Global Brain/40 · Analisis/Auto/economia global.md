@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-01
-nodos: 40
+actualizado: 2026-12-03
+nodos: 34
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-01. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, la economía global mostró tensiones crecientes debido a la escalada de medidas proteccionistas por parte de Estados Unidos, incluyendo nuevos aranceles que provocaron respuestas de China y aumentaron las fricciones comerciales. Paralelamente, el mercado energético estuvo marcado por aumentos en los precios del petróleo motivados por ataques en Medio Oriente y disputas legales sobre proyectos petroleros en áreas conflictivas como las Malvinas. Además, se observó un interés creciente en acuerdos estratégicos y movimientos bursátiles destacados, como la posible alianza entre Bloom Energy y SpaceX y diversas acciones corporativas vinculadas a SpaceX.
+Durante el periodo, la economía global mostró tensiones comerciales crecientes, especialmente entre Estados Unidos, China y la Unión Europea, con la imposición de nuevos aranceles y la amenaza de contramedidas. Además, factores geopolíticos y energéticos, como ataques en Medio Oriente y disputas en las Malvinas, elevaron la volatilidad en los precios del petróleo. En paralelo, empresas tecnológicas como SpaceX y Bloom Energy ganan protagonismo por posibles acuerdos y acciones de mercado, mientras que instituciones financieras europeas continúan evaluando riesgos y políticas económicas.
 
 ## Trend summary (EN)
-During this period, the global economy exhibited increasing tensions due to escalating protectionist measures by the United States, including new tariffs that elicited responses from China and heightened trade frictions. Meanwhile, the energy market was marked by rising oil prices driven by attacks in the Middle East and legal disputes over oil projects in contested areas such as the Falklands. Additionally, there was growing interest in strategic agreements and notable stock movements, such as the potential partnership between Bloom Energy and SpaceX and various corporate actions related to SpaceX.
+During the period, the global economy exhibited increasing trade tensions notably between the United States, China, and the European Union, marked by the imposition of new tariffs and threats of countermeasures. Additionally, geopolitical and energy-related factors, such as attacks in the Middle East and disputes over the Falklands, increased volatility in oil prices. Meanwhile, technology companies like SpaceX and Bloom Energy gained prominence through potential deals and market movements, while European financial institutions continued assessing risks and economic policies.
 
 > [!note] Estado actual
-> En el estado más reciente, la Cámara de Representantes aprobó una ley para reforzar la transparencia en archivos relacionados con Epstein, mientras que los precios del petróleo se mantienen altos y las tensiones comerciales persisten con tarifas y amenazas entre EE.UU. y China.
+> La situación más reciente destaca la aprobación en la Cámara de Representantes de Estados Unidos de una ley para reforzar la transparencia respecto a archivos Epstein, mientras que en el sector energético, Bloom Energy se beneficia en bolsa por un posible gran acuerdo con SpaceX.
 
-## Nodos recientes (40 en la ventana)
+## Nodos recientes (34 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-01 | 70 | K0 | Ley de transparencia de archivos Epstein reforzada por la Cámara |

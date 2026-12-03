@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-01
-nodos: 42
+actualizado: 2026-12-03
+nodos: 38
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-01. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, el impacto climático ha mostrado una intensificación significativa manifestada en récords de temperatura global y fenómenos meteorológicos extremos como El Niño y fuertes tormentas en California. A pesar del aumento de los eventos extremos y preocupaciones evidentes sobre el calentamiento global, las negociaciones internacionales en la COP31 fracasaron en alcanzar consensos cruciales para la eliminación de combustibles fósiles, profundizando las divisiones en la lucha global contra el cambio climático. Paralelamente, hay esfuerzos locales y gubernamentales para adaptarse a los impactos, como inversiones en protección costera y medidas de emergencia ante inundaciones.
+Durante este periodo, el impacto del cambio climático se ha manifestado en temperaturas récord que superan los 2 °C por encima de niveles preindustriales, incrementando eventos climáticos extremos como tormentas e inundaciones en California, y haciendo más probable e intenso el fenómeno de El Niño. Paralelamente, la temporada de huracanes en el Atlántico se mantiene oficial, aunque sin formación ciclónica reciente, mientras que las negociaciones internacionales como la COP31 fracasan debido a desacuerdos sobre combustibles fósiles, evidenciando la dificultad para alcanzar consensos que mitiguen el cambio climático. Además, algunos gobiernos comienzan a aplicar fondos para la adaptación en zonas costeras vulnerables.
 
 ## Trend summary (EN)
-During the analyzed period, climate impact showed significant intensification with global temperature records and extreme weather events such as El Niño and severe storms in California. Despite the rising extreme events and clear concerns about global warming, the COP31 international negotiations failed to reach key agreements for phasing out fossil fuels, underscoring divisions in the global fight against climate change. At the same time, local and governmental efforts are underway to adapt to impacts, including investments in coastal protection and emergency responses to flooding.
+During this period, the impact of climate change has been evident with record temperatures exceeding 2°C above pre-industrial levels, increasing extreme weather events such as storms and floods in California, and making the El Niño phenomenon more likely and intense. Meanwhile, the official Atlantic hurricane season remains, though recent cyclone formation has been absent. International negotiations like COP31 ended without agreement due to fossil fuel disputes, highlighting challenges in reaching consensus to mitigate climate change. Additionally, some governments have started allocating funds for adaptation in vulnerable coastal areas.
 
 > [!note] Estado actual
-> El estado más reciente refleja un El Niño seis veces más probable e intenso, con tormentas graves en California y una COP31 que terminó sin acuerdo sobre combustibles fósiles.
+> El fenómeno de El Niño es actualmente seis veces más probable e intenso debido al calentamiento global, y continúan las advertencias y medidas frente a eventos climáticos extremos y riesgos costeros.
 
-## Nodos recientes (42 en la ventana)
+## Nodos recientes (38 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-03 | 40 | K1 | Temporada de huracanes en el Atlántico va del 1 de junio al 30 d |
 | 2026-12-01 | 85 | K1 | El calentamiento global hace que el actual fenómeno de El Niño s |
 | 2026-12-01 | 80 | K1 | Tormenta potente causa inundaciones y rescates en el sur de Cali |
 | 2026-12-01 | 75 | K1 | Varias personas atrapadas en aguas de inundación durante torment |
@@ -35,6 +36,5 @@ During the analyzed period, climate impact showed significant intensification wi
 | 2026-11-25 | 60 | K0 | Zonas costeras en Inglaterra con riesgo de erosión recibirán £11 |
 | 2026-11-24 | 85 | K1 | COP31 sin acuerdo: el petróleo tumba la cumbre del clima |
 | 2026-11-24 | 70 | K0 | Campañistas urgen al gobierno australiano a rechazar expansión d |
-| 2026-11-23 | 85 | K1 | Fracaso de la COP31 por desacuerdos sobre combustibles fósiles |
 
 [[Global Brain — Inicio|← Inicio]]

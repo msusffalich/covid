@@ -1,163 +1,78 @@
 {
   "meta": {
     "schema": "2.0",
-    "fecha": "2026-12-01",
-    "generado": "2026-12-01T23:22:18.075036+00:00",
+    "fecha": "2026-12-03",
+    "generado": "2026-12-03T16:00:17.392074+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
-      "nodos": 13,
-      "verificados": 13,
-      "piezas_ingeridas": 199,
+      "nodos": 6,
+      "verificados": 6,
+      "piezas_ingeridas": 210,
       "canales_consultados": 46,
-      "canales_disponibles": 37,
-      "documentos_recientes": 378
+      "canales_disponibles": 38,
+      "documentos_recientes": 331
     },
     "descargo": "",
-    "corte": "2026-12-01T23:16:18.930111+00:00",
-    "reporte_sha256": "a0386b97fe6e78108f4a4fed2bfb3d2e0c9222dac4f3207ce0ccb8837a5c66ec",
+    "corte": "2026-12-03T15:54:53.336909+00:00",
+    "reporte_sha256": "5be07066fc490333e7bcbb9702e9265655dcf7774c337e23567095f0b67edc87",
     "estado": "análisis pendiente",
     "politica_fuentes": "mixta-v1",
-    "reporte_archivo": "2026-12-01 — Pulso.md"
+    "reporte_archivo": "2026-12-03 — Pulso.md"
   },
   "nodos": [
     {
       "titulo": {
-        "es": "Tormenta potente causa inundaciones y rescates en el sur de California",
-        "en": "Powerful storm causes flooding and rescues in Southern California"
+        "es": "Temporada de huracanes en el Atlántico va del 1 de junio al 30 de noviembre",
+        "en": "Atlantic hurricane season runs from June 1st through November 30th"
       },
       "sintesis": {
-        "es": "Una tormenta en el sur de California provoca lluvias intensas, inundaciones, rescates y el cierre temporal de sitios como Universal Studios y el zoológico de Los Ángeles.",
-        "en": "A powerful storm in Southern California causes heavy rain, flooding, rescues, and temporary closures of places like Universal Studios and the Los Angeles Zoo."
+        "es": "La NOAA confirma que la temporada oficial de huracanes en el Atlántico abarca desde el 1 de junio hasta el 30 de noviembre.",
+        "en": "NOAA confirms the official Atlantic hurricane season spans from June 1st to November 30th."
       },
       "categoria": "clima",
       "actores": [
-        "Los Angeles Unified Schools",
-        "Universal Studios Hollywood",
-        "Los Angeles Zoo",
-        "Los Angeles County Museum of Art (LACMA)",
-        "Six Flags Magic Mountain"
+        "NOAA Centro Nacional de Huracanes"
       ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 80,
+      "impacto": 40,
       "fuentes": [
-        "ev_afff1e5874"
+        "ev_6fc6f39551"
       ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/094bd28ae58f49c2a3b6766881f6118829dc39cf/131_0_4845_3876/master/4845.jpg?width=140&quality=85&auto=format&fit=max&s=62ca1e6ad21430e23087b42d0ebe5cb8"
-      ],
+      "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_afff1e5874",
-          "titulo": "One person presumed dead in Ventura county as storm causes flooding and prompts rescues throughout southern California – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
-          "fuente": "The Guardian",
-          "fecha": "Tue, 01 Dec 2026 23:04:45 GMT",
+          "id": "ev_6fc6f39551",
+          "titulo": "The Atlantic hurricane season runs from June 1st through November 30th.",
+          "url": "https://www.nhc.noaa.gov/",
+          "fuente": "NOAA · Centro Nacional de Huracanes",
+          "fecha": "Thu, 03 Dec 2026 15:50:28 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-01_0000",
-      "fecha": "2026-12-01",
+      "id": "nd_2026-12-03_0000",
+      "fecha": "2026-12-03",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Varias personas atrapadas en aguas de inundación durante tormenta en el sur de California",
-        "en": "Several people trapped in floodwaters as powerful storm hits southern California"
+        "es": "Astronauta instala último panel solar IROSA en la Estación Espacial Internacional",
+        "en": "Astronaut installs final IROSA solar panel on International Space Station"
       },
       "sintesis": {
-        "es": "Durante una poderosa tormenta de invierno en Los Ángeles, múltiples personas quedan atrapadas en aguas de inundación y se emiten órdenes de evacuación.",
-        "en": "During a powerful winter storm in Los Angeles, multiple people get trapped in floodwaters and evacuation orders are issued."
+        "es": "El astronauta de la NASA Anil Menon instaló el último panel solar IROSA aumentando la potencia disponible de la EEI en más de 160 kW.",
+        "en": "NASA astronaut Anil Menon installed the final IROSA solar panel, boosting the ISS power capacity by over 160 kW."
       },
-      "categoria": "clima",
+      "categoria": "tecnologia",
       "actores": [
-        "National Weather Service (NWS)"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_c1512bdf2b"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/db13c6aefc761db1131b936f108e57ca3922d934/904_0_4530_3623/master/4530.jpg?width=140&quality=85&auto=format&fit=max&s=408cd397bbd713a3c3658095e56701a1"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_c1512bdf2b",
-          "titulo": "Several people trapped in floodwaters as powerful storm hits southern California",
-          "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-          "fuente": "The Guardian · Medio ambiente",
-          "fecha": "Tue, 01 Dec 2026 16:34:51 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-01_0001",
-      "fecha": "2026-12-01",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "El calentamiento global hace que el actual fenómeno de El Niño sea seis veces más probable e intenso",
-        "en": "Global heating makes current El Niño six times more likely and more intense"
-      },
-      "sintesis": {
-        "es": "Un estudio revela que la crisis climática ha aumentado seis veces la probabilidad y la intensidad del actual fenómeno de El Niño comparado con un clima preindustrial.",
-        "en": "A study shows the climate crisis has made the current El Niño six times more likely and more intense compared to a preindustrial climate."
-      },
-      "categoria": "clima",
-      "actores": [],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 85,
-      "fuentes": [
-        "ev_108b557dea"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/9b41601c6db99b5de8792f19c3705013686f78d4/966_0_5490_4392/master/5490.jpg?width=140&quality=85&auto=format&fit=max&s=3d5f3c23200922ca64365b486138b181"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_108b557dea",
-          "titulo": "Global heating makes current El Niño six times more likely and more intense, study finds",
-          "url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
-          "fuente": "The Guardian · Medio ambiente",
-          "fecha": "Tue, 01 Dec 2026 13:01:01 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-01_0002",
-      "fecha": "2026-12-01",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Hawái importa combustible para complementar su única refinería de petróleo",
-        "en": "Hawaii imports fuel to supplement its lone oil refinery"
-      },
-      "sintesis": {
-        "es": "Debido a su limitada capacidad de refinación y aislamiento geográfico, Hawái depende de importaciones marítimas para el suministro de crudo y combustibles.",
-        "en": "Due to limited refining capacity and geographic isolation, Hawaii relies on maritime imports to supply crude oil and fuels."
-      },
-      "categoria": "recursos",
-      "actores": [
-        "EIA"
+        "NASA",
+        "CSA"
       ],
       "geo": {
         "lat": 0.0,
@@ -166,391 +81,195 @@
       },
       "impacto": 65,
       "fuentes": [
-        "ev_3951140c50"
+        "ev_b672b60b0e"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_3951140c50",
-          "titulo": "Hawaii imports fuel to supplement its lone oil refinery",
-          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
-          "fuente": "EIA",
-          "fecha": "Tue, 1 Dec 2026  09:00:00 EST",
+          "id": "ev_b672b60b0e",
+          "titulo": "Astronaut Installs IROSA",
+          "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+          "fuente": "NASA",
+          "fecha": "Thu, 03 Dec 2026 15:40:36 +0000",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-01_0003",
-      "fecha": "2026-12-01",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "La FAO pide un cambio de política en los sistemas agrícolas para apoyar dietas saludables",
-        "en": "FAO report calls for policy shift in agriculture systems to support healthy diets"
-      },
-      "sintesis": {
-        "es": "La FAO solicita reformar los sistemas agrícolas para promover dietas saludables, mejorando la nutrición global y sostenibilidad.",
-        "en": "FAO calls for reforming agricultural systems to promote healthy diets, enhancing global nutrition and sustainability."
-      },
-      "categoria": "recursos",
-      "actores": [
-        "FAO"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_312b9f845e"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_312b9f845e",
-          "titulo": "FAO report calls for policy shift in agriculture systems to support healthy diets",
-          "url": "https://www.fao.org/newsroom/detail/fao-report-calls-for-policy-shift-in-agriculture-systems-to-support-healthy-diets/en",
-          "fuente": "FAO",
-          "fecha": "Tue, 01 Dec 2026 12:00:00 Z",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-01_0004",
-      "fecha": "2026-12-01",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "La Cámara de Representantes de EE. UU. aprueba proyecto de ley de permisos energéticos apoyado por Trump",
-        "en": "US House passes Trump-backed energy permitting bill"
-      },
-      "sintesis": {
-        "es": "La Cámara de Representantes avanza con la ley BAJA para reformar permisos federales y acelerar proyectos energéticos e infraestructura.",
-        "en": "The US House advances the BAJA act to reform federal permitting and accelerate energy and infrastructure projects."
-      },
-      "categoria": "cadenas",
-      "actores": [
-        "Cámara de Representantes de EE. UU."
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_0f6635c141"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/55a699ab0b1a147a6ba070b86ac30af8d779149a/290_0_3289_2632/master/3289.jpg?width=140&quality=85&auto=format&fit=max&s=b288196476e6f142b675a81ec9d58040"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_0f6635c141",
-          "titulo": "US House advances Trump-backed energy permitting bill",
-          "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
-          "fuente": "The Guardian · Medio ambiente",
-          "fecha": "Tue, 01 Dec 2026 20:09:20 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-01_0005",
-      "fecha": "2026-12-01",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Ley de transparencia de archivos Epstein reforzada por la Cámara de Representantes",
-        "en": "House passes second Epstein files transparency bill"
-      },
-      "sintesis": {
-        "es": "La Cámara aprueba una ley para fortalecer la divulgación y cumplimiento de la Ley de Transparencia de Archivos Epstein, permitiendo acciones legales contra el DOJ.",
-        "en": "House passes a bill strengthening disclosure and enforcement of the Epstein Files Transparency Act, allowing lawsuits against DOJ."
-      },
-      "categoria": "cadenas",
-      "actores": [
-        "Justicia de EE. UU.",
-        "Congreso de EE. UU."
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_03abb9b47c"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_03abb9b47c",
-          "titulo": "House passes BAAJA permitting bill sought by energy, tech sectors",
-          "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-          "fuente": "CNBC",
-          "fecha": "Tue, 01 Dec 2026 23:04:20 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-01_0006",
-      "fecha": "2026-12-01",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Chuck Schumer gana reelección como líder de mayoría en el Senado de EE. UU.",
-        "en": "Chuck Schumer wins reelection as US Senate majority leader"
-      },
-      "sintesis": {
-        "es": "Tras superar un desafío progresista, Schumer consolida su rol como líder de mayoría demócrata en el Senado, donde tendrán 56 escaños.",
-        "en": "After overcoming a progressive challenge, Schumer consolidates his role as Democratic majority leader in the Senate, holding 56 seats."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Senado de EE. UU.",
-        "Partido Demócrata"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 80,
-      "fuentes": [
-        "ev_78ea99db9f"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/6a01b071e0633f7c3eadfe37a8c5fbeeef98aaa4/950_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=a0abdb60e672fff311359f1e29cbf37b"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_78ea99db9f",
-          "titulo": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-          "fuente": "The Guardian",
-          "fecha": "Tue, 01 Dec 2026 23:04:43 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-01_0007",
-      "fecha": "2026-12-01",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Fuerzas gubernamentales yemeníes atacan territorio controlado por hutíes",
-        "en": "Yemeni government forces attack Houthi-held territory"
-      },
-      "sintesis": {
-        "es": "El gobierno yemení intensifica conflicto con fuerzas hutíes en varios frentes, haciendo un llamado a la unidad nacional.",
-        "en": "Yemeni government escalates conflict with Houthi forces across several fronts, calling for national unity."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Gobierno de Yemen"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_5956e62980"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_5956e62980",
-          "titulo": "Yemeni government forces attack Houthi-held territory as battles spread",
-          "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "fecha": "Tue, 01 Dec 2026 22:58:14 +0000",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-01_0008",
-      "fecha": "2026-12-01",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Colonos israelíes atacan y vandalizan iglesias y vehículo en Cisjordania",
-        "en": "Israeli settlers attack and vandalize churches and vehicle in West Bank"
-      },
-      "sintesis": {
-        "es": "Colonos en Cisjordania incendian dos iglesias, vandalizan un monasterio y un vehículo, con graffitis que llaman a la guerra.",
-        "en": "Settlers in West Bank set fire to two churches, vandalize a monastery and a vehicle, leaving graffiti calling for war."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Iglesias cristianas"
-      ],
-      "geo": {
-        "lat": 31.0,
-        "lon": 34.9,
-        "region": "Oriente Medio"
-      },
-      "impacto": 85,
-      "fuentes": [
-        "ev_0622873797"
-      ],
-      "imagenes": [
-        "https://s.france24.com/media/display/74ca1a8a-edd6-11f1-90e1-f9cf020caef6/w:1024/p:16x9/ES-20261201-110320-110500-CS.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_0622873797",
-          "titulo": "Colonos israelíes atacan y vandalizan dos iglesias, un monasterio y un vehículo en Cisjordania",
-          "url": "https://www.france24.com/es/video/20261201-colonos-israel%C3%ADes-atacan-y-vandalizan-dos-iglesias-un-monasterio-y-un-veh%C3%ADculo-en-cisjordania",
-          "fuente": "France 24",
-          "fecha": "Tue, 01 Dec 2026 22:38:03 GMT",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-12-01_0009",
-      "fecha": "2026-12-01",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Las acciones de Bloom Energy suben ante posible acuerdo con SpaceX",
-        "en": "Bloom Energy’s stock surges amid possible SpaceX deal"
-      },
-      "sintesis": {
-        "es": "Bloom Energy se beneficia en bolsa por un posible acuerdo con SpaceX que podría generar ventas de 15 mil millones de dólares.",
-        "en": "Bloom Energy's stock benefits from a potential deal with SpaceX that could generate $15 billion in sales."
-      },
-      "categoria": "finanzas",
-      "actores": [
-        "Bloom Energy",
-        "SpaceX"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_a92d3f88e4"
-      ],
-      "imagenes": [
-        "https://images.mktw.net/im-90077932"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_a92d3f88e4",
-          "titulo": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
-          "url": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
-          "fuente": "MarketWatch",
-          "fecha": "Tue, 01 Dec 2026 21:27:00 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-01_0010",
-      "fecha": "2026-12-01",
+      "id": "nd_2026-12-03_0001",
+      "fecha": "2026-12-03",
       "kardashev": "K2",
-      "relaciones": []
+      "relaciones": [
+        "nd_2026-12-03_0004",
+        "nd_2026-12-03_0005"
+      ]
     },
     {
       "titulo": {
-        "es": "La Reserva Federal permite a bancos usar intermediarios para transferencias instantáneas",
-        "en": "Federal Reserve finalizes rule allowing banks to use intermediaries for instant transfers"
+        "es": "Muse Charm, el primer dispositivo para comunicarse con tu musa, ya a la venta",
+        "en": "Muse Charm, the first device made just for your muse, now available for purchase"
       },
       "sintesis": {
-        "es": "La Fed autorizó a bancos y cooperativas de crédito estadounidenses a usar intermediarios para transferencias instantáneas a través de FedNow®.",
-        "en": "The Federal Reserve authorized US banks and credit unions to use intermediaries for instant transfers via FedNow®."
+        "es": "Muse Charm, dispositivo que ayuda a comunicarse con la musa, ya está disponible para compra en tiendas Muse y Meta Lab.",
+        "en": "Muse Charm, a device that helps you talk to your muse, is now available for purchase at Muse and Meta Lab stores."
       },
-      "categoria": "finanzas",
+      "categoria": "tecnologia",
       "actores": [
-        "Reserva Federal"
+        "Muse",
+        "Meta Lab"
       ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 75,
+      "impacto": 40,
       "fuentes": [
-        "ev_f93a3b958c"
+        "ev_ee6f9e57de"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_f93a3b958c",
-          "titulo": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-          "fuente": "Reserva Federal",
-          "fecha": "Tue, 1 Dec 2026 21:00:00 GMT",
+          "id": "ev_ee6f9e57de",
+          "titulo": "Meet Muse Charm, the First Device Made Just for Your Muse",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+          "fuente": "Meta",
+          "fecha": "Thu, 03 Dec 2026 14:00:27 +0000",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-01_0011",
-      "fecha": "2026-12-01",
+      "id": "nd_2026-12-03_0002",
+      "fecha": "2026-12-03",
       "kardashev": "K0",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "ONU anuncia fin del apoyo a migrantes deportados de EE. UU. a Camerún",
-        "en": "UN ends support for migrants deported from US to Cameroon"
+        "es": "Intuit y OpenAI lanzan NightFalcon para asegurar flujos de trabajo complejos",
+        "en": "Intuit and OpenAI build NightFalcon to secure complex workflows"
       },
       "sintesis": {
-        "es": "La OIM anuncia que dejará de apoyar a migrantes deportados a Camerún tras negativa del país a mejorar condiciones.",
-        "en": "IOM announces end of support for migrants deported to Cameroon after Cameroon refuses to improve conditions."
+        "es": "NightFalcon combina contexto empresarial de Intuit con capacidades cibernéticas de OpenAI para automatizar investigaciones y guiar remedios.",
+        "en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
       },
-      "categoria": "demografia",
+      "categoria": "tecnologia",
       "actores": [
-        "Organización Internacional para las Migraciones (OIM)"
+        "Intuit",
+        "OpenAI"
       ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 65,
+      "impacto": 60,
       "fuentes": [
-        "ev_dd12900565"
+        "ev_eabcb2c785"
       ],
-      "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg"
-      ],
+      "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_dd12900565",
-          "titulo": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-          "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "fecha": "Tue, 01 Dec 2026 19:24:34 GMT",
+          "id": "ev_eabcb2c785",
+          "titulo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "fuente": "OpenAI",
+          "fecha": "Thu, 03 Dec 2026 14:00:00 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-01_0012",
-      "fecha": "2026-12-01",
-      "kardashev": "K1",
+      "id": "nd_2026-12-03_0003",
+      "fecha": "2026-12-03",
+      "kardashev": "K0",
       "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Primera reclamación de tierras en EE. UU. modelada en cuadrícula rectangular del Gran Llanura",
+        "en": "America’s First Homestead Claim"
+      },
+      "sintesis": {
+        "es": "La cuadrícula rectangular en partes de las Grandes Llanuras de EE. UU. deriva en parte de la Ley de Asentamientos de 1862.",
+        "en": "Rectangular grid in parts of the U.S. Great Plains stems partly from Homestead Act of 1862."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "NASA"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 30,
+      "fuentes": [
+        "ev_53fd511ec6"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_53fd511ec6",
+          "titulo": "America’s First Homestead Claim",
+          "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+          "fuente": "NASA",
+          "fecha": "Thu, 03 Dec 2026 05:01:00 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0004",
+      "fecha": "2026-12-03",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-03_0001",
+        "nd_2026-12-03_0005"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Curiosity investiga capas de buttes en Marte",
+        "en": "Curiosity Blog, Sols 5077-5083: Investigating the Layers"
+      },
+      "sintesis": {
+        "es": "El rover Curiosity dedicó tiempo a fotografiar buttes estratificados y capturar panorámicas para contexto en Marte.",
+        "en": "Curiosity rover spent time imaging stratified buttes and capturing panoramas for context on Mars."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "NASA",
+        "Johns Hopkins University"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 50,
+      "fuentes": [
+        "ev_568d11d495"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_568d11d495",
+          "titulo": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+          "fuente": "NASA",
+          "fecha": "Thu, 03 Dec 2026 07:12:31 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-03_0005",
+      "fecha": "2026-12-03",
+      "kardashev": "K2",
+      "relaciones": [
+        "nd_2026-12-03_0001",
+        "nd_2026-12-03_0004"
+      ]
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-01\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Camerún\", \"Cisjordania\", \"Estados Unidos\", \"Hawái\", \"Los Ángeles\", \"Washington\", \"Yemen\", \"sur de California\"]\npaises: [\"Camerún\", \"Estados Unidos\", \"Israel\", \"Palestina\", \"Yemen\"]\nentidades: [\"Bloom Energy\", \"Congreso de EE. UU.\", \"Cámara de Representantes de EE. UU.\", \"EIA\", \"FAO\", \"Gobierno de Yemen\", \"Iglesias cristianas\", \"Justicia de EE. UU.\", \"Los Angeles County Museum of Art (LACMA)\", \"Los Angeles Unified Schools\", \"Los Angeles Zoo\", \"National Weather Service (NWS)\", \"Organización Internacional para las Migraciones (OIM)\", \"Partido Demócrata\", \"Reserva Federal\", \"Senado de EE. UU.\", \"Six Flags Magic Mountain\", \"SpaceX\", \"Universal Studios Hollywood\"]\ntemas: [\"El Niño\", \"Hutíes\", \"Senado\", \"acciones\", \"acuerdo empresarial\", \"agricultura\", \"archivos Epstein\", \"banca\", \"calentamiento global\", \"cambio climático\", \"colonos\", \"combustible\", \"conflicto\", \"deportación\", \"derechos humanos\", \"dietas saludables\", \"energía\", \"evacuación\", \"gobierno\", \"importaciones\", \"infraestructura\", \"infraestructura financiera\", \"inundación\", \"justicia\", \"liderazgo\", \"migración\", \"permisos\", \"política\", \"política pública\", \"refinería\", \"rescate\", \"tecnología\", \"tormenta\", \"transferencias\", \"transparencia\", \"violencia\"]\nbucles_activos: []\ncorte: \"2026-12-01T23:16:18.930111+00:00\"\ninicio_ventana: \"2026-11-30T23:16:18.930111+00:00\"\nestado: \"análisis pendiente\"\n---\n\n# Pulso Global — 2026-12-01\n\n## Resumen del día\n\nanálisis pendiente\n\nVentana de 24 horas hasta 2026-12-01T23:16:18.930111+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, esa, usda, boe, dw-es, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_afff1e5874\"></a>\n1. Tormenta potente causa inundaciones y rescates en el sur de California — Una tormenta en el sur de California provoca lluvias intensas, inundaciones, rescates y el cierre temporal de sitios como Universal Studios y el zoológico de Los Ángeles. — [The Guardian, Tue, 01 Dec 2026 23:04:45 GMT](https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates) · medio.\n\n<a id=\"ev_c1512bdf2b\"></a>\n2. Varias personas atrapadas en aguas de inundación durante tormenta en el sur de California — Durante una poderosa tormenta de invierno en Los Ángeles, múltiples personas quedan atrapadas en aguas de inundación y se emiten órdenes de evacuación. — [The Guardian · Medio ambiente, Tue, 01 Dec 2026 16:34:51 GMT](https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california) · medio.\n\n<a id=\"ev_108b557dea\"></a>\n3. El calentamiento global hace que el actual fenómeno de El Niño sea seis veces más probable e intenso — Un estudio revela que la crisis climática ha aumentado seis veces la probabilidad y la intensidad del actual fenómeno de El Niño comparado con un clima preindustrial. — [The Guardian · Medio ambiente, Tue, 01 Dec 2026 13:01:01 GMT](https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds) · medio.\n\n## 2. Tecnología\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_3951140c50\"></a>\n1. Hawái importa combustible para complementar su única refinería de petróleo — Debido a su limitada capacidad de refinación y aislamiento geográfico, Hawái depende de importaciones marítimas para el suministro de crudo y combustibles. — [EIA, Tue, 1 Dec 2026  09:00:00 EST](https://www.eia.gov/todayinenergy/detail.php?id=68545) · oficial.\n\n<a id=\"ev_312b9f845e\"></a>\n2. La FAO pide un cambio de política en los sistemas agrícolas para apoyar dietas saludables — La FAO solicita reformar los sistemas agrícolas para promover dietas saludables, mejorando la nutrición global y sostenibilidad. — [FAO, Tue, 01 Dec 2026 12:00:00 Z](https://www.fao.org/newsroom/detail/fao-report-calls-for-policy-shift-in-agriculture-systems-to-support-healthy-diets/en) · oficial.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_0f6635c141\"></a>\n1. La Cámara de Representantes de EE. UU. aprueba proyecto de ley de permisos energéticos apoyado por Trump — La Cámara de Representantes avanza con la ley BAJA para reformar permisos federales y acelerar proyectos energéticos e infraestructura. — [The Guardian · Medio ambiente, Tue, 01 Dec 2026 20:09:20 GMT](https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries) · medio.\n\n<a id=\"ev_03abb9b47c\"></a>\n2. Ley de transparencia de archivos Epstein reforzada por la Cámara de Representantes — La Cámara aprueba una ley para fortalecer la divulgación y cumplimiento de la Ley de Transparencia de Archivos Epstein, permitiendo acciones legales contra el DOJ. — [CNBC, Tue, 01 Dec 2026 23:04:20 GMT](https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html) · medio.\n\n## 5. Geopolítica\n\n<a id=\"ev_78ea99db9f\"></a>\n1. Chuck Schumer gana reelección como líder de mayoría en el Senado de EE. UU. — Tras superar un desafío progresista, Schumer consolida su rol como líder de mayoría demócrata en el Senado, donde tendrán 56 escaños. — [The Guardian, Tue, 01 Dec 2026 23:04:43 GMT](https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates) · medio.\n\n<a id=\"ev_5956e62980\"></a>\n2. Fuerzas gubernamentales yemeníes atacan territorio controlado por hutíes — El gobierno yemení intensifica conflicto con fuerzas hutíes en varios frentes, haciendo un llamado a la unidad nacional. — [Al Jazeera, Tue, 01 Dec 2026 22:58:14 +0000](https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss) · medio.\n\n<a id=\"ev_0622873797\"></a>\n3. Colonos israelíes atacan y vandalizan iglesias y vehículo en Cisjordania — Colonos en Cisjordania incendian dos iglesias, vandalizan un monasterio y un vehículo, con graffitis que llaman a la guerra. — [France 24, Tue, 01 Dec 2026 22:38:03 GMT](https://www.france24.com/es/video/20261201-colonos-israel%C3%ADes-atacan-y-vandalizan-dos-iglesias-un-monasterio-y-un-veh%C3%ADculo-en-cisjordania) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_a92d3f88e4\"></a>\n1. Las acciones de Bloom Energy suben ante posible acuerdo con SpaceX — Bloom Energy se beneficia en bolsa por un posible acuerdo con SpaceX que podría generar ventas de 15 mil millones de dólares. — [MarketWatch, Tue, 01 Dec 2026 21:27:00 GMT](https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories) · medio.\n\n<a id=\"ev_f93a3b958c\"></a>\n2. La Reserva Federal permite a bancos usar intermediarios para transferencias instantáneas — La Fed autorizó a bancos y cooperativas de crédito estadounidenses a usar intermediarios para transferencias instantáneas a través de FedNow®. — [Reserva Federal, Tue, 1 Dec 2026 21:00:00 GMT](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm) · oficial.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_dd12900565\"></a>\n1. ONU anuncia fin del apoyo a migrantes deportados de EE. UU. a Camerún — La OIM anuncia que dejará de apoyar a migrantes deportados a Camerún tras negativa del país a mejorar condiciones. — [BBC News, Tue, 01 Dec 2026 19:24:34 GMT](https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\nanálisis pendiente\n\n### Flujos\n\n- Presión Climática: análisis pendiente\n- Palanca Geopolítica: análisis pendiente\n- Flujos de Recursos: análisis pendiente\n- Flujos Cibernéticos y de Datos: análisis pendiente\n\n### Bucles críticos\n\n- Escasez de Recursos: análisis pendiente\n- Armamentización de la Cadena de Suministro: análisis pendiente\n- Impacto Societal y Financiero: análisis pendiente\n\n## Señales a vigilar\n\nanálisis pendiente\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Disponible | 0 | 2026-11-24T19:25:33+00:00 |\n| OpenAI | oficial | Disponible | 1 | 2026-12-01T16:30:00+00:00 |\n| NASA | oficial | Disponible | 5 | 2026-12-01T20:00:48+00:00 |\n| CISA | oficial | Disponible | 3 | 2026-12-01T12:00:00+00:00 |\n| EIA | oficial | Disponible | 1 | 2026-12-01T14:00:00+00:00 |\n| FAO | oficial | Disponible | 1 | 2026-12-01T12:00:00+00:00 |\n| OMC | oficial | Disponible | 0 | 2026-11-30T00:00:00+00:00 |\n| ONU | oficial | Disponible | 2 | 2026-12-01T12:00:00+00:00 |\n| Reserva Federal | oficial | Disponible | 1 | 2026-12-01T21:00:00+00:00 |\n| BCE | oficial | Disponible | 1 | 2026-12-01T08:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU (inglés) | oficial | Disponible | 4 | 2026-12-01T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Disponible | 0 | Sin fecha verificable |\n| Google | oficial | Disponible | 9 | 2026-12-01T19:00:00+00:00 |\n| Microsoft | oficial | Disponible | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Disponible | 1 | 2026-12-01T15:00:37+00:00 |\n| Apple | oficial | Disponible | 0 | Sin fecha verificable |\n| NIST | oficial | Disponible | 0 | 2026-11-19T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | No disponible | 0 | Sin fecha verificable |\n| NOAA NCEI | oficial | Disponible | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Disponible | 0 | 2026-12-02T11:09:57+00:00 |\n| NASA · Comunicados | oficial | Disponible | 5 | 2026-12-01T20:00:48+00:00 |\n| Departamento de Agricultura de EE. UU. | oficial | No disponible | 0 | Sin fecha verificable |\n| Comisión Europea · Comercio | oficial | Disponible | 0 | 2026-11-25T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Disponible | 0 | 2026-11-25T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | No disponible | 0 | Sin fecha verificable |\n| Banco de Japón | oficial | Disponible | 0 | 2026-12-01T07:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Disponible | 0 | 2026-11-17T16:19:12+00:00 |\n| BBC News | medio | Disponible | 18 | 2026-12-01T22:32:29+00:00 |\n| BBC Mundo | medio | Disponible | 16 | 2026-12-01T22:52:32+00:00 |\n| CNN | medio | Disponible | 153 | 2026-12-01T23:13:25.217000+00:00 |\n| Deutsche Welle | medio | No disponible | 0 | Sin fecha verificable |\n| France 24 | medio | Disponible | 24 | 2026-12-01T22:38:03+00:00 |\n| The Guardian | medio | Disponible | 30 | 2026-12-01T23:04:45+00:00 |\n| Al Jazeera | medio | Disponible | 25 | 2026-12-01T22:58:14+00:00 |\n| El País | medio | Disponible | 10 | 2026-12-01T19:38:38+00:00 |\n| CNBC | medio | Disponible | 30 | 2026-12-01T23:11:45+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Disponible | 0 | 2026-11-04T09:13:55+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Disponible | 10 | 2026-12-01T22:55:00+00:00 |\n| The Guardian · Medio ambiente | medio | Disponible | 10 | 2026-12-01T22:51:19+00:00 |\n| BBC · Tecnología | medio | Disponible | 5 | 2026-12-01T21:10:26+00:00 |\n| BBC · Economía | medio | Disponible | 13 | 2026-12-01T22:23:25+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-01\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Camerún\", \"Cisjordania\", \"Estados Unidos\", \"Hawái\", \"Los Ángeles\", \"Washington\", \"Yemen\", \"sur de California\"]\npaises: [\"Camerún\", \"Estados Unidos\", \"Israel\", \"Palestina\", \"Yemen\"]\nentidades: [\"Bloom Energy\", \"Congreso de EE. UU.\", \"Cámara de Representantes de EE. UU.\", \"EIA\", \"FAO\", \"Gobierno de Yemen\", \"Iglesias cristianas\", \"Justicia de EE. UU.\", \"Los Angeles County Museum of Art (LACMA)\", \"Los Angeles Unified Schools\", \"Los Angeles Zoo\", \"National Weather Service (NWS)\", \"Organización Internacional para las Migraciones (OIM)\", \"Partido Demócrata\", \"Reserva Federal\", \"Senado de EE. UU.\", \"Six Flags Magic Mountain\", \"SpaceX\", \"Universal Studios Hollywood\"]\ntemas: [\"El Niño\", \"Hutíes\", \"Senado\", \"acciones\", \"acuerdo empresarial\", \"agricultura\", \"archivos Epstein\", \"banca\", \"calentamiento global\", \"cambio climático\", \"colonos\", \"combustible\", \"conflicto\", \"deportación\", \"derechos humanos\", \"dietas saludables\", \"energía\", \"evacuación\", \"gobierno\", \"importaciones\", \"infraestructura\", \"infraestructura financiera\", \"inundación\", \"justicia\", \"liderazgo\", \"migración\", \"permisos\", \"política\", \"política pública\", \"refinería\", \"rescate\", \"tecnología\", \"tormenta\", \"transferencias\", \"transparencia\", \"violencia\"]\nbucles_activos: []\ncorte: \"2026-12-01T23:16:18.930111+00:00\"\ninicio_ventana: \"2026-11-30T23:16:18.930111+00:00\"\nestado: \"análisis pendiente\"\n```\n",
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-03\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\"]\nlugares: [\"Atlántico\", \"Estación Espacial Internacional\", \"Estados Unidos\", \"Grandes Llanuras\", \"Marte\"]\npaises: [\"Estados Unidos\"]\nentidades: [\"CSA\", \"Intuit\", \"Johns Hopkins University\", \"Meta Lab\", \"Muse\", \"NASA\", \"NOAA Centro Nacional de Huracanes\", \"OpenAI\"]\ntemas: [\"IA\", \"asentamientos\", \"automatización\", \"ciberseguridad\", \"creatividad\", \"dispositivo\", \"energía solar\", \"espacio\", \"exploración espacial\", \"geología marciana\", \"historia\", \"huracanes\", \"paneles solares\", \"temporada climática\"]\nbucles_activos: []\ncorte: \"2026-12-03T15:54:53.336909+00:00\"\ninicio_ventana: \"2026-12-02T15:54:53.336909+00:00\"\nestado: \"análisis pendiente\"\n---\n\n# Pulso Global — 2026-12-03\n\n## Resumen del día\n\nanálisis pendiente\n\nVentana de 24 horas hasta 2026-12-03T15:54:53.336909+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, esa, usda, dw-es, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_6fc6f39551\"></a>\n1. Temporada de huracanes en el Atlántico va del 1 de junio al 30 de noviembre — La NOAA confirma que la temporada oficial de huracanes en el Atlántico abarca desde el 1 de junio hasta el 30 de noviembre. — [NOAA · Centro Nacional de Huracanes, Thu, 03 Dec 2026 15:50:28 GMT](https://www.nhc.noaa.gov/) · oficial.\n\n## 2. Tecnología\n\n<a id=\"ev_b672b60b0e\"></a>\n1. Astronauta instala último panel solar IROSA en la Estación Espacial Internacional — El astronauta de la NASA Anil Menon instaló el último panel solar IROSA aumentando la potencia disponible de la EEI en más de 160 kW. — [NASA, Thu, 03 Dec 2026 15:40:36 +0000](https://www.nasa.gov/image-article/astronaut-installs-irosa/) · oficial.\n\n<a id=\"ev_ee6f9e57de\"></a>\n2. Muse Charm, el primer dispositivo para comunicarse con tu musa, ya a la venta — Muse Charm, dispositivo que ayuda a comunicarse con la musa, ya está disponible para compra en tiendas Muse y Meta Lab. — [Meta, Thu, 03 Dec 2026 14:00:27 +0000](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) · oficial.\n\n<a id=\"ev_eabcb2c785\"></a>\n3. Intuit y OpenAI lanzan NightFalcon para asegurar flujos de trabajo complejos — NightFalcon combina contexto empresarial de Intuit con capacidades cibernéticas de OpenAI para automatizar investigaciones y guiar remedios. — [OpenAI, Thu, 03 Dec 2026 14:00:00 GMT](https://openai.com/business/customer-stories/intuit) · oficial.\n\n<a id=\"ev_53fd511ec6\"></a>\n4. Primera reclamación de tierras en EE. UU. modelada en cuadrícula rectangular del Gran Llanura — La cuadrícula rectangular en partes de las Grandes Llanuras de EE. UU. deriva en parte de la Ley de Asentamientos de 1862. — [NASA, Thu, 03 Dec 2026 05:01:00 +0000](https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/) · oficial.\n\n<a id=\"ev_568d11d495\"></a>\n5. Curiosity investiga capas de buttes en Marte — El rover Curiosity dedicó tiempo a fotografiar buttes estratificados y capturar panorámicas para contexto en Marte. — [NASA, Thu, 03 Dec 2026 07:12:31 +0000](https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/) · oficial.\n\n## 3. Recursos Naturales\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 4. Cadenas de Suministro\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 5. Geopolítica\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 6. Finanzas y Seguros\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 7. Demografía y Migraciones\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\nanálisis pendiente\n\n### Flujos\n\n- Presión Climática: análisis pendiente\n- Palanca Geopolítica: análisis pendiente\n- Flujos de Recursos: análisis pendiente\n- Flujos Cibernéticos y de Datos: análisis pendiente\n\n### Bucles críticos\n\n- Escasez de Recursos: análisis pendiente\n- Armamentización de la Cadena de Suministro: análisis pendiente\n- Impacto Societal y Financiero: análisis pendiente\n\n## Señales a vigilar\n\nanálisis pendiente\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Disponible | 1 | 2026-12-02T16:45:23+00:00 |\n| OpenAI | oficial | Disponible | 3 | 2026-12-03T14:00:00+00:00 |\n| NASA | oficial | Disponible | 9 | 2026-12-03T15:40:36+00:00 |\n| CISA | oficial | Disponible | 0 | 2026-12-02T12:00:00+00:00 |\n| EIA | oficial | Disponible | 0 | 2026-12-02T14:00:00+00:00 |\n| FAO | oficial | Disponible | 2 | 2026-12-03T12:00:00+00:00 |\n| OMC | oficial | Disponible | 0 | 2026-11-30T00:00:00+00:00 |\n| ONU | oficial | Disponible | 0 | 2026-12-02T12:00:00+00:00 |\n| Reserva Federal | oficial | Disponible | 0 | 2026-12-01T21:00:00+00:00 |\n| BCE | oficial | Disponible | 2 | 2026-12-02T17:30:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU (inglés) | oficial | Disponible | 4 | 2026-12-03T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Disponible | 0 | Sin fecha verificable |\n| Google | oficial | Disponible | 4 | 2026-12-02T17:00:00+00:00 |\n| Microsoft | oficial | Disponible | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Disponible | 2 | 2026-12-03T14:00:27+00:00 |\n| Apple | oficial | Disponible | 0 | Sin fecha verificable |\n| NIST | oficial | Disponible | 0 | 2026-12-02T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | No disponible | 0 | Sin fecha verificable |\n| NOAA NCEI | oficial | Disponible | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Disponible | 1 | 2026-12-03T15:50:28+00:00 |\n| NASA · Comunicados | oficial | Disponible | 8 | 2026-12-03T07:56:43+00:00 |\n| Departamento de Agricultura de EE. UU. | oficial | No disponible | 0 | Sin fecha verificable |\n| Comisión Europea · Comercio | oficial | Disponible | 0 | 2026-11-25T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Disponible | 1 | 2026-12-03T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Disponible | 0 | 2026-12-01T13:17:16+00:00 |\n| Banco de Japón | oficial | Disponible | 0 | 2026-12-02T23:50:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Disponible | 0 | 2026-11-17T16:19:12+00:00 |\n| BBC News | medio | Disponible | 24 | 2026-12-03T15:17:53+00:00 |\n| BBC Mundo | medio | Disponible | 13 | 2026-12-03T15:16:24+00:00 |\n| CNN | medio | Disponible | 83 | 2026-12-03T15:48:27.010000+00:00 |\n| Deutsche Welle | medio | No disponible | 0 | Sin fecha verificable |\n| France 24 | medio | Disponible | 24 | 2026-12-03T15:08:08+00:00 |\n| The Guardian | medio | Disponible | 35 | 2026-12-03T15:39:28+00:00 |\n| Al Jazeera | medio | Disponible | 25 | 2026-12-03T15:35:08+00:00 |\n| El País | medio | Disponible | 13 | 2026-12-03T15:42:57+00:00 |\n| CNBC | medio | Disponible | 30 | 2026-12-03T15:49:33+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Disponible | 0 | 2026-11-04T09:13:55+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Disponible | 10 | 2026-12-03T15:45:00+00:00 |\n| The Guardian · Medio ambiente | medio | Disponible | 11 | 2026-12-03T13:01:50+00:00 |\n| BBC · Tecnología | medio | Disponible | 8 | 2026-12-03T14:55:41+00:00 |\n| BBC · Economía | medio | Disponible | 18 | 2026-12-03T15:17:00+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-03\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\"]\nlugares: [\"Atlántico\", \"Estación Espacial Internacional\", \"Estados Unidos\", \"Grandes Llanuras\", \"Marte\"]\npaises: [\"Estados Unidos\"]\nentidades: [\"CSA\", \"Intuit\", \"Johns Hopkins University\", \"Meta Lab\", \"Muse\", \"NASA\", \"NOAA Centro Nacional de Huracanes\", \"OpenAI\"]\ntemas: [\"IA\", \"asentamientos\", \"automatización\", \"ciberseguridad\", \"creatividad\", \"dispositivo\", \"energía solar\", \"espacio\", \"exploración espacial\", \"geología marciana\", \"historia\", \"huracanes\", \"paneles solares\", \"temporada climática\"]\nbucles_activos: []\ncorte: \"2026-12-03T15:54:53.336909+00:00\"\ninicio_ventana: \"2026-12-02T15:54:53.336909+00:00\"\nestado: \"análisis pendiente\"\n```\n",
   "nexo": null,
   "cobertura": {
     "noaa": {
@@ -559,17 +278,17 @@
       "fuente": "NOAA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-24T19:25:33+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-02T16:45:23+00:00",
+      "recientes": 1
     },
     "openai": {
       "ok": true,
-      "piezas": 1434,
+      "piezas": 1442,
       "fuente": "OpenAI",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T16:30:00+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-03T14:00:00+00:00",
+      "recientes": 3
     },
     "nasa": {
       "ok": true,
@@ -577,8 +296,8 @@
       "fuente": "NASA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T20:00:48+00:00",
-      "recientes": 5
+      "ultima_publicacion": "2026-12-03T15:40:36+00:00",
+      "recientes": 9
     },
     "cisa": {
       "ok": true,
@@ -586,26 +305,26 @@
       "fuente": "CISA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T12:00:00+00:00",
-      "recientes": 3
+      "ultima_publicacion": "2026-12-02T12:00:00+00:00",
+      "recientes": 0
     },
     "eia": {
       "ok": true,
-      "piezas": 13,
+      "piezas": 14,
       "fuente": "EIA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T14:00:00+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-02T14:00:00+00:00",
+      "recientes": 0
     },
     "fao": {
       "ok": true,
-      "piezas": 18,
+      "piezas": 22,
       "fuente": "FAO",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T12:00:00+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-03T12:00:00+00:00",
+      "recientes": 2
     },
     "wto": {
       "ok": true,
@@ -622,8 +341,8 @@
       "fuente": "ONU",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T12:00:00+00:00",
-      "recientes": 2
+      "ultima_publicacion": "2026-12-02T12:00:00+00:00",
+      "recientes": 0
     },
     "fed": {
       "ok": true,
@@ -632,7 +351,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-01T21:00:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "ecb": {
       "ok": true,
@@ -640,8 +359,8 @@
       "fuente": "BCE",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T08:00:00+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-02T17:30:00+00:00",
+      "recientes": 2
     },
     "imf": {
       "ok": false,
@@ -676,7 +395,7 @@
       "fuente": "ONU (inglés)",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T12:00:00+00:00",
+      "ultima_publicacion": "2026-12-03T12:00:00+00:00",
       "recientes": 4
     },
     "consilium": {
@@ -694,8 +413,8 @@
       "fuente": "Google",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T19:00:00+00:00",
-      "recientes": 9
+      "ultima_publicacion": "2026-12-02T17:00:00+00:00",
+      "recientes": 4
     },
     "microsoft": {
       "ok": true,
@@ -712,8 +431,8 @@
       "fuente": "Meta",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T15:00:37+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-03T14:00:27+00:00",
+      "recientes": 2
     },
     "apple": {
       "ok": true,
@@ -730,7 +449,7 @@
       "fuente": "NIST",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-19T12:00:00+00:00",
+      "ultima_publicacion": "2026-12-02T12:00:00+00:00",
       "recientes": 0
     },
     "esa": {
@@ -753,12 +472,12 @@
     },
     "noaa-nhc": {
       "ok": true,
-      "piezas": 2,
+      "piezas": 1,
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-02T11:09:57+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-03T15:50:28+00:00",
+      "recientes": 1
     },
     "nasa-releases": {
       "ok": true,
@@ -766,8 +485,8 @@
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T20:00:48+00:00",
-      "recientes": 5
+      "ultima_publicacion": "2026-12-03T07:56:43+00:00",
+      "recientes": 8
     },
     "usda": {
       "ok": false,
@@ -789,29 +508,29 @@
     },
     "bis": {
       "ok": true,
-      "piezas": 3,
+      "piezas": 4,
       "fuente": "Banco de Pagos Internacionales",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-25T00:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-03T00:00:00+00:00",
+      "recientes": 1
     },
     "boe": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 50,
       "fuente": "Banco de Inglaterra",
       "tipo": "oficial",
-      "error": "El canal no devolvió documentos",
-      "ultima_publicacion": null,
+      "error": "",
+      "ultima_publicacion": "2026-12-01T13:17:16+00:00",
       "recientes": 0
     },
     "boj": {
       "ok": true,
-      "piezas": 43,
+      "piezas": 47,
       "fuente": "Banco de Japón",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T07:00:00+00:00",
+      "ultima_publicacion": "2026-12-02T23:50:00+00:00",
       "recientes": 0
     },
     "census": {
@@ -825,12 +544,12 @@
     },
     "bbc-world": {
       "ok": true,
-      "piezas": 25,
+      "piezas": 35,
       "fuente": "BBC News",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T22:32:29+00:00",
-      "recientes": 18
+      "ultima_publicacion": "2026-12-03T15:17:53+00:00",
+      "recientes": 24
     },
     "bbc-mundo": {
       "ok": true,
@@ -838,17 +557,17 @@
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T22:52:32+00:00",
-      "recientes": 16
+      "ultima_publicacion": "2026-12-03T15:16:24+00:00",
+      "recientes": 13
     },
     "cnn": {
       "ok": true,
-      "piezas": 265,
+      "piezas": 244,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T23:13:25.217000+00:00",
-      "recientes": 153
+      "ultima_publicacion": "2026-12-03T15:48:27.010000+00:00",
+      "recientes": 83
     },
     "dw-es": {
       "ok": false,
@@ -865,7 +584,7 @@
       "fuente": "France 24",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T22:38:03+00:00",
+      "ultima_publicacion": "2026-12-03T15:08:08+00:00",
       "recientes": 24
     },
     "guardian": {
@@ -874,8 +593,8 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T23:04:45+00:00",
-      "recientes": 30
+      "ultima_publicacion": "2026-12-03T15:39:28+00:00",
+      "recientes": 35
     },
     "aljazeera": {
       "ok": true,
@@ -883,17 +602,17 @@
       "fuente": "Al Jazeera",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T22:58:14+00:00",
+      "ultima_publicacion": "2026-12-03T15:35:08+00:00",
       "recientes": 25
     },
     "elpais": {
       "ok": true,
-      "piezas": 23,
+      "piezas": 24,
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T19:38:38+00:00",
-      "recientes": 10
+      "ultima_publicacion": "2026-12-03T15:42:57+00:00",
+      "recientes": 13
     },
     "cnbc": {
       "ok": true,
@@ -901,7 +620,7 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T23:11:45+00:00",
+      "ultima_publicacion": "2026-12-03T15:49:33+00:00",
       "recientes": 30
     },
     "reuters": {
@@ -937,7 +656,7 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T22:55:00+00:00",
+      "ultima_publicacion": "2026-12-03T15:45:00+00:00",
       "recientes": 10
     },
     "guardian-environment": {
@@ -946,8 +665,8 @@
       "fuente": "The Guardian · Medio ambiente",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T22:51:19+00:00",
-      "recientes": 10
+      "ultima_publicacion": "2026-12-03T13:01:50+00:00",
+      "recientes": 11
     },
     "bbc-tech": {
       "ok": true,
@@ -955,17 +674,17 @@
       "fuente": "BBC · Tecnología",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T21:10:26+00:00",
-      "recientes": 5
+      "ultima_publicacion": "2026-12-03T14:55:41+00:00",
+      "recientes": 8
     },
     "bbc-business": {
       "ok": true,
-      "piezas": 55,
+      "piezas": 56,
       "fuente": "BBC · Economía",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-01T22:23:25+00:00",
-      "recientes": 13
+      "ultima_publicacion": "2026-12-03T15:17:00+00:00",
+      "recientes": 18
     }
   }
 }
