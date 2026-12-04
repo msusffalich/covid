@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-03
-nodos: 39
+actualizado: 2026-12-04
+nodos: 37
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-04. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, los eventos climáticos extremos, como la intensificación del fenómeno de El Niño y tormentas severas en California, han destacado la creciente influencia del calentamiento global. Se observa un aumento en la monitorización y detección temprana de incendios forestales mediante tecnología avanzada, mientras continúan los debates estancados sobre el petróleo en cumbres climáticas internacionales. Además, se han registrado temperaturas globales consistentemente por encima de los niveles preindustriales, lo que refleja una aceleración preocupante del cambio climático.
+Durante los últimos días se ha observado una intensificación de los impactos del cambio climático, evidenciada por las temperaturas globales que superan los 2 °C por encima de niveles preindustriales y fenómenos extremos como El Niño más intenso, tormentas y huracanes terminando la temporada sin nuevos ciclones en el Atlántico, pero con inundaciones significativas en regiones como Gaza y California. La atención también se ha centrado en avances tecnológicos para la detección temprana de incendios forestales, reflejando una creciente adaptación ante eventos climáticos adversos. En conjunto, el periodo muestra un incremento en la frecuencia e intensidad de eventos climáticos extremos, acompañado de esfuerzos para mitigar sus efectos.
 
 ## Trend summary (EN)
-Over the period, extreme climate events such as the intensified El Niño phenomenon and severe storms in California have underscored the growing influence of global warming. There has been an increase in monitoring and early detection of wildfires through advanced technology, while stalled debates on fossil fuels continue at international climate summits. Furthermore, consistently above-preindustrial global temperatures have been recorded, reflecting a concerning acceleration of climate change.
+In recent days, there has been an intensification of climate change impacts, highlighted by global temperatures exceeding 2 °C above pre-industrial levels and extreme phenomena such as a stronger El Niño, storms, and the conclusion of the Atlantic hurricane season without new cyclones. Significant flooding occurred in regions like Gaza and California. Attention has also been given to technological advancements for early wildfire detection, reflecting growing adaptation to adverse climate events. Overall, the period shows an increase in the frequency and intensity of extreme weather events alongside efforts to mitigate their effects.
 
 > [!note] Estado actual
-> El estado más reciente muestra avances en la detección temprana de incendios forestales por parte de NOAA, mientras la temporada de huracanes ha finalizado oficialmente sin ciclones tropicales activos en el Atlántico.
+> Actualmente, el impacto climático se manifiesta con inundaciones severas en Gaza y California, mientras la temporada de huracanes en el Atlántico ha finalizado sin nuevas formaciones ciclónicas.
 
-## Nodos recientes (39 en la ventana)
+## Nodos recientes (37 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-04 | 70 | K0 | Inundaciones en Gaza agravan situación de miles de desplazados p |
+| 2026-12-04 | 40 | K1 | Temporada de huracanes en el Atlántico cerró el 30 de noviembre |
 | 2026-12-03 | 60 | K1 | NOAA avanza en la detección futura de incendios forestales |
 | 2026-12-03 | 30 | K1 | Temporada de huracanes en el Atlántico finalizó el 30 de noviemb |
 | 2026-12-01 | 85 | K1 | El calentamiento global hace que el actual fenómeno de El Niño s |
@@ -34,7 +36,5 @@ Over the period, extreme climate events such as the intensified El Niño phenome
 | 2026-11-26 | 85 | K1 | Mundo registra seis días consecutivos con temperaturas 2°C por e |
 | 2026-11-25 | 90 | K1 | Mundo registra seis días consecutivos con temperaturas 2 °C por  |
 | 2026-11-25 | 85 | K1 | Cierre de playas en California debido a mareas récord y riesgo d |
-| 2026-11-25 | 60 | K0 | Zonas costeras en Inglaterra con riesgo de erosión recibirán £11 |
-| 2026-11-24 | 85 | K1 | COP31 sin acuerdo: el petróleo tumba la cumbre del clima |
 
 [[Global Brain — Inicio|← Inicio]]

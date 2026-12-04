@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-12-03
-nodos: 10
+actualizado: 2026-12-04
+nodos: 9
 origen: global-pulse
 ---
 # Tendencia automatica — Iran vs. EE.UU.
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-04. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Irán y Estados Unidos se ha intensificado con ataques yihadistas y uso de tecnología avanzada como chips Nvidia en satélites iraníes que atacaron bases militares estadounidenses. Paralelamente, la coalición liderada por Arabia Saudita continúa enfrentándose a fuerzas hutíes respaldadas por Irán en Yemen, agravando la crisis humanitaria y amenazando rutas de ayuda. Estados Unidos mantiene una postura firme sin buscar acuerdos, mientras la región experimenta impactos ambientales y militares crecientes.
+Durante el periodo, el conflicto entre Irán y Estados Unidos se ha intensificado y ampliado, destacándose el uso de tecnología avanzada como chips Nvidia para la IA de satélites iraníes en ataques contra bases militares estadounidenses. Paralelamente, el conflicto en Yemen, con fuerzas hutíes apoyadas por Irán enfrentándose a coaliciones lideradas por Arabia Saudita y el gobierno yemení, ha escalado, afectando la seguridad y la situación humanitaria en la región, incluyendo amenazas a puertos estratégicos y corredores de ayuda. Además, el impacto ambiental en el Golfo Pérsico por la guerra se ha hecho más visible debido a la contaminación petrolera.
 
 ## Trend summary (EN)
-In recent weeks, the conflict between Iran and the United States has escalated with militant attacks and the use of advanced technology such as Nvidia chips in Iranian satellites targeting US military bases. Meanwhile, the Saudi-led coalition continues to confront Iran-backed Houthi forces in Yemen, exacerbating the humanitarian crisis and threatening aid routes. The United States maintains a firm stance without seeking agreements, while the region faces increasing environmental and military impacts.
+During the period, the conflict between Iran and the United States has intensified and expanded, highlighting the use of advanced technology such as Nvidia chips for AI in Iranian satellites involved in attacks on U.S. military bases. Simultaneously, the conflict in Yemen, with Houthi forces backed by Iran facing Saudi-led coalitions and the Yemeni government, has escalated, affecting security and the humanitarian situation in the region, including threats to strategic ports and aid corridors. Furthermore, environmental impact in the Persian Gulf has become more apparent due to oil contamination caused by the war.
 
 > [!note] Estado actual
-> Documentos recientes revelan que chips de Nvidia fueron utilizados en la inteligencia artificial de un satélite iraní que atacó bases militares estadounidenses.
+> Los documentos recientes confirman el uso de chips Nvidia en IA de satélites iraníes que atacaron bases militares estadounidenses.
 
-## Nodos recientes (10 en la ventana)
+## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-03 | 80 | K2 | Chips de Nvidia usados para entrenar IA de satélite iraní que at |
@@ -33,6 +33,5 @@ In recent weeks, the conflict between Iran and the United States has escalated w
 | 2026-11-25 | 60 | K0 | Zonas costeras en Inglaterra con riesgo de erosión recibirán £11 |
 | 2026-11-21 | 50 | K1 | Vida en la ciudad sitiada yemení de Taiz |
 | 2026-11-20 | 75 | K1 | Conflicto en Irán provoca contaminación ambiental en el Golfo Pé |
-| 2026-11-12 | 55 | K1 | Trump dice que EE. UU. 'no necesita un acuerdo' con Irán |
 
 [[Global Brain — Inicio|← Inicio]]

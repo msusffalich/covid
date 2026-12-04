@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-03
-nodos: 21
+actualizado: 2026-12-04
+nodos: 19
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-04. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Rusia y Ucrania se ha intensificado con ataques militares que incluyen bombardeos en Kiev y ataques de drones en zonas como Libia y el golfo de Finlandia. Paralelamente, las tensiones internacionales escalan con incidentes en Polonia y acusaciones cruzadas entre Moscú y Estonia. Mientras tanto, en el ámbito político y económico, la Unión Europea enfrenta divisiones internas sobre el apoyo financiero a Ucrania y ocurren reuniones diplomáticas históricas que buscan influir en la paz internacional.
+Durante las últimas semanas, el conflicto entre Rusia y Ucrania ha escalado en intensidad y alcance, con ataques directos que alcanzan infraestructuras civiles y territorios de terceros países como Polonia y Libia. Paralelamente, la guerra ha generado repercusiones políticas y económicas notables, evidenciadas en las tensiones dentro de la Unión Europea sobre el apoyo financiero a Ucrania y la revelación de enormes pérdidas humanas en Rusia. Además, se han producido encuentros diplomáticos relevantes entre líderes mundiales que podrían influir en el desarrollo del conflicto.
 
 ## Trend summary (EN)
-In recent weeks, the Russia-Ukraine conflict has escalated with military attacks including bombings in Kyiv and drone strikes in areas such as Libya and the Gulf of Finland. Meanwhile, international tensions rise with incidents in Poland and mutual accusations between Moscow and Estonia. Concurrently, within political and economic spheres, the European Union experiences internal divisions over financial support to Ukraine, and historic diplomatic meetings are held aiming to impact international peace.
+In recent weeks, the conflict between Russia and Ukraine has intensified and expanded, with direct attacks hitting civilian infrastructures and third-party territories such as Poland and Libya. Concurrently, the war has caused notable political and economic repercussions, reflected in tensions within the European Union over financial aid to Ukraine and the disclosure of massive human losses in Russia. Furthermore, significant diplomatic meetings among world leaders have taken place that could influence the conflict's trajectory.
 
 > [!note] Estado actual
-> El conflicto sigue activo con ataques recientes en Kiev y el área del estrecho de Kerch, mientras persiste la tensión internacional y la disputa política en torno al apoyo a Ucrania.
+> Actualmente, Rusia mantiene ataques continuos en Kiev, mientras que Ucrania afirma extender operaciones militares fuera de su territorio, en medio de una escalada regional y tensiones internacionales crecientes.
 
-## Nodos recientes (21 en la ventana)
+## Nodos recientes (19 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-03 | 85 | K0 | Rusia bombardea centro comercial en Kiev durante tercer día cons |

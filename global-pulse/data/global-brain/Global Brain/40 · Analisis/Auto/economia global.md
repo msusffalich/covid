@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-03
-nodos: 36
+actualizado: 2026-12-04
+nodos: 33
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-03. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-04. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, la economía global mostró tensiones crecientes principalmente por factores geopolíticos y comerciales, como los ataques en Medio Oriente que subieron los precios del petróleo y las amenazas de nuevos aranceles por parte de EE.UU., lo que generó respuestas inmediatas de China y aumento en la volatilidad de los mercados energéticos. Paralelamente, hubo movimientos significativos en sectores específicos, con acuerdos y acciones corporativas que reflejan adaptación a este contexto, mientras las preocupaciones ambientales y alimentarias emergieron como temas de importancia a largo plazo.
+Durante el periodo analizado, la economía global muestra tensiones marcadas por conflictos geopolíticos que elevan los precios del petróleo y afectan las reservas estadounidenses, mientras persisten disputas comerciales entre Estados Unidos y China con imposición de aranceles. Además, se observa un esfuerzo regulatorio para mejorar la transparencia en Estados Unidos y dinámicas empresariales relevantes en sectores energéticos, como posibles acuerdos entre Bloom Energy y SpaceX. En paralelo, organismos internacionales como la FAO alertan sobre riesgos para la producción alimentaria derivados de problemas ambientales como la compactación del suelo.
 
 ## Trend summary (EN)
-During this period, the global economy exhibited increasing tensions mainly due to geopolitical and trade factors, such as attacks in the Middle East driving up oil prices and US threats of new tariffs, prompting swift responses from China and heightened volatility in energy markets. Simultaneously, notable developments in specific sectors reflected adaptation to this context, while environmental and food-related concerns emerged as key long-term issues.
+During the analyzed period, the global economy is marked by geopolitical tensions raising oil prices and impacting U.S. reserves, while trade disputes between the United States and China intensify with new tariffs. Additionally, regulatory efforts to enhance transparency in the U.S. and significant business developments in energy sectors, such as potential agreements between Bloom Energy and SpaceX, are evident. Meanwhile, international organizations like the FAO warn about risks to food production stemming from environmental issues like soil compaction.
 
 > [!note] Estado actual
-> Las reservas de petróleo en EE.UU. alcanzaron su nivel más bajo en más de 40 años, intensificando la atención sobre la seguridad energética.
+> Reserva petrolera en EE.UU. en mínimos de más de 40 años y continúan riesgos geopolíticos con impactos en los mercados energéticos.
 
-## Nodos recientes (36 en la ventana)
+## Nodos recientes (33 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-03 | 70 | K0 | Reservas de petróleo en EE.UU. alcanzan mínimo en más de 40 años |
