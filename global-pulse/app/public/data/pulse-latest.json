@@ -2,20 +2,21 @@
   "meta": {
     "schema": "2.0",
     "fecha": "2026-12-04",
-    "generado": "2026-12-04T05:38:51.816983+00:00",
+    "generado": "2026-12-04T15:46:08.731694+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
-      "nodos": 11,
-      "verificados": 11,
-      "piezas_ingeridas": 231,
+      "nodos": 15,
+      "verificados": 15,
+      "piezas_ingeridas": 220,
       "canales_consultados": 46,
       "canales_disponibles": 41,
-      "documentos_recientes": 352
+      "canales_con_documentos_recientes": 22,
+      "documentos_recientes": 345
     },
     "descargo": "",
-    "corte": "2026-12-04T05:37:51.528903+00:00",
-    "reporte_sha256": "3acf6067d686fa416c5ad408ec4e3d0f0438996accc7b3bf179a0b53f5f65613",
+    "corte": "2026-12-04T15:44:25.998047+00:00",
+    "reporte_sha256": "960d8dbfe1dbc08fef84096766e36e157157f85f4411ee3d8ed6ab93a73a2a2c",
     "estado": "completo",
     "politica_fuentes": "mixta-v1",
     "reporte_archivo": "2026-12-04 — Pulso.md"
@@ -23,62 +24,23 @@
   "nodos": [
     {
       "titulo": {
-        "es": "Temporada de huracanes en el Atlántico cerró el 30 de noviembre",
-        "en": "Atlantic hurricane season ended on November 30th"
+        "es": "Fenómeno de El Niño 2026 es el más fuerte registrado, dice ONU",
+        "en": "2026 El Niño Phenomenon is the Strongest Recorded, Says UN"
       },
       "sintesis": {
-        "es": "La temporada de huracanes del Atlántico 2026 se extendió del 1 de junio al 30 de noviembre, cerrando oficialmente el período de vigilancia tropical en la región.",
-        "en": "The 2026 Atlantic hurricane season ran from June 1st to November 30th, officially concluding the tropical monitoring period in the Atlantic region."
+        "es": "La agencia meteorológica de la ONU reporta que El Niño de 2026 es el más intenso desde que hay registros.",
+        "en": "UN meteorological agency reports 2026 El Niño as the strongest since records began."
       },
       "categoria": "clima",
       "actores": [
-        "NOAA Centro Nacional de Huracanes"
+        "ONU"
       ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 40,
-      "fuentes": [
-        "ev_6fc6f39551"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_6fc6f39551",
-          "titulo": "The Atlantic hurricane season runs from June 1st through November 30th.",
-          "url": "https://www.nhc.noaa.gov/",
-          "fuente": "NOAA · Centro Nacional de Huracanes",
-          "fecha": "Fri, 04 Dec 2026 05:33:49 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-04_0000",
-      "fecha": "2026-12-04",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "El Niño de 2026 es el más intenso desde que hay registros",
-        "en": "2026 El Niño is the strongest on record"
-      },
-      "sintesis": {
-        "es": "Según la agencia meteorológica de la ONU, el fenómeno de El Niño en 2026 es el más fuerte desde que existen registros y está intensificando las temperaturas globales.",
-        "en": "According to the UN weather agency, the 2026 El Niño phenomenon is the strongest on record, intensifying global temperatures."
-      },
-      "categoria": "clima",
-      "actores": [
-        "Agencia Meteorológica de la ONU"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 90,
+      "impacto": 85,
       "fuentes": [
         "ev_775bafa7b5"
       ],
@@ -96,6 +58,47 @@
           "idioma": "es"
         }
       ],
+      "id": "nd_2026-12-04_0000",
+      "fecha": "2026-12-04",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Lluvias récord en California causan inundaciones y deslizamientos",
+        "en": "Record Rainfall in California Triggers Flooding and Mudslides"
+      },
+      "sintesis": {
+        "es": "Sistema de baja presión causó lluvias extremas en California y estados vecinos, provocando inundaciones y deslizamientos.",
+        "en": "Low-pressure system brought extreme rain to California and neighboring states, causing flooding and mudslides."
+      },
+      "categoria": "clima",
+      "actores": [
+        "National Weather Service"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 75,
+      "fuentes": [
+        "ev_53894d61be"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/6d1201a6c8d64fa4e0fcfb85d99409966c485e54/531_0_4267_3413/master/4267.jpg?width=140&quality=85&auto=format&fit=max&s=5d4c666fc7dc29c29f33ef6fa146aa0a"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_53894d61be",
+          "titulo": "Record rainfall in California triggers widespread flooding and mudslides",
+          "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+          "fuente": "The Guardian",
+          "fecha": "Fri, 04 Dec 2026 09:32:55 GMT",
+          "idioma": "en"
+        }
+      ],
       "id": "nd_2026-12-04_0001",
       "fecha": "2026-12-04",
       "kardashev": "K1",
@@ -103,99 +106,16 @@
     },
     {
       "titulo": {
-        "es": "Australia aprueba la mayor expansión de mina de carbón en Nueva Gales del Sur",
-        "en": "Australia approves largest coal mine expansion in New South Wales"
+        "es": "Índice de precios de alimentos de la FAO cae en noviembre debido a bajadas en maíz y azúcar",
+        "en": "FAO Food Price Index Declines in November Led by Maize and Sugar Prices"
       },
       "sintesis": {
-        "es": "El gobierno australiano autorizó la mayor expansión de una mina de carbón en Nueva Gales del Sur, pese a advertencias sobre el impacto climático negativo.",
-        "en": "The Australian government approved the largest coal mine expansion in New South Wales despite warnings of negative climate impact."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Gobierno Australiano"
-      ],
-      "geo": {
-        "lat": -25.3,
-        "lon": 133.8,
-        "region": "Oceania"
-      },
-      "impacto": 85,
-      "fuentes": [
-        "ev_af3a81a55e"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/182a9cf889d2ff7369d700096160087c147ace75/0_0_1218_974/master/1218.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a45a76c1386ca1c7d883caaa8d186"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_af3a81a55e",
-          "titulo": "I have spent my life studying the impact of our rapidly heating world. How can the PM approve this coalmine? | Lesley Hughes",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology",
-          "fuente": "The Guardian · Medio ambiente",
-          "fecha": "Fri, 04 Dec 2026 04:21:26 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-04_0002",
-      "fecha": "2026-12-04",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Testimonio de Jensen Huang refuerza compromiso de Nvidia con seguridad nacional",
-        "en": "Jensen Huang’s testimony underscores Nvidia’s commitment to national security"
-      },
-      "sintesis": {
-        "es": "Nvidia destacó que el testimonio del director ejecutivo Jensen Huang ante el Senado reafirma su compromiso con la seguridad nacional y el liderazgo tecnológico de EE.UU.",
-        "en": "Nvidia emphasized that CEO Jensen Huang’s Senate testimony reaffirms their commitment to national security and U.S. technology leadership."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "Nvidia"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_601ac095b6"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_601ac095b6",
-          "titulo": "Jensen Huang testimony shows national security commitment, Nvidia says",
-          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-          "fuente": "CNBC",
-          "fecha": "Fri, 04 Dec 2026 01:57:58 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-04_0003",
-      "fecha": "2026-12-04",
-      "kardashev": "K0",
-      "relaciones": [
-        "nd_2026-12-04_0007",
-        "nd_2026-12-04_0008"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "Generación de energía con gas natural alcanzó récord veraniego en EE.UU.",
-        "en": "U.S. natural gas energy generation hit summer record"
-      },
-      "sintesis": {
-        "es": "La generación eléctrica en EE.UU. alcanzó un máximo histórico en verano, impulsada por temperaturas récord y mayor demanda de refrigeración, con aumentos en gas natural y energías renovables.",
-        "en": "U.S. power generation reached a summer record driven by high temperatures and increased cooling demand, with growth in natural gas and renewables."
+        "es": "FAO reporta descenso en el índice de precios de alimentos en noviembre, impulsado por el maíz y el azúcar.",
+        "en": "FAO reports a drop in the food price index in November, driven by maize and sugar."
       },
       "categoria": "recursos",
       "actores": [
-        "EIA"
+        "FAO"
       ],
       "geo": {
         "lat": 0.0,
@@ -204,168 +124,203 @@
       },
       "impacto": 60,
       "fuentes": [
-        "ev_11d4391bf9"
+        "ev_6f9ee01093"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_11d4391bf9",
-          "titulo": "Natural gas generation set summer record as renewables gained market share",
-          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
-          "fuente": "EIA",
-          "fecha": "Thu, 3 Dec 2026  09:00:00 EST",
+          "id": "ev_6f9ee01093",
+          "titulo": "FAO Food Price Index declines in November, led by maize and sugar prices",
+          "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
+          "fuente": "FAO",
+          "fecha": "Fri, 04 Dec 2026 12:00:00 Z",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-04_0004",
+      "id": "nd_2026-12-04_0002",
       "fecha": "2026-12-04",
-      "kardashev": "K2",
-      "relaciones": []
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-04_0003"
+      ]
     },
     {
       "titulo": {
-        "es": "Consejo de Seguridad de la ONU debate protección a marinos civiles en zonas de conflicto marítimo",
-        "en": "UN Security Council debates protection for civilian seafarers in maritime conflict zones"
+        "es": "FAO solicita 2.99 mil millones de dólares para ayudar a 80 millones en 2027",
+        "en": "FAO Seeks $2.99 Billion to Assist 80 Million People in 2027"
       },
       "sintesis": {
-        "es": "El Consejo de Seguridad de la ONU examinó cómo proteger a marinos civiles atrapados en conflictos marítimos que afectan rutas comerciales y suministro de alimentos y energía.",
-        "en": "The UN Security Council examined protection for civilian seafarers caught in maritime conflicts affecting shipping routes and supply chains."
+        "es": "La FAO busca casi 3 mil millones para ayuda alimentaria en 2027, beneficiando a 80 millones de personas.",
+        "en": "FAO seeks nearly $3 billion for food aid in 2027 benefiting 80 million people."
       },
-      "categoria": "cadenas",
+      "categoria": "recursos",
       "actores": [
-        "Consejo de Seguridad de la ONU"
+        "FAO"
       ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 75,
+      "impacto": 70,
       "fuentes": [
-        "ev_568e8dcecc"
+        "ev_3b2bffbff1"
       ],
-      "imagenes": [
-        "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/16-04-2026-Unsplash-Malaysia-tanker.jpg/image560x340cropped.jpg"
-      ],
+      "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_568e8dcecc",
-          "titulo": "Security Council LIVE: Protecting seafarers caught in the crossfire",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
-          "fuente": "ONU (inglés)",
-          "fecha": "Thu, 03 Dec 2026 12:00:00 +0000",
+          "id": "ev_3b2bffbff1",
+          "titulo": "FAO seeks $2.99 billion to assist 80 million people in 2027",
+          "url": "https://www.fao.org/newsroom/detail/fao-seeks-to-assist-80-million-people-in-2027/en",
+          "fuente": "FAO",
+          "fecha": "Fri, 04 Dec 2026 12:00:00 Z",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-04_0005",
-      "fecha": "2026-12-04",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Trump firma ley que agiliza permisos para proyectos energéticos en EE.UU.",
-        "en": "Trump signs law to speed permits for U.S. energy projects"
-      },
-      "sintesis": {
-        "es": "La nueva ley Bipartisan American Affordability and Jobs Act busca acelerar la aprobación de infraestructura y proyectos energéticos en EE.UU., pese a críticas por impacto ambiental y soberanía tribal.",
-        "en": "The Bipartisan American Affordability and Jobs Act aims to fast-track infrastructure and energy projects in the U.S. despite criticisms over environmental impact and tribal sovereignty."
-      },
-      "categoria": "finanzas",
-      "actores": [
-        "Congreso de EE.UU.",
-        "Trump"
-      ],
-      "geo": {
-        "lat": 39.8,
-        "lon": -98.6,
-        "region": "Norteamerica"
-      },
-      "impacto": 80,
-      "fuentes": [
-        "ev_b4193fc618"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/fcb57584f831f661b053972f69372368846f94b7/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=e313df7e968db02c8d3ba03c11e92473"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_b4193fc618",
-          "titulo": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
-          "fuente": "The Guardian · Medio ambiente",
-          "fecha": "Thu, 03 Dec 2026 20:33:32 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-04_0006",
+      "id": "nd_2026-12-04_0003",
       "fecha": "2026-12-04",
       "kardashev": "K0",
       "relaciones": [
-        "nd_2026-12-04_0007"
+        "nd_2026-12-04_0002"
       ]
     },
     {
       "titulo": {
-        "es": "Nvidia CEO Jensen Huang enfrentó intensos interrogatorios en Washington",
-        "en": "Nvidia CEO Jensen Huang faced intense questioning in Washington"
+        "es": "Comisión Europea impone aranceles a importaciones chinas de papel térmico ligero",
+        "en": "Commission Imposes Duties on Unfairly Subsidised Imports of Lightweight Thermal Paper"
       },
       "sintesis": {
-        "es": "El CEO de Nvidia, Jensen Huang, fue sometido a fuertes cuestionamientos en audiencias públicas y privadas en Washington sobre seguridad y contrabando de chips a China.",
-        "en": "Nvidia CEO Jensen Huang underwent intense questioning in public and private hearings in Washington regarding security and chip smuggling to China."
+        "es": "La Comisión Europea impuso aranceles compensatorios a importaciones de papel térmico ligero de China por subsidios injustos.",
+        "en": "European Commission imposed countervailing duties on lightweight thermal paper imports from China due to unfair subsidies."
+      },
+      "categoria": "cadenas",
+      "actores": [
+        "Comisión Europea"
+      ],
+      "geo": {
+        "lat": 35.9,
+        "lon": 104.2,
+        "region": "Asia Oriental"
+      },
+      "impacto": 65,
+      "fuentes": [
+        "ev_73a77e5a47"
+      ],
+      "imagenes": [
+        "https://policy.trade.ec.europa.eu/sites/default/files/2026-12/Pix-General-Trade-Transport-The-container-in-the-colors-of-the-Peoples-Republic-of-China-in-the-port-AdobeStock-269153401.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_73a77e5a47",
+          "titulo": "Commission imposes duties on unfairly subsidised imports of lightweight thermal paper",
+          "url": "https://policy.trade.ec.europa.eu/news/commission-imposes-duties-unfairly-subsidised-imports-lightweight-thermal-paper-2026-12-04_en",
+          "fuente": "Comisión Europea · Comercio",
+          "fecha": "Fri, 04 Dec 2026 00:00:00 +0100",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-04_0004",
+      "fecha": "2026-12-04",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "NASA e Italia actualizarán planes para base lunar",
+        "en": "NASA and Italy to Provide Update on Moon Base Plans"
+      },
+      "sintesis": {
+        "es": "NASA participará en el Día del Espacio Italiano para compartir avances sobre presencia lunar sostenida con socios internacionales.",
+        "en": "NASA will participate in Italian Space Day to share progress toward sustained lunar presence with international partners."
       },
       "categoria": "tecnologia",
       "actores": [
-        "Nvidia",
-        "Senado de EE.UU."
+        "NASA"
       ],
       "geo": {
         "lat": 38.9,
         "lon": -77.0,
         "region": "Norteamerica"
       },
-      "impacto": 75,
+      "impacto": 70,
       "fuentes": [
-        "ev_7e5027bf30"
+        "ev_7b3a1940e7"
       ],
-      "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg"
-      ],
+      "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_7e5027bf30",
-          "titulo": "The biggest revelations of Jensen Huang's week in Washington",
-          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC · Tecnología",
-          "fecha": "Thu, 03 Dec 2026 22:51:27 GMT",
+          "id": "ev_7b3a1940e7",
+          "titulo": "NASA, Italy to Provide Update on Moon Base Plans",
+          "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+          "fuente": "NASA",
+          "fecha": "Fri, 04 Dec 2026 15:22:27 +0000",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-04_0007",
+      "id": "nd_2026-12-04_0005",
       "fecha": "2026-12-04",
-      "kardashev": "K0",
+      "kardashev": "K2",
       "relaciones": [
-        "nd_2026-12-04_0003",
-        "nd_2026-12-04_0006",
-        "nd_2026-12-04_0008"
+        "nd_2026-12-04_0006"
       ]
     },
     {
       "titulo": {
-        "es": "Jensen Huang poseyó autorización de seguridad de alto nivel hasta 2026",
-        "en": "Jensen Huang held high-level security clearance until 2026"
+        "es": "Voluntarios de NASA rastrearon Artemis II para ayudar en futuras misiones",
+        "en": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
       },
       "sintesis": {
-        "es": "Fuentes revelan que Jensen Huang, CEO de Nvidia, mantuvo una autorización de seguridad de alto nivel desde 2019 hasta principios de 2026.",
-        "en": "Sources reveal Nvidia CEO Jensen Huang held a high-level security clearance from 2019 until early 2026."
+        "es": "Datos de campaña Artemis II muestran que organizaciones globales pueden rastrear naves tripuladas más allá de la Tierra.",
+        "en": "Artemis II tracking campaign data shows global organizations can track crewed spacecraft beyond Earth."
       },
       "categoria": "tecnologia",
       "actores": [
-        "Nvidia"
+        "NASA"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 60,
+      "fuentes": [
+        "ev_dfbb87b009"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_dfbb87b009",
+          "titulo": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+          "fuente": "NASA",
+          "fecha": "Fri, 04 Dec 2026 15:01:22 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-04_0006",
+      "fecha": "2026-12-04",
+      "kardashev": "K2",
+      "relaciones": [
+        "nd_2026-12-04_0005"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Meta intensifica combate contra sextorsión con mejor detección y colaboración policial",
+        "en": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration"
+      },
+      "sintesis": {
+        "es": "Meta colaboró con policías para eliminar más de 1.8 millones de cuentas sospechosas de sextorsión en tres meses.",
+        "en": "Meta worked with law enforcement to remove over 1.8 million suspected sextortion accounts in three months."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "Meta"
       ],
       "geo": {
         "lat": 0.0,
@@ -374,17 +329,63 @@
       },
       "impacto": 65,
       "fuentes": [
-        "ev_7b1536c54b"
+        "ev_89886c50ea"
       ],
-      "imagenes": [],
+      "imagenes": [
+        "https://about.fb.com/wp-content/uploads/2026/12/Meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration_Header.jpg?fit=1920%2C1080"
+      ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_7b1536c54b",
-          "titulo": "Exclusive: Huang held a high-level security clearance between 2019 and earlier this year, sources say",
-          "url": "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
-          "fuente": "CNN",
-          "fecha": "2026-12-04T00:14:30.487Z",
+          "id": "ev_89886c50ea",
+          "titulo": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+          "url": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
+          "fuente": "Meta",
+          "fecha": "Fri, 04 Dec 2026 15:00:37 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-04_0007",
+      "fecha": "2026-12-04",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-04_0008"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "WhatsApp introduce mensajes grupales interoperables con otras apps en Europa",
+        "en": "Messaging Interoperability: WhatsApp Brings Group Messaging to Third-Party Chats in Europe"
+      },
+      "sintesis": {
+        "es": "Usuarios de WhatsApp en Europa pueden iniciar y unirse a grupos con usuarios de apps compatibles gracias a la interoperabilidad.",
+        "en": "WhatsApp users in Europe can start and join groups with users of supported third-party apps due to interoperability."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "WhatsApp",
+        "Meta"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_2ede185df1"
+      ],
+      "imagenes": [
+        "https://about.fb.com/wp-content/uploads/2022/02/Phone-user.jpg?fit=1920%2C1080"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_2ede185df1",
+          "titulo": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "fuente": "Meta",
+          "fecha": "Fri, 04 Dec 2026 10:00:25 +0000",
           "idioma": "en"
         }
       ],
@@ -392,159 +393,354 @@
       "fecha": "2026-12-04",
       "kardashev": "K0",
       "relaciones": [
-        "nd_2026-12-04_0003",
         "nd_2026-12-04_0007"
       ]
     },
     {
       "titulo": {
-        "es": "Kim Jong-Un concluye visita oficial a China reafirmando alianza",
-        "en": "Kim Jong-Un ends official China visit reaffirming alliance"
+        "es": "Gigantes tecnológicos acuerdan 10 reglas para desarrollo responsable de IA",
+        "en": "Tech Giants Agree to 10 Rules for AI Development After Meeting with the King"
       },
       "sintesis": {
-        "es": "El líder norcoreano Kim Jong-Un finalizó su visita oficial a China, donde Xi Jinping reafirmó el apoyo a Pyongyang y se consolidaron vínculos comerciales e infraestructurales.",
-        "en": "North Korean leader Kim Jong-Un ended his official visit to China with Xi Jinping reaffirming support and consolidating trade and infrastructure ties."
+        "es": "Principios Dumfries House enfatizan responsabilidad y IA centrada en humanos tras encuentro con líderes tecnológicos.",
+        "en": "Dumfries House Principles emphasize responsibility and human-centered AI after meeting tech leaders."
       },
-      "categoria": "geopolitica",
-      "actores": [
-        "Partido Comunista de China"
-      ],
+      "categoria": "tecnologia",
+      "actores": [],
       "geo": {
-        "lat": 35.9,
-        "lon": 104.2,
-        "region": "Asia Oriental"
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
       },
-      "impacto": 70,
+      "impacto": 75,
       "fuentes": [
-        "ev_ea71e3040c"
+        "ev_c6e2ec5f23"
       ],
       "imagenes": [
-        "https://s.france24.com/media/display/f67f8148-ef5f-11f1-8160-abf6b28f8633/w:1024/p:16x9/ES-20261203-083628-083818-CS.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/913d/live/3e403c40-efcc-11f1-99a1-253766e7ad8b.jpg"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_ea71e3040c",
-          "titulo": "Informe desde Beijing: Kim Jong-Un termina su visita oficial a China",
-          "url": "https://www.france24.com/es/video/20261203-informe-desde-beijing-kim-jong-un-termina-su-visita-oficial-a-china",
-          "fuente": "France 24",
-          "fecha": "Thu, 03 Dec 2026 21:32:52 GMT",
-          "idioma": "es"
+          "id": "ev_c6e2ec5f23",
+          "titulo": "Tech giants agree to 10 rules for AI development after meeting with the King",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Tecnología",
+          "fecha": "Fri, 04 Dec 2026 13:17:20 GMT",
+          "idioma": "en"
         }
       ],
       "id": "nd_2026-12-04_0009",
       "fecha": "2026-12-04",
-      "kardashev": "K1",
+      "kardashev": "K0",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Inundaciones en Gaza agravan situación de miles de desplazados palestinos",
-        "en": "Floods in Gaza worsen conditions for thousands of displaced Palestinians"
+        "es": "Eisenkot busca formar gobierno en Israel antes de fecha límite",
+        "en": "Eisenkot Races to Form Government Before Sunday Deadline in Israel"
       },
       "sintesis": {
-        "es": "Más de 20,000 tiendas y varias instalaciones hospitalarias resultaron inundadas por lluvias intensas en Gaza, afectando a desplazados y empeorando la crisis humanitaria.",
-        "en": "Over 20,000 tents and several hospital facilities were flooded by heavy rains in Gaza, impacting displaced persons and worsening the humanitarian crisis."
+        "es": "Líder de Yashar en Israel negocia con partidos árabes y ultraortodoxos para coalición que desplace a Netanyahu.",
+        "en": "Israel's Yashar leader negotiates with Arab and ultra-Orthodox parties to form coalition to unseat Netanyahu."
       },
-      "categoria": "demografia",
+      "categoria": "geopolitica",
       "actores": [
-        "ONU"
+        "Yashar"
       ],
       "geo": {
-        "lat": 31.4,
-        "lon": 34.4,
+        "lat": 31.0,
+        "lon": 34.9,
         "region": "Oriente Medio"
       },
       "impacto": 70,
       "fuentes": [
-        "ev_fb30990195"
+        "ev_7b11dc4883"
       ],
       "imagenes": [
-        "https://imagenes.elpais.com/resizer/v2/IDVATBUGMNAOHMWVHZXN3VPDYA.JPG?auth=05d9ef7426163fe27e97421f8af36b18ad0193e4f42334fe2adfc12c3f2bc1a2"
+        "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=140&quality=85&auto=format&fit=max&s=3a2f13595f6e0e157f7cfc3ac956a2ff"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_fb30990195",
-          "titulo": "Un nuevo temporal de lluvias agrava la penuria de los miles de palestinos desplazados en Gaza",
-          "url": "https://elpais.com/internacional/2026-12-03/un-nuevo-temporal-de-lluvias-agrava-la-penuria-de-los-miles-de-palestinos-desplazados-en-gaza.html",
-          "fuente": "El País",
-          "fecha": "Thu, 03 Dec 2026 12:20:44 GMT",
-          "idioma": "es"
+          "id": "ev_7b11dc4883",
+          "titulo": "Israel’s Eisenkot races to form government before Sunday deadline",
+          "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+          "fuente": "The Guardian",
+          "fecha": "Fri, 04 Dec 2026 15:04:53 GMT",
+          "idioma": "en"
         }
       ],
       "id": "nd_2026-12-04_0010",
       "fecha": "2026-12-04",
       "kardashev": "K0",
       "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Francia devuelve restos de indígenas exhibidos en 'zoos humanos' del siglo XIX",
+        "en": "France Returns Remains of Indigenous People Kept in 19th-Century 'Human Zoo'"
+      },
+      "sintesis": {
+        "es": "Francia entregó restos de seis indígenas exhibidos en zoológicos humanos en París, acto considerado un reconocimiento histórico.",
+        "en": "France returned remains of six Indigenous people exhibited in human zoos in 19th-century Paris, an act seen as historic recognition."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Museo de Hombre de París"
+      ],
+      "geo": {
+        "lat": 46.6,
+        "lon": 2.2,
+        "region": "Europa"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_2f22524d14"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/f16e1dc4024dd7fee945db34b1fac81d267fb209/368_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b8796436b98dbb582cbf7324cc421598"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_2f22524d14",
+          "titulo": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+          "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+          "fuente": "The Guardian",
+          "fecha": "Fri, 04 Dec 2026 13:55:17 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-04_0011",
+      "fecha": "2026-12-04",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Explosión en centro nuclear ruso causa cinco muertes, sin riesgo ambiental",
+        "en": "Explosion at Russian Nuclear Centre Causes Five Deaths, No Environmental Risk"
+      },
+      "sintesis": {
+        "es": "Incidente en Sarov, Rusia, dejó cinco muertos y no representa amenaza para ambiente o público, según autoridades.",
+        "en": "Incident in Sarov, Russia, caused five deaths but poses no environmental or public threat, say officials."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Centro Nuclear Federal Ruso"
+      ],
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "region": "Rusia"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_374d24f104"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_374d24f104",
+          "titulo": "Five killed in fire at Russian nuclear research centre",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+          "fuente": "The Guardian",
+          "fecha": "Fri, 04 Dec 2026 13:27:38 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-04_0012",
+      "fecha": "2026-12-04",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "EE. UU. pierde 6,000 empleos en noviembre, contrariamente a previsiones",
+        "en": "US Loses 6,000 Jobs in November Contrary to Forecasts"
+      },
+      "sintesis": {
+        "es": "Departamento de Trabajo de EE.UU. reporta pérdida de empleos y revisa a la baja cifras previas, tasa de desempleo baja a 4%.",
+        "en": "US Labor Department reports job losses and revises previous figures downward, unemployment rate dips to 4%."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Departamento de Trabajo de EE.UU."
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 85,
+      "fuentes": [
+        "ev_b1376c1844"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/b0ef3d6df94771b225d78edf742dee0f9dbf5fdd/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=1c934ee1f85f57af9bc48c16bb7a90ca"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_b1376c1844",
+          "titulo": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+          "fuente": "The Guardian",
+          "fecha": "Fri, 04 Dec 2026 13:41:07 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-04_0013",
+      "fecha": "2026-12-04",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Elon Musk donó más de 500 millones en elecciones de 2026, ahora cuestiona su inversión",
+        "en": "Elon Musk Donated Over $500 Million in 2026 Elections, Now Questions Investment"
+      },
+      "sintesis": {
+        "es": "Elon Musk donó aproximadamente 515 millones de dólares para apoyar a republicanos en 2026, pero ahora duda de la utilidad.",
+        "en": "Elon Musk donated about $515 million supporting Republicans in 2026, now doubts its worth."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Elon Musk"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_c1eb212b2a"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_c1eb212b2a",
+          "titulo": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+          "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
+          "fuente": "CNBC",
+          "fecha": "Fri, 04 Dec 2026 15:18:57 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-04_0014",
+      "fecha": "2026-12-04",
+      "kardashev": "K0",
+      "relaciones": []
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-04\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Atlántico\", \"Estados Unidos\", \"Estrecho de Ormuz\", \"Gaza\", \"Mar Negro\", \"Mar Rojo\", \"Nueva Gales del Sur\", \"Pekín\", \"Tianjin\", \"Washington\"]\npaises: [\"Australia\", \"China\", \"Corea del Norte\", \"Estados Unidos\", \"Palestina\"]\nentidades: [\"Agencia Meteorológica de la ONU\", \"Congreso de EE.UU.\", \"Consejo de Seguridad de la ONU\", \"EIA\", \"Gobierno Australiano\", \"NOAA Centro Nacional de Huracanes\", \"Nvidia\", \"ONU\", \"Partido Comunista de China\", \"Senado de EE.UU.\", \"Trump\"]\ntemas: [\"El Niño\", \"IA\", \"alianzas\", \"autorización\", \"cambio climático\", \"carbón\", \"comercio\", \"conflictos\", \"contrabando\", \"crisis humanitaria\", \"desplazados\", \"diplomacia\", \"energía\", \"expansión\", \"gas natural\", \"huracanes\", \"infraestructura\", \"inundaciones\", \"ley\", \"minería\", \"regulación\", \"renovables\", \"seguridad\", \"seguridad marítima\", \"seguridad nacional\", \"suministro\", \"tecnología\", \"temperaturas globales\", \"temporada\", \"testimonio\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\"]\ncorte: \"2026-12-04T05:37:51.528903+00:00\"\ninicio_ventana: \"2026-12-03T05:37:51.528903+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-04\n\n## Resumen del día\n\nLa temporada de huracanes del Atlántico 2026 cerró oficialmente el 30 de noviembre, tras varios eventos climáticos extremos como el fuerte fenómeno de El Niño.\nAustralia aprobó la mayor expansión de una mina de carbón en Nueva Gales del Sur, a pesar de advertencias de impacto climático.\nJensen Huang, CEO de Nvidia, fue sometido a intensos interrogatorios en Washington por temas de seguridad nacional y contrabando de chips a China.\nEl Consejo de Seguridad de la ONU debatió la protección de marinos civiles en zonas de conflicto marítimo que afectan rutas comerciales.\nInundaciones en Gaza agravaron la situación de miles de desplazados palestinos, intensificando la crisis humanitaria.\n\nVentana de 24 horas hasta 2026-12-04T05:37:51.528903+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_6fc6f39551\"></a>\n1. Temporada de huracanes en el Atlántico cerró el 30 de noviembre — La temporada de huracanes del Atlántico 2026 se extendió del 1 de junio al 30 de noviembre, cerrando oficialmente el período de vigilancia tropical en la región. — [NOAA · Centro Nacional de Huracanes, Fri, 04 Dec 2026 05:33:49 GMT](https://www.nhc.noaa.gov/) · oficial.\n\n<a id=\"ev_775bafa7b5\"></a>\n2. El Niño de 2026 es el más intenso desde que hay registros — Según la agencia meteorológica de la ONU, el fenómeno de El Niño en 2026 es el más fuerte desde que existen registros y está intensificando las temperaturas globales. — [BBC Mundo, Thu, 03 Dec 2026 17:55:02 GMT](https://www.bbc.com/mundo/articles/c6m25jee3xgxo?at_medium=RSS&at_campaign=rss) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_601ac095b6\"></a>\n1. Testimonio de Jensen Huang refuerza compromiso de Nvidia con seguridad nacional — Nvidia destacó que el testimonio del director ejecutivo Jensen Huang ante el Senado reafirma su compromiso con la seguridad nacional y el liderazgo tecnológico de EE.UU. — [CNBC, Fri, 04 Dec 2026 01:57:58 GMT](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html) · medio.\n\n<a id=\"ev_7e5027bf30\"></a>\n2. Nvidia CEO Jensen Huang enfrentó intensos interrogatorios en Washington — El CEO de Nvidia, Jensen Huang, fue sometido a fuertes cuestionamientos en audiencias públicas y privadas en Washington sobre seguridad y contrabando de chips a China. — [BBC · Tecnología, Thu, 03 Dec 2026 22:51:27 GMT](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_7b1536c54b\"></a>\n3. Jensen Huang poseyó autorización de seguridad de alto nivel hasta 2026 — Fuentes revelan que Jensen Huang, CEO de Nvidia, mantuvo una autorización de seguridad de alto nivel desde 2019 hasta principios de 2026. — [CNN, 2026-12-04T00:14:30.487Z](https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_11d4391bf9\"></a>\n1. Generación de energía con gas natural alcanzó récord veraniego en EE.UU. — La generación eléctrica en EE.UU. alcanzó un máximo histórico en verano, impulsada por temperaturas récord y mayor demanda de refrigeración, con aumentos en gas natural y energías renovables. — [EIA, Thu, 3 Dec 2026  09:00:00 EST](https://www.eia.gov/todayinenergy/detail.php?id=68564) · oficial.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_568e8dcecc\"></a>\n1. Consejo de Seguridad de la ONU debate protección a marinos civiles en zonas de conflicto marítimo — El Consejo de Seguridad de la ONU examinó cómo proteger a marinos civiles atrapados en conflictos marítimos que afectan rutas comerciales y suministro de alimentos y energía. — [ONU (inglés), Thu, 03 Dec 2026 12:00:00 +0000](https://news.un.org/feed/view/en/story/2026/12/1168924) · oficial.\n\n## 5. Geopolítica\n\n<a id=\"ev_af3a81a55e\"></a>\n1. Australia aprueba la mayor expansión de mina de carbón en Nueva Gales del Sur — El gobierno australiano autorizó la mayor expansión de una mina de carbón en Nueva Gales del Sur, pese a advertencias sobre el impacto climático negativo. — [The Guardian · Medio ambiente, Fri, 04 Dec 2026 04:21:26 GMT](https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology) · medio.\n\n<a id=\"ev_ea71e3040c\"></a>\n2. Kim Jong-Un concluye visita oficial a China reafirmando alianza — El líder norcoreano Kim Jong-Un finalizó su visita oficial a China, donde Xi Jinping reafirmó el apoyo a Pyongyang y se consolidaron vínculos comerciales e infraestructurales. — [France 24, Thu, 03 Dec 2026 21:32:52 GMT](https://www.france24.com/es/video/20261203-informe-desde-beijing-kim-jong-un-termina-su-visita-oficial-a-china) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_b4193fc618\"></a>\n1. Trump firma ley que agiliza permisos para proyectos energéticos en EE.UU. — La nueva ley Bipartisan American Affordability and Jobs Act busca acelerar la aprobación de infraestructura y proyectos energéticos en EE.UU., pese a críticas por impacto ambiental y soberanía tribal. — [The Guardian · Medio ambiente, Thu, 03 Dec 2026 20:33:32 GMT](https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_fb30990195\"></a>\n1. Inundaciones en Gaza agravan situación de miles de desplazados palestinos — Más de 20,000 tiendas y varias instalaciones hospitalarias resultaron inundadas por lluvias intensas en Gaza, afectando a desplazados y empeorando la crisis humanitaria. — [El País, Thu, 03 Dec 2026 12:20:44 GMT](https://elpais.com/internacional/2026-12-03/un-nuevo-temporal-de-lluvias-agrava-la-penuria-de-los-miles-de-palestinos-desplazados-en-gaza.html) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Con movimiento — El intenso fenómeno de El Niño y el cierre de la temporada de huracanes en el Atlántico ejercen presión climática que impacta en sectores de tecnología y recursos, evidenciado en el récord de generación eléctrica en EE.UU. impulsado por el gas natural y renovables en respuesta a altas temperaturas. [ev_6fc6f39551](#ev_6fc6f39551) [ev_775bafa7b5](#ev_775bafa7b5) [ev_601ac095b6](#ev_601ac095b6) [ev_11d4391bf9](#ev_11d4391bf9) [ev_7e5027bf30](#ev_7e5027bf30) [ev_7b1536c54b](#ev_7b1536c54b)\n- Palanca Geopolítica: Con movimiento — La expansión aprobada de la mina de carbón en Australia y los debates en el Consejo de Seguridad de la ONU sobre conflictos marítimos muestran cómo la geopolítica influye en las cadenas de suministro y recursos clave. [ev_af3a81a55e](#ev_af3a81a55e) [ev_11d4391bf9](#ev_11d4391bf9) [ev_568e8dcecc](#ev_568e8dcecc) [ev_ea71e3040c](#ev_ea71e3040c)\n- Flujos de Recursos: Sin movimiento verificado hoy\n- Flujos Cibernéticos y de Datos: Con movimiento — Los interrogatorios al CEO de Nvidia y la seguridad nacional relacionada con la tecnología reflejan movimientos en flujos cibernéticos vinculados a geopolítica y cadenas de suministro digitales. [ev_af3a81a55e](#ev_af3a81a55e) [ev_601ac095b6](#ev_601ac095b6) [ev_568e8dcecc](#ev_568e8dcecc) [ev_7e5027bf30](#ev_7e5027bf30) [ev_7b1536c54b](#ev_7b1536c54b) [ev_ea71e3040c](#ev_ea71e3040c)\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Con movimiento — Las tensiones geopolíticas manifestadas en la expansión minera en Australia y los debates de la ONU se combinan con controles y presiones tecnológicas sobre cadenas de suministro estratégicas. [ev_af3a81a55e](#ev_af3a81a55e) [ev_601ac095b6](#ev_601ac095b6) [ev_568e8dcecc](#ev_568e8dcecc) [ev_7e5027bf30](#ev_7e5027bf30) [ev_7b1536c54b](#ev_7b1536c54b) [ev_ea71e3040c](#ev_ea71e3040c)\n- Impacto Societal y Financiero: Sin movimiento verificado hoy\n\n## Señales a vigilar\n\n- La intensificación del fenómeno de El Niño y su impacto climático global podrían seguir afectando recursos y tecnología. [ev_775bafa7b5](#ev_775bafa7b5)\n- Los interrogatorios y la seguridad nacional relacionada con Nvidia y la cadena tecnológica podrían evolucionar con repercusiones en geopolítica y flujos digitales. [ev_601ac095b6](#ev_601ac095b6) [ev_7e5027bf30](#ev_7e5027bf30)\n- Las tensiones geopolíticas en el Pacífico con la expansión minera de Australia y la visita entre Corea del Norte y China podrían influir en las cadenas de suministro. [ev_af3a81a55e](#ev_af3a81a55e) [ev_ea71e3040c](#ev_ea71e3040c)\n- La situación humanitaria en Gaza tras las inundaciones y desplazamientos podría generar reacciones en finanzas y migraciones. [ev_fb30990195](#ev_fb30990195)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Disponible | 0 | 2026-12-02T21:20:29+00:00 |\n| OpenAI | oficial | Disponible | 3 | 2026-12-03T14:00:00+00:00 |\n| NASA | oficial | Disponible | 7 | 2026-12-03T21:14:28+00:00 |\n| CISA | oficial | Disponible | 1 | 2026-12-03T12:00:00+00:00 |\n| EIA | oficial | Disponible | 1 | 2026-12-03T14:00:00+00:00 |\n| FAO | oficial | Disponible | 2 | 2026-12-03T12:00:00+00:00 |\n| OMC | oficial | Disponible | 0 | 2026-11-30T00:00:00+00:00 |\n| ONU | oficial | Disponible | 5 | 2026-12-03T12:00:00+00:00 |\n| Reserva Federal | oficial | Disponible | 0 | 2026-12-01T21:00:00+00:00 |\n| BCE | oficial | Disponible | 0 | 2026-12-02T17:30:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU (inglés) | oficial | Disponible | 6 | 2026-12-03T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Disponible | 0 | Sin fecha verificable |\n| Google | oficial | Disponible | 8 | 2026-12-03T18:30:00+00:00 |\n| Microsoft | oficial | Disponible | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Disponible | 2 | 2026-12-03T17:00:21+00:00 |\n| Apple | oficial | Disponible | 0 | Sin fecha verificable |\n| NIST | oficial | Disponible | 0 | 2026-12-02T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Disponible | 1 | 2026-12-03T14:02:49+00:00 |\n| NOAA NCEI | oficial | Disponible | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Disponible | 1 | 2026-12-04T05:33:49+00:00 |\n| NASA · Comunicados | oficial | Disponible | 7 | 2026-12-03T21:14:28+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Disponible | 0 | 2026-12-01T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Disponible | 0 | 2026-11-25T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Disponible | 0 | 2026-12-03T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Disponible | 0 | 2026-12-01T13:17:16+00:00 |\n| Banco de Japón | oficial | Disponible | 0 | 2026-12-02T23:50:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Disponible | 0 | 2026-11-19T15:01:40+00:00 |\n| BBC News | medio | Disponible | 32 | 2026-12-04T05:10:30+00:00 |\n| BBC Mundo | medio | Disponible | 15 | 2026-12-04T05:01:09+00:00 |\n| CNN | medio | Disponible | 74 | 2026-12-04T05:16:43.122000+00:00 |\n| Deutsche Welle | medio | Disponible | 14 | 2026-12-04T03:26:00+00:00 |\n| France 24 | medio | Disponible | 24 | 2026-12-04T02:54:48+00:00 |\n| The Guardian | medio | Disponible | 34 | 2026-12-04T05:24:48+00:00 |\n| Al Jazeera | medio | Disponible | 25 | 2026-12-04T05:22:45+00:00 |\n| El País | medio | Disponible | 13 | 2026-12-04T04:45:01+00:00 |\n| CNBC | medio | Disponible | 30 | 2026-12-04T05:34:09+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Disponible | 0 | 2026-11-04T09:13:55+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Disponible | 10 | 2026-12-04T02:34:00+00:00 |\n| The Guardian · Medio ambiente | medio | Disponible | 12 | 2026-12-04T05:24:32+00:00 |\n| BBC · Tecnología | medio | Disponible | 7 | 2026-12-04T04:33:50+00:00 |\n| BBC · Economía | medio | Disponible | 18 | 2026-12-04T04:33:50+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-04\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Atlántico\", \"Estados Unidos\", \"Estrecho de Ormuz\", \"Gaza\", \"Mar Negro\", \"Mar Rojo\", \"Nueva Gales del Sur\", \"Pekín\", \"Tianjin\", \"Washington\"]\npaises: [\"Australia\", \"China\", \"Corea del Norte\", \"Estados Unidos\", \"Palestina\"]\nentidades: [\"Agencia Meteorológica de la ONU\", \"Congreso de EE.UU.\", \"Consejo de Seguridad de la ONU\", \"EIA\", \"Gobierno Australiano\", \"NOAA Centro Nacional de Huracanes\", \"Nvidia\", \"ONU\", \"Partido Comunista de China\", \"Senado de EE.UU.\", \"Trump\"]\ntemas: [\"El Niño\", \"IA\", \"alianzas\", \"autorización\", \"cambio climático\", \"carbón\", \"comercio\", \"conflictos\", \"contrabando\", \"crisis humanitaria\", \"desplazados\", \"diplomacia\", \"energía\", \"expansión\", \"gas natural\", \"huracanes\", \"infraestructura\", \"inundaciones\", \"ley\", \"minería\", \"regulación\", \"renovables\", \"seguridad\", \"seguridad marítima\", \"seguridad nacional\", \"suministro\", \"tecnología\", \"temperaturas globales\", \"temporada\", \"testimonio\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\"]\ncorte: \"2026-12-04T05:37:51.528903+00:00\"\ninicio_ventana: \"2026-12-03T05:37:51.528903+00:00\"\nestado: \"completo\"\n```\n",
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-04\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\"]\nlugares: [\"California\", \"Death Valley\", \"Estados Unidos\", \"Europa\", \"Global\", \"Israel\", \"Los Angeles\", \"Nizhny Novgorod\", \"París\", \"Reino Unido\", \"Sarov\", \"Unión Europea\", \"Washington\"]\npaises: [\"China\", \"Estados Unidos\", \"Francia\", \"Israel\", \"Italia\", \"Rusia\"]\nentidades: [\"Centro Nuclear Federal Ruso\", \"Comisión Europea\", \"Departamento de Trabajo de EE.UU.\", \"Elon Musk\", \"FAO\", \"Meta\", \"Museo de Hombre de París\", \"NASA\", \"National Weather Service\", \"ONU\", \"WhatsApp\", \"Yashar\"]\ntemas: [\"Accidente nuclear\", \"Aranceles\", \"Artemis II\", \"Ayuda alimentaria\", \"Bases lunares\", \"Ciberseguridad\", \"Coalición política\", \"Colonialismo\", \"Comercio\", \"Derechos humanos\", \"Economía\", \"El Niño\", \"Empleo\", \"Exploración espacial\", \"FAO\", \"Fenómeno climático\", \"Finanzas\", \"Gobierno\", \"Inteligencia Artificial\", \"Interoperabilidad\", \"Inundaciones\", \"Lluvias extremas\", \"Mensajería\", \"Papel térmico\", \"Política\", \"Precios de alimentos\", \"Regulación tecnológica\", \"Seguridad\", \"Sextorsión\"]\nbucles_activos: [\"Escasez de Recursos\", \"Armamentización de la Cadena de Suministro\"]\ncorte: \"2026-12-04T15:44:25.998047+00:00\"\ninicio_ventana: \"2026-12-03T15:44:25.998047+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-04\n\n## Resumen del día\n\nEl fenómeno de El Niño 2026 es el más fuerte registrado según ONU y medios internacionales.\nCalifornia sufrió lluvias récord que provocaron inundaciones y deslizamientos.\nLa FAO reporta una caída en los precios de alimentos en noviembre, pero también solicita casi 3 mil millones para ayuda alimentaria en 2027.\nLa Comisión Europea impuso aranceles a importaciones de papel térmico ligero de China por subsidios injustos.\nEn Medio Oriente, la coalición liderada por Arabia Saudita atacó objetivos hutíes mientras continúan las tensiones y amenazas en la región.\n\nVentana de 24 horas hasta 2026-12-04T15:44:25.998047+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_775bafa7b5\"></a>\n1. Fenómeno de El Niño 2026 es el más fuerte registrado, dice ONU — La agencia meteorológica de la ONU reporta que El Niño de 2026 es el más intenso desde que hay registros. — [BBC Mundo, Thu, 03 Dec 2026 17:55:02 GMT](https://www.bbc.com/mundo/articles/c6m25jee3xgxo?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_53894d61be\"></a>\n2. Lluvias récord en California causan inundaciones y deslizamientos — Sistema de baja presión causó lluvias extremas en California y estados vecinos, provocando inundaciones y deslizamientos. — [The Guardian, Fri, 04 Dec 2026 09:32:55 GMT](https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_7b3a1940e7\"></a>\n1. NASA e Italia actualizarán planes para base lunar — NASA participará en el Día del Espacio Italiano para compartir avances sobre presencia lunar sostenida con socios internacionales. — [NASA, Fri, 04 Dec 2026 15:22:27 +0000](https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/) · oficial.\n\n<a id=\"ev_dfbb87b009\"></a>\n2. Voluntarios de NASA rastrearon Artemis II para ayudar en futuras misiones — Datos de campaña Artemis II muestran que organizaciones globales pueden rastrear naves tripuladas más allá de la Tierra. — [NASA, Fri, 04 Dec 2026 15:01:22 +0000](https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/) · oficial.\n\n<a id=\"ev_89886c50ea\"></a>\n3. Meta intensifica combate contra sextorsión con mejor detección y colaboración policial — Meta colaboró con policías para eliminar más de 1.8 millones de cuentas sospechosas de sextorsión en tres meses. — [Meta, Fri, 04 Dec 2026 15:00:37 +0000](https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/) · oficial.\n\n<a id=\"ev_2ede185df1\"></a>\n4. WhatsApp introduce mensajes grupales interoperables con otras apps en Europa — Usuarios de WhatsApp en Europa pueden iniciar y unirse a grupos con usuarios de apps compatibles gracias a la interoperabilidad. — [Meta, Fri, 04 Dec 2026 10:00:25 +0000](https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/) · oficial.\n\n<a id=\"ev_c6e2ec5f23\"></a>\n5. Gigantes tecnológicos acuerdan 10 reglas para desarrollo responsable de IA — Principios Dumfries House enfatizan responsabilidad y IA centrada en humanos tras encuentro con líderes tecnológicos. — [BBC · Tecnología, Fri, 04 Dec 2026 13:17:20 GMT](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_6f9ee01093\"></a>\n1. Índice de precios de alimentos de la FAO cae en noviembre debido a bajadas en maíz y azúcar — FAO reporta descenso en el índice de precios de alimentos en noviembre, impulsado por el maíz y el azúcar. — [FAO, Fri, 04 Dec 2026 12:00:00 Z](https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en) · oficial.\n\n<a id=\"ev_3b2bffbff1\"></a>\n2. FAO solicita 2.99 mil millones de dólares para ayudar a 80 millones en 2027 — La FAO busca casi 3 mil millones para ayuda alimentaria en 2027, beneficiando a 80 millones de personas. — [FAO, Fri, 04 Dec 2026 12:00:00 Z](https://www.fao.org/newsroom/detail/fao-seeks-to-assist-80-million-people-in-2027/en) · oficial.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_73a77e5a47\"></a>\n1. Comisión Europea impone aranceles a importaciones chinas de papel térmico ligero — La Comisión Europea impuso aranceles compensatorios a importaciones de papel térmico ligero de China por subsidios injustos. — [Comisión Europea · Comercio, Fri, 04 Dec 2026 00:00:00 +0100](https://policy.trade.ec.europa.eu/news/commission-imposes-duties-unfairly-subsidised-imports-lightweight-thermal-paper-2026-12-04_en) · oficial.\n\n## 5. Geopolítica\n\n<a id=\"ev_7b11dc4883\"></a>\n1. Eisenkot busca formar gobierno en Israel antes de fecha límite — Líder de Yashar en Israel negocia con partidos árabes y ultraortodoxos para coalición que desplace a Netanyahu. — [The Guardian, Fri, 04 Dec 2026 15:04:53 GMT](https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline) · medio.\n\n<a id=\"ev_2f22524d14\"></a>\n2. Francia devuelve restos de indígenas exhibidos en 'zoos humanos' del siglo XIX — Francia entregó restos de seis indígenas exhibidos en zoológicos humanos en París, acto considerado un reconocimiento histórico. — [The Guardian, Fri, 04 Dec 2026 13:55:17 GMT](https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris) · medio.\n\n<a id=\"ev_374d24f104\"></a>\n3. Explosión en centro nuclear ruso causa cinco muertes, sin riesgo ambiental — Incidente en Sarov, Rusia, dejó cinco muertos y no representa amenaza para ambiente o público, según autoridades. — [The Guardian, Fri, 04 Dec 2026 13:27:38 GMT](https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident) · medio.\n\n<a id=\"ev_b1376c1844\"></a>\n4. EE. UU. pierde 6,000 empleos en noviembre, contrariamente a previsiones — Departamento de Trabajo de EE.UU. reporta pérdida de empleos y revisa a la baja cifras previas, tasa de desempleo baja a 4%. — [The Guardian, Fri, 04 Dec 2026 13:41:07 GMT](https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november) · medio.\n\n<a id=\"ev_c1eb212b2a\"></a>\n5. Elon Musk donó más de 500 millones en elecciones de 2026, ahora cuestiona su inversión — Elon Musk donó aproximadamente 515 millones de dólares para apoyar a republicanos en 2026, pero ahora duda de la utilidad. — [CNBC, Fri, 04 Dec 2026 15:18:57 GMT](https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html) · medio.\n\n## 6. Finanzas y Seguros\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 7. Demografía y Migraciones\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Con movimiento — El fenómeno de El Niño, el evento climático extremo en California y la respuesta en precios y ayuda alimentaria muestran la presión del cambio climático sobre recursos naturales y tecnologías relacionadas. [ev_775bafa7b5](#ev_775bafa7b5) [ev_53894d61be](#ev_53894d61be) [ev_6f9ee01093](#ev_6f9ee01093) [ev_3b2bffbff1](#ev_3b2bffbff1) [ev_7b3a1940e7](#ev_7b3a1940e7) [ev_dfbb87b009](#ev_dfbb87b009) [ev_89886c50ea](#ev_89886c50ea) [ev_2ede185df1](#ev_2ede185df1) [ev_c6e2ec5f23](#ev_c6e2ec5f23)\n- Palanca Geopolítica: Con movimiento — Las tensiones geopolíticas influyen en cadenas de suministro y recursos, con aranceles europeos contra China, ataques en Medio Oriente y negociaciones políticas en Israel. [ev_6f9ee01093](#ev_6f9ee01093) [ev_3b2bffbff1](#ev_3b2bffbff1) [ev_73a77e5a47](#ev_73a77e5a47) [ev_7b11dc4883](#ev_7b11dc4883) [ev_2f22524d14](#ev_2f22524d14) [ev_374d24f104](#ev_374d24f104) [ev_b1376c1844](#ev_b1376c1844) [ev_c1eb212b2a](#ev_c1eb212b2a)\n- Flujos de Recursos: Con movimiento — Los recursos naturales, ligados a cadenas y tecnología, muestran movimientos en precios de alimentos, aranceles, y tecnologías espaciales que influyen en la base física del sistema. [ev_6f9ee01093](#ev_6f9ee01093) [ev_3b2bffbff1](#ev_3b2bffbff1) [ev_73a77e5a47](#ev_73a77e5a47) [ev_7b3a1940e7](#ev_7b3a1940e7) [ev_dfbb87b009](#ev_dfbb87b009) [ev_89886c50ea](#ev_89886c50ea) [ev_2ede185df1](#ev_2ede185df1) [ev_c6e2ec5f23](#ev_c6e2ec5f23)\n- Flujos Cibernéticos y de Datos: Con movimiento — La interacción entre tecnología, cadenas y geopolítica se refleja en controles comerciales, colaboraciones tecnológicas, y tensiones en Medio Oriente y Estados Unidos. [ev_73a77e5a47](#ev_73a77e5a47) [ev_7b3a1940e7](#ev_7b3a1940e7) [ev_dfbb87b009](#ev_dfbb87b009) [ev_89886c50ea](#ev_89886c50ea) [ev_2ede185df1](#ev_2ede185df1) [ev_c6e2ec5f23](#ev_c6e2ec5f23) [ev_7b11dc4883](#ev_7b11dc4883) [ev_2f22524d14](#ev_2f22524d14) [ev_374d24f104](#ev_374d24f104) [ev_b1376c1844](#ev_b1376c1844) [ev_c1eb212b2a](#ev_c1eb212b2a)\n\n### Bucles críticos\n\n- Escasez de Recursos: Con movimiento — La intensidad del fenómeno de El Niño y las lluvias extremas generan presión sobre los recursos naturales, mientras la tecnología y la ayuda alimentaria buscan mitigar impactos. [ev_775bafa7b5](#ev_775bafa7b5) [ev_53894d61be](#ev_53894d61be) [ev_6f9ee01093](#ev_6f9ee01093) [ev_3b2bffbff1](#ev_3b2bffbff1) [ev_7b3a1940e7](#ev_7b3a1940e7) [ev_dfbb87b009](#ev_dfbb87b009) [ev_89886c50ea](#ev_89886c50ea) [ev_2ede185df1](#ev_2ede185df1) [ev_c6e2ec5f23](#ev_c6e2ec5f23)\n- Armamentización de la Cadena de Suministro: Con movimiento — La imposición de aranceles por la Comisión Europea y la situación en Medio Oriente evidencian la tensión geopolítica que afecta cadenas de suministro y tecnología. [ev_73a77e5a47](#ev_73a77e5a47) [ev_7b3a1940e7](#ev_7b3a1940e7) [ev_dfbb87b009](#ev_dfbb87b009) [ev_89886c50ea](#ev_89886c50ea) [ev_2ede185df1](#ev_2ede185df1) [ev_c6e2ec5f23](#ev_c6e2ec5f23) [ev_7b11dc4883](#ev_7b11dc4883) [ev_2f22524d14](#ev_2f22524d14) [ev_374d24f104](#ev_374d24f104) [ev_b1376c1844](#ev_b1376c1844) [ev_c1eb212b2a](#ev_c1eb212b2a)\n- Impacto Societal y Financiero: Sin movimiento verificado hoy\n\n## Señales a vigilar\n\n- El desarrollo y actualización de bases lunares puede implicar avances en exploración espacial y cooperación internacional. [ev_7b3a1940e7](#ev_7b3a1940e7)\n- La situación política en Israel, con intentos de formación de gobierno, puede modificar la estabilidad regional en el corto plazo. [ev_7b11dc4883](#ev_7b11dc4883)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-02T21:20:29+00:00 |\n| OpenAI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T14:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 8 | 2026-12-04T15:22:27+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T12:00:00+00:00 |\n| EIA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T14:00:00+00:00 |\n| FAO | oficial | Con publicaciones admitidas | 2 | 2026-12-04T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-30T00:00:00+00:00 |\n| ONU | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T12:00:00+00:00 |\n| Reserva Federal | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-01T21:00:00+00:00 |\n| BCE | oficial | Con publicaciones admitidas | 2 | 2026-12-04T13:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU (inglés) | oficial | Con publicaciones admitidas | 1 | 2026-12-04T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Con publicaciones admitidas | 5 | 2026-12-03T18:30:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Con publicaciones admitidas | 3 | 2026-12-04T15:00:37+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-02T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T14:02:49+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T15:40:14+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 8 | 2026-12-04T15:22:27+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-01T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Con publicaciones admitidas | 1 | 2026-12-03T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Con publicaciones admitidas | 1 | 2026-12-04T12:00:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T07:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-17T16:19:12+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 26 | 2026-12-04T15:41:38+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 13 | 2026-12-04T14:00:22+00:00 |\n| CNN | medio | Con publicaciones admitidas | 87 | 2026-12-04T15:30:15.646000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 14 | 2026-12-04T15:41:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-04T15:33:40+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 32 | 2026-12-04T15:29:43+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-04T15:30:58+00:00 |\n| El País | medio | Con publicaciones admitidas | 14 | 2026-12-04T15:00:53+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 30 | 2026-12-04T15:43:37+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-04T15:15:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 13 | 2026-12-04T13:00:53+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 8 | 2026-12-04T13:17:20+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 18 | 2026-12-04T15:31:24+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-04\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\"]\nlugares: [\"California\", \"Death Valley\", \"Estados Unidos\", \"Europa\", \"Global\", \"Israel\", \"Los Angeles\", \"Nizhny Novgorod\", \"París\", \"Reino Unido\", \"Sarov\", \"Unión Europea\", \"Washington\"]\npaises: [\"China\", \"Estados Unidos\", \"Francia\", \"Israel\", \"Italia\", \"Rusia\"]\nentidades: [\"Centro Nuclear Federal Ruso\", \"Comisión Europea\", \"Departamento de Trabajo de EE.UU.\", \"Elon Musk\", \"FAO\", \"Meta\", \"Museo de Hombre de París\", \"NASA\", \"National Weather Service\", \"ONU\", \"WhatsApp\", \"Yashar\"]\ntemas: [\"Accidente nuclear\", \"Aranceles\", \"Artemis II\", \"Ayuda alimentaria\", \"Bases lunares\", \"Ciberseguridad\", \"Coalición política\", \"Colonialismo\", \"Comercio\", \"Derechos humanos\", \"Economía\", \"El Niño\", \"Empleo\", \"Exploración espacial\", \"FAO\", \"Fenómeno climático\", \"Finanzas\", \"Gobierno\", \"Inteligencia Artificial\", \"Interoperabilidad\", \"Inundaciones\", \"Lluvias extremas\", \"Mensajería\", \"Papel térmico\", \"Política\", \"Precios de alimentos\", \"Regulación tecnológica\", \"Seguridad\", \"Sextorsión\"]\nbucles_activos: [\"Escasez de Recursos\", \"Armamentización de la Cadena de Suministro\"]\ncorte: \"2026-12-04T15:44:25.998047+00:00\"\ninicio_ventana: \"2026-12-03T15:44:25.998047+00:00\"\nestado: \"completo\"\n```\n",
   "nexo": {
     "resumen": [
-      "La temporada de huracanes del Atlántico 2026 cerró oficialmente el 30 de noviembre, tras varios eventos climáticos extremos como el fuerte fenómeno de El Niño.",
-      "Australia aprobó la mayor expansión de una mina de carbón en Nueva Gales del Sur, a pesar de advertencias de impacto climático.",
-      "Jensen Huang, CEO de Nvidia, fue sometido a intensos interrogatorios en Washington por temas de seguridad nacional y contrabando de chips a China.",
-      "El Consejo de Seguridad de la ONU debatió la protección de marinos civiles en zonas de conflicto marítimo que afectan rutas comerciales.",
-      "Inundaciones en Gaza agravaron la situación de miles de desplazados palestinos, intensificando la crisis humanitaria."
+      "El fenómeno de El Niño 2026 es el más fuerte registrado según ONU y medios internacionales.",
+      "California sufrió lluvias récord que provocaron inundaciones y deslizamientos.",
+      "La FAO reporta una caída en los precios de alimentos en noviembre, pero también solicita casi 3 mil millones para ayuda alimentaria en 2027.",
+      "La Comisión Europea impuso aranceles a importaciones de papel térmico ligero de China por subsidios injustos.",
+      "En Medio Oriente, la coalición liderada por Arabia Saudita atacó objetivos hutíes mientras continúan las tensiones y amenazas en la región."
     ],
     "flujos": {
       "Presión Climática": {
         "estado": "Con movimiento",
-        "texto": "El intenso fenómeno de El Niño y el cierre de la temporada de huracanes en el Atlántico ejercen presión climática que impacta en sectores de tecnología y recursos, evidenciado en el récord de generación eléctrica en EE.UU. impulsado por el gas natural y renovables en respuesta a altas temperaturas.",
+        "texto": "El fenómeno de El Niño, el evento climático extremo en California y la respuesta en precios y ayuda alimentaria muestran la presión del cambio climático sobre recursos naturales y tecnologías relacionadas.",
         "hechos": [
-          "ev_6fc6f39551",
           "ev_775bafa7b5",
-          "ev_601ac095b6",
-          "ev_11d4391bf9",
-          "ev_7e5027bf30",
-          "ev_7b1536c54b"
+          "ev_53894d61be",
+          "ev_6f9ee01093",
+          "ev_3b2bffbff1",
+          "ev_7b3a1940e7",
+          "ev_dfbb87b009",
+          "ev_89886c50ea",
+          "ev_2ede185df1",
+          "ev_c6e2ec5f23"
         ]
       },
       "Palanca Geopolítica": {
         "estado": "Con movimiento",
-        "texto": "La expansión aprobada de la mina de carbón en Australia y los debates en el Consejo de Seguridad de la ONU sobre conflictos marítimos muestran cómo la geopolítica influye en las cadenas de suministro y recursos clave.",
+        "texto": "Las tensiones geopolíticas influyen en cadenas de suministro y recursos, con aranceles europeos contra China, ataques en Medio Oriente y negociaciones políticas en Israel.",
         "hechos": [
-          "ev_af3a81a55e",
-          "ev_11d4391bf9",
-          "ev_568e8dcecc",
-          "ev_ea71e3040c"
+          "ev_6f9ee01093",
+          "ev_3b2bffbff1",
+          "ev_73a77e5a47",
+          "ev_7b11dc4883",
+          "ev_2f22524d14",
+          "ev_374d24f104",
+          "ev_b1376c1844",
+          "ev_c1eb212b2a"
         ]
       },
       "Flujos de Recursos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "Los recursos naturales, ligados a cadenas y tecnología, muestran movimientos en precios de alimentos, aranceles, y tecnologías espaciales que influyen en la base física del sistema.",
+        "hechos": [
+          "ev_6f9ee01093",
+          "ev_3b2bffbff1",
+          "ev_73a77e5a47",
+          "ev_7b3a1940e7",
+          "ev_dfbb87b009",
+          "ev_89886c50ea",
+          "ev_2ede185df1",
+          "ev_c6e2ec5f23"
+        ]
       },
       "Flujos Cibernéticos y de Datos": {
         "estado": "Con movimiento",
-        "texto": "Los interrogatorios al CEO de Nvidia y la seguridad nacional relacionada con la tecnología reflejan movimientos en flujos cibernéticos vinculados a geopolítica y cadenas de suministro digitales.",
+        "texto": "La interacción entre tecnología, cadenas y geopolítica se refleja en controles comerciales, colaboraciones tecnológicas, y tensiones en Medio Oriente y Estados Unidos.",
         "hechos": [
-          "ev_af3a81a55e",
-          "ev_601ac095b6",
-          "ev_568e8dcecc",
-          "ev_7e5027bf30",
-          "ev_7b1536c54b",
-          "ev_ea71e3040c"
+          "ev_73a77e5a47",
+          "ev_7b3a1940e7",
+          "ev_dfbb87b009",
+          "ev_89886c50ea",
+          "ev_2ede185df1",
+          "ev_c6e2ec5f23",
+          "ev_7b11dc4883",
+          "ev_2f22524d14",
+          "ev_374d24f104",
+          "ev_b1376c1844",
+          "ev_c1eb212b2a"
         ]
       }
     },
     "bucles": {
       "Escasez de Recursos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "La intensidad del fenómeno de El Niño y las lluvias extremas generan presión sobre los recursos naturales, mientras la tecnología y la ayuda alimentaria buscan mitigar impactos.",
+        "hechos": [
+          "ev_775bafa7b5",
+          "ev_53894d61be",
+          "ev_6f9ee01093",
+          "ev_3b2bffbff1",
+          "ev_7b3a1940e7",
+          "ev_dfbb87b009",
+          "ev_89886c50ea",
+          "ev_2ede185df1",
+          "ev_c6e2ec5f23"
+        ]
       },
       "Armamentización de la Cadena de Suministro": {
         "estado": "Con movimiento",
-        "texto": "Las tensiones geopolíticas manifestadas en la expansión minera en Australia y los debates de la ONU se combinan con controles y presiones tecnológicas sobre cadenas de suministro estratégicas.",
+        "texto": "La imposición de aranceles por la Comisión Europea y la situación en Medio Oriente evidencian la tensión geopolítica que afecta cadenas de suministro y tecnología.",
         "hechos": [
-          "ev_af3a81a55e",
-          "ev_601ac095b6",
-          "ev_568e8dcecc",
-          "ev_7e5027bf30",
-          "ev_7b1536c54b",
-          "ev_ea71e3040c"
+          "ev_73a77e5a47",
+          "ev_7b3a1940e7",
+          "ev_dfbb87b009",
+          "ev_89886c50ea",
+          "ev_2ede185df1",
+          "ev_c6e2ec5f23",
+          "ev_7b11dc4883",
+          "ev_2f22524d14",
+          "ev_374d24f104",
+          "ev_b1376c1844",
+          "ev_c1eb212b2a"
         ]
       },
       "Impacto Societal y Financiero": {
@@ -555,29 +751,15 @@
     },
     "senales": [
       {
-        "texto": "La intensificación del fenómeno de El Niño y su impacto climático global podrían seguir afectando recursos y tecnología.",
+        "texto": "El desarrollo y actualización de bases lunares puede implicar avances en exploración espacial y cooperación internacional.",
         "hechos": [
-          "ev_775bafa7b5"
+          "ev_7b3a1940e7"
         ]
       },
       {
-        "texto": "Los interrogatorios y la seguridad nacional relacionada con Nvidia y la cadena tecnológica podrían evolucionar con repercusiones en geopolítica y flujos digitales.",
+        "texto": "La situación política en Israel, con intentos de formación de gobierno, puede modificar la estabilidad regional en el corto plazo.",
         "hechos": [
-          "ev_601ac095b6",
-          "ev_7e5027bf30"
-        ]
-      },
-      {
-        "texto": "Las tensiones geopolíticas en el Pacífico con la expansión minera de Australia y la visita entre Corea del Norte y China podrían influir en las cadenas de suministro.",
-        "hechos": [
-          "ev_af3a81a55e",
-          "ev_ea71e3040c"
-        ]
-      },
-      {
-        "texto": "La situación humanitaria en Gaza tras las inundaciones y desplazamientos podría generar reacciones en finanzas y migraciones.",
-        "hechos": [
-          "ev_fb30990195"
+          "ev_7b11dc4883"
         ]
       }
     ],
@@ -600,7 +782,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-03T14:00:00+00:00",
-      "recientes": 3
+      "recientes": 0
     },
     "nasa": {
       "ok": true,
@@ -608,8 +790,8 @@
       "fuente": "NASA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-03T21:14:28+00:00",
-      "recientes": 7
+      "ultima_publicacion": "2026-12-04T15:22:27+00:00",
+      "recientes": 8
     },
     "cisa": {
       "ok": true,
@@ -618,7 +800,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-03T12:00:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "eia": {
       "ok": true,
@@ -627,15 +809,15 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-03T14:00:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "fao": {
       "ok": true,
-      "piezas": 21,
+      "piezas": 23,
       "fuente": "FAO",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-03T12:00:00+00:00",
+      "ultima_publicacion": "2026-12-04T12:00:00+00:00",
       "recientes": 2
     },
     "wto": {
@@ -654,7 +836,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-03T12:00:00+00:00",
-      "recientes": 5
+      "recientes": 0
     },
     "fed": {
       "ok": true,
@@ -671,8 +853,8 @@
       "fuente": "BCE",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-02T17:30:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-04T13:00:00+00:00",
+      "recientes": 2
     },
     "imf": {
       "ok": false,
@@ -707,8 +889,8 @@
       "fuente": "ONU (inglés)",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-03T12:00:00+00:00",
-      "recientes": 6
+      "ultima_publicacion": "2026-12-04T12:00:00+00:00",
+      "recientes": 1
     },
     "consilium": {
       "ok": true,
@@ -726,7 +908,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-03T18:30:00+00:00",
-      "recientes": 8
+      "recientes": 5
     },
     "microsoft": {
       "ok": true,
@@ -743,8 +925,8 @@
       "fuente": "Meta",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-03T17:00:21+00:00",
-      "recientes": 2
+      "ultima_publicacion": "2026-12-04T15:00:37+00:00",
+      "recientes": 3
     },
     "apple": {
       "ok": true,
@@ -771,7 +953,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-03T14:02:49+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "noaa-ncei": {
       "ok": true,
@@ -788,8 +970,8 @@
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-04T05:33:49+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-04T15:40:14+00:00",
+      "recientes": 0
     },
     "nasa-releases": {
       "ok": true,
@@ -797,8 +979,8 @@
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-03T21:14:28+00:00",
-      "recientes": 7
+      "ultima_publicacion": "2026-12-04T15:22:27+00:00",
+      "recientes": 8
     },
     "usda": {
       "ok": true,
@@ -815,8 +997,8 @@
       "fuente": "Comisión Europea · Comercio",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-25T23:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-03T23:00:00+00:00",
+      "recientes": 1
     },
     "bis": {
       "ok": true,
@@ -833,16 +1015,16 @@
       "fuente": "Banco de Inglaterra",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T13:17:16+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-04T12:00:00+00:00",
+      "recientes": 1
     },
     "boj": {
       "ok": true,
-      "piezas": 45,
+      "piezas": 46,
       "fuente": "Banco de Japón",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-02T23:50:00+00:00",
+      "ultima_publicacion": "2026-12-04T07:00:00+00:00",
       "recientes": 0
     },
     "census": {
@@ -851,17 +1033,17 @@
       "fuente": "Oficina del Censo de EE. UU.",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-19T15:01:40+00:00",
+      "ultima_publicacion": "2026-11-17T16:19:12+00:00",
       "recientes": 0
     },
     "bbc-world": {
       "ok": true,
-      "piezas": 38,
+      "piezas": 32,
       "fuente": "BBC News",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T05:10:30+00:00",
-      "recientes": 32
+      "ultima_publicacion": "2026-12-04T15:41:38+00:00",
+      "recientes": 26
     },
     "bbc-mundo": {
       "ok": true,
@@ -869,25 +1051,25 @@
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T05:01:09+00:00",
-      "recientes": 15
+      "ultima_publicacion": "2026-12-04T14:00:22+00:00",
+      "recientes": 13
     },
     "cnn": {
       "ok": true,
-      "piezas": 200,
+      "piezas": 208,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T05:16:43.122000+00:00",
-      "recientes": 74
+      "ultima_publicacion": "2026-12-04T15:30:15.646000+00:00",
+      "recientes": 87
     },
     "dw-es": {
       "ok": true,
-      "piezas": 23,
+      "piezas": 26,
       "fuente": "Deutsche Welle",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T03:26:00+00:00",
+      "ultima_publicacion": "2026-12-04T15:41:00+00:00",
       "recientes": 14
     },
     "france24": {
@@ -896,7 +1078,7 @@
       "fuente": "France 24",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T02:54:48+00:00",
+      "ultima_publicacion": "2026-12-04T15:33:40+00:00",
       "recientes": 24
     },
     "guardian": {
@@ -905,8 +1087,8 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T05:24:48+00:00",
-      "recientes": 34
+      "ultima_publicacion": "2026-12-04T15:29:43+00:00",
+      "recientes": 32
     },
     "aljazeera": {
       "ok": true,
@@ -914,7 +1096,7 @@
       "fuente": "Al Jazeera",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T05:22:45+00:00",
+      "ultima_publicacion": "2026-12-04T15:30:58+00:00",
       "recientes": 25
     },
     "elpais": {
@@ -923,8 +1105,8 @@
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T04:45:01+00:00",
-      "recientes": 13
+      "ultima_publicacion": "2026-12-04T15:00:53+00:00",
+      "recientes": 14
     },
     "cnbc": {
       "ok": true,
@@ -932,7 +1114,7 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T05:34:09+00:00",
+      "ultima_publicacion": "2026-12-04T15:43:37+00:00",
       "recientes": 30
     },
     "reuters": {
@@ -968,7 +1150,7 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T02:34:00+00:00",
+      "ultima_publicacion": "2026-12-04T15:15:00+00:00",
       "recientes": 10
     },
     "guardian-environment": {
@@ -977,8 +1159,8 @@
       "fuente": "The Guardian · Medio ambiente",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T05:24:32+00:00",
-      "recientes": 12
+      "ultima_publicacion": "2026-12-04T13:00:53+00:00",
+      "recientes": 13
     },
     "bbc-tech": {
       "ok": true,
@@ -986,16 +1168,16 @@
       "fuente": "BBC · Tecnología",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T04:33:50+00:00",
-      "recientes": 7
+      "ultima_publicacion": "2026-12-04T13:17:20+00:00",
+      "recientes": 8
     },
     "bbc-business": {
       "ok": true,
-      "piezas": 58,
+      "piezas": 52,
       "fuente": "BBC · Economía",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-04T04:33:50+00:00",
+      "ultima_publicacion": "2026-12-04T15:31:24+00:00",
       "recientes": 18
     }
   }

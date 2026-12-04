@@ -3,7 +3,7 @@ titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
 actualizado: 2026-12-04
-nodos: 19
+nodos: 20
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
@@ -13,17 +13,18 @@ origen: global-pulse
 > Actualizado: 2026-12-04. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Rusia y Ucrania ha escalado en intensidad y alcance, con ataques directos que alcanzan infraestructuras civiles y territorios de terceros países como Polonia y Libia. Paralelamente, la guerra ha generado repercusiones políticas y económicas notables, evidenciadas en las tensiones dentro de la Unión Europea sobre el apoyo financiero a Ucrania y la revelación de enormes pérdidas humanas en Rusia. Además, se han producido encuentros diplomáticos relevantes entre líderes mundiales que podrían influir en el desarrollo del conflicto.
+Durante el periodo, el conflicto entre Rusia y Ucrania ha mostrado una escalada significativa, con ataques militares directos extendiéndose más allá de Ucrania, incluyendo incidentes en Polonia y Libia, y un aumento en las bajas rusas. Al mismo tiempo, tensiones políticas internas en la UE dificultan la ayuda financiera a Ucrania, mientras que Rusia y sus vecinos enfrentan riesgos crecientes de una posible guerra ampliada. También se destaca una histórica reunión diplomática entre líderes mundiales que sugiere intentos de dialogar sobre la paz y la seguridad global.
 
 ## Trend summary (EN)
-In recent weeks, the conflict between Russia and Ukraine has intensified and expanded, with direct attacks hitting civilian infrastructures and third-party territories such as Poland and Libya. Concurrently, the war has caused notable political and economic repercussions, reflected in tensions within the European Union over financial aid to Ukraine and the disclosure of massive human losses in Russia. Furthermore, significant diplomatic meetings among world leaders have taken place that could influence the conflict's trajectory.
+During the period, the conflict between Russia and Ukraine has significantly escalated, with direct military attacks expanding beyond Ukraine, including incidents in Poland and Libya, and increasing Russian casualties. Simultaneously, internal political tensions in the EU complicate financial aid to Ukraine, while Russia and its neighbors face growing risks of a wider war. A historic diplomatic meeting among world leaders also highlights attempts to discuss peace and global security.
 
 > [!note] Estado actual
-> Actualmente, Rusia mantiene ataques continuos en Kiev, mientras que Ucrania afirma extender operaciones militares fuera de su territorio, en medio de una escalada regional y tensiones internacionales crecientes.
+> El estado más reciente refleja un incidente fatal en un centro nuclear ruso sin riesgo ambiental, mientras continúan los ataques rusos en Kiev y la guerra mantiene su alta tensión.
 
-## Nodos recientes (19 en la ventana)
+## Nodos recientes (20 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-04 | 80 | K1 | Explosión en centro nuclear ruso causa cinco muertes, sin riesgo |
 | 2026-12-03 | 85 | K0 | Rusia bombardea centro comercial en Kiev durante tercer día cons |
 | 2026-11-26 | 75 | K1 | Líderes de la UE distanciados en la cumbre sobre el presupuesto  |
 | 2026-11-25 | 85 | K1 | Datos internos de Rusia revelan pérdidas cercanas a 500,000 pers |
@@ -35,6 +36,5 @@ In recent weeks, the conflict between Russia and Ukraine has intensified and exp
 | 2026-11-20 | 90 | K0 | Misil ruso impacta Polonia durante ejercicios aliados en Ucrania |
 | 2026-11-20 | 70 | K0 | Google Quantum AI demuestra contextualidad en algoritmos cuántic |
 | 2026-11-19 | 85 | K1 | Reunión histórica entre Trump, Xi y Putin en la cumbre de APEC e |
-| 2026-11-17 | 75 | K1 | Rusia, Arabia Saudita y Australia son los mayores exportadores h |
 
 [[Global Brain — Inicio|← Inicio]]

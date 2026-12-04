@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-04. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, la gobernanza y riesgos asociados a la inteligencia artificial han generado un debate creciente, manifestado en acciones regulatorias como la paralización de construcciones ilegales de centros de datos y reformas legislativas para agilizar permisos. Además, se evidencian retos en ciberseguridad con ataques sofisticados basados en IA, junto a tensiones comerciales entre grandes empresas tecnológicas. El crecimiento de infraestructuras para IA también plantea preocupaciones ambientales y de impacto laboral, mientras que innovaciones y alianzas buscan mejorar aplicaciones sociales y tecnológicas de la IA.
+Durante este periodo, la gobernanza y los riesgos asociados a la inteligencia artificial han evolucionado hacia un enfoque creciente en la regulación y las consecuencias medioambientales, con importantes debates sobre la construcción de infraestructura y su impacto energético. Al mismo tiempo, se observan tensiones legales entre actores clave y un aumento de amenazas cibernéticas apoyadas en IA, lo que impulsa la necesidad de nuevas estrategias de ciberseguridad y colaboraciones estratégicas. Las iniciativas tanto gubernamentales como privadas apuntan a acelerar permisos y desarrollar soluciones abiertas para mitigar riesgos y promover aplicaciones beneficiosas de la IA.
 
 ## Trend summary (EN)
-During this period, governance and risks related to artificial intelligence have sparked increasing debate, reflected in regulatory actions such as halting illegal AI data center constructions and legislative reforms to speed up permits. Additionally, challenges in cybersecurity with sophisticated AI-based attacks and commercial tensions among major tech companies have become apparent. The growth of AI infrastructures raises environmental and labor impact concerns, while innovations and partnerships aim to enhance social and technological AI applications.
+During this period, governance and risks associated with artificial intelligence have evolved towards increased regulation and environmental concerns, highlighting debates on infrastructure development and energy impacts. Simultaneously, legal tensions among key players and rising AI-powered cyber threats have underscored the need for cybersecurity strategies and strategic partnerships. Both governmental and private initiatives aim to expedite approvals and develop open solutions to mitigate risks while promoting beneficial AI applications.
 
 > [!note] Estado actual
-> Recientemente, Google detuvo la construcción ilegal de un centro de datos de IA en Bélgica ante la oposición global, reflejando la creciente atención a la regulación y riesgos ambientales de la IA.
+> Recientemente, Google detuvo la construcción ilegal de un centro de datos de IA en Bélgica en medio de preocupaciones ambientales y regulatorias.
 
 ## Nodos recientes (13 en la ventana)
 | Fecha | Impacto | K | Nodo |

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generado": "2026-12-04T05:39:16.035293+00:00",
+    "generado": "2026-12-04T15:46:39.093533+00:00",
     "ventana_dias": 21,
     "motor": "api",
     "modo": "live"
@@ -16,12 +16,12 @@
       "n_nodos": 9,
       "ultima_fecha": "2026-12-03",
       "resumen": {
-        "es": "Durante el periodo, el conflicto entre Irán y Estados Unidos se ha intensificado y ampliado, destacándose el uso de tecnología avanzada como chips Nvidia para la IA de satélites iraníes en ataques contra bases militares estadounidenses. Paralelamente, el conflicto en Yemen, con fuerzas hutíes apoyadas por Irán enfrentándose a coaliciones lideradas por Arabia Saudita y el gobierno yemení, ha escalado, afectando la seguridad y la situación humanitaria en la región, incluyendo amenazas a puertos estratégicos y corredores de ayuda. Además, el impacto ambiental en el Golfo Pérsico por la guerra se ha hecho más visible debido a la contaminación petrolera.",
-        "en": "During the period, the conflict between Iran and the United States has intensified and expanded, highlighting the use of advanced technology such as Nvidia chips for AI in Iranian satellites involved in attacks on U.S. military bases. Simultaneously, the conflict in Yemen, with Houthi forces backed by Iran facing Saudi-led coalitions and the Yemeni government, has escalated, affecting security and the humanitarian situation in the region, including threats to strategic ports and aid corridors. Furthermore, environmental impact in the Persian Gulf has become more apparent due to oil contamination caused by the war."
+        "es": "El conflicto entre Irán y Estados Unidos ha escalado en los últimos días, con revelaciones sobre el uso de tecnología avanzada como chips Nvidia en satélites iraníes que atacaron bases estadounidenses. Paralelamente, la violencia en la región de Yemen continúa intensificándose, donde los enfrentamientos entre fuerzas hutíes respaldadas por Irán y coaliciones lideradas por Arabia Saudita afectan gravemente la estabilidad y la situación humanitaria. Además, la guerra ha generado impactos ambientales significativos en el Golfo Pérsico debido a derrames petroleros derivados de ataques a petroleros.",
+        "en": "The conflict between Iran and the United States has escalated in recent days, with revelations about the use of advanced technology such as Nvidia chips in Iranian satellites that attacked US bases. Meanwhile, violence in the Yemen region continues to intensify, as clashes between Houthi forces backed by Iran and coalitions led by Saudi Arabia severely impact stability and the humanitarian situation. Furthermore, the war has caused significant environmental damage in the Persian Gulf due to oil spills stemming from attacks on tankers."
       },
       "estado": {
-        "es": "Los documentos recientes confirman el uso de chips Nvidia en IA de satélites iraníes que atacaron bases militares estadounidenses.",
-        "en": "Recent documents confirm the use of Nvidia chips in AI of Iranian satellites that attacked U.S. military bases."
+        "es": "Recientemente, se confirmó que chips Nvidia se utilizaron en la inteligencia artificial de un satélite iraní que atacó bases militares estadounidenses, señalando una escalada tecnológica en el conflicto.",
+        "en": "It was recently confirmed that Nvidia chips were used in the artificial intelligence of an Iranian satellite that attacked US military bases, indicating a technological escalation in the conflict."
       },
       "serie": [
         {
@@ -178,15 +178,15 @@
         "en": "Russia vs. Ukraine"
       },
       "color": "#7C6FE4",
-      "n_nodos": 19,
-      "ultima_fecha": "2026-12-03",
+      "n_nodos": 20,
+      "ultima_fecha": "2026-12-04",
       "resumen": {
-        "es": "Durante las últimas semanas, el conflicto entre Rusia y Ucrania ha escalado en intensidad y alcance, con ataques directos que alcanzan infraestructuras civiles y territorios de terceros países como Polonia y Libia. Paralelamente, la guerra ha generado repercusiones políticas y económicas notables, evidenciadas en las tensiones dentro de la Unión Europea sobre el apoyo financiero a Ucrania y la revelación de enormes pérdidas humanas en Rusia. Además, se han producido encuentros diplomáticos relevantes entre líderes mundiales que podrían influir en el desarrollo del conflicto.",
-        "en": "In recent weeks, the conflict between Russia and Ukraine has intensified and expanded, with direct attacks hitting civilian infrastructures and third-party territories such as Poland and Libya. Concurrently, the war has caused notable political and economic repercussions, reflected in tensions within the European Union over financial aid to Ukraine and the disclosure of massive human losses in Russia. Furthermore, significant diplomatic meetings among world leaders have taken place that could influence the conflict's trajectory."
+        "es": "Durante el periodo, el conflicto entre Rusia y Ucrania ha mostrado una escalada significativa, con ataques militares directos extendiéndose más allá de Ucrania, incluyendo incidentes en Polonia y Libia, y un aumento en las bajas rusas. Al mismo tiempo, tensiones políticas internas en la UE dificultan la ayuda financiera a Ucrania, mientras que Rusia y sus vecinos enfrentan riesgos crecientes de una posible guerra ampliada. También se destaca una histórica reunión diplomática entre líderes mundiales que sugiere intentos de dialogar sobre la paz y la seguridad global.",
+        "en": "During the period, the conflict between Russia and Ukraine has significantly escalated, with direct military attacks expanding beyond Ukraine, including incidents in Poland and Libya, and increasing Russian casualties. Simultaneously, internal political tensions in the EU complicate financial aid to Ukraine, while Russia and its neighbors face growing risks of a wider war. A historic diplomatic meeting among world leaders also highlights attempts to discuss peace and global security."
       },
       "estado": {
-        "es": "Actualmente, Rusia mantiene ataques continuos en Kiev, mientras que Ucrania afirma extender operaciones militares fuera de su territorio, en medio de una escalada regional y tensiones internacionales crecientes.",
-        "en": "Currently, Russia continues attacks in Kiev, while Ukraine claims to extend military operations beyond its territory, amidst regional escalation and growing international tensions."
+        "es": "El estado más reciente refleja un incidente fatal en un centro nuclear ruso sin riesgo ambiental, mientras continúan los ataques rusos en Kiev y la guerra mantiene su alta tensión.",
+        "en": "The latest status reflects a fatal incident at a Russian nuclear center without environmental risk, while Russian attacks in Kiev continue and the war remains highly tense."
       },
       "serie": [
         {
@@ -243,9 +243,26 @@
           "fecha": "2026-12-03",
           "max": 85,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-04",
+          "max": 80,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-04",
+          "titulo": {
+            "es": "Explosión en centro nuclear ruso causa cinco muertes, sin riesgo ambiental",
+            "en": "Explosion at Russian Nuclear Centre Causes Five Deaths, No Environmental Risk"
+          },
+          "impacto": 80,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+          "fuente": "The Guardian"
+        },
         {
           "fecha": "2026-12-03",
           "titulo": {
@@ -377,18 +394,6 @@
           "kardashev": "K1",
           "url": "https://www.theguardian.com/us-news/2026/nov/19/first-thing-trump-xi-and-putin-hold-historic-trilateral-meeting-in-china",
           "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-11-17",
-          "titulo": {
-            "es": "Rusia, Arabia Saudita y Australia son los mayores exportadores históricos de CO2",
-            "en": "Russia, Saudi Arabia and Australia named as biggest CO2 exporters in history"
-          },
-          "impacto": 75,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/environment/2026/nov/17/russia-saudi-arabia-and-australia-named-as-biggest-co2-exporters-in-history",
-          "fuente": "The Guardian · Medio ambiente"
         }
       ]
     },
@@ -402,12 +407,12 @@
       "n_nodos": 9,
       "ultima_fecha": "2026-12-04",
       "resumen": {
-        "es": "Durante el periodo, la situación en Gaza y Cisjordania se ha deteriorado con ataques recurrentes de colonos israelíes contra aldeas y lugares religiosos palestinos, así como ataques israelíes a infraestructuras civiles como el hospital Nasser en Gaza. Paralelamente, se enfrentan desafíos humanitarios agravados por inundaciones masivas que han afectado a miles de desplazados palestinos. En Israel, las negociaciones para formar un gobierno de unidad nacional se estancan, mientras que el conflicto regional sigue causando daños ambientales en el Golfo Pérsico y tensiones internacionales vinculadas a actividades en zonas en disputa como las Malvinas.",
-        "en": "During the period, the situation in Gaza and the West Bank has worsened with recurrent attacks by Israeli settlers against Palestinian villages and religious sites, as well as Israeli strikes on civilian infrastructure such as Gaza's Nasser hospital. Meanwhile, humanitarian challenges are exacerbated by massive flooding affecting thousands of displaced Palestinians. In Israel, unity government talks remain stalled, while the regional conflict continues to cause environmental damage in the Persian Gulf and international tensions related to disputed areas like the Falkland Islands."
+        "es": "Durante el período, el conflicto en Gaza y Oriente Medio ha escalado con ataques israelíes en Gaza condenados internacionalmente y crecientes agresiones de colonos israelíes contra comunidades palestinas en Cisjordania. Paralelamente, hay una importante tensión política interna en Israel, con intentos de formar un gobierno que aún no han prosperado, mientras la guerra en la región también afecta el medio ambiente en el Golfo Pérsico. La situación se mantiene volátil con una mezcla de conflictos militares, políticos y sociales que parecen intensificarse.",
+        "en": "During this period, the conflict in Gaza and the Middle East has escalated with Israeli attacks in Gaza condemned internationally and increasing assaults by Israeli settlers against Palestinian communities in the West Bank. Concurrently, there is significant political tension within Israel, with ongoing attempts to form a government that have not yet succeeded, while the war in the region also adversely affects the environment in the Persian Gulf. The situation remains volatile with a mix of military, political, and social conflicts that appear to be intensifying."
       },
       "estado": {
-        "es": "A comienzos de diciembre de 2026, la crisis humanitaria en Gaza se agrava debido a intensas inundaciones que afectan a miles de desplazados palestinos.",
-        "en": "As of early December 2026, the humanitarian crisis in Gaza is worsening due to heavy flooding impacting thousands of displaced Palestinians."
+        "es": "Actualmente, Eisenkot busca formar gobierno en Israel mientras continúan los ataques en Cisjordania y Gaza junto con denuncias internacionales sobre la situación humanitaria.",
+        "en": "Currently, Eisenkot is seeking to form a government in Israel while attacks in the West Bank and Gaza continue alongside international condemnations of the humanitarian situation."
       },
       "serie": [
         {
@@ -460,14 +465,14 @@
         {
           "fecha": "2026-12-04",
           "titulo": {
-            "es": "Inundaciones en Gaza agravan situación de miles de desplazados palestinos",
-            "en": "Floods in Gaza worsen conditions for thousands of displaced Palestinians"
+            "es": "Eisenkot busca formar gobierno en Israel antes de fecha límite",
+            "en": "Eisenkot Races to Form Government Before Sunday Deadline in Israel"
           },
           "impacto": 70,
-          "categoria": "demografia",
+          "categoria": "geopolitica",
           "kardashev": "K0",
-          "url": "https://elpais.com/internacional/2026-12-03/un-nuevo-temporal-de-lluvias-agrava-la-penuria-de-los-miles-de-palestinos-desplazados-en-gaza.html",
-          "fuente": "El País"
+          "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+          "fuente": "The Guardian"
         },
         {
           "fecha": "2026-12-01",
@@ -577,12 +582,12 @@
       "n_nodos": 13,
       "ultima_fecha": "2026-11-29",
       "resumen": {
-        "es": "Durante este periodo, la gobernanza y riesgos asociados a la inteligencia artificial han generado un debate creciente, manifestado en acciones regulatorias como la paralización de construcciones ilegales de centros de datos y reformas legislativas para agilizar permisos. Además, se evidencian retos en ciberseguridad con ataques sofisticados basados en IA, junto a tensiones comerciales entre grandes empresas tecnológicas. El crecimiento de infraestructuras para IA también plantea preocupaciones ambientales y de impacto laboral, mientras que innovaciones y alianzas buscan mejorar aplicaciones sociales y tecnológicas de la IA.",
-        "en": "During this period, governance and risks related to artificial intelligence have sparked increasing debate, reflected in regulatory actions such as halting illegal AI data center constructions and legislative reforms to speed up permits. Additionally, challenges in cybersecurity with sophisticated AI-based attacks and commercial tensions among major tech companies have become apparent. The growth of AI infrastructures raises environmental and labor impact concerns, while innovations and partnerships aim to enhance social and technological AI applications."
+        "es": "Durante este periodo, la gobernanza y los riesgos asociados a la inteligencia artificial han evolucionado hacia un enfoque creciente en la regulación y las consecuencias medioambientales, con importantes debates sobre la construcción de infraestructura y su impacto energético. Al mismo tiempo, se observan tensiones legales entre actores clave y un aumento de amenazas cibernéticas apoyadas en IA, lo que impulsa la necesidad de nuevas estrategias de ciberseguridad y colaboraciones estratégicas. Las iniciativas tanto gubernamentales como privadas apuntan a acelerar permisos y desarrollar soluciones abiertas para mitigar riesgos y promover aplicaciones beneficiosas de la IA.",
+        "en": "During this period, governance and risks associated with artificial intelligence have evolved towards increased regulation and environmental concerns, highlighting debates on infrastructure development and energy impacts. Simultaneously, legal tensions among key players and rising AI-powered cyber threats have underscored the need for cybersecurity strategies and strategic partnerships. Both governmental and private initiatives aim to expedite approvals and develop open solutions to mitigate risks while promoting beneficial AI applications."
       },
       "estado": {
-        "es": "Recientemente, Google detuvo la construcción ilegal de un centro de datos de IA en Bélgica ante la oposición global, reflejando la creciente atención a la regulación y riesgos ambientales de la IA.",
-        "en": "Recently, Google halted the illegal construction of an AI data center in Belgium amid global opposition, reflecting growing attention to AI regulation and environmental risks."
+        "es": "Recientemente, Google detuvo la construcción ilegal de un centro de datos de IA en Bélgica en medio de preocupaciones ambientales y regulatorias.",
+        "en": "Most recently, Google halted the illegal construction of an AI data center in Belgium amid environmental and regulatory concerns."
       },
       "serie": [
         {
@@ -780,15 +785,15 @@
         "en": "Climate impact"
       },
       "color": "#3FA65C",
-      "n_nodos": 37,
+      "n_nodos": 36,
       "ultima_fecha": "2026-12-04",
       "resumen": {
-        "es": "Durante los últimos días se ha observado una intensificación de los impactos del cambio climático, evidenciada por las temperaturas globales que superan los 2 °C por encima de niveles preindustriales y fenómenos extremos como El Niño más intenso, tormentas y huracanes terminando la temporada sin nuevos ciclones en el Atlántico, pero con inundaciones significativas en regiones como Gaza y California. La atención también se ha centrado en avances tecnológicos para la detección temprana de incendios forestales, reflejando una creciente adaptación ante eventos climáticos adversos. En conjunto, el periodo muestra un incremento en la frecuencia e intensidad de eventos climáticos extremos, acompañado de esfuerzos para mitigar sus efectos.",
-        "en": "In recent days, there has been an intensification of climate change impacts, highlighted by global temperatures exceeding 2 °C above pre-industrial levels and extreme phenomena such as a stronger El Niño, storms, and the conclusion of the Atlantic hurricane season without new cyclones. Significant flooding occurred in regions like Gaza and California. Attention has also been given to technological advancements for early wildfire detection, reflecting growing adaptation to adverse climate events. Overall, the period shows an increase in the frequency and intensity of extreme weather events alongside efforts to mitigate their effects."
+        "es": "Durante el período analizado, el impacto climático muestra una progresión hacia eventos más extremos y frecuentes, vinculados directamente al cambio climático global. Se observa un aumento en la intensidad y probabilidad de fenómenos meteorológicos como El Niño y lluvias intensas que provocan inundaciones y deslizamientos, especialmente en California. Además, hay avances tecnológicos en la detección temprana de incendios forestales y una creciente inversión en la adaptación de zonas costeras vulnerables, evidenciando una respuesta activa ante las consecuencias del calentamiento global.",
+        "en": "Throughout the analyzed period, the climate impact reflects a trend towards more frequent and intense extreme weather events directly linked to global climate change. There is an observed increase in both the intensity and likelihood of phenomena such as El Niño and heavy rains causing floods and landslides, especially in California. Additionally, technological advancements in early wildfire detection and increased funding for coastal area adaptation demonstrate an active response to the effects of global warming."
       },
       "estado": {
-        "es": "Actualmente, el impacto climático se manifiesta con inundaciones severas en Gaza y California, mientras la temporada de huracanes en el Atlántico ha finalizado sin nuevas formaciones ciclónicas.",
-        "en": "Currently, the climate impact is evident with severe flooding in Gaza and California, while the Atlantic hurricane season has ended without new cyclone formations."
+        "es": "Recientes lluvias récord en California han provocado inundaciones y deslizamientos, evidenciando la agravación de eventos climáticos extremos.",
+        "en": "Recent record rainfall in California has caused flooding and landslides, highlighting the worsening of extreme weather events."
       },
       "serie": [
         {
@@ -878,34 +883,22 @@
         },
         {
           "fecha": "2026-12-04",
-          "max": 70,
-          "n": 2
+          "max": 75,
+          "n": 1
         }
       ],
       "nodos": [
         {
           "fecha": "2026-12-04",
           "titulo": {
-            "es": "Inundaciones en Gaza agravan situación de miles de desplazados palestinos",
-            "en": "Floods in Gaza worsen conditions for thousands of displaced Palestinians"
+            "es": "Lluvias récord en California causan inundaciones y deslizamientos",
+            "en": "Record Rainfall in California Triggers Flooding and Mudslides"
           },
-          "impacto": 70,
-          "categoria": "demografia",
-          "kardashev": "K0",
-          "url": "https://elpais.com/internacional/2026-12-03/un-nuevo-temporal-de-lluvias-agrava-la-penuria-de-los-miles-de-palestinos-desplazados-en-gaza.html",
-          "fuente": "El País"
-        },
-        {
-          "fecha": "2026-12-04",
-          "titulo": {
-            "es": "Temporada de huracanes en el Atlántico cerró el 30 de noviembre",
-            "en": "Atlantic hurricane season ended on November 30th"
-          },
-          "impacto": 40,
+          "impacto": 75,
           "categoria": "clima",
           "kardashev": "K1",
-          "url": "https://www.nhc.noaa.gov/",
-          "fuente": "NOAA · Centro Nacional de Huracanes"
+          "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+          "fuente": "The Guardian"
         },
         {
           "fecha": "2026-12-03",
@@ -1026,6 +1019,18 @@
           "kardashev": "K1",
           "url": "https://www.theguardian.com/us-news/2026/nov/25/california-flooding-high-tides",
           "fuente": "The Guardian · Medio ambiente"
+        },
+        {
+          "fecha": "2026-11-25",
+          "titulo": {
+            "es": "Zonas costeras en Inglaterra con riesgo de erosión recibirán £11 millones en nuevos fondos",
+            "en": "Coastal areas in England at risk of erosion to receive £11m in new funding"
+          },
+          "impacto": 60,
+          "categoria": "cadenas",
+          "kardashev": "K0",
+          "url": "https://www.theguardian.com/environment/2026/nov/25/coastal-areas-england-at-risk-erosion-11m-funding-drones-ea",
+          "fuente": "The Guardian · Medio ambiente"
         }
       ]
     },
@@ -1036,15 +1041,15 @@
         "en": "Global economy"
       },
       "color": "#E4A11B",
-      "n_nodos": 33,
-      "ultima_fecha": "2026-12-03",
+      "n_nodos": 34,
+      "ultima_fecha": "2026-12-04",
       "resumen": {
-        "es": "Durante el periodo analizado, la economía global muestra tensiones marcadas por conflictos geopolíticos que elevan los precios del petróleo y afectan las reservas estadounidenses, mientras persisten disputas comerciales entre Estados Unidos y China con imposición de aranceles. Además, se observa un esfuerzo regulatorio para mejorar la transparencia en Estados Unidos y dinámicas empresariales relevantes en sectores energéticos, como posibles acuerdos entre Bloom Energy y SpaceX. En paralelo, organismos internacionales como la FAO alertan sobre riesgos para la producción alimentaria derivados de problemas ambientales como la compactación del suelo.",
-        "en": "During the analyzed period, the global economy is marked by geopolitical tensions raising oil prices and impacting U.S. reserves, while trade disputes between the United States and China intensify with new tariffs. Additionally, regulatory efforts to enhance transparency in the U.S. and significant business developments in energy sectors, such as potential agreements between Bloom Energy and SpaceX, are evident. Meanwhile, international organizations like the FAO warn about risks to food production stemming from environmental issues like soil compaction."
+        "es": "Durante el periodo, la economía global se ha visto marcada por tensiones comerciales, con Estados Unidos y la Unión Europea imponiendo o considerando aranceles a varios socios comerciales, especialmente China. Paralelamente, el sector petrolero afronta desafíos significativos, como una caída en las reservas estadounidenses y aumentos en los precios causados por conflictos en Medio Oriente. Además, hay movimientos empresariales importantes, como el potencial acuerdo entre Bloom Energy y SpaceX, que impulsan ciertos sectores tecnológicos.",
+        "en": "During the period, the global economy has been marked by trade tensions, with the US and European Union imposing or considering tariffs on several trading partners, especially China. Simultaneously, the oil sector faces significant challenges, including a drop in US reserves and price increases caused by conflicts in the Middle East. Additionally, significant corporate moves, such as a potential deal between Bloom Energy and SpaceX, are boosting certain technological sectors."
       },
       "estado": {
-        "es": "Reserva petrolera en EE.UU. en mínimos de más de 40 años y continúan riesgos geopolíticos con impactos en los mercados energéticos.",
-        "en": "U.S. petroleum reserves are at a 40-year low amid ongoing geopolitical risks impacting energy markets."
+        "es": "La Comisión Europea ha impuesto aranceles a productos chinos mientras las reservas de petróleo en EE.UU. alcanzan un mínimo histórico, reflejando un panorama económico global en tensión y cambio.",
+        "en": "The European Commission has imposed tariffs on Chinese products while US oil reserves reach a historic low, reflecting a global economic landscape of tension and change."
       },
       "serie": [
         {
@@ -1116,9 +1121,26 @@
           "fecha": "2026-12-03",
           "max": 70,
           "n": 2
+        },
+        {
+          "fecha": "2026-12-04",
+          "max": 65,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-04",
+          "titulo": {
+            "es": "Comisión Europea impone aranceles a importaciones chinas de papel térmico ligero",
+            "en": "Commission Imposes Duties on Unfairly Subsidised Imports of Lightweight Thermal Paper"
+          },
+          "impacto": 65,
+          "categoria": "cadenas",
+          "kardashev": "K0",
+          "url": "https://policy.trade.ec.europa.eu/news/commission-imposes-duties-unfairly-subsidised-imports-lightweight-thermal-paper-2026-12-04_en",
+          "fuente": "Comisión Europea · Comercio"
+        },
         {
           "fecha": "2026-12-03",
           "titulo": {
@@ -1250,18 +1272,6 @@
           "kardashev": "K0",
           "url": "https://www.france24.com/es/programas/el-debate/20261126-trump-amenaza-con-nuevos-aranceles-a-14-socios-otra-guerra-comercial",
           "fuente": "France 24"
-        },
-        {
-          "fecha": "2026-11-26",
-          "titulo": {
-            "es": "China se reserva derecho a tomar medidas tras nuevos aranceles de EE.UU.",
-            "en": "China reserves right to take measures after new US tariffs"
-          },
-          "impacto": 75,
-          "categoria": "geopolitica",
-          "kardashev": "K0",
-          "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-          "fuente": "The Guardian"
         }
       ]
     }

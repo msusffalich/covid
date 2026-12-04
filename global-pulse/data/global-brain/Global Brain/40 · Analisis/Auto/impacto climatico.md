@@ -3,7 +3,7 @@ titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
 actualizado: 2026-12-04
-nodos: 37
+nodos: 36
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
@@ -13,19 +13,18 @@ origen: global-pulse
 > Actualizado: 2026-12-04. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante los últimos días se ha observado una intensificación de los impactos del cambio climático, evidenciada por las temperaturas globales que superan los 2 °C por encima de niveles preindustriales y fenómenos extremos como El Niño más intenso, tormentas y huracanes terminando la temporada sin nuevos ciclones en el Atlántico, pero con inundaciones significativas en regiones como Gaza y California. La atención también se ha centrado en avances tecnológicos para la detección temprana de incendios forestales, reflejando una creciente adaptación ante eventos climáticos adversos. En conjunto, el periodo muestra un incremento en la frecuencia e intensidad de eventos climáticos extremos, acompañado de esfuerzos para mitigar sus efectos.
+Durante el período analizado, el impacto climático muestra una progresión hacia eventos más extremos y frecuentes, vinculados directamente al cambio climático global. Se observa un aumento en la intensidad y probabilidad de fenómenos meteorológicos como El Niño y lluvias intensas que provocan inundaciones y deslizamientos, especialmente en California. Además, hay avances tecnológicos en la detección temprana de incendios forestales y una creciente inversión en la adaptación de zonas costeras vulnerables, evidenciando una respuesta activa ante las consecuencias del calentamiento global.
 
 ## Trend summary (EN)
-In recent days, there has been an intensification of climate change impacts, highlighted by global temperatures exceeding 2 °C above pre-industrial levels and extreme phenomena such as a stronger El Niño, storms, and the conclusion of the Atlantic hurricane season without new cyclones. Significant flooding occurred in regions like Gaza and California. Attention has also been given to technological advancements for early wildfire detection, reflecting growing adaptation to adverse climate events. Overall, the period shows an increase in the frequency and intensity of extreme weather events alongside efforts to mitigate their effects.
+Throughout the analyzed period, the climate impact reflects a trend towards more frequent and intense extreme weather events directly linked to global climate change. There is an observed increase in both the intensity and likelihood of phenomena such as El Niño and heavy rains causing floods and landslides, especially in California. Additionally, technological advancements in early wildfire detection and increased funding for coastal area adaptation demonstrate an active response to the effects of global warming.
 
 > [!note] Estado actual
-> Actualmente, el impacto climático se manifiesta con inundaciones severas en Gaza y California, mientras la temporada de huracanes en el Atlántico ha finalizado sin nuevas formaciones ciclónicas.
+> Recientes lluvias récord en California han provocado inundaciones y deslizamientos, evidenciando la agravación de eventos climáticos extremos.
 
-## Nodos recientes (37 en la ventana)
+## Nodos recientes (36 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
-| 2026-12-04 | 70 | K0 | Inundaciones en Gaza agravan situación de miles de desplazados p |
-| 2026-12-04 | 40 | K1 | Temporada de huracanes en el Atlántico cerró el 30 de noviembre |
+| 2026-12-04 | 75 | K1 | Lluvias récord en California causan inundaciones y deslizamiento |
 | 2026-12-03 | 60 | K1 | NOAA avanza en la detección futura de incendios forestales |
 | 2026-12-03 | 30 | K1 | Temporada de huracanes en el Atlántico finalizó el 30 de noviemb |
 | 2026-12-01 | 85 | K1 | El calentamiento global hace que el actual fenómeno de El Niño s |
@@ -36,5 +35,6 @@ In recent days, there has been an intensification of climate change impacts, hig
 | 2026-11-26 | 85 | K1 | Mundo registra seis días consecutivos con temperaturas 2°C por e |
 | 2026-11-25 | 90 | K1 | Mundo registra seis días consecutivos con temperaturas 2 °C por  |
 | 2026-11-25 | 85 | K1 | Cierre de playas en California debido a mareas récord y riesgo d |
+| 2026-11-25 | 60 | K0 | Zonas costeras en Inglaterra con riesgo de erosión recibirán £11 |
 
 [[Global Brain — Inicio|← Inicio]]
