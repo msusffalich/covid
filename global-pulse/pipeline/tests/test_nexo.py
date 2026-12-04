@@ -23,10 +23,39 @@ class NexoTests(unittest.TestCase):
                         {'fecha_pub': ''}):
             self.assertFalse(admit(dict(self.piece, **changes), self.cutoff))
 
+    def test_reissued_nhc_calendar_is_not_a_daily_development(self):
+        title = 'The Atlantic hurricane season runs from June 1st through November 30th.'
+        piece = dict(fuente_id='noaa-nhc', url='https://www.nhc.noaa.gov/',
+                     titulo=title, cuerpo=title)
+        for seconds in (1, 15, 300):
+            self.assertFalse(admit(dict(piece, fecha_pub=(self.cutoff - timedelta(seconds=seconds)).isoformat()),
+                                   self.cutoff))
+        advisory = dict(piece, url='https://www.nhc.noaa.gov/text/MIATCPAT1.shtml',
+                        titulo='Tropical Cyclone Advisory', cuerpo='The center is issuing an advisory.',
+                        fecha_pub=self.cutoff.isoformat())
+        self.assertTrue(admit(advisory, self.cutoff))
+        review = dict(advisory, url='https://www.nhc.noaa.gov/data/tcr/',
+                      titulo='2026 Atlantic hurricane season summary')
+        self.assertTrue(admit(review, self.cutoff))
+
     def test_atom_published_not_updated(self):
         feed = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Official publication</title><published>2026-10-25T05:00:00Z</published><updated>2026-10-26T05:00:00Z</updated><link href="https://www.federalreserve.gov/item"/></entry></feed>'
         pieces = collect.parse_rss(feed, dict(id='fed', name='Fed', lang='en'))
         self.assertEqual(pieces[0]['fecha_pub'], '2026-10-25T05:00:00Z')
+
+    def test_coverage_distinguishes_reachable_and_fresh(self):
+        state = dict(fecha='2026-10-25', corte=self.cutoff.isoformat(),
+                     inicio_ventana='2026-10-24T05:00:00+00:00', hechos=[], cobertura={
+                         'old': dict(ok=True, recientes=0, ultima_publicacion='2026-09-20T05:00:00+00:00'),
+                         'fresh': dict(ok=True, recientes=1, ultima_publicacion=self.cutoff.isoformat()),
+                         'bad-date': dict(ok=True, recientes=0, ultima_publicacion=None),
+                         'failed': dict(ok=False, recientes=0),
+                     })
+        md = daily.markdown(state)
+        self.assertIn('| old | oficial | Sin publicaciones admitidas en 24 h | 0 |', md)
+        self.assertIn('| fresh | oficial | Con publicaciones admitidas | 1 |', md)
+        self.assertIn('| bad-date | oficial | Sin fecha verificable | 0 |', md)
+        self.assertIn('| failed | oficial | No disponible | 0 |', md)
 
     def test_empty_and_pending_report(self):
         state = dict(fecha='2026-10-25', corte=self.cutoff.isoformat(), inicio_ventana='2026-10-24T05:00:00+00:00', hechos=[], cobertura={})

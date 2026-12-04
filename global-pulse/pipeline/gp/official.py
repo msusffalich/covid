@@ -1,6 +1,7 @@
 """Primary-source registry and strict publication-time admission rules."""
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+import re
 from urllib.parse import urlsplit
 
 DIMENSIONS = {
@@ -88,6 +89,23 @@ def publication_time(value):
     return stamp.astimezone(timezone.utc) if stamp.tzinfo else None
 
 
+_NHC_SEASON_CALENDAR = re.compile(
+    r'the atlantic hurricane season runs from june 1(?:st)? through november 30(?:th)?\.?',
+    re.IGNORECASE,
+)
+
+
+def _is_nhc_season_calendar(piece, url):
+    # NHC regenerates the feed pubDate even when this standing homepage text is unchanged.
+    # Keep real advisories and year-specific season reviews under the normal date policy.
+    if piece.get('fuente_id') != 'noaa-nhc' or url.path not in ('', '/'):
+        return False
+    title = ' '.join((piece.get('titulo') or '').split())
+    body = ' '.join((piece.get('cuerpo') or '').split())
+    return bool(_NHC_SEASON_CALENDAR.fullmatch(title)
+                and (not body or _NHC_SEASON_CALENDAR.fullmatch(body)))
+
+
 def admit(piece, cutoff):
     source = BY_ID.get(piece.get('fuente_id'))
     stamp = publication_time(piece.get('fecha_pub'))
@@ -95,4 +113,5 @@ def admit(piece, cutoff):
     host = (url.hostname or '').lower()
     return bool(source and stamp and cutoff - timedelta(hours=24) < stamp <= cutoff
                 and url.scheme == 'https' and not url.username
+                and not _is_nhc_season_calendar(piece, url)
                 and any(host == d or host.endswith('.' + d) for d in source['domains']))

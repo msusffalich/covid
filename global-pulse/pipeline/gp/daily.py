@@ -13,7 +13,10 @@ SILENCE = 'Sin novedad oficial verificable en las últimas 24 horas.'
 NO_FACTS = 'Sin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.'
 SOURCE_POLICY = 'mixta-v1'
 ANALYSIS_REVISION = 'evidence-audit-v1'
-COLLECTION_REVISION = hashlib.sha256(json.dumps(RSS_SOURCES, sort_keys=True).encode()).hexdigest()[:12]
+# Invalidate cached evidence when the admission policy changes.
+COLLECTION_REVISION = hashlib.sha256(
+    ('admit-v2:' + json.dumps(RSS_SOURCES, sort_keys=True)).encode()
+).hexdigest()[:12]
 NO_MOVEMENT = 'Sin movimiento verificado hoy'
 FLOWS = {
     'Presión Climática': ['clima', 'recursos', 'tecnologia'],
@@ -296,6 +299,16 @@ def audit_links(result, facts):
     return result
 
 
+def _coverage_status(item):
+    if not item['ok']:
+        return 'No disponible'
+    if item.get('recientes', 0):
+        return 'Con publicaciones admitidas'
+    if item.get('ultima_publicacion'):
+        return 'Sin publicaciones admitidas en 24 h'
+    return 'Sin fecha verificable'
+
+
 def markdown(state):
     facts, analysis = state['hechos'], state.get('analisis')
     active = [name for name, item in (analysis or {}).get('bucles', {}).items() if item['estado'] == 'Con movimiento']
@@ -349,7 +362,7 @@ def markdown(state):
               '| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |',
               '|---|---|---|---:|---|']
     for sid, item in state['cobertura'].items():
-        status = 'Disponible' if item['ok'] else 'No disponible'
+        status = _coverage_status(item)
         lines += [f"| {item.get('fuente', sid)} | {item.get('tipo', 'oficial')} | {status} | {item.get('recientes', 0)} | {item.get('ultima_publicacion') or 'Sin fecha verificable'} |"]
     lines += ['', '## Metadatos del reporte', '', '```yaml']
     lines += [f'{k}: {json.dumps(v, ensure_ascii=False)}' for k, v in metadata.items()]
@@ -488,6 +501,7 @@ def run(log=print):
     pulse = publish.run(nodes, 'live', 'api', {'nodos': len(nodes), 'verificados': len(nodes),
         'piezas_ingeridas': len(state['piezas']), 'canales_consultados': len(state['cobertura']),
         'canales_disponibles': sum(v['ok'] for v in state['cobertura'].values()),
+        'canales_con_documentos_recientes': sum(v.get('recientes', 0) > 0 for v in state['cobertura'].values()),
         'documentos_recientes': sum(v.get('recientes', 0) for v in state['cobertura'].values())}, log, report=report, state=state)
     log(f'Reporte canónico: {canonical}; estado: ' + ('completo' if state.get('analisis') is not None else 'análisis pendiente'))
     if state.get('analisis') is None:
