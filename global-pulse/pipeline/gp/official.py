@@ -26,6 +26,8 @@ SOURCES = [
     ('imf', 'FMI', 'finanzas', 'https://www.imf.org/en/News/RSS', ['imf.org']),
     ('iom', 'OIM', 'demografia', 'https://www.iom.int/rss.xml', ['iom.int']),
     ('unhcr', 'ACNUR', 'demografia', 'https://www.unhcr.org/rss.xml', ['unhcr.org']),
+    ('un-geneva', 'ONU Ginebra · Sala de prensa', 'geopolitica', 'https://www.ungeneva.org/news-media/press-items-list/rss.xml', ['ungeneva.org']),
+    ('fsb', 'Consejo de Estabilidad Financiera', 'finanzas', 'https://www.fsb.org/feed/', ['fsb.org']),
     ('un-en', 'ONU (inglés)', 'geopolitica', 'https://news.un.org/feed/subscribe/en/news/all/rss.xml', ['un.org']),
     ('consilium', 'Consejo de la Unión Europea', 'geopolitica', 'https://www.consilium.europa.eu/en/rss/pressreleases.ashx', ['consilium.europa.eu']),
     ('google', 'Google', 'tecnologia', 'https://blog.google/rss/', ['blog.google', 'google.com']),
@@ -58,6 +60,7 @@ MEDIA = [
     ('cnbc', 'CNBC', 'https://www.cnbc.com/id/100003114/device/rss/rss.html', ['cnbc.com'], 'en'),
     ('reuters', 'Reuters', 'https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml', ['reuters.com'], 'en'),
     ('reuters-best', 'Reuters Best', 'https://reutersbest.com/region/global/feed/', ['reutersbest.com'], 'en'),
+    ('rtve-world', 'RTVE · Mundo', 'https://api.rtve.es/api/tematicas/828/noticias.rss', ['rtve.es'], 'es'),
     ('efe', 'Agencia EFE', 'https://efe.com/feed/', ['efe.com'], 'es'),
     ('marketwatch', 'MarketWatch', 'https://feeds.content.dowjones.io/public/rss/mw_topstories', ['marketwatch.com'], 'en'),
     ('guardian-environment', 'The Guardian · Medio ambiente', 'https://www.theguardian.com/environment/rss', ['theguardian.com'], 'en'),
@@ -70,7 +73,7 @@ RSS_SOURCES += [dict(id=i, name=n, dimension='geopolitica', url=u, domains=hosts
                      tipo='agencia' if i in {'reuters', 'reuters-best', 'efe'} else 'medio', transversal=True)
                 for i, n, u, hosts, lang in MEDIA]
 for source in RSS_SOURCES:
-    if source['id'] in {'un', 'un-en', 'govuk', 'consilium', 'worldbank', 'eurostat'}:
+    if source['id'] in {'un', 'un-en', 'un-geneva', 'govuk', 'consilium', 'worldbank', 'eurostat'}:
         source['transversal'] = True
 BY_ID = {s['id']: s for s in RSS_SOURCES}
 

@@ -62,6 +62,11 @@ def parse_rss(raw: bytes, source: dict) -> list[dict]:
         pub = (_text(it.find("pubDate")) or _text(it.find(
             "{http://purl.org/dc/elements/1.1/}date")) or _text(it.find(
             "{http://www.w3.org/2005/Atom}published")))
+        if source['id'] == 'un-geneva':
+            # Geneva's official RSS uses explicit European timezone abbreviations.
+            # Do not guess an offset for other publishers or a missing zone.
+            pub = re.sub(r' CEST$', ' +0200', pub)
+            pub = re.sub(r' CET$', ' +0100', pub)
         if not title:
             continue
         out.append({

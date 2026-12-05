@@ -43,6 +43,26 @@ class NexoTests(unittest.TestCase):
         pieces = collect.parse_rss(feed, dict(id='fed', name='Fed', lang='en'))
         self.assertEqual(pieces[0]['fecha_pub'], '2026-10-25T05:00:00Z')
 
+    def test_alternative_sources_keep_attribution_and_dates(self):
+        from gp.official import BY_ID
+        self.assertTrue(BY_ID['un-geneva']['transversal'])
+        self.assertEqual(BY_ID['fsb']['dimension'], 'finanzas')
+        self.assertEqual(BY_ID['rtve-world']['tipo'], 'medio')
+        for src, host, stamp in (
+            ('un-geneva', 'www.ungeneva.org', 'Sun, 25 Oct 2026 06:00:00 CET'),
+            ('un-geneva', 'www.ungeneva.org', 'Sat, 24 Oct 2026 07:30:00 CEST'),
+            ('fsb', 'www.fsb.org', 'Sun, 25 Oct 2026 05:00:00 +0000'),
+            ('rtve-world', 'www.rtve.es', 'Sun, 25 Oct 2026 04:00:00 GMT'),
+        ):
+            def item(domain):
+                return f'<item><title>Publication</title><link>https://{domain}/item</link><pubDate>{stamp}</pubDate></item>'
+            feed = ('<rss><channel>' + item(host) + item('example.org') + '</channel></rss>').encode()
+            valid, wrong_host = collect.parse_rss(feed, BY_ID[src])
+            self.assertEqual(valid['fuente'], BY_ID[src]['name'])
+            self.assertTrue(admit(valid, self.cutoff))
+            self.assertFalse(admit(wrong_host, self.cutoff))
+            self.assertFalse(admit(dict(valid, fecha_pub='2026-10-25'), self.cutoff))
+
     def test_coverage_distinguishes_reachable_and_fresh(self):
         state = dict(fecha='2026-10-25', corte=self.cutoff.isoformat(),
                      inicio_ventana='2026-10-24T05:00:00+00:00', hechos=[], cobertura={
