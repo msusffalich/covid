@@ -109,11 +109,70 @@ class NexoTests(unittest.TestCase):
             daily.decode_json('No se entregó un objeto estructurado')
 
     def test_native_structured_result_without_text_block(self):
+        value = {'hechos': {d: [] for d in daily.DIMENSIONS}}
         response = {'status': 'completed', 'output': [
-            {'type': 'function_call', 'name': 'entregar_resultado', 'arguments': '{\"hechos\": []}'}]}
+            {'type': 'function_call', 'name': 'entregar_resultado', 'arguments': json.dumps(value)}]}
         with patch.dict('os.environ', {'OPENAI_API_KEY': 'test-placeholder'}), patch(
                 'urllib.request.urlopen', return_value=io.BytesIO(json.dumps(response).encode())):
-            self.assertEqual(daily.ask('Return facts', []), {'hechos': []})
+            self.assertEqual(daily.ask('Return facts', daily.selection_input([])), value)
+
+
+    def test_routing_preserves_specialized_news_and_provenance(self):
+        def piece(i, source):
+            return dict(self.piece, id=i, fuente_id=source, titulo='Title', cuerpo='Body', fuente=source)
+        pieces = [piece('ev_noaa', 'noaa'), piece('ev_oai', 'openai'),
+                  piece('ev_bbc', 'bbc-tech'), piece('ev_world', 'bbc-world')]
+        def row(i):
+            return dict(id=i, titulo={'es': 'Título', 'en': 'Title'},
+                        sintesis={'es': 'Síntesis', 'en': 'Summary'}, impacto=60,
+                        lugares=[], paises=[], entidades=[], temas=[],
+                        referencia={'url': 'https://invalid.example'})
+        result = {'hechos': {d: [] for d in daily.DIMENSIONS}}
+        result['hechos']['clima'] = [row('ev_noaa')]
+        result['hechos']['tecnologia'] = [row('ev_oai'), row('ev_bbc')]
+        result['hechos']['geopolitica'] = [row('ev_bbc'), row('ev_unknown'), row('ev_world')]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(config, 'DATA_DIR', Path(tmp)), patch.object(
+                daily, 'ask', return_value=result) as ask:
+            facts = daily.facts_for(pieces)
+            payload = ask.call_args.args[1]
+            self.assertEqual([p['id'] for p in payload['por_dimension']['clima']], ['ev_noaa'])
+            self.assertEqual([p['id'] for p in payload['por_dimension']['tecnologia']], ['ev_oai', 'ev_bbc'])
+            self.assertEqual([p['id'] for p in payload['transversales']], ['ev_world'])
+            self.assertEqual({f['id']: f['dimension'] for f in facts}, {
+                'ev_noaa': 'clima', 'ev_oai': 'tecnologia', 'ev_bbc': 'tecnologia', 'ev_world': 'geopolitica'})
+            self.assertTrue(all(f['referencia']['url'] == self.piece['url'] for f in facts))
+            self.assertEqual(daily.facts_for(pieces), facts)
+            self.assertEqual(ask.call_count, 1)
+
+    def test_replay_keeps_original_cutoff_after_facts_revision(self):
+        class Frozen(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return Frozen(2026, 10, 25, 10, tzinfo=tz)
+        state = dict(fecha='2026-10-25', corte=self.cutoff.isoformat(),
+                     inicio_ventana=(self.cutoff - timedelta(days=1)).isoformat(),
+                     cobertura={}, piezas=[self.piece], hechos=[], publicado=True,
+                     hechos_listos=True, analisis={'old': True},
+                     analisis_revision=daily.ANALYSIS_REVISION,
+                     politica_fuentes=daily.SOURCE_POLICY, fuentes_revision=daily.COLLECTION_REVISION)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            checkpoint = root / 'checkpoints/2026-10-25.json'
+            daily.atomic(checkpoint, state)
+            with patch.object(config, 'DATA_DIR', root), patch.object(config, 'VAULT_DIR', root / 'vault'), patch.object(
+                    daily, 'datetime', Frozen), patch.object(collect, 'collect_rss') as collect_live, patch.object(
+                    daily, 'facts_for', return_value=[{'fresh': True}]) as select, patch.object(
+                    daily, 'analyze', return_value={}) as analyze, patch.object(daily, 'markdown', return_value='report'), patch.object(
+                    daily, 'nodes_for', return_value=[]), patch.object(publish, 'run', return_value={'new': True}):
+                self.assertEqual(daily.run(log=lambda _: None), {'new': True})
+                collect_live.assert_not_called()
+                select.assert_called_once_with(state['piezas'])
+                analyze.assert_called_once_with([{'fresh': True}])
+            updated = json.loads(checkpoint.read_text())
+            self.assertEqual(updated['corte'], state['corte'])
+            self.assertEqual(updated['hechos_revision'], daily.FACTS_REVISION)
+            self.assertTrue(updated['publicado'])
+            self.assertEqual(len(list((checkpoint.parent / 'versiones').glob('*.json'))), 1)
 
 
 if __name__ == '__main__':

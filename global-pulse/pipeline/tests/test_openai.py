@@ -57,7 +57,7 @@ class OpenAITests(unittest.TestCase):
         send.assert_not_called()
 
     def test_nexo_facts_and_analysis_force_data_function(self):
-        for value, result in (([], {'hechos': []}), ({}, {'resumen': [], 'flujos': {}, 'bucles': {}, 'senales': [], 'correcciones': []})):
+        for value, result in ((daily.selection_input([]), {'hechos': {d: [] for d in daily.DIMENSIONS}}), ({}, {'resumen': [], 'flujos': {}, 'bucles': {}, 'senales': [], 'correcciones': []})):
             with patch.dict('os.environ', {'OPENAI_API_KEY': 'fake'}), patch('urllib.request.urlopen', return_value=response(result, True)) as send:
                 self.assertEqual(daily.ask('JSON', value), result)
                 payload = json.loads(send.call_args.args[0].data)
@@ -65,6 +65,8 @@ class OpenAITests(unittest.TestCase):
                 self.assertFalse(payload['parallel_tool_calls'])
                 self.assertEqual(payload['max_output_tokens'], 16000)
                 self.assertEqual(set(payload['tools'][0]['parameters']['required']), set(result))
+                if 'hechos' in result:
+                    self.assertEqual(set(payload['tools'][0]['parameters']['properties']['hechos']['required']), set(daily.DIMENSIONS))
 
     def test_cluster_and_trend_routes(self):
         piece = dict(id='ev_test', titulo='Test', cuerpo='A source statement.', fuente='Test', idioma='en', fecha_pub='2026-11-12')
