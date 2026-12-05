@@ -121,7 +121,7 @@ class NexoTests(unittest.TestCase):
         def piece(i, source):
             return dict(self.piece, id=i, fuente_id=source, titulo='Title', cuerpo='Body', fuente=source)
         pieces = [piece('ev_noaa', 'noaa'), piece('ev_oai', 'openai'),
-                  piece('ev_bbc', 'bbc-tech'), piece('ev_world', 'bbc-world')]
+                  piece('ev_bbc', 'bbc-tech'), dict(piece('ev_world', 'bbc-world'), titulo='Ceasefire agreement')]
         def row(i):
             return dict(id=i, titulo={'es': 'Título', 'en': 'Title'},
                         sintesis={'es': 'Síntesis', 'en': 'Summary'}, impacto=60,
@@ -132,17 +132,30 @@ class NexoTests(unittest.TestCase):
         result['hechos']['tecnologia'] = [row('ev_oai'), row('ev_bbc')]
         result['hechos']['geopolitica'] = [row('ev_bbc'), row('ev_unknown'), row('ev_world')]
         with tempfile.TemporaryDirectory() as tmp, patch.object(config, 'DATA_DIR', Path(tmp)), patch.object(
-                daily, 'ask', return_value=result) as ask:
+                daily, 'ask', return_value=result) as ask, patch.object(
+                    daily, 'respond', return_value=json.dumps({i: True for i in ('ev_noaa', 'ev_oai', 'ev_bbc', 'ev_world')})):
             facts = daily.facts_for(pieces)
             payload = ask.call_args.args[1]
-            self.assertEqual([p['id'] for p in payload['por_dimension']['clima']], ['ev_noaa'])
-            self.assertEqual([p['id'] for p in payload['por_dimension']['tecnologia']], ['ev_oai', 'ev_bbc'])
-            self.assertEqual([p['id'] for p in payload['transversales']], ['ev_world'])
+            self.assertEqual([p['id'] for p in payload['por_dimension']['clima']['especializadas']], ['ev_noaa'])
+            self.assertEqual([p['id'] for p in payload['por_dimension']['tecnologia']['especializadas']], ['ev_oai', 'ev_bbc'])
+            self.assertEqual([p['id'] for p in payload['por_dimension']['geopolitica']['generales']], ['ev_world'])
             self.assertEqual({f['id']: f['dimension'] for f in facts}, {
                 'ev_noaa': 'clima', 'ev_oai': 'tecnologia', 'ev_bbc': 'tecnologia', 'ev_world': 'geopolitica'})
             self.assertTrue(all(f['referencia']['url'] == self.piece['url'] for f in facts))
             self.assertEqual(daily.facts_for(pieces), facts)
             self.assertEqual(ask.call_count, 1)
+
+    def test_audit_drops_a_verifiable_id_with_unrelated_claim(self):
+        facts = [dict(id='ev_fed', dimension='finanzas', titulo={'es': 'Meta', 'en': 'Meta'},
+                      sintesis={'es': 'Meta anunció cambios', 'en': 'Meta announced changes'})]
+        source = dict(self.piece, fuente='Fed', titulo='Approval of First Bancorp', cuerpo='Order of the Board')
+        with patch.object(daily, 'respond', return_value='{"ev_fed":false}') as audit:
+            self.assertEqual(daily.audit_facts(facts, {'ev_fed': source}), [])
+            proposal = json.loads(audit.call_args.args[1])['ev_fed']
+            self.assertEqual(proposal['documento_citado']['titulo'], source['titulo'])
+            self.assertEqual(proposal['afirmacion']['titulo']['es'], 'Meta')
+        with patch.object(daily, 'respond', return_value='{}'), self.assertRaises(ValueError):
+            daily.audit_facts(facts, {'ev_fed': source})
 
     def test_replay_keeps_original_cutoff_after_facts_revision(self):
         class Frozen(datetime):
