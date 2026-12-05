@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-05. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el conflicto en Gaza y Oriente Medio se ha intensificado con ataques por parte de colonos israelíes contra aldeas palestinas y lugares religiosos en Cisjordania, mientras que Israel utiliza tecnología de reconocimiento facial para controlar a los palestinos. A la par, las negociaciones políticas en Israel se muestran fracturadas, con intentos fallidos de formar un gobierno de unidad y una nueva coalición en proceso. Además, la guerra regional entre EEUU, Israel e Irán impacta negativamente en el medio ambiente del Golfo Pérsico y genera condenas internacionales por ataques en Gaza, aumentando la presión sobre la situación humanitaria y política.
+Durante las últimas semanas, la situación en Gaza y Oriente Medio ha mostrado una intensificación de las tensiones entre israelíes y palestinos, reflejada en ataques a iglesias, aldeas palestinas y un hospital en Gaza, así como en la continua dificultad para formar un gobierno de unidad en Israel. Además, se evidencian conflictos regionales complejos, como la guerra en Irán que afecta al Golfo Pérsico y controversias internacionales en Malvinas. Finalmente, Israel ha incrementado el uso de tecnologías avanzadas para el control de la población palestina, aumentando la preocupación internacional.
 
 ## Trend summary (EN)
-During the period, the Gaza and Middle East conflict has intensified with attacks by Israeli settlers on Palestinian villages and religious sites in the West Bank, while Israel employs facial recognition technology to monitor Palestinians. Meanwhile, political negotiations in Israel remain fractured, with failed attempts to form a unity government and efforts underway to build a new coalition. Additionally, the regional war involving the US, Israel, and Iran negatively impacts the environment in the Persian Gulf and prompts international condemnation of attacks in Gaza, heightening pressure on the humanitarian and political situation.
+In the past weeks, the situation in Gaza and the Middle East has seen escalating tensions between Israelis and Palestinians, evidenced by attacks on churches, Palestinian villages, and a hospital in Gaza, alongside ongoing challenges in forming a unity government in Israel. Additionally, complex regional conflicts, such as the war in Iran impacting the Persian Gulf and international disputes in the Falklands, are unfolding. Finally, Israel has increased its use of advanced technologies to monitor the Palestinian population, raising international concern.
 
 > [!note] Estado actual
-> El líder Eisenkot continúa negociando para formar un gobierno en Israel mientras la violencia y la tensión en la región se mantienen elevadas.
+> Actualmente, Eisenkot busca formar un gobierno en Israel con apoyo de partidos árabes y ultraortodoxos, mientras continúan los ataques y tensiones en Cisjordania y Gaza.
 
 ## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |
