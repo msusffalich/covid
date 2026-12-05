@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-05. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, la situación en Gaza y Oriente Medio ha mostrado una intensificación de las tensiones entre israelíes y palestinos, reflejada en ataques a iglesias, aldeas palestinas y un hospital en Gaza, así como en la continua dificultad para formar un gobierno de unidad en Israel. Además, se evidencian conflictos regionales complejos, como la guerra en Irán que afecta al Golfo Pérsico y controversias internacionales en Malvinas. Finalmente, Israel ha incrementado el uso de tecnologías avanzadas para el control de la población palestina, aumentando la preocupación internacional.
+Durante las últimas semanas, la situación en Gaza y Oriente Medio ha mostrado una escalada en tensiones y violencia, con ataques de colonos israelíes en Cisjordania y el uso de tecnología avanzada para rastrear palestinos. A pesar del malestar internacional y las condenas por ataques en Gaza, particularmente contra infraestructuras civiles como hospitales, en Israel persisten las negociaciones políticas complejas para formar un nuevo gobierno antes de la fecha límite.
 
 ## Trend summary (EN)
-In the past weeks, the situation in Gaza and the Middle East has seen escalating tensions between Israelis and Palestinians, evidenced by attacks on churches, Palestinian villages, and a hospital in Gaza, alongside ongoing challenges in forming a unity government in Israel. Additionally, complex regional conflicts, such as the war in Iran impacting the Persian Gulf and international disputes in the Falklands, are unfolding. Finally, Israel has increased its use of advanced technologies to monitor the Palestinian population, raising international concern.
+In recent weeks, the situation in Gaza and the Middle East has seen an escalation in tensions and violence, with Israeli settlers attacking areas in the West Bank and the use of advanced technology to track Palestinians. Despite international condemnation especially regarding attacks on civilian infrastructure like hospitals in Gaza, complex political negotiations continue in Israel to form a new government before the deadline.
 
 > [!note] Estado actual
-> Actualmente, Eisenkot busca formar un gobierno en Israel con apoyo de partidos árabes y ultraortodoxos, mientras continúan los ataques y tensiones en Cisjordania y Gaza.
+> Actualmente, Eisenkot está intentando formar un gobierno de coalición en Israel antes del plazo, mientras continúan los ataques y conflictos en la región.
 
 ## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |

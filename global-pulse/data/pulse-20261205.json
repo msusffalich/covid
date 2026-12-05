@@ -2,12 +2,12 @@
   "meta": {
     "schema": "2.0",
     "fecha": "2026-12-05",
-    "generado": "2026-12-05T14:03:24.986267+00:00",
+    "generado": "2026-12-05T14:07:21.112009+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
-      "nodos": 5,
-      "verificados": 5,
+      "nodos": 7,
+      "verificados": 7,
       "piezas_ingeridas": 188,
       "canales_consultados": 46,
       "canales_disponibles": 41,
@@ -16,7 +16,7 @@
     },
     "descargo": "",
     "corte": "2026-12-05T13:53:10.715910+00:00",
-    "reporte_sha256": "e4c089dab6385c47f3623d2129baf28690cfd8e853a4109afb6c9db729bb7cda",
+    "reporte_sha256": "7fd164596484e53b312592671d8fa15a957230a5e41dbf65f766937d6a5bcca9",
     "estado": "completo",
     "politica_fuentes": "mixta-v1",
     "reporte_archivo": "2026-12-05 — Pulso.md"
@@ -24,37 +24,37 @@
   "nodos": [
     {
       "titulo": {
-        "es": "Retraso en la ley de la industria del agua para facilitar la propiedad pública en Inglaterra y Gales",
-        "en": "Delay in water industry bill to ease public ownership in England and Wales"
+        "es": "Aumentan en casi 20% intervenciones por inundaciones en Inglaterra",
+        "en": "Flood callouts in England increase by nearly 20%"
       },
       "sintesis": {
-        "es": "El gobierno del Reino Unido ha retrasado un proyecto de ley que reformaría la regulación de la industria del agua en Inglaterra y Gales para facilitar la adquisición pública de empresas en dificultades.",
-        "en": "The UK government has delayed a bill that would reform water industry regulation in England and Wales to facilitate public acquisition of failing companies."
+        "es": "Los bomberos en Inglaterra atienden casi un 20% más inundaciones que hace una década, sin estar totalmente preparados para el aumento de eventos climáticos adversos.",
+        "en": "Firefighters in England respond to nearly 20% more floods than a decade ago, lacking full readiness for increased climate-induced deluges."
       },
       "categoria": "clima",
       "actores": [
-        "Gobierno del Reino Unido"
+        "Cuerpos de bomberos de Inglaterra"
       ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 60,
+      "impacto": 80,
       "fuentes": [
-        "ev_8033769e54"
+        "ev_5982e2ed6b"
       ],
       "imagenes": [
-        "https://i.guim.co.uk/img/media/e72b412ab0e0948a85b428302ae4f74aaaf813bb/143_0_2025_1620/master/2025.jpg?width=140&quality=85&auto=format&fit=max&s=f546c41144fe9a91e0dd2f11a8087ee7"
+        "https://i.guim.co.uk/img/media/19f753deeddd46c3c2c0bfe1e0809a61b994cfdf/748_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=497ee7a6ef451ba0b148f1735274ce9b"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_8033769e54",
-          "titulo": "Burnham delays water industry bill after demanding route to public ownership",
-          "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-          "fuente": "The Guardian · Medio ambiente",
-          "fecha": "Fri, 04 Dec 2026 19:37:56 GMT",
+          "id": "ev_5982e2ed6b",
+          "titulo": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
+          "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
+          "fuente": "The Guardian",
+          "fecha": "Sat, 05 Dec 2026 10:00:23 GMT",
           "idioma": "en"
         }
       ],
@@ -65,12 +65,12 @@
     },
     {
       "titulo": {
-        "es": "Inversor de Anthropic advierte sobre amenaza de extinción humana por IA",
+        "es": "Inversionista de Anthropic advierte sobre amenaza de extinción humana por IA",
         "en": "Anthropic investor warns of human extinction threat from AI"
       },
       "sintesis": {
-        "es": "Jaan Tallinn, inversor de Anthropic, advirtió que los gobiernos no están preparados para el impacto real de la inteligencia artificial y que deben regularla.",
-        "en": "Jaan Tallinn, an investor in Anthropic, warned that governments are unprepared for the true impact of artificial intelligence and need to regulate it."
+        "es": "Jaan Tallinn, inversionista en Anthropic, advierte a gobiernos que el impacto real de la IA no está siendo afrontado y urge regulación.",
+        "en": "Jaan Tallinn, an Anthropic investor, warns governments they are unprepared for AI's true impact and calls for regulation."
       },
       "categoria": "tecnologia",
       "actores": [
@@ -81,7 +81,7 @@
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 80,
+      "impacto": 90,
       "fuentes": [
         "ev_a8a93213a3"
       ],
@@ -101,17 +101,136 @@
       ],
       "id": "nd_2026-12-05_0001",
       "fecha": "2026-12-05",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Temor por posible derrame de petróleo en la costa Jurásica británica por tanque ruso retenido",
+        "en": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast"
+      },
+      "sintesis": {
+        "es": "Autoridades y consejo local británico alertan sobre riesgo de derrame por retención de un petrolero ruso en la costa, amenazando sitio Patrimonio de la Humanidad.",
+        "en": "Authorities and local council warn of spill risk from detained Russian oil tanker threatening UNESCO World Heritage site."
+      },
+      "categoria": "recursos",
+      "actores": [
+        "Consejo de Dorset"
+      ],
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "region": "Rusia"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_cc0dd3191b"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/2e683f8addecb061fdb8d27672c59de4613eec71/623_0_6228_4983/master/6228.jpg?width=140&quality=85&auto=format&fit=max&s=b5cbbde6e6a944a9ef534830f54abebf"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_cc0dd3191b",
+          "titulo": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+          "fuente": "The Guardian",
+          "fecha": "Sat, 05 Dec 2026 12:52:49 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-05_0002",
+      "fecha": "2026-12-05",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Inversor recomienda comprar acciones en cuellos de botella de la construcción de IA",
-        "en": "Investor recommends buying chokepoint stocks in AI buildout"
+        "es": "Pequeños minoristas estadounidenses sufren por tarifas de Trump en temporada festiva",
+        "en": "US small retailers reel from Trump tariffs during holiday season"
       },
       "sintesis": {
-        "es": "Un gestor de fondos aconseja invertir en compañías claves como TSMC y otras en robótica japonesa para aprovechar la expansión física de la IA.",
-        "en": "A fund manager advises investing in key companies such as TSMC and Japanese robotics firms to capitalize on AI physical buildout."
+        "es": "Comerciantes reportan que tarifas impuestas por administración Trump aumentan costos y los trasladan a consumidores.",
+        "en": "Retailers report that tariffs imposed by Trump administration raise costs passed on to consumers."
+      },
+      "categoria": "cadenas",
+      "actores": [],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 60,
+      "fuentes": [
+        "ev_516f6592d9"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/774d9cd4716a4d9f4905736c8596592d681ca772/347_0_6718_5374/master/6718.jpg?width=140&quality=85&auto=format&fit=max&s=2c898dd4c709dd6185572ca41e8704bc"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_516f6592d9",
+          "titulo": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+          "fuente": "The Guardian",
+          "fecha": "Sat, 05 Dec 2026 12:00:26 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-05_0003",
+      "fecha": "2026-12-05",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Primer ministro de Qatar destaca que la diplomacia requiere valor y no debilidad en Foro de Doha",
+        "en": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum"
+      },
+      "sintesis": {
+        "es": "El primer ministro de Qatar defiende el diálogo continuo para resolver conflictos y promover la diplomacia.",
+        "en": "Qatar’s prime minister defends ongoing dialogue to resolve conflicts and promote diplomacy."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Gobierno de Qatar"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 55,
+      "fuentes": [
+        "ev_b7272b0e02"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_b7272b0e02",
+          "titulo": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "fecha": "Sat, 05 Dec 2026 12:44:30 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-05_0004",
+      "fecha": "2026-12-05",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Invierta en acciones de ‘cuellos de botella’ de IA según un gestor de fondos",
+        "en": "Buy these 4 ‘chokepoint’ stocks according to one fund manager"
+      },
+      "sintesis": {
+        "es": "Un gestor financiero recomienda invertir en acciones clave para el desarrollo físico de la IA, desde TSMC hasta empresas japonesas de robótica.",
+        "en": "A fund manager advises investing in key stocks for AI's physical buildout, including TSMC and Japanese robotics firms."
       },
       "categoria": "finanzas",
       "actores": [
@@ -122,7 +241,7 @@
         "lon": 138.3,
         "region": "Asia Oriental"
       },
-      "impacto": 70,
+      "impacto": 60,
       "fuentes": [
         "ev_849420ddfa"
       ],
@@ -140,24 +259,22 @@
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-05_0002",
+      "id": "nd_2026-12-05_0005",
       "fecha": "2026-12-05",
-      "kardashev": "K2",
+      "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Gigantes tecnológicos acuerdan 10 reglas para el desarrollo de IA tras reunión con el Rey",
-        "en": "Tech giants agree to 10 rules for AI development after meeting with the King"
+        "es": "Mueren 23 migrantes africanos en naufragio frente a Túnez",
+        "en": "23 African migrants die in shipwreck off Tunisia coast"
       },
       "sintesis": {
-        "es": "Los principales líderes tecnológicos acordaron las \"Principios de Dumfries House\" que enfatizan la responsabilidad y una IA centrada en el ser humano, después de reunirse con el Rey.",
-        "en": "Top tech leaders agreed on the \"Dumfries House Principles\" emphasizing responsibility and human-centered AI after meeting with the King."
+        "es": "Al menos 23 migrantes africanos fallecen y 14 sobreviven tras hundimiento de embarcación frente a la costa tunecina.",
+        "en": "At least 23 African migrants die and 14 survive after a boat sinking off Tunisia's coast."
       },
-      "categoria": "tecnologia",
-      "actores": [
-        "Gigantes tecnológicos"
-      ],
+      "categoria": "demografia",
+      "actores": [],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
@@ -165,75 +282,34 @@
       },
       "impacto": 75,
       "fuentes": [
-        "ev_c6e2ec5f23"
-      ],
-      "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_c6e2ec5f23",
-          "titulo": "Tech giants agree to 10 rules for AI development after meeting with the King",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC · Tecnología",
-          "fecha": "Fri, 04 Dec 2026 18:26:00 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-05_0003",
-      "fecha": "2026-12-05",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Meta intensifica la lucha contra la sextorsión con mejor detección y colaboración policial",
-        "en": "Meta intensifies sextortion crackdown with enhanced detection and law enforcement collaboration"
-      },
-      "sintesis": {
-        "es": "Meta colaboró con fuerzas del orden para eliminar más de 1.8 millones de cuentas sospechosas de sextorsión en los últimos tres meses.",
-        "en": "Meta worked with law enforcement to remove over 1.8 million suspected sextortion accounts from its platforms in the last three months."
-      },
-      "categoria": "finanzas",
-      "actores": [
-        "Meta"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 65,
-      "fuentes": [
-        "ev_b3f165faf2"
+        "ev_c0613406a3"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_b3f165faf2",
-          "titulo": "Federal Reserve Board announces approval of application by First Bancorp",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-          "fuente": "Reserva Federal",
-          "fecha": "Fri, 4 Dec 2026 21:30:00 GMT",
-          "idioma": "en"
+          "id": "ev_c0613406a3",
+          "titulo": "Mueren 23 migrantes africanos en naufragio frente a costas de Túnez",
+          "url": "https://www.dw.com/es/mueren-23-migrantes-africanos-en-naufragio-frente-a-costas-de-túnez/a-80147249?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle",
+          "fecha": "2026-12-05T01:53:00Z",
+          "idioma": "es"
         }
       ],
-      "id": "nd_2026-12-05_0004",
+      "id": "nd_2026-12-05_0006",
       "fecha": "2026-12-05",
       "kardashev": "K0",
       "relaciones": []
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-05\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"finanzas\"]\nlugares: [\"Dumfries House\", \"Gales\", \"Inglaterra\"]\npaises: [\"Reino Unido\"]\nentidades: [\"Anthropic\", \"Gigantes tecnológicos\", \"Gobierno del Reino Unido\", \"Meta\", \"TSMC\"]\ntemas: [\"industria del agua\", \"inteligencia artificial\", \"inversión\", \"propiedad pública\", \"regulación\", \"responsabilidad\", \"seguridad cibernética\", \"sextorsión\"]\nbucles_activos: []\ncorte: \"2026-12-05T13:53:10.715910+00:00\"\ninicio_ventana: \"2026-12-04T13:53:10.715910+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-05\n\n## Resumen del día\n\nEl Reino Unido retrasó una ley para facilitar la propiedad pública en la industria del agua en Inglaterra y Gales.\nLíderes tecnológicos acordaron principios de responsabilidad para el desarrollo de IA tras reunirse con el Rey en Reino Unido.\nInversor de Anthropic advierte sobre riesgos graves de la inteligencia artificial y la necesidad de regulación.\nMeta intensifica la lucha contra la sextorsión eliminando más de 1.8 millones de cuentas sospechosas en colaboración con la policía.\nUn gestor financiero sugiere invertir en empresas críticas para la expansión física de IA, como TSMC y firmas de robótica japonesa.\n\nVentana de 24 horas hasta 2026-12-05T13:53:10.715910+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_8033769e54\"></a>\n1. Retraso en la ley de la industria del agua para facilitar la propiedad pública en Inglaterra y Gales — El gobierno del Reino Unido ha retrasado un proyecto de ley que reformaría la regulación de la industria del agua en Inglaterra y Gales para facilitar la adquisición pública de empresas en dificultades. — [The Guardian · Medio ambiente, Fri, 04 Dec 2026 19:37:56 GMT](https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_a8a93213a3\"></a>\n1. Inversor de Anthropic advierte sobre amenaza de extinción humana por IA — Jaan Tallinn, inversor de Anthropic, advirtió que los gobiernos no están preparados para el impacto real de la inteligencia artificial y que deben regularla. — [BBC · Tecnología, Sat, 05 Dec 2026 09:14:54 GMT](https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_c6e2ec5f23\"></a>\n2. Gigantes tecnológicos acuerdan 10 reglas para el desarrollo de IA tras reunión con el Rey — Los principales líderes tecnológicos acordaron las \"Principios de Dumfries House\" que enfatizan la responsabilidad y una IA centrada en el ser humano, después de reunirse con el Rey. — [BBC · Tecnología, Fri, 04 Dec 2026 18:26:00 GMT](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss) · medio.\n\n## 3. Recursos Naturales\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 4. Cadenas de Suministro\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 5. Geopolítica\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_849420ddfa\"></a>\n1. Inversor recomienda comprar acciones en cuellos de botella de la construcción de IA — Un gestor de fondos aconseja invertir en compañías claves como TSMC y otras en robótica japonesa para aprovechar la expansión física de la IA. — [MarketWatch, Sat, 05 Dec 2026 13:31:00 GMT](https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories) · medio.\n\n<a id=\"ev_b3f165faf2\"></a>\n2. Meta intensifica la lucha contra la sextorsión con mejor detección y colaboración policial — Meta colaboró con fuerzas del orden para eliminar más de 1.8 millones de cuentas sospechosas de sextorsión en los últimos tres meses. — [Reserva Federal, Fri, 4 Dec 2026 21:30:00 GMT](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm) · oficial.\n\n## 7. Demografía y Migraciones\n\nSin información verificable recopilada en esta dimensión durante las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Sin movimiento verificado hoy\n- Flujos de Recursos: Sin movimiento verificado hoy\n- Flujos Cibernéticos y de Datos: Sin movimiento verificado hoy\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Sin movimiento verificado hoy\n- Impacto Societal y Financiero: Sin movimiento verificado hoy\n\n## Señales a vigilar\n\n- Preocupación continua por la regulación y riesgos de la inteligencia artificial, con llamados a supervisión gubernamental. [ev_a8a93213a3](#ev_a8a93213a3)\n- Incremento en la lucha y detección contra delitos en plataformas digitales, como la sextorsión, con colaboraciones entre empresas y autoridades. [ev_b3f165faf2](#ev_b3f165faf2)\n- Retrasos y debates en políticas públicas relacionadas con la gestión de recursos hídricos, reflejando tensiones regulatorias. [ev_8033769e54](#ev_8033769e54)\n- Acuerdos entre líderes tecnológicos para principios éticos en el desarrollo de inteligencia artificial, apuntando hacia una gobernanza más responsable. [ev_c6e2ec5f23](#ev_c6e2ec5f23)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Con publicaciones admitidas | 2 | 2026-12-04T16:21:37+00:00 |\n| OpenAI | oficial | Con publicaciones admitidas | 1 | 2026-12-04T16:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 5 | 2026-12-05T05:05:00+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| EIA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T14:00:00+00:00 |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-30T00:00:00+00:00 |\n| ONU | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| Reserva Federal | oficial | Con publicaciones admitidas | 1 | 2026-12-04T21:30:00+00:00 |\n| BCE | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T13:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU (inglés) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T18:30:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Con publicaciones admitidas | 1 | 2026-12-04T15:00:37+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-02T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T08:05:56+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-05T13:50:09+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 5 | 2026-12-05T05:05:00+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-01T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T07:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-17T16:19:12+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 27 | 2026-12-05T12:28:39+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 11 | 2026-12-05T12:35:55+00:00 |\n| CNN | medio | Con publicaciones admitidas | 86 | 2026-12-05T13:06:38.276000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 18 | 2026-12-05T12:34:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-05T13:20:04+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 29 | 2026-12-05T13:49:14+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-05T13:24:16+00:00 |\n| El País | medio | Con publicaciones admitidas | 6 | 2026-12-05T12:07:04+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 28 | 2026-12-05T13:52:30+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-05T13:31:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 4 | 2026-12-05T12:52:49+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 7 | 2026-12-05T10:59:40+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 12 | 2026-12-05T12:20:06+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-05\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"finanzas\"]\nlugares: [\"Dumfries House\", \"Gales\", \"Inglaterra\"]\npaises: [\"Reino Unido\"]\nentidades: [\"Anthropic\", \"Gigantes tecnológicos\", \"Gobierno del Reino Unido\", \"Meta\", \"TSMC\"]\ntemas: [\"industria del agua\", \"inteligencia artificial\", \"inversión\", \"propiedad pública\", \"regulación\", \"responsabilidad\", \"seguridad cibernética\", \"sextorsión\"]\nbucles_activos: []\ncorte: \"2026-12-05T13:53:10.715910+00:00\"\ninicio_ventana: \"2026-12-04T13:53:10.715910+00:00\"\nestado: \"completo\"\n```\n",
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-05\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Doha\", \"Inglaterra\", \"Sheboygan\", \"costa Jurásica\", \"costa de Túnez\"]\npaises: [\"Estados Unidos\", \"Qatar\", \"Reino Unido\", \"Túnez\"]\nentidades: [\"Anthropic\", \"Consejo de Dorset\", \"Cuerpos de bomberos de Inglaterra\", \"Gobierno de Qatar\", \"TSMC\"]\ntemas: [\"aranceles\", \"cambio climático\", \"comercio internacional\", \"conflictos internacionales\", \"crisis humanitaria\", \"derrames de petróleo\", \"diplomacia\", \"inteligencia artificial\", \"inundaciones\", \"inversiones\", \"mar\", \"migración\", \"regulación tecnológica\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-05T13:53:10.715910+00:00\"\ninicio_ventana: \"2026-12-04T13:53:10.715910+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-05\n\n## Resumen del día\n\nLos bomberos en Inglaterra enfrentan un aumento cercano al 20% en intervenciones por inundaciones, reflejando el impacto creciente del cambio climático.\nUn inversionista de Anthropic advierte sobre la amenaza existencial de la IA y la necesidad urgente de regulación.\nUn petrolero ruso retenido en la costa jurásica británica genera preocupación por posible derrame de petróleo que afectaría un sitio Patrimonio de la Humanidad.\nPequeños minoristas en EE.UU. padecen el impacto negativo de tarifas arancelarias, afectando costos y precios en la temporada festiva.\nMueren 23 migrantes africanos en un naufragio frente a la costa de Túnez, destacando la persistente crisis humanitaria en migraciones.\n\nVentana de 24 horas hasta 2026-12-05T13:53:10.715910+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_5982e2ed6b\"></a>\n1. Aumentan en casi 20% intervenciones por inundaciones en Inglaterra — Los bomberos en Inglaterra atienden casi un 20% más inundaciones que hace una década, sin estar totalmente preparados para el aumento de eventos climáticos adversos. — [The Guardian, Sat, 05 Dec 2026 10:00:23 GMT](https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_a8a93213a3\"></a>\n1. Inversionista de Anthropic advierte sobre amenaza de extinción humana por IA — Jaan Tallinn, inversionista en Anthropic, advierte a gobiernos que el impacto real de la IA no está siendo afrontado y urge regulación. — [BBC · Tecnología, Sat, 05 Dec 2026 09:14:54 GMT](https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_cc0dd3191b\"></a>\n1. Temor por posible derrame de petróleo en la costa Jurásica británica por tanque ruso retenido — Autoridades y consejo local británico alertan sobre riesgo de derrame por retención de un petrolero ruso en la costa, amenazando sitio Patrimonio de la Humanidad. — [The Guardian, Sat, 05 Dec 2026 12:52:49 GMT](https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset) · medio.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_516f6592d9\"></a>\n1. Pequeños minoristas estadounidenses sufren por tarifas de Trump en temporada festiva — Comerciantes reportan que tarifas impuestas por administración Trump aumentan costos y los trasladan a consumidores. — [The Guardian, Sat, 05 Dec 2026 12:00:26 GMT](https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs) · medio.\n\n## 5. Geopolítica\n\n<a id=\"ev_b7272b0e02\"></a>\n1. Primer ministro de Qatar destaca que la diplomacia requiere valor y no debilidad en Foro de Doha — El primer ministro de Qatar defiende el diálogo continuo para resolver conflictos y promover la diplomacia. — [Al Jazeera, Sat, 05 Dec 2026 12:44:30 +0000](https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_849420ddfa\"></a>\n1. Invierta en acciones de ‘cuellos de botella’ de IA según un gestor de fondos — Un gestor financiero recomienda invertir en acciones clave para el desarrollo físico de la IA, desde TSMC hasta empresas japonesas de robótica. — [MarketWatch, Sat, 05 Dec 2026 13:31:00 GMT](https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_c0613406a3\"></a>\n1. Mueren 23 migrantes africanos en naufragio frente a Túnez — Al menos 23 migrantes africanos fallecen y 14 sobreviven tras hundimiento de embarcación frente a la costa tunecina. — [Deutsche Welle, 2026-12-05T01:53:00Z](https://www.dw.com/es/mueren-23-migrantes-africanos-en-naufragio-frente-a-costas-de-túnez/a-80147249?maca=spa-rss-sp-all-1122-rdf) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Con movimiento — La retención del petrolero ruso y las tarifas arancelarias en EE.UU. son ejemplos claros del uso de recursos y cadenas de suministro como instrumentos geopolíticos, en un contexto de diplomacia activa en Doha. [ev_cc0dd3191b](#ev_cc0dd3191b) [ev_516f6592d9](#ev_516f6592d9) [ev_b7272b0e02](#ev_b7272b0e02)\n- Flujos de Recursos: Sin movimiento verificado hoy\n- Flujos Cibernéticos y de Datos: Sin movimiento verificado hoy\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Con movimiento — Las tarifas arancelarias en EE.UU. y la retención del petrolero ruso forman parte de la dinámica de bloqueo y control en cadenas de suministros enmarcados en tensiones geopolíticas y tecnológicas. [ev_a8a93213a3](#ev_a8a93213a3) [ev_516f6592d9](#ev_516f6592d9) [ev_b7272b0e02](#ev_b7272b0e02)\n- Impacto Societal y Financiero: Con movimiento — La crisis humanitaria de migrantes en Túnez, junto con la dinámica financiera relacionada con la inversión en IA y la diplomacia, muestran cómo migración e inversión afectan la esfera societaria y económica. [ev_b7272b0e02](#ev_b7272b0e02) [ev_849420ddfa](#ev_849420ddfa) [ev_c0613406a3](#ev_c0613406a3)\n\n## Señales a vigilar\n\n- La advertencia de un inversionista sobre la amenaza existencial de la IA y la urgente necesidad de regulación puede impulsar nuevas acciones en tecnología y políticas públicas. [ev_a8a93213a3](#ev_a8a93213a3)\n- El riesgo de derrame petrolero en la costa jurásica británica puede desencadenar una respuesta ambiental y política de alcance global. [ev_cc0dd3191b](#ev_cc0dd3191b)\n- El aumento de inundaciones en Inglaterra demanda adaptaciones en gestión de recursos y respuesta ante eventos climáticos extremos. [ev_5982e2ed6b](#ev_5982e2ed6b)\n- Las tarifas arancelarias impactan la cadena de suministro y comercio en EE.UU., con posible efecto en la economía local y global. [ev_516f6592d9](#ev_516f6592d9)\n- La crisis migratoria en el Mediterráneo con naufragios mortales subraya la necesidad de soluciones humanitarias urgentes. [ev_c0613406a3](#ev_c0613406a3)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Con publicaciones admitidas | 2 | 2026-12-04T16:21:37+00:00 |\n| OpenAI | oficial | Con publicaciones admitidas | 1 | 2026-12-04T16:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 5 | 2026-12-05T05:05:00+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| EIA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T14:00:00+00:00 |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-30T00:00:00+00:00 |\n| ONU | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| Reserva Federal | oficial | Con publicaciones admitidas | 1 | 2026-12-04T21:30:00+00:00 |\n| BCE | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T13:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU (inglés) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T18:30:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Con publicaciones admitidas | 1 | 2026-12-04T15:00:37+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-02T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T08:05:56+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-05T13:50:09+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 5 | 2026-12-05T05:05:00+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-01T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T07:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-17T16:19:12+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 27 | 2026-12-05T12:28:39+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 11 | 2026-12-05T12:35:55+00:00 |\n| CNN | medio | Con publicaciones admitidas | 86 | 2026-12-05T13:06:38.276000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 18 | 2026-12-05T12:34:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-05T13:20:04+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 29 | 2026-12-05T13:49:14+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-05T13:24:16+00:00 |\n| El País | medio | Con publicaciones admitidas | 6 | 2026-12-05T12:07:04+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 28 | 2026-12-05T13:52:30+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-05T13:31:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 4 | 2026-12-05T12:52:49+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 7 | 2026-12-05T10:59:40+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 12 | 2026-12-05T12:20:06+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-05\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Doha\", \"Inglaterra\", \"Sheboygan\", \"costa Jurásica\", \"costa de Túnez\"]\npaises: [\"Estados Unidos\", \"Qatar\", \"Reino Unido\", \"Túnez\"]\nentidades: [\"Anthropic\", \"Consejo de Dorset\", \"Cuerpos de bomberos de Inglaterra\", \"Gobierno de Qatar\", \"TSMC\"]\ntemas: [\"aranceles\", \"cambio climático\", \"comercio internacional\", \"conflictos internacionales\", \"crisis humanitaria\", \"derrames de petróleo\", \"diplomacia\", \"inteligencia artificial\", \"inundaciones\", \"inversiones\", \"mar\", \"migración\", \"regulación tecnológica\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-05T13:53:10.715910+00:00\"\ninicio_ventana: \"2026-12-04T13:53:10.715910+00:00\"\nestado: \"completo\"\n```\n",
   "nexo": {
     "resumen": [
-      "El Reino Unido retrasó una ley para facilitar la propiedad pública en la industria del agua en Inglaterra y Gales.",
-      "Líderes tecnológicos acordaron principios de responsabilidad para el desarrollo de IA tras reunirse con el Rey en Reino Unido.",
-      "Inversor de Anthropic advierte sobre riesgos graves de la inteligencia artificial y la necesidad de regulación.",
-      "Meta intensifica la lucha contra la sextorsión eliminando más de 1.8 millones de cuentas sospechosas en colaboración con la policía.",
-      "Un gestor financiero sugiere invertir en empresas críticas para la expansión física de IA, como TSMC y firmas de robótica japonesa."
+      "Los bomberos en Inglaterra enfrentan un aumento cercano al 20% en intervenciones por inundaciones, reflejando el impacto creciente del cambio climático.",
+      "Un inversionista de Anthropic advierte sobre la amenaza existencial de la IA y la necesidad urgente de regulación.",
+      "Un petrolero ruso retenido en la costa jurásica británica genera preocupación por posible derrame de petróleo que afectaría un sitio Patrimonio de la Humanidad.",
+      "Pequeños minoristas en EE.UU. padecen el impacto negativo de tarifas arancelarias, afectando costos y precios en la temporada festiva.",
+      "Mueren 23 migrantes africanos en un naufragio frente a la costa de Túnez, destacando la persistente crisis humanitaria en migraciones."
     ],
     "flujos": {
       "Presión Climática": {
@@ -241,17 +317,21 @@
         "texto": "",
         "hechos": []
       },
+      "Palanca Geopolítica": {
+        "estado": "Con movimiento",
+        "texto": "La retención del petrolero ruso y las tarifas arancelarias en EE.UU. son ejemplos claros del uso de recursos y cadenas de suministro como instrumentos geopolíticos, en un contexto de diplomacia activa en Doha.",
+        "hechos": [
+          "ev_cc0dd3191b",
+          "ev_516f6592d9",
+          "ev_b7272b0e02"
+        ]
+      },
       "Flujos de Recursos": {
         "estado": "Sin movimiento verificado hoy",
         "texto": "",
         "hechos": []
       },
       "Flujos Cibernéticos y de Datos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
-      },
-      "Palanca Geopolítica": {
         "estado": "Sin movimiento verificado hoy",
         "texto": "",
         "hechos": []
@@ -263,40 +343,54 @@
         "texto": "",
         "hechos": []
       },
-      "Impacto Societal y Financiero": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
-      },
       "Armamentización de la Cadena de Suministro": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "Las tarifas arancelarias en EE.UU. y la retención del petrolero ruso forman parte de la dinámica de bloqueo y control en cadenas de suministros enmarcados en tensiones geopolíticas y tecnológicas.",
+        "hechos": [
+          "ev_a8a93213a3",
+          "ev_516f6592d9",
+          "ev_b7272b0e02"
+        ]
+      },
+      "Impacto Societal y Financiero": {
+        "estado": "Con movimiento",
+        "texto": "La crisis humanitaria de migrantes en Túnez, junto con la dinámica financiera relacionada con la inversión en IA y la diplomacia, muestran cómo migración e inversión afectan la esfera societaria y económica.",
+        "hechos": [
+          "ev_b7272b0e02",
+          "ev_849420ddfa",
+          "ev_c0613406a3"
+        ]
       }
     },
     "senales": [
       {
-        "texto": "Preocupación continua por la regulación y riesgos de la inteligencia artificial, con llamados a supervisión gubernamental.",
+        "texto": "La advertencia de un inversionista sobre la amenaza existencial de la IA y la urgente necesidad de regulación puede impulsar nuevas acciones en tecnología y políticas públicas.",
         "hechos": [
           "ev_a8a93213a3"
         ]
       },
       {
-        "texto": "Incremento en la lucha y detección contra delitos en plataformas digitales, como la sextorsión, con colaboraciones entre empresas y autoridades.",
+        "texto": "El riesgo de derrame petrolero en la costa jurásica británica puede desencadenar una respuesta ambiental y política de alcance global.",
         "hechos": [
-          "ev_b3f165faf2"
+          "ev_cc0dd3191b"
         ]
       },
       {
-        "texto": "Retrasos y debates en políticas públicas relacionadas con la gestión de recursos hídricos, reflejando tensiones regulatorias.",
+        "texto": "El aumento de inundaciones en Inglaterra demanda adaptaciones en gestión de recursos y respuesta ante eventos climáticos extremos.",
         "hechos": [
-          "ev_8033769e54"
+          "ev_5982e2ed6b"
         ]
       },
       {
-        "texto": "Acuerdos entre líderes tecnológicos para principios éticos en el desarrollo de inteligencia artificial, apuntando hacia una gobernanza más responsable.",
+        "texto": "Las tarifas arancelarias impactan la cadena de suministro y comercio en EE.UU., con posible efecto en la economía local y global.",
         "hechos": [
-          "ev_c6e2ec5f23"
+          "ev_516f6592d9"
+        ]
+      },
+      {
+        "texto": "La crisis migratoria en el Mediterráneo con naufragios mortales subraya la necesidad de soluciones humanitarias urgentes.",
+        "hechos": [
+          "ev_c0613406a3"
         ]
       }
     ],
