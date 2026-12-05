@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-05. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el conflicto entre Irán y EE.UU. se intensificó con el uso de tecnología avanzada, como chips Nvidia para inteligencia artificial en satélites iraníes que atacaron bases estadounidenses. Paralelamente, la guerra regional en Yemen siguió activa, con ataques y avances de los hutíes respaldados por Irán, lo que agravó la crisis humanitaria y ambiental en el Golfo Pérsico. La escalada tecnológica y los combates prolongados indican una tensión sostenida con impactos multidimensionales en la región.
+Durante el período analizado, el conflicto entre Irán y EE.UU. se ha intensificado con el uso de tecnologías avanzadas, como IA alimentada por chips de Nvidia en satélites iraníes que atacaron bases militares estadounidenses. Paralelamente, el enfrentamiento indirecto en Yemen, con ataques entre fuerzas hutíes respaldadas por Irán y coaliciones saudíes, continúa agravando la crisis humanitaria, mientras que el Golfo Pérsico sufre impactos ambientales debido a los combates. La situación refleja una escalada regional compleja que combina confrontaciones directas, ataques proxy y consecuencias socioambientales.
 
 ## Trend summary (EN)
-During the period, the conflict between Iran and the U.S. escalated with the use of advanced technology, such as Nvidia chips in AI-powered Iranian satellites that attacked U.S. bases. Meanwhile, the regional war in Yemen remained active, with attacks and advances by Iranian-backed Houthis worsening the humanitarian and environmental crisis in the Persian Gulf. The technological escalation and prolonged fighting indicate sustained tensions with multidimensional impacts in the region.
+During the analyzed period, the conflict between Iran and the U.S. has escalated with the use of advanced technologies, including AI powered by Nvidia chips in Iranian satellites that attacked U.S. military bases. Meanwhile, the proxy conflict in Yemen between Iran-backed Houthi forces and Saudi-led coalitions continues to worsen the humanitarian crisis, while the Persian Gulf faces environmental damage due to the fighting. The situation reflects a complex regional escalation combining direct confrontations, proxy attacks, and socio-environmental consequences.
 
 > [!note] Estado actual
-> Recientes revelaciones muestran el uso de chips Nvidia en la inteligencia artificial de satélites iraníes implicados en ataques contra EE.UU., marcando una escalada tecnológica en el conflicto.
+> La situación más reciente revela que chips de Nvidia fueron usados en la IA del satélite iraní que atacó bases militares estadounidenses, evidenciando una escalada tecnológica significativa en el conflicto.
 
 ## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |

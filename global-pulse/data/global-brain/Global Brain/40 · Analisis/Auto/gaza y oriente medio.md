@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-05. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, la situación en Gaza y Oriente Medio ha mostrado una escalada en tensiones y violencia, con ataques de colonos israelíes en Cisjordania y el uso de tecnología avanzada para rastrear palestinos. A pesar del malestar internacional y las condenas por ataques en Gaza, particularmente contra infraestructuras civiles como hospitales, en Israel persisten las negociaciones políticas complejas para formar un nuevo gobierno antes de la fecha límite.
+Durante el periodo, la situación en Gaza y Oriente Medio ha mostrado un aumento en la tensión y violencia, con ataques de colonos israelíes en Cisjordania y acciones militares en Gaza que generan condenas internacionales. Paralelamente, en Israel, las negociaciones para formar un gobierno de unidad nacional continúan sin avances claros, mientras se observan esfuerzos para incluir a diferentes partidos en una coalición liderada por Eisenkot. Además, la confrontación regional se agrava con un conflicto en Irán que afecta el Golfo Pérsico, aumentando la inquietud sobre estabilidad y seguridad en la zona.
 
 ## Trend summary (EN)
-In recent weeks, the situation in Gaza and the Middle East has seen an escalation in tensions and violence, with Israeli settlers attacking areas in the West Bank and the use of advanced technology to track Palestinians. Despite international condemnation especially regarding attacks on civilian infrastructure like hospitals in Gaza, complex political negotiations continue in Israel to form a new government before the deadline.
+During the period, the situation in Gaza and the Middle East has seen increased tension and violence, with attacks by Israeli settlers in the West Bank and military actions in Gaza drawing international condemnation. Meanwhile, in Israel, negotiations to form a national unity government continue without clear progress, as efforts are made to include various parties in a coalition led by Eisenkot. Additionally, the regional conflict intensifies with a dispute in Iran impacting the Persian Gulf, raising concerns over stability and security in the area.
 
 > [!note] Estado actual
-> Actualmente, Eisenkot está intentando formar un gobierno de coalición en Israel antes del plazo, mientras continúan los ataques y conflictos en la región.
+> Actualmente, Eisenkot está negociando con partidos árabes y ultraortodoxos para formar gobierno en Israel antes de la fecha límite.
 
 ## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |

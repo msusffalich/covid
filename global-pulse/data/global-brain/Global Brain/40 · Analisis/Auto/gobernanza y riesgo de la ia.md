@@ -3,7 +3,7 @@ titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
 actualizado: 2026-12-05
-nodos: 13
+nodos: 15
 origen: global-pulse
 ---
 # Tendencia automatica — Gobernanza y riesgo de la IA
@@ -13,17 +13,19 @@ origen: global-pulse
 > Actualizado: 2026-12-05. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, la gobernanza y los riesgos asociados a la inteligencia artificial han ganado notoriedad debido a varios incidentes y desarrollos: desde la creciente presión ambiental y laboral generada por la construcción de centros de datos, hasta problemas de seguridad con ciberataques que involucran IA. Además, se observan movimientos regulatorios para acelerar permisos y alianzas estratégicas para fomentar el uso responsable de la IA, mientras que disputas legales entre empresas reflejan tensiones en el mercado tecnológico.
+En las últimas semanas, la gobernanza y el riesgo de la inteligencia artificial han ganado prominencia debido a diversas preocupaciones regulatorias, de seguridad y ambientales. Se observa un aumento en la vigilancia sobre infraestructuras críticas como centros de datos y satélites, junto con avances tecnológicos y disputas legales entre grandes empresas del sector. La escalada en el uso eléctrico de centros de datos y ataques cibernéticos relacionados con IA subrayan también los riesgos emergentes que exigen atención y regulación internacional.
 
 ## Trend summary (EN)
-Over the period, AI governance and associated risks have attracted significant attention due to various incidents and developments: from increasing environmental and labor pressures caused by data center construction, to security issues involving AI-driven cyberattacks. Additionally, regulatory moves aim to speed up permits and strategic partnerships promote responsible AI use, while legal disputes among companies highlight tensions within the tech market.
+In recent weeks, AI governance and risk have gained prominence due to various regulatory, security, and environmental concerns. There is increased scrutiny over critical infrastructures such as data centers and satellites, alongside technological advances and legal disputes among industry giants. The rising electricity consumption of data centers and AI-related cyberattacks also highlight emerging risks that demand international attention and regulation.
 
 > [!note] Estado actual
-> Google ha detenido la construcción ilegal de un centro de datos de IA en Bélgica frente a la creciente preocupación global.
+> Un inversionista de Anthropic advierte sobre la amenaza de extinción humana causada por la IA y urge una regulación adecuada por parte de los gobiernos.
 
-## Nodos recientes (13 en la ventana)
+## Nodos recientes (15 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-05 | 85 | K1 | Inversionista de Anthropic advierte sobre amenaza de extinción h |
+| 2026-12-05 | 60 | K1 | Chatbot de IA basado en persona real se vuelve viral |
 | 2026-11-29 | 65 | K1 | Google detiene construcción ilegal de centro de datos de IA en B |
 | 2026-11-29 | 60 | K1 | El auge de centros de datos de IA presiona la mano de obra en la |
 | 2026-11-28 | 70 | K1 | OpenAI contraataca con demanda contra Apple por robo de secretos |
@@ -34,7 +36,5 @@ Over the period, AI governance and associated risks have attracted significant a
 | 2026-11-19 | 80 | K1 | Uso de electricidad en centros de datos podría duplicarse para 2 |
 | 2026-11-19 | 75 | K1 | Ciberataque con herramienta de IA accede a servidores internos d |
 | 2026-11-19 | 70 | K1 | Acciones de Palo Alto Networks suben tras reporte de ganancias i |
-| 2026-11-16 | 60 | K1 | LVMH y OpenAI anuncian alianza estratégica para apoyar el period |
-| 2026-11-16 | 55 | K1 | Herramienta de aprendizaje en IA ayuda a estudiantes ciegos en M |
 
 [[Global Brain — Inicio|← Inicio]]

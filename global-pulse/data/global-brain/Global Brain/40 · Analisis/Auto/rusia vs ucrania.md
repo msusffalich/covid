@@ -13,18 +13,18 @@ origen: global-pulse
 > Actualizado: 2026-12-05. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Rusia y Ucrania ha escalado con intensos ataques rusos en Kiev y la expansión del combate a zonas como Libia, marcado por un hundimiento de un buque ruso mediante drones ucranianos. Paralelamente, episodios militares han traspasado fronteras, como impactos de misiles rusos en Polonia durante ejercicios de la OTAN y tensiones con países vecinos como Estonia. En el ámbito interno ruso, se revelan altas pérdidas humanas y preocupaciones por incidentes industriales y ambientales, incluyendo un potencial desastre petrolero en el Reino Unido debido a un tanque ruso retenido.
+Durante las últimas semanas, el conflicto entre Rusia y Ucrania ha escalado en diferentes frentes, incluyendo ataques militares que han extendido el enfrentamiento fuera del territorio ucraniano, con incidentes que involucran drones y ataques en países vecinos como Polonia y Libia. Al mismo tiempo, surgen tensiones políticas internas en la Unión Europea respecto al apoyo financiero a Ucrania, mientras se revelan cifras significativas de bajas rusas en la guerra. Además, emergen preocupaciones ambientales y de seguridad por incidentes como la retención de un buque petrolero ruso en tierras británicas y un accidente en un centro nuclear ruso.
 
 ## Trend summary (EN)
-In recent weeks, the Russia-Ukraine conflict has escalated with intense Russian attacks in Kyiv and the conflict spreading to areas such as Libya, highlighted by the sinking of a Russian warship via Ukrainian drones. Military incidents have crossed borders, including Russian missile impacts in Poland during NATO exercises and heightened tensions with neighboring countries like Estonia. Internally, Russia faces significant human losses and concerns over industrial and environmental incidents, including a potential oil spill disaster in the UK due to a detained Russian tanker.
+In recent weeks, the Russia-Ukraine conflict has escalated on multiple fronts, including military attacks extending beyond Ukrainian territory, with incidents involving drones and strikes in neighboring countries such as Poland and Libya. Meanwhile, political tensions arise within the European Union over financial aid to Ukraine, alongside significant revelations of Russian war casualties. Additionally, environmental and security concerns emerge from incidents like the detention of a Russian oil tanker off the British coast and an explosion at a Russian nuclear facility.
 
 > [!note] Estado actual
-> El estado más reciente muestra una creciente preocupación internacional por la potencial contaminación ambiental causada por un petrolero ruso retenido en la costa británica, además de continuos enfrentamientos militares y tensiones en la región.
+> El estado más reciente muestra continuos ataques y tensiones internacionales, con un buque petrolero ruso retenido en la costa británica y temores de derrame de petróleo.
 
 ## Nodos recientes (21 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
-| 2026-12-05 | 70 | K1 | Temor por posible derrame de petróleo en la costa Jurásica britá |
+| 2026-12-05 | 75 | K1 | Temores de derrame de petróleo por buque ruso retenido en costa  |
 | 2026-12-04 | 80 | K1 | Explosión en centro nuclear ruso causa cinco muertes, sin riesgo |
 | 2026-12-03 | 85 | K0 | Rusia bombardea centro comercial en Kiev durante tercer día cons |
 | 2026-11-26 | 75 | K1 | Líderes de la UE distanciados en la cumbre sobre el presupuesto  |
