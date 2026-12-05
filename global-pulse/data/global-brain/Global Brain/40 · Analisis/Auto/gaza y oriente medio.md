@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-04
+actualizado: 2026-12-05
 nodos: 9
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-04. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-05. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, el conflicto en Gaza y Oriente Medio ha escalado con ataques israelíes en Gaza condenados internacionalmente y crecientes agresiones de colonos israelíes contra comunidades palestinas en Cisjordania. Paralelamente, hay una importante tensión política interna en Israel, con intentos de formar un gobierno que aún no han prosperado, mientras la guerra en la región también afecta el medio ambiente en el Golfo Pérsico. La situación se mantiene volátil con una mezcla de conflictos militares, políticos y sociales que parecen intensificarse.
+Durante el periodo, el conflicto en Gaza y Oriente Medio se ha intensificado con ataques por parte de colonos israelíes contra aldeas palestinas y lugares religiosos en Cisjordania, mientras que Israel utiliza tecnología de reconocimiento facial para controlar a los palestinos. A la par, las negociaciones políticas en Israel se muestran fracturadas, con intentos fallidos de formar un gobierno de unidad y una nueva coalición en proceso. Además, la guerra regional entre EEUU, Israel e Irán impacta negativamente en el medio ambiente del Golfo Pérsico y genera condenas internacionales por ataques en Gaza, aumentando la presión sobre la situación humanitaria y política.
 
 ## Trend summary (EN)
-During this period, the conflict in Gaza and the Middle East has escalated with Israeli attacks in Gaza condemned internationally and increasing assaults by Israeli settlers against Palestinian communities in the West Bank. Concurrently, there is significant political tension within Israel, with ongoing attempts to form a government that have not yet succeeded, while the war in the region also adversely affects the environment in the Persian Gulf. The situation remains volatile with a mix of military, political, and social conflicts that appear to be intensifying.
+During the period, the Gaza and Middle East conflict has intensified with attacks by Israeli settlers on Palestinian villages and religious sites in the West Bank, while Israel employs facial recognition technology to monitor Palestinians. Meanwhile, political negotiations in Israel remain fractured, with failed attempts to form a unity government and efforts underway to build a new coalition. Additionally, the regional war involving the US, Israel, and Iran negatively impacts the environment in the Persian Gulf and prompts international condemnation of attacks in Gaza, heightening pressure on the humanitarian and political situation.
 
 > [!note] Estado actual
-> Actualmente, Eisenkot busca formar gobierno en Israel mientras continúan los ataques en Cisjordania y Gaza junto con denuncias internacionales sobre la situación humanitaria.
+> El líder Eisenkot continúa negociando para formar un gobierno en Israel mientras la violencia y la tensión en la región se mantienen elevadas.
 
 ## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |
