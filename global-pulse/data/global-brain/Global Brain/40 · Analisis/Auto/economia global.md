@@ -3,7 +3,7 @@ titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
 actualizado: 2026-12-06
-nodos: 32
+nodos: 33
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
@@ -13,17 +13,18 @@ origen: global-pulse
 > Actualizado: 2026-12-06. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, la economía global ha estado marcada por tensiones relacionadas con el sector petrolero, incluyendo temores sobre derrames y reservas de crudo en mínimos históricos, junto con fluctuaciones en los precios impulsadas por conflictos internacionales. Paralelamente, se observan movimientos regulatorios y comerciales como la imposición de aranceles en Europa y expectativas de reducciones arancelarias en EE.UU. que afectan a socios comerciales como México, mientras que sectores tecnológicos y energéticos muestran señales de crecimiento y posibles acuerdos estratégicos.
+Durante este periodo, la economía global ha estado marcada por fluctuaciones significativas en el mercado del petróleo, con precios en aumento debido a ataques en Medio Oriente y preocupaciones por derrames en la costa británica, mientras que las reservas petroleras en EE.UU. alcanzan mínimos históricos. Paralelamente, el dólar estadounidense mantiene un rally sólido impulsado por expectativas en la política de la Fed y datos de inflación, acompañado por movimientos regulatorios y comerciales entre Europa, China y América Latina que apuntan a dinámicas cambiantes en el comercio internacional.
 
 ## Trend summary (EN)
-During the analyzed period, the global economy has been marked by tensions related to the oil sector, including concerns about potential spills and crude reserves hitting historical lows, alongside price fluctuations driven by international conflicts. Simultaneously, regulatory and trade moves such as tariff impositions in Europe and expected tariff reductions in the U.S. impacting trade partners like Mexico are observed, while tech and energy sectors display growth signs and potential strategic partnerships.
+During this period, the global economy has been marked by significant fluctuations in the oil market, with prices rising due to attacks in the Middle East and concerns about spills off the British coast, while U.S. oil reserves reach historic lows. Meanwhile, the U.S. dollar maintains a strong rally driven by expectations around Fed policy and inflation data, alongside regulatory and trade movements between Europe, China, and Latin America indicating shifting dynamics in international trade.
 
 > [!note] Estado actual
-> Actualmente, persisten los temores sobre un posible derrame de petróleo por un buque ruso en la costa británica, mientras que las perspectivas comerciales en EE.UU. muestran expectativas positivas para México.
+> El dólar estadounidense continúa en su nivel más alto en más de un año mientras el mercado espera nuevas decisiones de la Fed y se mantienen las tensiones en el sector petrolero.
 
-## Nodos recientes (32 en la ventana)
+## Nodos recientes (33 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-06 | 70 | K1 | El rally del dólar estadounidense enfrenta una prueba importante |
 | 2026-12-05 | 75 | K1 | Temores de derrame de petróleo por buque ruso retenido en costa  |
 | 2026-12-05 | 65 | K0 | Expectativa de reducción arancelaria en EE.UU. beneficiaría a Mé |
 | 2026-12-04 | 65 | K0 | Comisión Europea impone aranceles a importaciones chinas de pape |
@@ -35,6 +36,5 @@ During the analyzed period, the global economy has been marked by tensions relat
 | 2026-11-28 | 75 | K1 | Tribunal rechaza solicitud de Argentina para frenar proyecto pet |
 | 2026-11-27 | 80 | K1 | Ataques en Medio Oriente elevan nuevamente los precios del petró |
 | 2026-11-27 | 55 | K2 | Acciones de SpaceX suben 4% tras anuncio de donaciones a niños e |
-| 2026-11-27 | 50 | K0 | Decisiones adicionales del Consejo de Gobierno del BCE además de |
 
 [[Global Brain — Inicio|← Inicio]]

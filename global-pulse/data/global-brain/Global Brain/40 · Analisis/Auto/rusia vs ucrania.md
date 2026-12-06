@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-06. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, el conflicto entre Rusia y Ucrania se ha intensificado con ataques continuos en Kiev y extendiéndose más allá de las fronteras, incluyendo un incidente en Libia y tensiones con países vecinos como Estonia y Polonia. Paralelamente, se evidencian significativas pérdidas humanas y problemas geopolíticos dentro de la Unión Europea relacionados con el apoyo a Ucrania. Además, incidentes en territorio ruso y en aguas territoriales británicas generan preocupaciones ambientales y de seguridad.
+Durante este periodo, el conflicto entre Rusia y Ucrania se ha intensificado, extendiéndose físicamente fuera de Ucrania, como evidencian ataques y hundimiento de buques en el mar y tensiones en países vecinos como Polonia y Estonia. Además, Rusia enfrenta severas pérdidas humanas según filtraciones, mientras la Unión Europea muestra divisiones en la ayuda económica a Ucrania. A pesar de estas tensiones, se han reportado incidentes internos rusos sin impacto ambiental y se mantiene la preocupación por posibles derrames de petróleo de buques retenidos.
 
 ## Trend summary (EN)
-During the analyzed period, the conflict between Russia and Ukraine has escalated with ongoing attacks in Kiev and spreading beyond borders, including an incident in Libya and tensions with neighboring countries such as Estonia and Poland. Simultaneously, significant human losses and geopolitical challenges within the European Union related to support for Ukraine are evident. Moreover, incidents on Russian soil and in British territorial waters raise environmental and security concerns.
+During this period, the Russia-Ukraine conflict has escalated and geographically extended beyond Ukraine, as seen in attacks and sinking of vessels at sea and rising tensions in neighboring countries such as Poland and Estonia. Russia faces heavy human losses according to leaked data, while the European Union shows divisions over financial aid to Ukraine. Despite these tensions, internal Russian incidents without environmental impact have been reported, alongside ongoing concerns about potential oil spills from detained vessels.
 
 > [!note] Estado actual
-> En la fecha más reciente, un buque petrolero ruso retenido en la costa británica genera temores de un posible derrame de petróleo debido a condiciones adversas.
+> Actualmente, un buque ruso retenido frente a la costa británica genera temores por un posible derrame de petróleo debido a tormentas o represalias.
 
 ## Nodos recientes (19 en la ventana)
 | Fecha | Impacto | K | Nodo |

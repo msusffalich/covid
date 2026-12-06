@@ -13,18 +13,18 @@ origen: global-pulse
 > Actualizado: 2026-12-06. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto en Gaza y Oriente Medio ha escalado en violencia y tensiones políticas y sociales. Israel ha intensificado ataques militares, incluyendo la eliminación del jefe militar de Hamas, mientras que grupos de colonos israelíes han atacado comunidades palestinas en Cisjordania. Paralelamente, en Israel, las negociaciones para formar gobierno se mantienen estancadas, evidenciando divisiones internas. La comunidad internacional ha expresado preocupación por el impacto humanitario, además de tensiones regionales evidentes con Irán y en disputas territoriales como las Malvinas. Se observa un aumento en el uso de tecnologías de vigilancia y un deterioro en la situación civil y ambiental en zonas de conflicto.
+Durante las últimas semanas, el conflicto en Gaza y Oriente Medio se ha intensificado notablemente, con acciones militares significativas como el asesinato del jefe militar de Hamas y ataques contra infraestructuras civiles en Gaza y Cisjordania. Paralelamente, las tensiones políticas en Israel persisten, con intentos fallidos de formar un gobierno de unidad y negociaciones que incluyen a partidos árabes y ultraortodoxos. La coalición regional y la comunidad internacional han expresado su preocupación por los efectos humanitarios y ambientales derivados del conflicto, evidenciado también en la contaminación en el Golfo Pérsico y la condena a los ataques a instalaciones civiles.
 
 ## Trend summary (EN)
-In recent weeks, the Gaza and Middle East conflict has intensified with increased violence and political and social tensions. Israel has escalated military operations, including the targeted killing of Hamas’s military leader, while Israeli settler groups have attacked Palestinian communities in the West Bank. Concurrently, political negotiations in Israel remain deadlocked, highlighting internal divisions. The international community has expressed concern about the humanitarian impact, alongside ongoing regional tensions involving Iran and territorial disputes such as the Falklands. There is a rising use of surveillance technologies and worsening civil and environmental conditions in conflict areas.
+In recent weeks, the Gaza and Middle East conflict has sharply escalated, marked by significant military actions including the killing of Hamas' military leader and attacks on civilian infrastructure in Gaza and the West Bank. Simultaneously, political tensions in Israel continue with unsuccessful attempts to form a unity government and negotiations involving Arab and ultra-Orthodox parties. The regional coalition and international community have voiced concerns over the humanitarian and environmental impacts of the conflict, as seen in pollution in the Persian Gulf and condemnation of attacks on civilian facilities.
 
 > [!note] Estado actual
-> El estado más reciente refleja una fuerte escalada militar con la muerte del líder militar de Hamas, sin avances políticos claros en Israel y una fuerte preocupación internacional por la situación humanitaria en Gaza.
+> El estado más reciente es la eliminación del jefe militar de Hamas en Gaza por parte de las Fuerzas de Defensa Israelíes.
 
 ## Nodos recientes (10 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
-| 2026-12-06 | 85 | K1 | Jefe militar de Hamas asesinado en ataque nocturno en Gaza |
+| 2026-12-06 | 90 | K0 | Jefe militar de Hamas asesinado en ataque nocturno en Gaza |
 | 2026-12-04 | 70 | K0 | Eisenkot busca formar gobierno en Israel antes de fecha límite |
 | 2026-12-01 | 85 | K1 | Colonos israelíes atacan y vandalizan iglesias y vehículo en Cis |
 | 2026-11-29 | 85 | K1 | Reunión sin acuerdos para formar un gobierno de unidad nacional  |
