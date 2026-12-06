@@ -139,7 +139,8 @@ class NexoTests(unittest.TestCase):
 
     def test_routing_preserves_specialized_news_and_provenance(self):
         def piece(i, source):
-            return dict(self.piece, id=i, fuente_id=source, titulo='Title', cuerpo='Body', fuente=source)
+            return dict(self.piece, id=i, fuente_id=source, titulo='Title', cuerpo='Body', fuente=source,
+                        url=self.piece['url'] + '/' + i)
         pieces = [piece('ev_noaa', 'noaa'), piece('ev_oai', 'openai'),
                   piece('ev_bbc', 'bbc-tech'), dict(piece('ev_world', 'bbc-world'), titulo='Ceasefire agreement')]
         def row(i):
@@ -161,7 +162,7 @@ class NexoTests(unittest.TestCase):
             self.assertEqual([p['id'] for p in payload['por_dimension']['geopolitica']['generales']], ['ev_world'])
             self.assertEqual({f['id']: f['dimension'] for f in facts}, {
                 'ev_noaa': 'clima', 'ev_oai': 'tecnologia', 'ev_bbc': 'tecnologia', 'ev_world': 'geopolitica'})
-            self.assertTrue(all(f['referencia']['url'] == self.piece['url'] for f in facts))
+            self.assertTrue(all(f['referencia']['url'] == self.piece['url'] + '/' + f['id'] for f in facts))
             self.assertEqual(daily.facts_for(pieces), facts)
             self.assertEqual(ask.call_count, 1)
 
@@ -206,6 +207,52 @@ class NexoTests(unittest.TestCase):
             self.assertEqual(updated['hechos_revision'], daily.FACTS_REVISION)
             self.assertTrue(updated['publicado'])
             self.assertEqual(len(list((checkpoint.parent / 'versiones').glob('*.json'))), 1)
+
+
+    def test_immigration_agency_name_is_not_supply_chain_evidence(self):
+        p = dict(self.piece, id='ev_ice', fuente_id='france24', fuente='France 24',
+                 titulo='Piden investigar el incidente con un migrante hondureño',
+                 cuerpo='Servicio de Inmigración y Control de Aduanas intervino.')
+        groups = daily.selection_input([p])['por_dimension']
+        self.assertEqual(groups['cadenas']['generales'], [])
+        self.assertEqual(groups['demografia']['generales'][0]['id'], p['id'])
+        tariff = dict(p, titulo='Aduanas anuncia nuevos controles de importación')
+        self.assertGreater(daily.topic_score(tariff, 'cadenas'), 0)
+
+    def test_duplicate_id_is_audited_in_both_dimensions_before_assignment(self):
+        p = dict(self.piece, id='ev_mixed', fuente_id='france24', fuente='France 24',
+                 titulo='Arancel y reglas para migrantes', cuerpo='Dos posibles temas.')
+        row = dict(id=p['id'], titulo={'es': 'Caso', 'en': 'Case'},
+                   sintesis={'es': 'Síntesis', 'en': 'Summary'}, impacto=70,
+                   lugares=[], paises=[], entidades=[], temas=[])
+        groups = {d: [] for d in daily.DIMENSIONS}
+        groups['cadenas'] = groups['demografia'] = [row]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(config, 'DATA_DIR', Path(tmp)), patch.object(
+                daily, 'ask', return_value={'hechos': groups}), patch.object(
+                    daily, 'respond', return_value='{"ev_mixed_cadenas":false,"ev_mixed_demografia":true}'):
+            self.assertEqual([f['dimension'] for f in daily.facts_for([p])], ['demografia'])
+
+    def test_same_declaration_in_two_outlets_is_one_event(self):
+        common = dict(self.piece, cuerpo='Jonathan Reynolds advierte del acceso a modelos.')
+        bbc = dict(common, fuente_id='bbc-business', titulo='Business secretary warns against laws to slow AI development')
+        guardian = dict(common, fuente_id='guardian', titulo='New law to regulate AI rejected', url='https://guardian.example/news')
+        self.assertEqual(daily.allowed_dimensions(bbc), {'tecnologia'})
+        first = dict(id='ev_bbc', dimension='tecnologia', entidades=['Jonathan Reynolds'])
+        second = dict(first, id='ev_guardian')
+        for duplicate, count in ((True, 1), (False, 2)):
+            with patch.object(daily, 'respond', return_value=json.dumps({'pair_0': duplicate})):
+                self.assertEqual(len(daily.unique_events(
+                    [first, second], {'ev_bbc': bbc, 'ev_guardian': guardian})), count)
+
+    def test_summary_uses_only_published_facts_even_with_stale_analysis(self):
+        fact = dict(id='ev_verified', titulo={'es': 'Titular verificado'}, sintesis={'es': 'Resumen citado'},
+                    impacto=70, dimension='demografia', referencia={'fuente': 'Medio', 'fecha_pub': 'hoy',
+                        'url': 'https://example.com'}, lugares=[], paises=[], entidades=[], temas=[])
+        state = dict(fecha='2026-12-06', corte=self.cutoff.isoformat(), inicio_ventana='ayer',
+                     hechos=[fact], cobertura={}, analisis={'resumen': ['Afirmación FAO no respaldada']})
+        md = daily.markdown(state)
+        self.assertIn('Titular verificado ([Medio](#ev_verified))', md)
+        self.assertNotIn('Afirmación FAO no respaldada', md)
 
 
 if __name__ == '__main__':

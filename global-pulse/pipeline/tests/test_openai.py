@@ -57,7 +57,7 @@ class OpenAITests(unittest.TestCase):
         send.assert_not_called()
 
     def test_nexo_facts_and_analysis_force_data_function(self):
-        for value, result in ((daily.selection_input([]), {'hechos': {d: [] for d in daily.DIMENSIONS}}), ({}, {'resumen': [], 'flujos': {}, 'bucles': {}, 'senales': [], 'correcciones': []})):
+        for value, result in ((daily.selection_input([]), {'hechos': {d: [] for d in daily.DIMENSIONS}}), ({}, {'flujos': {}, 'bucles': {}, 'senales': [], 'correcciones': []})):
             with patch.dict('os.environ', {'OPENAI_API_KEY': 'fake'}), patch('urllib.request.urlopen', return_value=response(result, True)) as send:
                 self.assertEqual(daily.ask('JSON', value), result)
                 payload = json.loads(send.call_args.args[0].data)
