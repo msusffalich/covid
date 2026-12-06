@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-05
-nodos: 21
+actualizado: 2026-12-06
+nodos: 19
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-05. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-06. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Rusia y Ucrania ha escalado en diferentes frentes, incluyendo ataques militares que han extendido el enfrentamiento fuera del territorio ucraniano, con incidentes que involucran drones y ataques en países vecinos como Polonia y Libia. Al mismo tiempo, surgen tensiones políticas internas en la Unión Europea respecto al apoyo financiero a Ucrania, mientras se revelan cifras significativas de bajas rusas en la guerra. Además, emergen preocupaciones ambientales y de seguridad por incidentes como la retención de un buque petrolero ruso en tierras británicas y un accidente en un centro nuclear ruso.
+Durante el periodo analizado, el conflicto entre Rusia y Ucrania se ha intensificado con ataques continuos en Kiev y extendiéndose más allá de las fronteras, incluyendo un incidente en Libia y tensiones con países vecinos como Estonia y Polonia. Paralelamente, se evidencian significativas pérdidas humanas y problemas geopolíticos dentro de la Unión Europea relacionados con el apoyo a Ucrania. Además, incidentes en territorio ruso y en aguas territoriales británicas generan preocupaciones ambientales y de seguridad.
 
 ## Trend summary (EN)
-In recent weeks, the Russia-Ukraine conflict has escalated on multiple fronts, including military attacks extending beyond Ukrainian territory, with incidents involving drones and strikes in neighboring countries such as Poland and Libya. Meanwhile, political tensions arise within the European Union over financial aid to Ukraine, alongside significant revelations of Russian war casualties. Additionally, environmental and security concerns emerge from incidents like the detention of a Russian oil tanker off the British coast and an explosion at a Russian nuclear facility.
+During the analyzed period, the conflict between Russia and Ukraine has escalated with ongoing attacks in Kiev and spreading beyond borders, including an incident in Libya and tensions with neighboring countries such as Estonia and Poland. Simultaneously, significant human losses and geopolitical challenges within the European Union related to support for Ukraine are evident. Moreover, incidents on Russian soil and in British territorial waters raise environmental and security concerns.
 
 > [!note] Estado actual
-> El estado más reciente muestra continuos ataques y tensiones internacionales, con un buque petrolero ruso retenido en la costa británica y temores de derrame de petróleo.
+> En la fecha más reciente, un buque petrolero ruso retenido en la costa británica genera temores de un posible derrame de petróleo debido a condiciones adversas.
 
-## Nodos recientes (21 en la ventana)
+## Nodos recientes (19 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-05 | 75 | K1 | Temores de derrame de petróleo por buque ruso retenido en costa  |

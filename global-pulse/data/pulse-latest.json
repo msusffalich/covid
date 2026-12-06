@@ -1,39 +1,163 @@
 {
   "meta": {
     "schema": "2.0",
-    "fecha": "2026-12-05",
-    "generado": "2026-12-05T17:48:00.092499+00:00",
+    "fecha": "2026-12-06",
+    "generado": "2026-12-06T14:01:37.207358+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
-      "nodos": 8,
-      "verificados": 8,
-      "piezas_ingeridas": 186,
+      "nodos": 9,
+      "verificados": 9,
+      "piezas_ingeridas": 171,
       "canales_consultados": 49,
-      "canales_disponibles": 43,
-      "canales_con_documentos_recientes": 18,
-      "documentos_recientes": 276
+      "canales_disponibles": 44,
+      "canales_con_documentos_recientes": 16,
+      "documentos_recientes": 208
     },
     "descargo": "",
-    "corte": "2026-12-05T17:47:20.095286+00:00",
-    "reporte_sha256": "6444e92df2b1b0354375a2be3f379f36f258ec2c5c95acdf600263765a211d2f",
+    "corte": "2026-12-06T14:00:57.254305+00:00",
+    "reporte_sha256": "48a5d98058be4dd11f6a6ac05f64864ee9179b0b9da97be17c7c2a61f192d0cc",
     "estado": "completo",
     "politica_fuentes": "mixta-v1",
-    "reporte_archivo": "2026-12-05 — Pulso.md"
+    "reporte_archivo": "2026-12-06 — Pulso.md"
   },
   "nodos": [
     {
       "titulo": {
-        "es": "Aumento de llamadas por inundaciones en Inglaterra en una década",
-        "en": "Rise in flood-related callouts in England over a decade"
+        "es": "38 muertos desde agosto: inundaciones por el fenómeno El Niño siguen cobrando vidas en Ecuador",
+        "en": "38 deaths since August: flooding from El Niño phenomenon continues to claim lives in Ecuador"
       },
       "sintesis": {
-        "es": "Los bomberos en Inglaterra atienden casi un 20 % más de inundaciones que hace diez años, evidenciando un aumento de eventos climáticos extremos relacionados con el cambio climático.",
-        "en": "Firefighters in England are responding to nearly 20% more floods than ten years ago, highlighting increased extreme climate-related flooding events."
+        "es": "Al menos dos personas murieron el 5 de diciembre a causa de las inundaciones en la provincia de Manabí, Ecuador, elevando a 38 el número total de víctimas por el fenómeno El Niño desde agosto.",
+        "en": "At least two people died on December 5 due to flooding in Manabí province, Ecuador, raising the total death toll to 38 from the El Niño phenomenon since August."
       },
       "categoria": "clima",
+      "actores": [],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 75,
+      "fuentes": [
+        "ev_4753f49713"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/6e0d3a9c-f119-11f1-bdfc-7347ce762d59/w:1024/p:16x9/4be95d0487be02b7cfc56ba8199f9e5efae9b5a1w.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_4753f49713",
+          "titulo": "38 muertos desde agosto: inundaciones por el fenómeno El Niño siguen cobrando vidas en Ecuador",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador",
+          "fuente": "France 24",
+          "fecha": "Sun, 06 Dec 2026 02:22:54 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-06_0000",
+      "fecha": "2026-12-06",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "OpenAI y Anthropic afirman que su descubrimiento motivó una advertencia de cifrado en EE.UU.",
+        "en": "OpenAI and Anthropic say their discovery prompted US encryption warning"
+      },
+      "sintesis": {
+        "es": "Las empresas identificaron debilidades en sistemas de seguridad y las reportaron a la Agencia de Seguridad Nacional de EE.UU.",
+        "en": "The companies identified weaknesses in security systems and disclosed them to the U.S. National Security Agency."
+      },
+      "categoria": "tecnologia",
       "actores": [
-        "Bomberos de Inglaterra"
+        "OpenAI",
+        "Anthropic",
+        "National Security Agency"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_fb938f1bd4"
+      ],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_fb938f1bd4",
+          "titulo": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Tecnología",
+          "fecha": "Sat, 05 Dec 2026 20:56:26 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-06_0001",
+      "fecha": "2026-12-06",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Al menos ocho muertos en asalto a complejo minero en Pakistán reivindicado por separatistas",
+        "en": "At least eight dead in attack on mining complex in Pakistan claimed by separatists"
+      },
+      "sintesis": {
+        "es": "Un ataque armado en un proyecto minero de cobre y oro llevado por separatistas en Baluchistán, Pakistán, dejó tres empleados extranjeros y cinco civiles muertos.",
+        "en": "An armed assault on a copper and gold mining project by separatists in Baluchistan, Pakistan, killed three foreign workers and five civilians."
+      },
+      "categoria": "recursos",
+      "actores": [
+        "Empresa canadiense",
+        "Ejército de Liberación de Baluchistán"
+      ],
+      "geo": {
+        "lat": 30.4,
+        "lon": 69.3,
+        "region": "Asia Meridional"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_91eb855772"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/54a8d9a0-f072-11f1-8a7b-6f4f4903fd92/w:1024/p:16x9/AP2376900372177202.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_91eb855772",
+          "titulo": "Al menos ocho muertos en un asalto a un complejo minero en Pakistán reivindicado por separatistas",
+          "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261205-al-menos-ocho-muertos-en-un-asalto-a-un-complejo-minero-en-pakist%C3%A1n-reivindicado-por-separatistas",
+          "fuente": "France 24",
+          "fecha": "Sat, 05 Dec 2026 19:08:24 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-06_0002",
+      "fecha": "2026-12-06",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "ICE vuelve a estar en la mira: tiroteo contra migrante hondureño desata demandas de investigación",
+        "en": "ICE under scrutiny again: shooting of Honduran migrant sparks investigation demands"
+      },
+      "sintesis": {
+        "es": "Agentes de ICE usaron armas de fuego en operativos contra migrantes en Texas, dejando a un hondureño en estado crítico y generando protestas y demandas de investigación.",
+        "en": "ICE agents used firearms in operations against migrants in Texas, leaving a Honduran in critical condition and sparking protests and investigation demands."
+      },
+      "categoria": "cadenas",
+      "actores": [
+        "ICE"
       ],
       "geo": {
         "lat": 0.0,
@@ -42,273 +166,204 @@
       },
       "impacto": 70,
       "fuentes": [
-        "ev_5982e2ed6b"
+        "ev_a0eb49d4b5"
       ],
       "imagenes": [
-        "https://i.guim.co.uk/img/media/19f753deeddd46c3c2c0bfe1e0809a61b994cfdf/748_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=497ee7a6ef451ba0b148f1735274ce9b"
+        "https://s.france24.com/media/display/08d12378-f123-11f1-9b56-7347ce762d59/w:1024/p:16x9/AP26338818816797.jpg"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_5982e2ed6b",
-          "titulo": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-          "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-          "fuente": "The Guardian",
-          "fecha": "Sat, 05 Dec 2026 10:00:23 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-05_0000",
-      "fecha": "2026-12-05",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Inversionista de Anthropic advierte sobre amenaza de extinción humana por IA",
-        "en": "Anthropic investor warns of human extinction threat from AI"
-      },
-      "sintesis": {
-        "es": "Inversionista de Anthropic advierte que los gobiernos no están preparados para el verdadero impacto de la inteligencia artificial y urge regulación.",
-        "en": "Anthropic investor warns governments are unprepared for the true impact of AI and calls for regulation."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "Anthropic"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 85,
-      "fuentes": [
-        "ev_a8a93213a3"
-      ],
-      "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83f0/live/aee783f0-f089-11f1-99b6-a35a62fa4264.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_a8a93213a3",
-          "titulo": "Anthropic investor warns of 'human extinction' threat from AI",
-          "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC · Tecnología",
-          "fecha": "Sat, 05 Dec 2026 09:14:54 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-05_0001",
-      "fecha": "2026-12-05",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Temores de derrame de petróleo por buque ruso retenido en costa británica",
-        "en": "Fears of oil spill from seized Russian tanker off British coast"
-      },
-      "sintesis": {
-        "es": "Se teme que un buque petrolero ruso retenido frente a la costa de Dorset, Reino Unido, pueda derramar petróleo debido a tormentas o ataques de represalia.",
-        "en": "Fears that a Russia-linked oil tanker seized off Dorset coast, UK, could spill oil due to storms or retaliatory strikes."
-      },
-      "categoria": "recursos",
-      "actores": [],
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "region": "Rusia"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_cc0dd3191b"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/2e683f8addecb061fdb8d27672c59de4613eec71/623_0_6228_4983/master/6228.jpg?width=140&quality=85&auto=format&fit=max&s=b5cbbde6e6a944a9ef534830f54abebf"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_cc0dd3191b",
-          "titulo": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
-          "fuente": "The Guardian",
-          "fecha": "Sat, 05 Dec 2026 12:52:49 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-05_0002",
-      "fecha": "2026-12-05",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Expectativa de reducción arancelaria en EE.UU. beneficiaría a México",
-        "en": "Anticipated U.S. tariff reduction expected to benefit Mexico"
-      },
-      "sintesis": {
-        "es": "Bank of America en México prevé crecimiento económico de 2.2% en 2027 apoyado en mayor claridad comercial y más inversiones estadounidenses.",
-        "en": "Bank of America Mexico expects 2.2% economic growth in 2027 supported by clearer trade policies and increased U.S. investments."
-      },
-      "categoria": "cadenas",
-      "actores": [
-        "Bank of America"
-      ],
-      "geo": {
-        "lat": 39.8,
-        "lon": -98.6,
-        "region": "Norteamerica"
-      },
-      "impacto": 65,
-      "fuentes": [
-        "ev_bbf8aab357"
-      ],
-      "imagenes": [
-        "https://imagenes.elpais.com/resizer/v2/CYEY7KLVFRGI3CJAO2RUDIXST4.jpg?auth=d89f680b5cb711f545d566ca6b63535e1da75bc33908e64b8593f32386d22dde"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_bbf8aab357",
-          "titulo": "Emilio Romano, director de Bank of America en México: “Esperamos una reducción arancelaria por parte de Estados Unidos”",
-          "url": "https://elpais.com/mexico/economia/2026-12-05/emilio-romano-director-de-bank-of-america-en-mexico-esperamos-una-reduccion-arancelaria-por-parte-de-estados-unidos.html",
-          "fuente": "El País",
-          "fecha": "Sat, 05 Dec 2026 01:21:07 GMT",
+          "id": "ev_a0eb49d4b5",
+          "titulo": "ICE vuelve a estar en la mira: el tiroteo contra un migrante hondureño desata demandas de investigación",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261206-ice-vuelve-a-estar-en-la-mira-el-tiroteo-contra-un-migrante-hondure%C3%B1o-desata-demandas-de-investigaci%C3%B3n",
+          "fuente": "France 24",
+          "fecha": "Sun, 06 Dec 2026 03:16:18 GMT",
           "idioma": "es"
         }
       ],
-      "id": "nd_2026-12-05_0003",
-      "fecha": "2026-12-05",
-      "kardashev": "K0",
+      "id": "nd_2026-12-06_0003",
+      "fecha": "2026-12-06",
+      "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Primer ministro de Qatar defiende la diplomacia como acto de coraje",
-        "en": "Qatar’s PM defends diplomacy as act of courage"
+        "es": "Jefe militar de Hamas asesinado en ataque nocturno en Gaza",
+        "en": "Hamas military chief killed in overnight Gaza strike"
       },
       "sintesis": {
-        "es": "El primer ministro de Qatar destaca la importancia de la diplomacia valiente y el diálogo continuo para resolver conflictos internacionales.",
-        "en": "Qatar’s prime minister emphasizes courageous diplomacy and ongoing dialogue to resolve international conflicts."
+        "es": "El líder militar de Hamas, Nafez Sabih, fue asesinado en un ataque israelí para eliminar la amenaza que representaba.",
+        "en": "Hamas military leader Nafez Sabih was killed in an Israeli strike to remove the threat he posed."
       },
       "categoria": "geopolitica",
       "actores": [
-        "Gobierno de Qatar"
+        "Hamas",
+        "IDF"
       ],
       "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
+        "lat": 31.4,
+        "lon": 34.4,
+        "region": "Oriente Medio"
       },
-      "impacto": 60,
+      "impacto": 85,
       "fuentes": [
-        "ev_b7272b0e02"
+        "ev_b11995aa37"
       ],
-      "imagenes": [],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg"
+      ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_b7272b0e02",
-          "titulo": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "fecha": "Sat, 05 Dec 2026 12:44:30 +0000",
+          "id": "ev_b11995aa37",
+          "titulo": "Hamas military chief killed in overnight Gaza strike",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "fecha": "Sun, 06 Dec 2026 12:17:02 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-05_0004",
-      "fecha": "2026-12-05",
+      "id": "nd_2026-12-06_0004",
+      "fecha": "2026-12-06",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Debate familiar sobre el retiro y promesas financieras",
-        "en": "Family debate over retirement and financial promises"
+        "es": "Secretario de negocios advierte contra leyes que frenen el desarrollo de la IA",
+        "en": "Business secretary warns against laws to slow AI development"
       },
       "sintesis": {
-        "es": "Un debate público relata conflictos familiares sobre promesas hechas para retirarse junto al mar y diferencias en expectativas financieras.",
-        "en": "A public discussion highlights family conflicts over promises made to retire by the ocean and differences in financial expectations."
+        "es": "Jonathan Reynolds alerta que bloquear el progreso en IA podría hacer perder al Reino Unido acceso a nuevos modelos tecnológicos.",
+        "en": "Jonathan Reynolds warns that blocking AI progress could cause the UK to lose access to new technological models."
       },
       "categoria": "finanzas",
-      "actores": [],
+      "actores": [
+        "Jonathan Reynolds"
+      ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 30,
+      "impacto": 70,
       "fuentes": [
-        "ev_6821f6bb8b"
+        "ev_3f889e6576"
       ],
       "imagenes": [
-        "https://images.mktw.net/im-50910665"
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_6821f6bb8b",
-          "titulo": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-          "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-          "fuente": "MarketWatch",
-          "fecha": "Sat, 05 Dec 2026 16:30:00 GMT",
+          "id": "ev_3f889e6576",
+          "titulo": "Business secretary warns against laws to slow AI development",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Economía",
+          "fecha": "Sun, 06 Dec 2026 13:49:15 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-05_0005",
-      "fecha": "2026-12-05",
+      "id": "nd_2026-12-06_0005",
+      "fecha": "2026-12-06",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-06_0007"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Olas de calor se intensifican en Queensland y Australia Occidental mientras aumenta el riesgo de incendios forestales en el sureste del país",
+        "en": "Heatwaves intensify in Queensland and Western Australia as bushfire risk spikes in the country's southeast"
+      },
+      "sintesis": {
+        "es": "Se registraron temperaturas de hasta 46°C en Australia Meridional y se pronostican olas de calor intensas para Pilbara y el norte de Queensland, aumentando el riesgo de incendios forestales en el sureste de Australia.",
+        "en": "Temperatures reached up to 46°C in South Australia, with intense heatwaves forecasted for Pilbara and northern Queensland, raising bushfire risks in southeastern Australia."
+      },
+      "categoria": "clima",
+      "actores": [
+        "Bureau of Meteorology"
+      ],
+      "geo": {
+        "lat": -25.3,
+        "lon": 133.8,
+        "region": "Oceania"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_19198d6d35"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/ecf77d3fcef844823b959b532c04938741bc7bb2/175_0_1771_1417/master/1771.jpg?width=140&quality=85&auto=format&fit=max&s=721c1fbec5de66ff7d0dec2fa5455340"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_19198d6d35",
+          "titulo": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
+          "fuente": "The Guardian",
+          "fecha": "Sun, 06 Dec 2026 06:33:20 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-06_0006",
+      "fecha": "2026-12-06",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Migración es tema central en elecciones presidenciales en Gambia",
-        "en": "Migration central issue in Gambian presidential elections"
+        "es": "El secretario de negocios del Reino Unido rechaza llamadas para una nueva ley de regulación de la IA",
+        "en": "UK business secretary rejects calls for new AI regulation law"
       },
       "sintesis": {
-        "es": "La migración, el desempleo y el costo de vida dominan la campaña electoral en Gambia, con una población joven que busca oportunidades.",
-        "en": "Migration, unemployment, and cost of living dominate Gambian election campaigns, with a young population seeking opportunities."
+        "es": "Jonathan Reynolds dijo que una nueva ley pondría en riesgo el acceso del Reino Unido a tecnologías avanzadas desarrolladas en el extranjero.",
+        "en": "Jonathan Reynolds said a new law would risk UK access to advanced technologies developed abroad."
       },
-      "categoria": "demografia",
-      "actores": [],
+      "categoria": "tecnologia",
+      "actores": [
+        "Jonathan Reynolds"
+      ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 60,
+      "impacto": 70,
       "fuentes": [
-        "ev_04a18dcd87"
+        "ev_640d83303a"
       ],
       "imagenes": [
-        "https://s.france24.com/media/display/cb7ef176-f0b4-11f1-9529-6f4f4903fd92/w:1024/p:16x9/ES-20261205-080942-081122-CS.jpg"
+        "https://i.guim.co.uk/img/media/23d440c41f62b110eefae39e00526b8ced544ac4/224_0_2551_2040/master/2551.jpg?width=140&quality=85&auto=format&fit=max&s=d4c2111c8cf5a321cb58e56392802d2d"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_04a18dcd87",
-          "titulo": "Gambia elige presidente con la migración como tema central",
-          "url": "https://www.france24.com/es/video/20261205-gambia-elige-presidente-con-la-migraci%C3%B3n-como-tema-central",
-          "fuente": "France 24",
-          "fecha": "Sat, 05 Dec 2026 16:26:05 GMT",
-          "idioma": "es"
+          "id": "ev_640d83303a",
+          "titulo": "UK business secretary rejects calls for new law to regulate AI",
+          "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+          "fuente": "The Guardian",
+          "fecha": "Sun, 06 Dec 2026 10:28:41 GMT",
+          "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-05_0006",
-      "fecha": "2026-12-05",
+      "id": "nd_2026-12-06_0007",
+      "fecha": "2026-12-06",
       "kardashev": "K0",
-      "relaciones": []
+      "relaciones": [
+        "nd_2026-12-06_0005"
+      ]
     },
     {
       "titulo": {
-        "es": "Chatbot de IA basado en persona real se vuelve viral",
-        "en": "AI chatbot modelled on real person goes viral"
+        "es": "Hits, misses and hidden gems - the games that made 2026",
+        "en": "Hits, misses and hidden gems - the games that made 2026"
       },
       "sintesis": {
-        "es": "Un chatbot de IA basado en una persona real ha alcanzado gran popularidad, con algunos de sus clips superando 70 millones de vistas.",
-        "en": "An AI chatbot modelled on a real person has gone viral, with some clips viewed over 70 million times."
+        "es": "Reseña de los videojuegos destacados de 2026 y sus implicaciones en la industria más amplia.",
+        "en": "Review of standout video games of 2026 and their implications for the broader industry."
       },
       "categoria": "tecnologia",
       "actores": [],
@@ -317,38 +372,38 @@
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 60,
+      "impacto": 50,
       "fuentes": [
-        "ev_b2940ba337"
+        "ev_2f4a015a01"
       ],
       "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png"
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_b2940ba337",
-          "titulo": "Meet the face behind a viral AI chatbot",
-          "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+          "id": "ev_2f4a015a01",
+          "titulo": "Hits, misses and hidden gems - the games that made 2026",
+          "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
           "fuente": "BBC · Tecnología",
-          "fecha": "Sat, 05 Dec 2026 07:48:33 GMT",
+          "fecha": "Sun, 06 Dec 2026 10:17:43 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-05_0007",
-      "fecha": "2026-12-05",
-      "kardashev": "K1",
+      "id": "nd_2026-12-06_0008",
+      "fecha": "2026-12-06",
+      "kardashev": "K0",
       "relaciones": []
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-05\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Doha\", \"Dorset\", \"Gambia\", \"Inglaterra\", \"México\"]\npaises: [\"Estados Unidos\", \"Gambia\", \"México\", \"Qatar\", \"Reino Unido\"]\nentidades: [\"Anthropic\", \"Bank of America\", \"Bomberos de Inglaterra\", \"Gobierno de Qatar\"]\ntemas: [\"aranceles\", \"buques retenidos\", \"cambio climático\", \"chatbots\", \"comercio internacional\", \"conflictos internacionales\", \"derrames de petróleo\", \"desempleo\", \"diplomacia\", \"elecciones presidenciales\", \"finanzas personales\", \"inteligencia artificial\", \"inundaciones\", \"inversiones\", \"medio ambiente\", \"migración\", \"planes de retiro\", \"regulación tecnológica\", \"riesgos de IA\", \"servicios de emergencia\", \"viralidad\"]\nbucles_activos: [\"Impacto Societal y Financiero\"]\ncorte: \"2026-12-05T17:47:20.095286+00:00\"\ninicio_ventana: \"2026-12-04T17:47:20.095286+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-05\n\n## Resumen del día\n\nEn Inglaterra, las convocatorias de emergencia por inundaciones aumentaron casi un 20 % en una década, evidenciando el impacto creciente del cambio climático.\nUn inversor de Anthropic advierte sobre la amenaza existencial que representa la inteligencia artificial y llama a la regulación.\nSe teme un posible derrame de petróleo de un buque ruso retenido en la costa británica cerca de Dorset.\nLa expectativa de reducción arancelaria en EE.UU. beneficiaría la economía mexicana en 2027, según Bank of America.\nEl primer ministro de Qatar destacó la importancia de la diplomacia valiente para resolver conflictos internacionales.\n\nVentana de 24 horas hasta 2026-12-05T17:47:20.095286+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar un, imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_5982e2ed6b\"></a>\n1. Aumento de llamadas por inundaciones en Inglaterra en una década — Los bomberos en Inglaterra atienden casi un 20 % más de inundaciones que hace diez años, evidenciando un aumento de eventos climáticos extremos relacionados con el cambio climático. — [The Guardian, Sat, 05 Dec 2026 10:00:23 GMT](https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_a8a93213a3\"></a>\n1. Inversionista de Anthropic advierte sobre amenaza de extinción humana por IA — Inversionista de Anthropic advierte que los gobiernos no están preparados para el verdadero impacto de la inteligencia artificial y urge regulación. — [BBC · Tecnología, Sat, 05 Dec 2026 09:14:54 GMT](https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_b2940ba337\"></a>\n2. Chatbot de IA basado en persona real se vuelve viral — Un chatbot de IA basado en una persona real ha alcanzado gran popularidad, con algunos de sus clips superando 70 millones de vistas. — [BBC · Tecnología, Sat, 05 Dec 2026 07:48:33 GMT](https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_cc0dd3191b\"></a>\n1. Temores de derrame de petróleo por buque ruso retenido en costa británica — Se teme que un buque petrolero ruso retenido frente a la costa de Dorset, Reino Unido, pueda derramar petróleo debido a tormentas o ataques de represalia. — [The Guardian, Sat, 05 Dec 2026 12:52:49 GMT](https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset) · medio.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_bbf8aab357\"></a>\n1. Expectativa de reducción arancelaria en EE.UU. beneficiaría a México — Bank of America en México prevé crecimiento económico de 2.2% en 2027 apoyado en mayor claridad comercial y más inversiones estadounidenses. — [El País, Sat, 05 Dec 2026 01:21:07 GMT](https://elpais.com/mexico/economia/2026-12-05/emilio-romano-director-de-bank-of-america-en-mexico-esperamos-una-reduccion-arancelaria-por-parte-de-estados-unidos.html) · medio.\n\n## 5. Geopolítica\n\n<a id=\"ev_b7272b0e02\"></a>\n1. Primer ministro de Qatar defiende la diplomacia como acto de coraje — El primer ministro de Qatar destaca la importancia de la diplomacia valiente y el diálogo continuo para resolver conflictos internacionales. — [Al Jazeera, Sat, 05 Dec 2026 12:44:30 +0000](https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_6821f6bb8b\"></a>\n1. Debate familiar sobre el retiro y promesas financieras — Un debate público relata conflictos familiares sobre promesas hechas para retirarse junto al mar y diferencias en expectativas financieras. — [MarketWatch, Sat, 05 Dec 2026 16:30:00 GMT](https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_04a18dcd87\"></a>\n1. Migración es tema central en elecciones presidenciales en Gambia — La migración, el desempleo y el costo de vida dominan la campaña electoral en Gambia, con una población joven que busca oportunidades. — [France 24, Sat, 05 Dec 2026 16:26:05 GMT](https://www.france24.com/es/video/20261205-gambia-elige-presidente-con-la-migraci%C3%B3n-como-tema-central) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Con movimiento — El riesgo ambiental de un derrame petrolero vinculado a un buque ruso se une a expectativas comerciales con reducción arancelaria entre EE.UU. y México, mientras Qatar enfatiza la diplomacia para gestionar tensiones internacionales. [ev_cc0dd3191b](#ev_cc0dd3191b) [ev_bbf8aab357](#ev_bbf8aab357) [ev_b7272b0e02](#ev_b7272b0e02)\n- Flujos de Recursos: Con movimiento — Se observan flujos vinculados a recursos energéticos y comercio con el temor al derrame de petróleo y la reducción de aranceles apoyando la economía mexicana, junto a innovaciones tecnológicas en inteligencia artificial. [ev_a8a93213a3](#ev_a8a93213a3) [ev_cc0dd3191b](#ev_cc0dd3191b) [ev_bbf8aab357](#ev_bbf8aab357) [ev_b2940ba337](#ev_b2940ba337)\n- Flujos Cibernéticos y de Datos: Con movimiento — La inteligencia artificial y las cadenas de suministro comerciales interactúan en la dinámica tecnológica y geopolítica, donde se destacan regulaciones y diálogos diplomáticos para gestionar estos flujos digitales y comerciales. [ev_a8a93213a3](#ev_a8a93213a3) [ev_bbf8aab357](#ev_bbf8aab357) [ev_b7272b0e02](#ev_b7272b0e02) [ev_b2940ba337](#ev_b2940ba337)\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Sin movimiento verificado hoy\n- Impacto Societal y Financiero: Con movimiento — El discurso sobre diplomacia en Qatar, junto con debates familiares sobre finanzas personales y la migración como tema electoral en Gambia, reflejan la interacción entre demografía, geopolítica y finanzas en el contexto social actual. [ev_b7272b0e02](#ev_b7272b0e02) [ev_6821f6bb8b](#ev_6821f6bb8b) [ev_04a18dcd87](#ev_04a18dcd87)\n\n## Señales a vigilar\n\n- Incertidumbre sobre el manejo del riesgo ambiental del buque ruso retenido en Dorset y sus posibles impactos futuros. [ev_cc0dd3191b](#ev_cc0dd3191b)\n- Regulación y control de la inteligencia artificial ante advertencias de riesgos existenciales por parte de inversionistas del sector. [ev_a8a93213a3](#ev_a8a93213a3)\n- Desarrollo de relaciones comerciales entre EE.UU. y México con la posible reducción arancelaria y sus efectos económicos en 2027. [ev_bbf8aab357](#ev_bbf8aab357)\n- Diplomacia como herramienta para la gestión de conflictos internacionales destacada por el primer ministro de Qatar. [ev_b7272b0e02](#ev_b7272b0e02)\n- Impacto de la migración en campañas electorales en África occidental, específicamente en Gambia. [ev_04a18dcd87](#ev_04a18dcd87)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T16:21:37+00:00 |\n| OpenAI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T16:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 2 | 2026-12-05T05:05:00+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| EIA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T14:00:00+00:00 |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-30T00:00:00+00:00 |\n| ONU | oficial | No disponible | 0 | Sin fecha verificable |\n| Reserva Federal | oficial | Con publicaciones admitidas | 1 | 2026-12-04T21:30:00+00:00 |\n| BCE | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T13:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Con publicaciones admitidas | 1 | 2026-12-04T18:59:42+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T08:00:00+00:00 |\n| ONU (inglés) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T18:30:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T15:00:37+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-02T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T08:05:56+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-05T17:40:21+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 2 | 2026-12-05T05:05:00+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-01T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T07:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-17T16:19:12+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 22 | 2026-12-05T17:18:22+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 10 | 2026-12-05T16:18:06+00:00 |\n| CNN | medio | Con publicaciones admitidas | 75 | 2026-12-05T17:35:14.673000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 15 | 2026-12-05T17:23:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-05T17:33:07+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 23 | 2026-12-05T17:09:04+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-05T17:15:37+00:00 |\n| El País | medio | Con publicaciones admitidas | 6 | 2026-12-05T12:07:04+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 28 | 2026-12-05T16:58:33+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 12 | 2026-12-05T16:16:15+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-05T16:30:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 4 | 2026-12-05T17:00:31+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 7 | 2026-12-05T10:59:40+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 9 | 2026-12-05T12:20:06+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-05\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Doha\", \"Dorset\", \"Gambia\", \"Inglaterra\", \"México\"]\npaises: [\"Estados Unidos\", \"Gambia\", \"México\", \"Qatar\", \"Reino Unido\"]\nentidades: [\"Anthropic\", \"Bank of America\", \"Bomberos de Inglaterra\", \"Gobierno de Qatar\"]\ntemas: [\"aranceles\", \"buques retenidos\", \"cambio climático\", \"chatbots\", \"comercio internacional\", \"conflictos internacionales\", \"derrames de petróleo\", \"desempleo\", \"diplomacia\", \"elecciones presidenciales\", \"finanzas personales\", \"inteligencia artificial\", \"inundaciones\", \"inversiones\", \"medio ambiente\", \"migración\", \"planes de retiro\", \"regulación tecnológica\", \"riesgos de IA\", \"servicios de emergencia\", \"viralidad\"]\nbucles_activos: [\"Impacto Societal y Financiero\"]\ncorte: \"2026-12-05T17:47:20.095286+00:00\"\ninicio_ventana: \"2026-12-04T17:47:20.095286+00:00\"\nestado: \"completo\"\n```\n",
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-06\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\"]\nlugares: [\"Australia Meridional\", \"Australia Occidental\", \"Baluchistán\", \"Esmeraldas\", \"Gaza\", \"Manabí\", \"Pilbara\", \"Queensland\", \"Reino Unido\", \"Santa Elena\", \"Texas\"]\npaises: [\"Australia\", \"Ecuador\", \"Estados Unidos\", \"Israel\", \"Pakistán\", \"Palestina\", \"Reino Unido\"]\nentidades: [\"Anthropic\", \"Bureau of Meteorology\", \"Ejército de Liberación de Baluchistán\", \"Empresa canadiense\", \"Hamas\", \"ICE\", \"IDF\", \"Jonathan Reynolds\", \"National Security Agency\", \"OpenAI\"]\ntemas: [\"El Niño\", \"ataque armado\", \"ciberseguridad\", \"conflicto armado\", \"criptografía\", \"derechos humanos\", \"desarrollo tecnológico\", \"fenómeno climático\", \"incendios forestales\", \"industria tecnológica\", \"inmigración\", \"inteligencia artificial\", \"inundaciones\", \"minería\", \"olas de calor\", \"política económica\", \"regulación tecnológica\", \"separatismo\", \"terrorismo\", \"videojuegos\", \"violencia policial\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-06T14:00:57.254305+00:00\"\ninicio_ventana: \"2026-12-05T14:00:57.254305+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-06\n\n## Resumen del día\n\nEl fenómeno El Niño en Ecuador sigue causando inundaciones y muertes, mientras Australia enfrenta olas de calor extremas con riesgo elevado de incendios forestales.\nAtentado armado en una mina en Pakistán deja al menos ocho muertos, en un contexto de tensiones geopolíticas.\nEn Estados Unidos, OpenAI y Anthropic reportaron vulnerabilidades de seguridad que motivaron advertencias, en un marco de debates sobre la regulación de la IA en Reino Unido.\nEl líder militar de Hamas fue asesinado en un ataque en Gaza, exacerbando conflictos en la región.\nLa FAO y la ONU reportan la intensidad récord del fenómeno climático y llaman a cambios en políticas agrícolas y ayuda alimentaria para 2027.\n\nVentana de 24 horas hasta 2026-12-06T14:00:57.254305+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_4753f49713\"></a>\n1. 38 muertos desde agosto: inundaciones por el fenómeno El Niño siguen cobrando vidas en Ecuador — Al menos dos personas murieron el 5 de diciembre a causa de las inundaciones en la provincia de Manabí, Ecuador, elevando a 38 el número total de víctimas por el fenómeno El Niño desde agosto. — [France 24, Sun, 06 Dec 2026 02:22:54 GMT](https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador) · medio.\n\n<a id=\"ev_19198d6d35\"></a>\n2. Olas de calor se intensifican en Queensland y Australia Occidental mientras aumenta el riesgo de incendios forestales en el sureste del país — Se registraron temperaturas de hasta 46°C en Australia Meridional y se pronostican olas de calor intensas para Pilbara y el norte de Queensland, aumentando el riesgo de incendios forestales en el sureste de Australia. — [The Guardian, Sun, 06 Dec 2026 06:33:20 GMT](https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_fb938f1bd4\"></a>\n1. OpenAI y Anthropic afirman que su descubrimiento motivó una advertencia de cifrado en EE.UU. — Las empresas identificaron debilidades en sistemas de seguridad y las reportaron a la Agencia de Seguridad Nacional de EE.UU. — [BBC · Tecnología, Sat, 05 Dec 2026 20:56:26 GMT](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_640d83303a\"></a>\n2. El secretario de negocios del Reino Unido rechaza llamadas para una nueva ley de regulación de la IA — Jonathan Reynolds dijo que una nueva ley pondría en riesgo el acceso del Reino Unido a tecnologías avanzadas desarrolladas en el extranjero. — [The Guardian, Sun, 06 Dec 2026 10:28:41 GMT](https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai) · medio.\n\n<a id=\"ev_2f4a015a01\"></a>\n3. Hits, misses and hidden gems - the games that made 2026 — Reseña de los videojuegos destacados de 2026 y sus implicaciones en la industria más amplia. — [BBC · Tecnología, Sun, 06 Dec 2026 10:17:43 GMT](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_91eb855772\"></a>\n1. Al menos ocho muertos en asalto a complejo minero en Pakistán reivindicado por separatistas — Un ataque armado en un proyecto minero de cobre y oro llevado por separatistas en Baluchistán, Pakistán, dejó tres empleados extranjeros y cinco civiles muertos. — [France 24, Sat, 05 Dec 2026 19:08:24 GMT](https://www.france24.com/es/asia-pac%C3%ADfico/20261205-al-menos-ocho-muertos-en-un-asalto-a-un-complejo-minero-en-pakist%C3%A1n-reivindicado-por-separatistas) · medio.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_a0eb49d4b5\"></a>\n1. ICE vuelve a estar en la mira: tiroteo contra migrante hondureño desata demandas de investigación — Agentes de ICE usaron armas de fuego en operativos contra migrantes en Texas, dejando a un hondureño en estado crítico y generando protestas y demandas de investigación. — [France 24, Sun, 06 Dec 2026 03:16:18 GMT](https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261206-ice-vuelve-a-estar-en-la-mira-el-tiroteo-contra-un-migrante-hondure%C3%B1o-desata-demandas-de-investigaci%C3%B3n) · medio.\n\n## 5. Geopolítica\n\n<a id=\"ev_b11995aa37\"></a>\n1. Jefe militar de Hamas asesinado en ataque nocturno en Gaza — El líder militar de Hamas, Nafez Sabih, fue asesinado en un ataque israelí para eliminar la amenaza que representaba. — [BBC News, Sun, 06 Dec 2026 12:17:02 GMT](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_3f889e6576\"></a>\n1. Secretario de negocios advierte contra leyes que frenen el desarrollo de la IA — Jonathan Reynolds alerta que bloquear el progreso en IA podría hacer perder al Reino Unido acceso a nuevos modelos tecnológicos. — [BBC · Economía, Sun, 06 Dec 2026 13:49:15 GMT](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss) · medio.\n\n## 7. Demografía y Migraciones\n\nNo se seleccionaron hechos con respaldo suficiente para esta dimensión en las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Con movimiento — El ataque en la mina de Pakistán y la violencia en Texas contra migrantes, junto con el asesinato del líder militar de Hamas, ilustran el uso de recursos, cadenas de suministro y conflictos armados como palancas en la geopolítica actual. [ev_91eb855772](#ev_91eb855772) [ev_a0eb49d4b5](#ev_a0eb49d4b5) [ev_b11995aa37](#ev_b11995aa37)\n- Flujos de Recursos: Sin movimiento verificado hoy\n- Flujos Cibernéticos y de Datos: Con movimiento — Descubrimientos de vulnerabilidades por OpenAI y Anthropic, junto con tensiones en cadenas y geopolítica, muestran cómo los flujos cibernéticos y control de datos están entrelazados con conflictos y regulación tecnológica. [ev_fb938f1bd4](#ev_fb938f1bd4) [ev_a0eb49d4b5](#ev_a0eb49d4b5) [ev_b11995aa37](#ev_b11995aa37) [ev_640d83303a](#ev_640d83303a)\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Con movimiento — El ataque en la mina, las tensiones migratorias en EE.UU. y el asesinato de líder militar en Gaza demuestran cómo las cadenas de suministro y tecnología están siendo usadas como armas en conflictos geopolíticos. [ev_fb938f1bd4](#ev_fb938f1bd4) [ev_a0eb49d4b5](#ev_a0eb49d4b5) [ev_b11995aa37](#ev_b11995aa37) [ev_640d83303a](#ev_640d83303a)\n- Impacto Societal y Financiero: Con movimiento — Conflictos armados en Gaza y debates regulatorios en Reino Unido sobre IA afectan la estabilidad social y financiera, reflejando el impacto de demografía, geopolítica y finanzas en el sistema global. [ev_b11995aa37](#ev_b11995aa37) [ev_3f889e6576](#ev_3f889e6576)\n\n## Señales a vigilar\n\n- Debate en Reino Unido sobre regulación de la IA y sus implicaciones económicas y de seguridad. [ev_3f889e6576](#ev_3f889e6576) [ev_640d83303a](#ev_640d83303a)\n- Situación de migrantes y violencia en la frontera de Estados Unidos incrementa presión sobre cadenas y políticas migratorias. [ev_a0eb49d4b5](#ev_a0eb49d4b5)\n- Conflictos geopolíticos y violencia en Oriente Medio tras asesinato de líder militar de Hamas. [ev_b11995aa37](#ev_b11995aa37)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T16:21:37+00:00 |\n| OpenAI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-05T09:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 1 | 2026-12-06T05:05:00+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| EIA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T14:00:00+00:00 |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-30T00:00:00+00:00 |\n| ONU | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-05T12:00:00+00:00 |\n| Reserva Federal | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T21:30:00+00:00 |\n| BCE | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T13:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T18:59:42+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T08:00:00+00:00 |\n| ONU (inglés) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-05T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T18:30:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-17T18:36:03+00:00 |\n| Meta | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T15:00:37+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-02T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T08:05:56+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-06T14:00:08+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 1 | 2026-12-06T05:05:00+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-01T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T12:00:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T07:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-19T15:01:36+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 18 | 2026-12-06T13:24:41+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 9 | 2026-12-06T11:57:05+00:00 |\n| CNN | medio | Con publicaciones admitidas | 37 | 2026-12-06T14:00:15.863000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 11 | 2026-12-06T12:28:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-06T13:33:57+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 27 | 2026-12-06T13:30:06+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-06T13:40:49+00:00 |\n| El País | medio | Con publicaciones admitidas | 9 | 2026-12-06T10:08:51+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 14 | 2026-12-06T13:53:01+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 10 | 2026-12-06T13:57:30+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 9 | 2026-12-06T13:00:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 3 | 2026-12-06T12:00:55+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 2 | 2026-12-06T10:17:43+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 8 | 2026-12-06T13:49:15+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-06\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\"]\nlugares: [\"Australia Meridional\", \"Australia Occidental\", \"Baluchistán\", \"Esmeraldas\", \"Gaza\", \"Manabí\", \"Pilbara\", \"Queensland\", \"Reino Unido\", \"Santa Elena\", \"Texas\"]\npaises: [\"Australia\", \"Ecuador\", \"Estados Unidos\", \"Israel\", \"Pakistán\", \"Palestina\", \"Reino Unido\"]\nentidades: [\"Anthropic\", \"Bureau of Meteorology\", \"Ejército de Liberación de Baluchistán\", \"Empresa canadiense\", \"Hamas\", \"ICE\", \"IDF\", \"Jonathan Reynolds\", \"National Security Agency\", \"OpenAI\"]\ntemas: [\"El Niño\", \"ataque armado\", \"ciberseguridad\", \"conflicto armado\", \"criptografía\", \"derechos humanos\", \"desarrollo tecnológico\", \"fenómeno climático\", \"incendios forestales\", \"industria tecnológica\", \"inmigración\", \"inteligencia artificial\", \"inundaciones\", \"minería\", \"olas de calor\", \"política económica\", \"regulación tecnológica\", \"separatismo\", \"terrorismo\", \"videojuegos\", \"violencia policial\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-06T14:00:57.254305+00:00\"\ninicio_ventana: \"2026-12-05T14:00:57.254305+00:00\"\nestado: \"completo\"\n```\n",
   "nexo": {
     "resumen": [
-      "En Inglaterra, las convocatorias de emergencia por inundaciones aumentaron casi un 20 % en una década, evidenciando el impacto creciente del cambio climático.",
-      "Un inversor de Anthropic advierte sobre la amenaza existencial que representa la inteligencia artificial y llama a la regulación.",
-      "Se teme un posible derrame de petróleo de un buque ruso retenido en la costa británica cerca de Dorset.",
-      "La expectativa de reducción arancelaria en EE.UU. beneficiaría la economía mexicana en 2027, según Bank of America.",
-      "El primer ministro de Qatar destacó la importancia de la diplomacia valiente para resolver conflictos internacionales."
+      "El fenómeno El Niño en Ecuador sigue causando inundaciones y muertes, mientras Australia enfrenta olas de calor extremas con riesgo elevado de incendios forestales.",
+      "Atentado armado en una mina en Pakistán deja al menos ocho muertos, en un contexto de tensiones geopolíticas.",
+      "En Estados Unidos, OpenAI y Anthropic reportaron vulnerabilidades de seguridad que motivaron advertencias, en un marco de debates sobre la regulación de la IA en Reino Unido.",
+      "El líder militar de Hamas fue asesinado en un ataque en Gaza, exacerbando conflictos en la región.",
+      "La FAO y la ONU reportan la intensidad récord del fenómeno climático y llaman a cambios en políticas agrícolas y ayuda alimentaria para 2027."
     ],
     "flujos": {
       "Presión Climática": {
@@ -358,31 +413,26 @@
       },
       "Palanca Geopolítica": {
         "estado": "Con movimiento",
-        "texto": "El riesgo ambiental de un derrame petrolero vinculado a un buque ruso se une a expectativas comerciales con reducción arancelaria entre EE.UU. y México, mientras Qatar enfatiza la diplomacia para gestionar tensiones internacionales.",
+        "texto": "El ataque en la mina de Pakistán y la violencia en Texas contra migrantes, junto con el asesinato del líder militar de Hamas, ilustran el uso de recursos, cadenas de suministro y conflictos armados como palancas en la geopolítica actual.",
         "hechos": [
-          "ev_cc0dd3191b",
-          "ev_bbf8aab357",
-          "ev_b7272b0e02"
+          "ev_91eb855772",
+          "ev_a0eb49d4b5",
+          "ev_b11995aa37"
         ]
       },
       "Flujos de Recursos": {
-        "estado": "Con movimiento",
-        "texto": "Se observan flujos vinculados a recursos energéticos y comercio con el temor al derrame de petróleo y la reducción de aranceles apoyando la economía mexicana, junto a innovaciones tecnológicas en inteligencia artificial.",
-        "hechos": [
-          "ev_a8a93213a3",
-          "ev_cc0dd3191b",
-          "ev_bbf8aab357",
-          "ev_b2940ba337"
-        ]
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
       },
       "Flujos Cibernéticos y de Datos": {
         "estado": "Con movimiento",
-        "texto": "La inteligencia artificial y las cadenas de suministro comerciales interactúan en la dinámica tecnológica y geopolítica, donde se destacan regulaciones y diálogos diplomáticos para gestionar estos flujos digitales y comerciales.",
+        "texto": "Descubrimientos de vulnerabilidades por OpenAI y Anthropic, junto con tensiones en cadenas y geopolítica, muestran cómo los flujos cibernéticos y control de datos están entrelazados con conflictos y regulación tecnológica.",
         "hechos": [
-          "ev_a8a93213a3",
-          "ev_bbf8aab357",
-          "ev_b7272b0e02",
-          "ev_b2940ba337"
+          "ev_fb938f1bd4",
+          "ev_a0eb49d4b5",
+          "ev_b11995aa37",
+          "ev_640d83303a"
         ]
       }
     },
@@ -393,49 +443,42 @@
         "hechos": []
       },
       "Armamentización de la Cadena de Suministro": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "El ataque en la mina, las tensiones migratorias en EE.UU. y el asesinato de líder militar en Gaza demuestran cómo las cadenas de suministro y tecnología están siendo usadas como armas en conflictos geopolíticos.",
+        "hechos": [
+          "ev_fb938f1bd4",
+          "ev_a0eb49d4b5",
+          "ev_b11995aa37",
+          "ev_640d83303a"
+        ]
       },
       "Impacto Societal y Financiero": {
         "estado": "Con movimiento",
-        "texto": "El discurso sobre diplomacia en Qatar, junto con debates familiares sobre finanzas personales y la migración como tema electoral en Gambia, reflejan la interacción entre demografía, geopolítica y finanzas en el contexto social actual.",
+        "texto": "Conflictos armados en Gaza y debates regulatorios en Reino Unido sobre IA afectan la estabilidad social y financiera, reflejando el impacto de demografía, geopolítica y finanzas en el sistema global.",
         "hechos": [
-          "ev_b7272b0e02",
-          "ev_6821f6bb8b",
-          "ev_04a18dcd87"
+          "ev_b11995aa37",
+          "ev_3f889e6576"
         ]
       }
     },
     "senales": [
       {
-        "texto": "Incertidumbre sobre el manejo del riesgo ambiental del buque ruso retenido en Dorset y sus posibles impactos futuros.",
+        "texto": "Debate en Reino Unido sobre regulación de la IA y sus implicaciones económicas y de seguridad.",
         "hechos": [
-          "ev_cc0dd3191b"
+          "ev_3f889e6576",
+          "ev_640d83303a"
         ]
       },
       {
-        "texto": "Regulación y control de la inteligencia artificial ante advertencias de riesgos existenciales por parte de inversionistas del sector.",
+        "texto": "Situación de migrantes y violencia en la frontera de Estados Unidos incrementa presión sobre cadenas y políticas migratorias.",
         "hechos": [
-          "ev_a8a93213a3"
+          "ev_a0eb49d4b5"
         ]
       },
       {
-        "texto": "Desarrollo de relaciones comerciales entre EE.UU. y México con la posible reducción arancelaria y sus efectos económicos en 2027.",
+        "texto": "Conflictos geopolíticos y violencia en Oriente Medio tras asesinato de líder militar de Hamas.",
         "hechos": [
-          "ev_bbf8aab357"
-        ]
-      },
-      {
-        "texto": "Diplomacia como herramienta para la gestión de conflictos internacionales destacada por el primer ministro de Qatar.",
-        "hechos": [
-          "ev_b7272b0e02"
-        ]
-      },
-      {
-        "texto": "Impacto de la migración en campañas electorales en África occidental, específicamente en Gambia.",
-        "hechos": [
-          "ev_04a18dcd87"
+          "ev_b11995aa37"
         ]
       }
     ],
@@ -453,11 +496,11 @@
     },
     "openai": {
       "ok": true,
-      "piezas": 1446,
+      "piezas": 1447,
       "fuente": "OpenAI",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-04T16:00:00+00:00",
+      "ultima_publicacion": "2026-12-05T09:00:00+00:00",
       "recientes": 0
     },
     "nasa": {
@@ -466,8 +509,8 @@
       "fuente": "NASA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-05T05:05:00+00:00",
-      "recientes": 2
+      "ultima_publicacion": "2026-12-06T05:05:00+00:00",
+      "recientes": 1
     },
     "cisa": {
       "ok": true,
@@ -489,7 +532,7 @@
     },
     "fao": {
       "ok": true,
-      "piezas": 22,
+      "piezas": 21,
       "fuente": "FAO",
       "tipo": "oficial",
       "error": "",
@@ -506,12 +549,12 @@
       "recientes": 0
     },
     "un": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 30,
       "fuente": "ONU",
       "tipo": "oficial",
-      "error": "not well-formed (invalid token): line 1, column 0",
-      "ultima_publicacion": null,
+      "error": "",
+      "ultima_publicacion": "2026-12-05T12:00:00+00:00",
       "recientes": 0
     },
     "fed": {
@@ -521,7 +564,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-04T21:30:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "ecb": {
       "ok": true,
@@ -566,7 +609,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-04T18:59:42+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "fsb": {
       "ok": true,
@@ -583,7 +626,7 @@
       "fuente": "ONU (inglés)",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-04T12:00:00+00:00",
+      "ultima_publicacion": "2026-12-05T12:00:00+00:00",
       "recientes": 0
     },
     "consilium": {
@@ -664,7 +707,7 @@
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-05T17:40:21+00:00",
+      "ultima_publicacion": "2026-12-06T14:00:08+00:00",
       "recientes": 0
     },
     "nasa-releases": {
@@ -673,8 +716,8 @@
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-05T05:05:00+00:00",
-      "recientes": 2
+      "ultima_publicacion": "2026-12-06T05:05:00+00:00",
+      "recientes": 1
     },
     "usda": {
       "ok": true,
@@ -714,7 +757,7 @@
     },
     "boj": {
       "ok": true,
-      "piezas": 46,
+      "piezas": 43,
       "fuente": "Banco de Japón",
       "tipo": "oficial",
       "error": "",
@@ -727,44 +770,44 @@
       "fuente": "Oficina del Censo de EE. UU.",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-17T16:19:12+00:00",
+      "ultima_publicacion": "2026-11-19T15:01:36+00:00",
       "recientes": 0
     },
     "bbc-world": {
       "ok": true,
-      "piezas": 25,
+      "piezas": 26,
       "fuente": "BBC News",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T17:18:22+00:00",
-      "recientes": 22
+      "ultima_publicacion": "2026-12-06T13:24:41+00:00",
+      "recientes": 18
     },
     "bbc-mundo": {
       "ok": true,
-      "piezas": 34,
+      "piezas": 35,
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T16:18:06+00:00",
-      "recientes": 10
+      "ultima_publicacion": "2026-12-06T11:57:05+00:00",
+      "recientes": 9
     },
     "cnn": {
       "ok": true,
-      "piezas": 190,
+      "piezas": 145,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T17:35:14.673000+00:00",
-      "recientes": 75
+      "ultima_publicacion": "2026-12-06T14:00:15.863000+00:00",
+      "recientes": 37
     },
     "dw-es": {
       "ok": true,
-      "piezas": 25,
+      "piezas": 21,
       "fuente": "Deutsche Welle",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T17:23:00+00:00",
-      "recientes": 15
+      "ultima_publicacion": "2026-12-06T12:28:00+00:00",
+      "recientes": 11
     },
     "france24": {
       "ok": true,
@@ -772,7 +815,7 @@
       "fuente": "France 24",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T17:33:07+00:00",
+      "ultima_publicacion": "2026-12-06T13:33:57+00:00",
       "recientes": 24
     },
     "guardian": {
@@ -781,8 +824,8 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T17:09:04+00:00",
-      "recientes": 23
+      "ultima_publicacion": "2026-12-06T13:30:06+00:00",
+      "recientes": 27
     },
     "aljazeera": {
       "ok": true,
@@ -790,17 +833,17 @@
       "fuente": "Al Jazeera",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T17:15:37+00:00",
+      "ultima_publicacion": "2026-12-06T13:40:49+00:00",
       "recientes": 25
     },
     "elpais": {
       "ok": true,
-      "piezas": 24,
+      "piezas": 23,
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T12:07:04+00:00",
-      "recientes": 6
+      "ultima_publicacion": "2026-12-06T10:08:51+00:00",
+      "recientes": 9
     },
     "cnbc": {
       "ok": true,
@@ -808,8 +851,8 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T16:58:33+00:00",
-      "recientes": 28
+      "ultima_publicacion": "2026-12-06T13:53:01+00:00",
+      "recientes": 14
     },
     "reuters": {
       "ok": false,
@@ -835,8 +878,8 @@
       "fuente": "RTVE · Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T16:16:15+00:00",
-      "recientes": 12
+      "ultima_publicacion": "2026-12-06T13:57:30+00:00",
+      "recientes": 10
     },
     "efe": {
       "ok": false,
@@ -853,8 +896,8 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T16:30:00+00:00",
-      "recientes": 10
+      "ultima_publicacion": "2026-12-06T13:00:00+00:00",
+      "recientes": 9
     },
     "guardian-environment": {
       "ok": true,
@@ -862,8 +905,8 @@
       "fuente": "The Guardian · Medio ambiente",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T17:00:31+00:00",
-      "recientes": 4
+      "ultima_publicacion": "2026-12-06T12:00:55+00:00",
+      "recientes": 3
     },
     "bbc-tech": {
       "ok": true,
@@ -871,8 +914,8 @@
       "fuente": "BBC · Tecnología",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T10:59:40+00:00",
-      "recientes": 7
+      "ultima_publicacion": "2026-12-06T10:17:43+00:00",
+      "recientes": 2
     },
     "bbc-business": {
       "ok": true,
@@ -880,8 +923,8 @@
       "fuente": "BBC · Economía",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-05T12:20:06+00:00",
-      "recientes": 9
+      "ultima_publicacion": "2026-12-06T13:49:15+00:00",
+      "recientes": 8
     }
   }
 }

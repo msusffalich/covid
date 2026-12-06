@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-05
-nodos: 35
+actualizado: 2026-12-06
+nodos: 37
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-05. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-06. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período analizado, se ha evidenciado un incremento en eventos climáticos extremos, como lluvias e inundaciones en California y Inglaterra, asociados al cambio climático. Los fenómenos como El Niño muestran una mayor probabilidad e intensidad debido al calentamiento global, que también ha provocado temperaturas récord y mareas excepcionales que generan riesgos significativos. Aunque la temporada de huracanes del Atlántico concluyó sin ciclones tropicales esperados próximamente, las condiciones climáticas extremas continúan aumentando y consolidándose.
+Durante el periodo analizado, se observa una intensificación de eventos climáticos extremos vinculados al calentamiento global. Esto incluye un fenómeno El Niño más frecuente y severo, lluvias torrenciales que ocasionan graves inundaciones en regiones como Ecuador y California, y olas de calor que elevan el riesgo de incendios en Australia. Paralelamente, se reporta un aumento en la detección y monitoreo de incendios forestales, así como un descenso en la actividad ciclónica en el Atlántico durante este lapso.
 
 ## Trend summary (EN)
-During the analyzed period, there has been a noticeable increase in extreme weather events such as rainfall and flooding in California and England, linked to climate change. Phenomena like El Niño are becoming more likely and intense due to global warming, which has also led to record temperatures and exceptional tides causing significant risks. Although the Atlantic hurricane season ended with no tropical cyclones expected soon, extreme climatic conditions continue to increase and become more persistent.
+Over the analyzed period, there is a noticeable intensification of extreme climate events linked to global warming. This includes a more frequent and severe El Niño phenomenon, heavy rainfall causing severe flooding in regions like Ecuador and California, and heat waves increasing wildfire risks in Australia. Simultaneously, there is reported progress in wildfire detection and monitoring, alongside a decline in Atlantic cyclone activity during this time frame.
 
 > [!note] Estado actual
-> Los eventos recientes destacan lluvias y inundaciones intensas en California y un aumento sostenido de llamadas por inundaciones en Inglaterra.
+> Actualmente, el fenómeno El Niño sigue provocando inundaciones mortales mientras las temperaturas globales permanecen consistentemente altas, evidenciando un escenario de riesgos climáticos crecientes.
 
-## Nodos recientes (35 en la ventana)
+## Nodos recientes (37 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-06 | 75 | K1 | 38 muertos desde agosto: inundaciones por el fenómeno El Niño si |
+| 2026-12-06 | 70 | K1 | Olas de calor se intensifican en Queensland y Australia Occident |
 | 2026-12-05 | 70 | K1 | Aumento de llamadas por inundaciones en Inglaterra en una década |
 | 2026-12-04 | 75 | K1 | Lluvias récord en California causan inundaciones y deslizamiento |
 | 2026-12-03 | 60 | K1 | NOAA avanza en la detección futura de incendios forestales |
@@ -34,7 +36,5 @@ During the analyzed period, there has been a noticeable increase in extreme weat
 | 2026-11-29 | 40 | K1 | No se espera formación de ciclones tropicales en el Atlántico en |
 | 2026-11-28 | 40 | K1 | No se esperan ciclones tropicales en el Atlántico los próximos 7 |
 | 2026-11-26 | 85 | K1 | Mundo registra seis días consecutivos con temperaturas 2°C por e |
-| 2026-11-25 | 90 | K1 | Mundo registra seis días consecutivos con temperaturas 2 °C por  |
-| 2026-11-25 | 85 | K1 | Cierre de playas en California debido a mareas récord y riesgo d |
 
 [[Global Brain — Inicio|← Inicio]]
