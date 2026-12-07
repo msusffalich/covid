@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-07. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Irán y Estados Unidos, en el contexto más amplio de la guerra en Medio Oriente, ha escalado a incidentes militares directos y ataques con drones, afectando la estabilidad regional y generando preocupaciones ambientales por contaminación en el Golfo Pérsico. Se observa también un aumento en las tensiones en Yemen, donde los ataques y avances de fuerzas apoyadas por Irán agravan la crisis humanitaria y complican la entrega de ayuda internacional. La situación se mantiene dinámica y tensa, con declaraciones políticas que reflejan una resolución incierta.
+Durante el periodo analizado, el conflicto entre Irán y Estados Unidos se ha intensificado significativamente, con eventos que van desde ataques de drones y satélites hasta combates en Yemen, donde grupos respaldados por Irán mantienen la presión en la región. Además, incidentes como el derribo de un jet estadounidense y amenazas a puertos clave reflejan una escalada constante, mientras que las consecuencias ambientales y humanitarias también se agravan. La guerra sigue marcando una dinámica volátil con implicaciones militares, políticas y sociales en Medio Oriente.
 
 ## Trend summary (EN)
-In recent weeks, the conflict between Iran and the United States, within the broader Middle East war context, has escalated to direct military incidents and drone attacks, impacting regional stability and raising environmental concerns over pollution in the Persian Gulf. There is also an intensification of tensions in Yemen, where attacks and advances by Iran-backed forces worsen the humanitarian crisis and hinder international aid delivery. The situation remains dynamic and tense, with political statements indicating an uncertain resolution.
+During the analyzed period, the conflict between Iran and the United States has notably escalated, featuring events ranging from drone and satellite attacks to fighting in Yemen where Iran-backed groups continue exerting pressure in the region. Incidents such as the downing of a US jet and threats to key ports indicate continuous escalation, while environmental and humanitarian consequences worsen. The war maintains a volatile dynamic with military, political, and social implications across the Middle East.
 
 > [!note] Estado actual
-> El incidente más reciente es el derribo de un jet F-16 estadounidense por fuego amigo cerca del estrecho de Hormuz, con rescate del piloto mediante un dron.
+> El incidente más reciente involucra el derribo por fuego amigo de un jet estadounidense cerca del estrecho de Hormuz, con el piloto rescatado por un dron.
 
 ## Nodos recientes (10 en la ventana)
 | Fecha | Impacto | K | Nodo |

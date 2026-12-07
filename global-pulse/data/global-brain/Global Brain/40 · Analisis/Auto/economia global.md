@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-07. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, la economía global mostró tensiones significativas en los mercados energéticos, con fluctuaciones en los precios del petróleo debido a conflictos en Medio Oriente y preocupaciones sobre derrames por un buque retenido en Reino Unido. Al mismo tiempo, hubo movimientos regulatorios y comerciales, como aranceles europeos a productos chinos y expectativas de reducción arancelaria en EE.UU. que beneficiarían a México, mientras la Reserva Federal y datos de inflación influían en la fortaleza del dólar. En el sector tecnológico, destacaron los vaivenes en acciones relacionadas con SpaceX y Tesla, reflejando incertidumbre y oportunidades.
+Durante el periodo, la economía global se ha visto impactada por fluctuaciones en los mercados energéticos, incluyendo aumentos en precios del petróleo debido a conflictos en Medio Oriente y preocupaciones sobre derrames petroleros. Mientras, el dólar estadounidense mantiene un rally sólido en medio de informes económicos claves y expectativas de políticas de la Fed. Paralelamente, movimientos corporativos como la cancelación de la fusión entre Tesla y SpaceX reflejan ajustes en sectores tecnológicos, mientras que el comercio internacional enfrenta desafíos y ajustes arancelarios que impactan regiones como América del Norte y Europa.
 
 ## Trend summary (EN)
-Throughout the period, the global economy experienced significant tensions in energy markets, with oil price fluctuations driven by Middle East conflicts and concerns about a potential spill from a detained ship in the UK. Simultaneously, regulatory and trade developments, such as EU tariffs on Chinese thermal paper and expectations of tariff reductions in the US benefiting Mexico, occurred alongside Federal Reserve actions and inflation data impacting the dollar's strength. In technology sectors, shifts in Tesla and SpaceX-related stocks highlighted uncertainty and opportunities.
+Throughout the period, the global economy has been influenced by fluctuations in energy markets, including rising oil prices amid Middle East conflicts and spill concerns. Meanwhile, the US dollar sustains a strong rally amid key economic reports and Fed policy expectations. Corporate moves such as Tesla and SpaceX's merger cancellation indicate adjustments in tech sectors, while international trade faces challenges and tariff adjustments affecting regions like North America and Europe.
 
 > [!note] Estado actual
-> Al cierre del período, las acciones de Tesla cayeron tras la cancelación de la fusión con SpaceX, mientras el dólar estadounidense se mantiene en niveles altos y persisten preocupaciones sobre la seguridad energética debido a conflictos y reservas petroleras bajas.
+> Las acciones de Tesla cayeron tras cancelar la posible fusión con SpaceX, pero algunos analistas todavía ven oportunidades en este contexto.
 
 ## Nodos recientes (34 en la ventana)
 | Fecha | Impacto | K | Nodo |

@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-07. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el conflicto en Gaza y Oriente Medio ha mostrado un aumento en las tensiones y la violencia, con ataques militares específicos, como la eliminación del jefe militar de Hamas, y actos de vandalismo por parte de colonos israelíes en Cisjordania. Paralelamente, en Israel se han desarrollado intensas negociaciones políticas internas intentando formar un gobierno de unidad, aunque sin éxito hasta la fecha más reciente. Además, la región ha experimentado impactos ambientales derivados del conflicto en Irán y movimientos tecnológicos usados para vigilancia en territorios palestinos.
+Durante las últimas semanas, el conflicto en Gaza y Oriente Medio ha evidenciado un aumento en la tensión y violencia, manifestándose en ataques letales, incremento en actos de vandalismo por parte de colonos israelíes y esfuerzos fallidos para formar un gobierno de unidad en Israel. Asimismo, se observan implicaciones internacionales, como la contaminación ambiental en el Golfo Pérsico relacionada con enfrentamientos y controversias legales en territorios en disputa, mientras tecnologías de vigilancia avanzada se emplean para el rastreo de palestinos. La situación sigue siendo volátil y sin señales claras de resolución a corto plazo.
 
 ## Trend summary (EN)
-During the period, the Gaza and Middle East conflict has exhibited increasing tensions and violence, including targeted military actions, such as the elimination of Hamas' military leader, and vandalism by Israeli settlers in the West Bank. Concurrently, intense political negotiations within Israel have unfolded attempting to form a unity government, yet without success so far. Additionally, the region has faced environmental consequences from the conflict in Iran and technological moves leveraging facial recognition surveillance in Palestinian areas.
+In the past weeks, the Gaza and Middle East conflict has shown increased tension and violence, manifested in lethal attacks, a rise in vandalism by Israeli settlers, and unsuccessful attempts to form a national unity government in Israel. Additionally, international implications arise such as environmental contamination in the Persian Gulf linked to the confrontations and legal disputes over contested territories, while advanced surveillance technologies are being used to track Palestinians. The situation remains volatile with no clear signs of short-term resolution.
 
 > [!note] Estado actual
-> El estado más reciente muestra la muerte del jefe militar de Hamas en un ataque israelí en Gaza.
+> El estado más reciente es el asesinato del jefe militar de Hamas en Gaza por parte de las Fuerzas de Defensa Israelíes, mostrando un aumento significativo en la intensidad del conflicto.
 
 ## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |

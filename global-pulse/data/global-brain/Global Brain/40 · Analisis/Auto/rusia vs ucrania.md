@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-07. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el conflicto entre Rusia y Ucrania escaló en intensidad y alcance, con ataques rusos prolongados contra Kiev y con Ucrania extendiendo operaciones militares más allá de su territorio, como en Libia. Las tensiones regionales aumentaron con incidentes en países vecinos como Polonia, Estonia y Finlandia, generando temores de ampliación del conflicto. Paralelamente, la guerra ha provocado importantes bajas en Rusia y tensiones políticas dentro de la Unión Europea sobre el apoyo a Ucrania.
+Durante el último mes, el conflicto entre Rusia y Ucrania ha escalado, con ataques rusos que han provocado bajas civiles y daños significativos en infraestructura ucraniana, mientras Ucrania amplió sus operaciones militares atacando activos rusos incluso fuera de sus fronteras. A su vez, la guerra ha tenido repercusiones internacionales, generando tensiones en la Unión Europea sobre ayuda financiera a Ucrania y preocupaciones por incidentes en países vecinos como Polonia y Reino Unido. Además, filtraciones muestran un elevado número de bajas rusas y se han presentado incidentes significativos en territorio ruso, lo que refleja una intensificación y complejidad creciente del conflicto.
 
 ## Trend summary (EN)
-During this period, the conflict between Russia and Ukraine intensified and expanded, with sustained Russian attacks on Kyiv and Ukraine extending military operations beyond its borders, such as in Libya. Regional tensions rose due to incidents in neighboring countries like Poland, Estonia, and Finland, raising fears of conflict escalation. Meanwhile, the war caused significant Russian casualties and internal political tensions within the European Union regarding support for Ukraine.
+Over the past month, the Russia-Ukraine conflict has intensified, with Russian attacks causing civilian casualties and significant infrastructure damage in Ukraine, while Ukraine has extended its military operations by striking Russian assets beyond its borders. The war has also had international repercussions, causing tensions within the European Union over financial aid to Ukraine and raising concerns about incidents in neighboring countries such as Poland and the UK. Additionally, leaks reveal a high number of Russian casualties and significant incidents on Russian soil, reflecting a growing intensity and complexity of the conflict.
 
 > [!note] Estado actual
-> Actualmente, Zelenski sostiene que Rusia está en su punto más débil en el campo de batalla, mientras que los enfrentamientos y tensiones regionales continúan activos.
+> Recientemente, Zelenski afirmó desde Londres que Rusia está en su momento más débil en el campo de batalla y que Ucrania ha logrado reducir sus bajas desde el verano.
 
 ## Nodos recientes (18 en la ventana)
 | Fecha | Impacto | K | Nodo |

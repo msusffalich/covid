@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-07. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo se ha observado un aumento significativo en eventos climáticos extremos ligados al cambio climático, incluyendo olas de calor intensificadas en Australia, fuertes lluvias e inundaciones en varias regiones como California, Ecuador e Inglaterra, y una temporada de huracanes activa influenciada por el fenómeno El Niño, que se ha vuelto más probable e intenso debido al calentamiento global. Además, se destacan problemas en la gestión medioambiental, como la sobrequema de gas en una planta de Chevron en Australia, que incrementa las emisiones de gases de efecto invernadero. Las autoridades están mejorando la detección temprana de incendios forestales para mitigar riesgos futuros.
+Durante este periodo, el impacto climático ha mostrado un incremento significativo en eventos extremos relacionados principalmente con El Niño, que ha intensificado las olas de calor, inundaciones y riesgos de incendios en diferentes regiones como Ecuador, Australia y Estados Unidos. Además, se ha identificado un aumento notable en emisiones de gases de efecto invernadero debido a operaciones industriales, mientras que las agencias meteorológicas avanzan en tecnologías para detección temprana de incendios. La temporada de huracanes concluyó oficialmente sin nuevas formaciones ciclónicas inmediatas, aunque el calentamiento global ha aumentado la intensidad y frecuencia de El Niño, exacerbando eventos climáticos adversos.
 
 ## Trend summary (EN)
-During the period, a significant increase in extreme climate events linked to climate change has been observed, including intensified heat waves in Australia, heavy rains and flooding in regions such as California, Ecuador, and England, and an active hurricane season influenced by the El Niño phenomenon, which has become more likely and intense due to global warming. Additionally, environmental management issues stand out, such as excess gas flaring at a Chevron plant in Australia, increasing greenhouse gas emissions. Authorities are improving early wildfire detection to mitigate future risks.
+During this period, the climate impact has shown a significant increase in extreme events mainly linked to El Niño, which has intensified heatwaves, floods, and wildfire risks in regions such as Ecuador, Australia, and the United States. Additionally, there has been a notable rise in greenhouse gas emissions due to industrial activities, while meteorological agencies are advancing technologies for early wildfire detection. The hurricane season officially ended without new immediate cyclone formations, although global warming has increased the intensity and frequency of El Niño, exacerbating adverse climate events.
 
 > [!note] Estado actual
-> El fenómeno de El Niño continúa intensificándose, causando graves inundaciones en Ecuador mientras la temporada de huracanes ha concluido oficialmente sin nuevos ciclones previstos en el Atlántico.
+> El fenómeno El Niño continua intensificando eventos climáticos extremos, con impactos graves en múltiples regiones y un aumento evidente de emisiones contaminantes en la industria.
 
 ## Nodos recientes (38 en la ventana)
 | Fecha | Impacto | K | Nodo |
