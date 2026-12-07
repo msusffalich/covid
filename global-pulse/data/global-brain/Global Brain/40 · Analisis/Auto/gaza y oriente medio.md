@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-06
-nodos: 10
+actualizado: 2026-12-07
+nodos: 9
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-06. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-07. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto en Gaza y Oriente Medio se ha intensificado notablemente, con acciones militares significativas como el asesinato del jefe militar de Hamas y ataques contra infraestructuras civiles en Gaza y Cisjordania. Paralelamente, las tensiones políticas en Israel persisten, con intentos fallidos de formar un gobierno de unidad y negociaciones que incluyen a partidos árabes y ultraortodoxos. La coalición regional y la comunidad internacional han expresado su preocupación por los efectos humanitarios y ambientales derivados del conflicto, evidenciado también en la contaminación en el Golfo Pérsico y la condena a los ataques a instalaciones civiles.
+Durante el periodo, el conflicto en Gaza y Oriente Medio ha mostrado un aumento en las tensiones y la violencia, con ataques militares específicos, como la eliminación del jefe militar de Hamas, y actos de vandalismo por parte de colonos israelíes en Cisjordania. Paralelamente, en Israel se han desarrollado intensas negociaciones políticas internas intentando formar un gobierno de unidad, aunque sin éxito hasta la fecha más reciente. Además, la región ha experimentado impactos ambientales derivados del conflicto en Irán y movimientos tecnológicos usados para vigilancia en territorios palestinos.
 
 ## Trend summary (EN)
-In recent weeks, the Gaza and Middle East conflict has sharply escalated, marked by significant military actions including the killing of Hamas' military leader and attacks on civilian infrastructure in Gaza and the West Bank. Simultaneously, political tensions in Israel continue with unsuccessful attempts to form a unity government and negotiations involving Arab and ultra-Orthodox parties. The regional coalition and international community have voiced concerns over the humanitarian and environmental impacts of the conflict, as seen in pollution in the Persian Gulf and condemnation of attacks on civilian facilities.
+During the period, the Gaza and Middle East conflict has exhibited increasing tensions and violence, including targeted military actions, such as the elimination of Hamas' military leader, and vandalism by Israeli settlers in the West Bank. Concurrently, intense political negotiations within Israel have unfolded attempting to form a unity government, yet without success so far. Additionally, the region has faced environmental consequences from the conflict in Iran and technological moves leveraging facial recognition surveillance in Palestinian areas.
 
 > [!note] Estado actual
-> El estado más reciente es la eliminación del jefe militar de Hamas en Gaza por parte de las Fuerzas de Defensa Israelíes.
+> El estado más reciente muestra la muerte del jefe militar de Hamas en un ataque israelí en Gaza.
 
-## Nodos recientes (10 en la ventana)
+## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-06 | 90 | K0 | Jefe militar de Hamas asesinado en ataque nocturno en Gaza |
@@ -33,6 +33,5 @@ In recent weeks, the Gaza and Middle East conflict has sharply escalated, marked
 | 2026-11-20 | 75 | K1 | Conflicto en Irán provoca contaminación ambiental en el Golfo Pé |
 | 2026-11-18 | 40 | K1 | Perspectiva meteorológica tropical para el Atlántico con baja pr |
 | 2026-11-16 | 85 | K0 | Israel sube millones de fotos a plataforma de reconocimiento fac |
-| 2026-11-15 | 80 | K0 | Países árabes y la UE condenan ataques israelíes al hospital Nas |
 
 [[Global Brain — Inicio|← Inicio]]

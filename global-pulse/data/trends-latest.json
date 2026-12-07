@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generado": "2026-12-06T16:03:01.183396+00:00",
+    "generado": "2026-12-07T14:59:20.622687+00:00",
     "ventana_dias": 21,
     "motor": "api",
     "modo": "live"
@@ -13,15 +13,15 @@
         "en": "Iran vs. USA"
       },
       "color": "#E4634F",
-      "n_nodos": 9,
-      "ultima_fecha": "2026-12-03",
+      "n_nodos": 10,
+      "ultima_fecha": "2026-12-07",
       "resumen": {
-        "es": "Durante el periodo, el conflicto entre Irán y Estados Unidos ha escalado en distintas dimensiones, involucrando ataques con drones, operaciones militares indirectas en Yemen y uso avanzado de tecnología, como chips de Nvidia en sistemas de IA iraníes para satélites militares. Paralelamente, la guerra ha generado consecuencias ambientales significativas en el Golfo Pérsico y ha exacerbado la crisis humanitaria en Yemen, con avances de grupos hutíes y ataques saudíes que afectan a civiles. La situación se mantiene altamente tensa con amenazas continuas sobre infraestructuras estratégicas y declaraciones de disposición a prolongar el conflicto.",
-        "en": "During the period, the conflict between Iran and the United States has intensified on multiple fronts, involving drone attacks, indirect military operations in Yemen, and the use of advanced technology such as Nvidia chips in Iranian satellite AI systems. Concurrently, the war has caused significant environmental damage in the Persian Gulf and worsened the humanitarian crisis in Yemen, with Houthi advances and Saudi attacks impacting civilians. The situation remains highly tense with ongoing threats to strategic infrastructure and statements indicating a willingness to prolong the conflict."
+        "es": "Durante las últimas semanas, el conflicto entre Irán y Estados Unidos, en el contexto más amplio de la guerra en Medio Oriente, ha escalado a incidentes militares directos y ataques con drones, afectando la estabilidad regional y generando preocupaciones ambientales por contaminación en el Golfo Pérsico. Se observa también un aumento en las tensiones en Yemen, donde los ataques y avances de fuerzas apoyadas por Irán agravan la crisis humanitaria y complican la entrega de ayuda internacional. La situación se mantiene dinámica y tensa, con declaraciones políticas que reflejan una resolución incierta.",
+        "en": "In recent weeks, the conflict between Iran and the United States, within the broader Middle East war context, has escalated to direct military incidents and drone attacks, impacting regional stability and raising environmental concerns over pollution in the Persian Gulf. There is also an intensification of tensions in Yemen, where attacks and advances by Iran-backed forces worsen the humanitarian crisis and hinder international aid delivery. The situation remains dynamic and tense, with political statements indicating an uncertain resolution."
       },
       "estado": {
-        "es": "Los documentos más recientes revelan que chips Nvidia se emplearon en la inteligencia artificial de un satélite iraní que atacó bases militares estadounidenses, reflejando una escalada tecnológica del conflicto.",
-        "en": "The latest documents reveal that Nvidia chips were used in the artificial intelligence of an Iranian satellite that attacked U.S. military bases, reflecting a technological escalation of the conflict."
+        "es": "El incidente más reciente es el derribo de un jet F-16 estadounidense por fuego amigo cerca del estrecho de Hormuz, con rescate del piloto mediante un dron.",
+        "en": "The most recent incident is the downing of a U.S. F-16 jet by friendly fire near the Strait of Hormuz, with the pilot rescued by a drone."
       },
       "serie": [
         {
@@ -58,9 +58,26 @@
           "fecha": "2026-12-03",
           "max": 80,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-07",
+          "max": 75,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-07",
+          "titulo": {
+            "es": "Incidente de fuego amigo derriba un jet de combate en Hormuz",
+            "en": "Friendly fire incident downs fighter jet near Hormuz"
+          },
+          "impacto": 75,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
         {
           "fecha": "2026-12-03",
           "titulo": {
@@ -178,22 +195,17 @@
         "en": "Russia vs. Ukraine"
       },
       "color": "#7C6FE4",
-      "n_nodos": 19,
-      "ultima_fecha": "2026-12-05",
+      "n_nodos": 18,
+      "ultima_fecha": "2026-12-07",
       "resumen": {
-        "es": "Durante este periodo, el conflicto entre Rusia y Ucrania se ha intensificado, extendiéndose físicamente fuera de Ucrania, como evidencian ataques y hundimiento de buques en el mar y tensiones en países vecinos como Polonia y Estonia. Además, Rusia enfrenta severas pérdidas humanas según filtraciones, mientras la Unión Europea muestra divisiones en la ayuda económica a Ucrania. A pesar de estas tensiones, se han reportado incidentes internos rusos sin impacto ambiental y se mantiene la preocupación por posibles derrames de petróleo de buques retenidos.",
-        "en": "During this period, the Russia-Ukraine conflict has escalated and geographically extended beyond Ukraine, as seen in attacks and sinking of vessels at sea and rising tensions in neighboring countries such as Poland and Estonia. Russia faces heavy human losses according to leaked data, while the European Union shows divisions over financial aid to Ukraine. Despite these tensions, internal Russian incidents without environmental impact have been reported, alongside ongoing concerns about potential oil spills from detained vessels."
+        "es": "Durante el periodo, el conflicto entre Rusia y Ucrania escaló en intensidad y alcance, con ataques rusos prolongados contra Kiev y con Ucrania extendiendo operaciones militares más allá de su territorio, como en Libia. Las tensiones regionales aumentaron con incidentes en países vecinos como Polonia, Estonia y Finlandia, generando temores de ampliación del conflicto. Paralelamente, la guerra ha provocado importantes bajas en Rusia y tensiones políticas dentro de la Unión Europea sobre el apoyo a Ucrania.",
+        "en": "During this period, the conflict between Russia and Ukraine intensified and expanded, with sustained Russian attacks on Kyiv and Ukraine extending military operations beyond its borders, such as in Libya. Regional tensions rose due to incidents in neighboring countries like Poland, Estonia, and Finland, raising fears of conflict escalation. Meanwhile, the war caused significant Russian casualties and internal political tensions within the European Union regarding support for Ukraine."
       },
       "estado": {
-        "es": "Actualmente, un buque ruso retenido frente a la costa británica genera temores por un posible derrame de petróleo debido a tormentas o represalias.",
-        "en": "Currently, a Russian vessel detained off the British coast is raising concerns over a potential oil spill caused by storms or retaliatory attacks."
+        "es": "Actualmente, Zelenski sostiene que Rusia está en su punto más débil en el campo de batalla, mientras que los enfrentamientos y tensiones regionales continúan activos.",
+        "en": "Currently, Zelenski claims that Russia is at its weakest point on the battlefield, while the clashes and regional tensions remain ongoing."
       },
       "serie": [
-        {
-          "fecha": "2026-11-15",
-          "max": 75,
-          "n": 2
-        },
         {
           "fecha": "2026-11-16",
           "max": 85,
@@ -248,9 +260,26 @@
           "fecha": "2026-12-05",
           "max": 75,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-07",
+          "max": 70,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-07",
+          "titulo": {
+            "es": "Zelenski afirma en Londres que Rusia está en su momento más débil",
+            "en": "Zelenski asserts Russia is at its weakest on the battlefield"
+          },
+          "impacto": 70,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.rtve.es/noticias/20261207/zelenski-asegura-londres-rusia-encuentra-ahora-momento-mas-debil-campo-batalla/17347526.shtml",
+          "fuente": "RTVE · Mundo"
+        },
         {
           "fecha": "2026-12-05",
           "titulo": {
@@ -382,18 +411,6 @@
           "kardashev": "K0",
           "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss",
           "fuente": "BBC News"
-        },
-        {
-          "fecha": "2026-11-20",
-          "titulo": {
-            "es": "Google Quantum AI demuestra contextualidad en algoritmos cuánticos a gran escala",
-            "en": "Google Quantum AI proves contextuality in large-scale quantum algorithms"
-          },
-          "impacto": 70,
-          "categoria": "tecnologia",
-          "kardashev": "K0",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale/",
-          "fuente": "Google"
         }
       ]
     },
@@ -404,22 +421,17 @@
         "en": "Gaza & Middle East"
       },
       "color": "#C75FA8",
-      "n_nodos": 10,
+      "n_nodos": 9,
       "ultima_fecha": "2026-12-06",
       "resumen": {
-        "es": "Durante las últimas semanas, el conflicto en Gaza y Oriente Medio se ha intensificado notablemente, con acciones militares significativas como el asesinato del jefe militar de Hamas y ataques contra infraestructuras civiles en Gaza y Cisjordania. Paralelamente, las tensiones políticas en Israel persisten, con intentos fallidos de formar un gobierno de unidad y negociaciones que incluyen a partidos árabes y ultraortodoxos. La coalición regional y la comunidad internacional han expresado su preocupación por los efectos humanitarios y ambientales derivados del conflicto, evidenciado también en la contaminación en el Golfo Pérsico y la condena a los ataques a instalaciones civiles.",
-        "en": "In recent weeks, the Gaza and Middle East conflict has sharply escalated, marked by significant military actions including the killing of Hamas' military leader and attacks on civilian infrastructure in Gaza and the West Bank. Simultaneously, political tensions in Israel continue with unsuccessful attempts to form a unity government and negotiations involving Arab and ultra-Orthodox parties. The regional coalition and international community have voiced concerns over the humanitarian and environmental impacts of the conflict, as seen in pollution in the Persian Gulf and condemnation of attacks on civilian facilities."
+        "es": "Durante el periodo, el conflicto en Gaza y Oriente Medio ha mostrado un aumento en las tensiones y la violencia, con ataques militares específicos, como la eliminación del jefe militar de Hamas, y actos de vandalismo por parte de colonos israelíes en Cisjordania. Paralelamente, en Israel se han desarrollado intensas negociaciones políticas internas intentando formar un gobierno de unidad, aunque sin éxito hasta la fecha más reciente. Además, la región ha experimentado impactos ambientales derivados del conflicto en Irán y movimientos tecnológicos usados para vigilancia en territorios palestinos.",
+        "en": "During the period, the Gaza and Middle East conflict has exhibited increasing tensions and violence, including targeted military actions, such as the elimination of Hamas' military leader, and vandalism by Israeli settlers in the West Bank. Concurrently, intense political negotiations within Israel have unfolded attempting to form a unity government, yet without success so far. Additionally, the region has faced environmental consequences from the conflict in Iran and technological moves leveraging facial recognition surveillance in Palestinian areas."
       },
       "estado": {
-        "es": "El estado más reciente es la eliminación del jefe militar de Hamas en Gaza por parte de las Fuerzas de Defensa Israelíes.",
-        "en": "The most recent status is the elimination of Hamas' military chief in Gaza by the Israeli Defense Forces."
+        "es": "El estado más reciente muestra la muerte del jefe militar de Hamas en un ataque israelí en Gaza.",
+        "en": "The most recent state shows the killing of Hamas' military leader in an Israeli strike in Gaza."
       },
       "serie": [
-        {
-          "fecha": "2026-11-15",
-          "max": 80,
-          "n": 1
-        },
         {
           "fecha": "2026-11-16",
           "max": 85,
@@ -574,18 +586,6 @@
           "kardashev": "K0",
           "url": "https://www.theguardian.com/world/2026/nov/16/israel-amazon-facial-recognition-palestinians",
           "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-11-15",
-          "titulo": {
-            "es": "Países árabes y la UE condenan ataques israelíes al hospital Nasser en Gaza",
-            "en": "Gaza: Arab countries and the European Union condemn Israeli attacks on Nasser hospital"
-          },
-          "impacto": 80,
-          "categoria": "geopolitica",
-          "kardashev": "K0",
-          "url": "https://www.france24.com/es/video/20261115-gaza-pa%C3%ADses-%C3%A1rabes-y-la-uni%C3%B3n-europea-condenan-ataques-israel%C3%ADes-al-hospital-nasser",
-          "fuente": "France 24"
         }
       ]
     },
@@ -597,21 +597,16 @@
       },
       "color": "#3D9BE4",
       "n_nodos": 17,
-      "ultima_fecha": "2026-12-06",
+      "ultima_fecha": "2026-12-07",
       "resumen": {
-        "es": "Durante el periodo, el tema de gobernanza y riesgo de la IA ha mostrado una creciente tensión entre la rápida expansión tecnológica y las inquietudes regulatorias y de seguridad. Mientras grandes empresas como OpenAI y Anthropic alertan sobre vulnerabilidades y riesgos potenciales severos, incluyendo amenazas existenciales, gobiernos y actores sociales debaten sobre cómo equilibrar innovación, regulación y preocupaciones éticas, además del impacto ambiental y económico de la infraestructura necesaria. La cooperación tecnológica y las disputas legales se intensifican, reflejando un panorama complejo que apunta hacia una regulación más urgente pero muchas veces resistida.",
-        "en": "During the period, the topic of AI governance and risk has shown increasing tension between rapid technological expansion and regulatory and security concerns. While major companies like OpenAI and Anthropic warn about vulnerabilities and severe potential threats, including existential risks, governments and social actors debate how to balance innovation, regulation, and ethical concerns, as well as the environmental and economic impact of required infrastructure. Technological cooperation and legal disputes intensify, reflecting a complex landscape pointing towards more urgent but often resisted regulation."
+        "es": "Durante el periodo, la gobernanza y el riesgo de la inteligencia artificial han evidenciado una creciente preocupación tanto en el ámbito de la seguridad nacional como en la regulación y el desarrollo tecnológico. Se han reportado advertencias sobre amenazas de armas cibernéticas basadas en IA y riesgos existenciales, mientras que actores principales buscan equilibrar la rápida innovación con la necesidad de regulación efectiva. Paralelamente, se observa un despliegue acelerado de infraestructuras de IA, con impactos económicos y ambientales significativos, y avances tecnológicos relevantes en IA cuántica y protección de sistemas.",
+        "en": "During the period, governance and risks of artificial intelligence have shown increasing concerns in national security as well as in regulation and technological development. Warnings about AI-based cyber weapons and existential risks have been reported, while key players aim to balance rapid innovation with the need for effective regulation. Concurrently, there is accelerated deployment of AI infrastructures with notable economic and environmental impacts, alongside significant advancements in quantum AI and system protection."
       },
       "estado": {
-        "es": "Las alertas de OpenAI y Anthropic sobre debilidades en la seguridad de la IA han llevado a advertencias oficiales, mientras persiste el debate sobre acelerar o frenar regulaciones, en un contexto de ampliación de infraestructura y fuertes tensiones legales y políticas.",
-        "en": "OpenAI and Anthropic's warnings about AI security weaknesses have prompted official alerts, while debate continues on whether to accelerate or slow down regulations amid infrastructure expansion and strong legal and political tensions."
+        "es": "La directora del MI6 advirtió recientemente sobre una fase cibernética disruptiva compleja causada por armas basadas en IA, reflejando la máxima preocupación actual en seguridad y gobernanza.",
+        "en": "The MI6 director recently warned of an impending complex cyber disruption phase caused by AI-based weapons, reflecting the highest current concern in security and governance."
       },
       "serie": [
-        {
-          "fecha": "2026-11-15",
-          "max": 75,
-          "n": 1
-        },
         {
           "fecha": "2026-11-16",
           "max": 60,
@@ -656,9 +651,26 @@
           "fecha": "2026-12-06",
           "max": 75,
           "n": 2
+        },
+        {
+          "fecha": "2026-12-07",
+          "max": 65,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-07",
+          "titulo": {
+            "es": "El MI6 advierte sobre la amenaza de armas de inteligencia artificial",
+            "en": "MI6 warns about the threat of artificial intelligence weapons"
+          },
+          "impacto": 65,
+          "categoria": "tecnologia",
+          "kardashev": "K1",
+          "url": "https://www.dw.com/es/el-mi6-advierte-sobre-la-amenaza-de-armas-de-inteligencia-artificial/a-80154115?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle"
+        },
         {
           "fecha": "2026-12-06",
           "titulo": {
@@ -790,18 +802,6 @@
           "kardashev": "K1",
           "url": "https://www.cnbc.com/2026/11/20/baaja-bill-senate-passes-permitting-reform.html",
           "fuente": "CNBC"
-        },
-        {
-          "fecha": "2026-11-19",
-          "titulo": {
-            "es": "Uso de electricidad en centros de datos podría duplicarse para 2030, según la AIE",
-            "en": "Data center electricity use could double by 2030, IEA says"
-          },
-          "impacto": 80,
-          "categoria": "recursos",
-          "kardashev": "K1",
-          "url": "https://www.cnbc.com/2026/11/19/data-center-electricity-demand-iea.html",
-          "fuente": "CNBC"
         }
       ]
     },
@@ -812,22 +812,17 @@
         "en": "Climate impact"
       },
       "color": "#3FA65C",
-      "n_nodos": 37,
-      "ultima_fecha": "2026-12-06",
+      "n_nodos": 38,
+      "ultima_fecha": "2026-12-07",
       "resumen": {
-        "es": "Durante el último mes, se ha evidenciado una intensificación de eventos climáticos extremos a nivel global, relacionados con el cambio climático. El fenómeno de El Niño, potenciado por el calentamiento global, ha provocado graves inundaciones en Ecuador, mientras que regiones como California, Inglaterra y Australia enfrentan incrementos en inundaciones, olas de calor y riesgos de incendios forestales. A pesar de la finalización de la temporada de huracanes en el Atlántico sin actividad ciclónica prevista, las temperaturas globales continúan marcando récords preocupantes, indicando una posible aceleración del calentamiento si no se reducen las emisiones.",
-        "en": "Over the past month, there has been a noticeable intensification of extreme climatic events worldwide linked to climate change. The El Niño phenomenon, amplified by global warming, has caused severe flooding in Ecuador, while regions such as California, England, and Australia face increases in flooding, heatwaves, and wildfire risks. Although the Atlantic hurricane season ended with no cyclone activity expected, global temperatures continue to set worrying records, suggesting a possible acceleration of warming if emissions are not reduced."
+        "es": "Durante el periodo se ha observado un aumento significativo en eventos climáticos extremos ligados al cambio climático, incluyendo olas de calor intensificadas en Australia, fuertes lluvias e inundaciones en varias regiones como California, Ecuador e Inglaterra, y una temporada de huracanes activa influenciada por el fenómeno El Niño, que se ha vuelto más probable e intenso debido al calentamiento global. Además, se destacan problemas en la gestión medioambiental, como la sobrequema de gas en una planta de Chevron en Australia, que incrementa las emisiones de gases de efecto invernadero. Las autoridades están mejorando la detección temprana de incendios forestales para mitigar riesgos futuros.",
+        "en": "During the period, a significant increase in extreme climate events linked to climate change has been observed, including intensified heat waves in Australia, heavy rains and flooding in regions such as California, Ecuador, and England, and an active hurricane season influenced by the El Niño phenomenon, which has become more likely and intense due to global warming. Additionally, environmental management issues stand out, such as excess gas flaring at a Chevron plant in Australia, increasing greenhouse gas emissions. Authorities are improving early wildfire detection to mitigate future risks."
       },
       "estado": {
-        "es": "Actualmente, Ecuador sigue enfrentando inundaciones fatales debido al fenómeno El Niño intensificado por el calentamiento global.",
-        "en": "Currently, Ecuador continues to face deadly flooding due to El Niño intensified by global warming."
+        "es": "El fenómeno de El Niño continúa intensificándose, causando graves inundaciones en Ecuador mientras la temporada de huracanes ha concluido oficialmente sin nuevos ciclones previstos en el Atlántico.",
+        "en": "The El Niño phenomenon continues to intensify, causing severe flooding in Ecuador while the hurricane season has officially ended with no new cyclones expected in the Atlantic."
       },
       "serie": [
-        {
-          "fecha": "2026-11-15",
-          "max": 30,
-          "n": 1
-        },
         {
           "fecha": "2026-11-16",
           "max": 75,
@@ -917,9 +912,38 @@
           "fecha": "2026-12-06",
           "max": 85,
           "n": 2
+        },
+        {
+          "fecha": "2026-12-07",
+          "max": 80,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-07",
+          "titulo": {
+            "es": "Planta de GNL de Chevron en Australia quemó seis veces más gas de lo esperado, revela FOI",
+            "en": "Chevron’s LNG plant in WA burned off six times more gas than expected, FOI reveals"
+          },
+          "impacto": 80,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
+          "fuente": "The Guardian"
+        },
+        {
+          "fecha": "2026-12-07",
+          "titulo": {
+            "es": "Calor primaveral inusual en el centro y este de EE. UU.",
+            "en": "Spring-like warmth sweeps across central and eastern US"
+          },
+          "impacto": 50,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino",
+          "fuente": "The Guardian · Medio ambiente"
+        },
         {
           "fecha": "2026-12-06",
           "titulo": {
@@ -1039,30 +1063,6 @@
           "kardashev": "K1",
           "url": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc",
           "fuente": "NOAA · Centro Nacional de Huracanes"
-        },
-        {
-          "fecha": "2026-11-28",
-          "titulo": {
-            "es": "No se esperan ciclones tropicales en el Atlántico los próximos 7 días",
-            "en": "No tropical cyclone formation expected in the Atlantic over the next 7 days"
-          },
-          "impacto": 40,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc",
-          "fuente": "NOAA · Centro Nacional de Huracanes"
-        },
-        {
-          "fecha": "2026-11-26",
-          "titulo": {
-            "es": "Mundo registra seis días consecutivos con temperaturas 2°C por encima de niveles preindustriales por primera vez",
-            "en": "World experiences six consecutive days 2C above preindustrial levels for the first time"
-          },
-          "impacto": 85,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/environment/2026/nov/25/world-six-consecutive-days-2c-above-preindustrial-levels-first-time",
-          "fuente": "The Guardian · Medio ambiente"
         }
       ]
     },
@@ -1073,15 +1073,15 @@
         "en": "Global economy"
       },
       "color": "#E4A11B",
-      "n_nodos": 33,
-      "ultima_fecha": "2026-12-06",
+      "n_nodos": 34,
+      "ultima_fecha": "2026-12-07",
       "resumen": {
-        "es": "Durante este periodo, la economía global ha estado marcada por fluctuaciones significativas en el mercado del petróleo, con precios en aumento debido a ataques en Medio Oriente y preocupaciones por derrames en la costa británica, mientras que las reservas petroleras en EE.UU. alcanzan mínimos históricos. Paralelamente, el dólar estadounidense mantiene un rally sólido impulsado por expectativas en la política de la Fed y datos de inflación, acompañado por movimientos regulatorios y comerciales entre Europa, China y América Latina que apuntan a dinámicas cambiantes en el comercio internacional.",
-        "en": "During this period, the global economy has been marked by significant fluctuations in the oil market, with prices rising due to attacks in the Middle East and concerns about spills off the British coast, while U.S. oil reserves reach historic lows. Meanwhile, the U.S. dollar maintains a strong rally driven by expectations around Fed policy and inflation data, alongside regulatory and trade movements between Europe, China, and Latin America indicating shifting dynamics in international trade."
+        "es": "Durante el período, la economía global mostró tensiones significativas en los mercados energéticos, con fluctuaciones en los precios del petróleo debido a conflictos en Medio Oriente y preocupaciones sobre derrames por un buque retenido en Reino Unido. Al mismo tiempo, hubo movimientos regulatorios y comerciales, como aranceles europeos a productos chinos y expectativas de reducción arancelaria en EE.UU. que beneficiarían a México, mientras la Reserva Federal y datos de inflación influían en la fortaleza del dólar. En el sector tecnológico, destacaron los vaivenes en acciones relacionadas con SpaceX y Tesla, reflejando incertidumbre y oportunidades.",
+        "en": "Throughout the period, the global economy experienced significant tensions in energy markets, with oil price fluctuations driven by Middle East conflicts and concerns about a potential spill from a detained ship in the UK. Simultaneously, regulatory and trade developments, such as EU tariffs on Chinese thermal paper and expectations of tariff reductions in the US benefiting Mexico, occurred alongside Federal Reserve actions and inflation data impacting the dollar's strength. In technology sectors, shifts in Tesla and SpaceX-related stocks highlighted uncertainty and opportunities."
       },
       "estado": {
-        "es": "El dólar estadounidense continúa en su nivel más alto en más de un año mientras el mercado espera nuevas decisiones de la Fed y se mantienen las tensiones en el sector petrolero.",
-        "en": "The U.S. dollar remains at its highest level in over a year as the market awaits new Fed decisions and tensions continue in the oil sector."
+        "es": "Al cierre del período, las acciones de Tesla cayeron tras la cancelación de la fusión con SpaceX, mientras el dólar estadounidense se mantiene en niveles altos y persisten preocupaciones sobre la seguridad energética debido a conflictos y reservas petroleras bajas.",
+        "en": "At the end of the period, Tesla shares dropped following the cancellation of the merger with SpaceX, while the US dollar remains strong amid ongoing energy security concerns driven by conflicts and low oil reserves."
       },
       "serie": [
         {
@@ -1163,9 +1163,26 @@
           "fecha": "2026-12-06",
           "max": 70,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-07",
+          "max": 65,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-07",
+          "titulo": {
+            "es": "Acciones de Tesla caen tras cancelación de fusión con SpaceX, pero analista ve 'lado positivo'",
+            "en": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’"
+          },
+          "impacto": 65,
+          "categoria": "finanzas",
+          "kardashev": "K2",
+          "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
         {
           "fecha": "2026-12-06",
           "titulo": {
@@ -1297,18 +1314,6 @@
           "kardashev": "K1",
           "url": "https://www.cnn.com/2026/11/27/business/oil-prices-rising-intl",
           "fuente": "CNN"
-        },
-        {
-          "fecha": "2026-11-27",
-          "titulo": {
-            "es": "Acciones de SpaceX suben 4% tras anuncio de donaciones a niños estadounidenses",
-            "en": "SpaceX shares jump 4% after Musk announces donations to American children"
-          },
-          "impacto": 55,
-          "categoria": "geopolitica",
-          "kardashev": "K2",
-          "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-          "fuente": "CNBC"
         }
       ]
     }

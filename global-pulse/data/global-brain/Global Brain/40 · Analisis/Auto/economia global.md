@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-06
-nodos: 33
+actualizado: 2026-12-07
+nodos: 34
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-06. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-07. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, la economía global ha estado marcada por fluctuaciones significativas en el mercado del petróleo, con precios en aumento debido a ataques en Medio Oriente y preocupaciones por derrames en la costa británica, mientras que las reservas petroleras en EE.UU. alcanzan mínimos históricos. Paralelamente, el dólar estadounidense mantiene un rally sólido impulsado por expectativas en la política de la Fed y datos de inflación, acompañado por movimientos regulatorios y comerciales entre Europa, China y América Latina que apuntan a dinámicas cambiantes en el comercio internacional.
+Durante el período, la economía global mostró tensiones significativas en los mercados energéticos, con fluctuaciones en los precios del petróleo debido a conflictos en Medio Oriente y preocupaciones sobre derrames por un buque retenido en Reino Unido. Al mismo tiempo, hubo movimientos regulatorios y comerciales, como aranceles europeos a productos chinos y expectativas de reducción arancelaria en EE.UU. que beneficiarían a México, mientras la Reserva Federal y datos de inflación influían en la fortaleza del dólar. En el sector tecnológico, destacaron los vaivenes en acciones relacionadas con SpaceX y Tesla, reflejando incertidumbre y oportunidades.
 
 ## Trend summary (EN)
-During this period, the global economy has been marked by significant fluctuations in the oil market, with prices rising due to attacks in the Middle East and concerns about spills off the British coast, while U.S. oil reserves reach historic lows. Meanwhile, the U.S. dollar maintains a strong rally driven by expectations around Fed policy and inflation data, alongside regulatory and trade movements between Europe, China, and Latin America indicating shifting dynamics in international trade.
+Throughout the period, the global economy experienced significant tensions in energy markets, with oil price fluctuations driven by Middle East conflicts and concerns about a potential spill from a detained ship in the UK. Simultaneously, regulatory and trade developments, such as EU tariffs on Chinese thermal paper and expectations of tariff reductions in the US benefiting Mexico, occurred alongside Federal Reserve actions and inflation data impacting the dollar's strength. In technology sectors, shifts in Tesla and SpaceX-related stocks highlighted uncertainty and opportunities.
 
 > [!note] Estado actual
-> El dólar estadounidense continúa en su nivel más alto en más de un año mientras el mercado espera nuevas decisiones de la Fed y se mantienen las tensiones en el sector petrolero.
+> Al cierre del período, las acciones de Tesla cayeron tras la cancelación de la fusión con SpaceX, mientras el dólar estadounidense se mantiene en niveles altos y persisten preocupaciones sobre la seguridad energética debido a conflictos y reservas petroleras bajas.
 
-## Nodos recientes (33 en la ventana)
+## Nodos recientes (34 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-07 | 65 | K2 | Acciones de Tesla caen tras cancelación de fusión con SpaceX, pe |
 | 2026-12-06 | 70 | K1 | El rally del dólar estadounidense enfrenta una prueba importante |
 | 2026-12-05 | 75 | K1 | Temores de derrame de petróleo por buque ruso retenido en costa  |
 | 2026-12-05 | 65 | K0 | Expectativa de reducción arancelaria en EE.UU. beneficiaría a Mé |
@@ -35,6 +36,5 @@ During this period, the global economy has been marked by significant fluctuatio
 | 2026-12-01 | 65 | K0 | Hawái importa combustible para complementar su única refinería d |
 | 2026-11-28 | 75 | K1 | Tribunal rechaza solicitud de Argentina para frenar proyecto pet |
 | 2026-11-27 | 80 | K1 | Ataques en Medio Oriente elevan nuevamente los precios del petró |
-| 2026-11-27 | 55 | K2 | Acciones de SpaceX suben 4% tras anuncio de donaciones a niños e |
 
 [[Global Brain — Inicio|← Inicio]]

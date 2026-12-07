@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 nodos: 17
 origen: global-pulse
 ---
@@ -10,20 +10,21 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-06. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-07. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el tema de gobernanza y riesgo de la IA ha mostrado una creciente tensión entre la rápida expansión tecnológica y las inquietudes regulatorias y de seguridad. Mientras grandes empresas como OpenAI y Anthropic alertan sobre vulnerabilidades y riesgos potenciales severos, incluyendo amenazas existenciales, gobiernos y actores sociales debaten sobre cómo equilibrar innovación, regulación y preocupaciones éticas, además del impacto ambiental y económico de la infraestructura necesaria. La cooperación tecnológica y las disputas legales se intensifican, reflejando un panorama complejo que apunta hacia una regulación más urgente pero muchas veces resistida.
+Durante el periodo, la gobernanza y el riesgo de la inteligencia artificial han evidenciado una creciente preocupación tanto en el ámbito de la seguridad nacional como en la regulación y el desarrollo tecnológico. Se han reportado advertencias sobre amenazas de armas cibernéticas basadas en IA y riesgos existenciales, mientras que actores principales buscan equilibrar la rápida innovación con la necesidad de regulación efectiva. Paralelamente, se observa un despliegue acelerado de infraestructuras de IA, con impactos económicos y ambientales significativos, y avances tecnológicos relevantes en IA cuántica y protección de sistemas.
 
 ## Trend summary (EN)
-During the period, the topic of AI governance and risk has shown increasing tension between rapid technological expansion and regulatory and security concerns. While major companies like OpenAI and Anthropic warn about vulnerabilities and severe potential threats, including existential risks, governments and social actors debate how to balance innovation, regulation, and ethical concerns, as well as the environmental and economic impact of required infrastructure. Technological cooperation and legal disputes intensify, reflecting a complex landscape pointing towards more urgent but often resisted regulation.
+During the period, governance and risks of artificial intelligence have shown increasing concerns in national security as well as in regulation and technological development. Warnings about AI-based cyber weapons and existential risks have been reported, while key players aim to balance rapid innovation with the need for effective regulation. Concurrently, there is accelerated deployment of AI infrastructures with notable economic and environmental impacts, alongside significant advancements in quantum AI and system protection.
 
 > [!note] Estado actual
-> Las alertas de OpenAI y Anthropic sobre debilidades en la seguridad de la IA han llevado a advertencias oficiales, mientras persiste el debate sobre acelerar o frenar regulaciones, en un contexto de ampliación de infraestructura y fuertes tensiones legales y políticas.
+> La directora del MI6 advirtió recientemente sobre una fase cibernética disruptiva compleja causada por armas basadas en IA, reflejando la máxima preocupación actual en seguridad y gobernanza.
 
 ## Nodos recientes (17 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-07 | 65 | K1 | El MI6 advierte sobre la amenaza de armas de inteligencia artifi |
 | 2026-12-06 | 75 | K0 | OpenAI y Anthropic dicen que su descubrimiento motivó advertenci |
 | 2026-12-06 | 60 | K1 | El secretario de negocios advierte contra leyes que ralenticen e |
 | 2026-12-05 | 85 | K1 | Inversionista de Anthropic advierte sobre amenaza de extinción h |
@@ -35,6 +36,5 @@ During the period, the topic of AI governance and risk has shown increasing tens
 | 2026-11-24 | 60 | K1 | OpenAI y Cisco presentan Shirudo |
 | 2026-11-20 | 70 | K0 | Google Quantum AI demuestra contextualidad en algoritmos cuántic |
 | 2026-11-20 | 60 | K1 | Senado estadounidense aprueba reforma para acelerar permisos en  |
-| 2026-11-19 | 80 | K1 | Uso de electricidad en centros de datos podría duplicarse para 2 |
 
 [[Global Brain — Inicio|← Inicio]]
