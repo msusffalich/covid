@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-07
-nodos: 18
+actualizado: 2026-12-08
+nodos: 16
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-07. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-08. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el último mes, el conflicto entre Rusia y Ucrania ha escalado, con ataques rusos que han provocado bajas civiles y daños significativos en infraestructura ucraniana, mientras Ucrania amplió sus operaciones militares atacando activos rusos incluso fuera de sus fronteras. A su vez, la guerra ha tenido repercusiones internacionales, generando tensiones en la Unión Europea sobre ayuda financiera a Ucrania y preocupaciones por incidentes en países vecinos como Polonia y Reino Unido. Además, filtraciones muestran un elevado número de bajas rusas y se han presentado incidentes significativos en territorio ruso, lo que refleja una intensificación y complejidad creciente del conflicto.
+Durante las últimas semanas, el conflicto entre Rusia y Ucrania ha escalado en diversos frentes, con ataques rusos continuos en Kiev y la extensión de enfrentamientos a áreas como Libia y el golfo de Finlandia. Aunque Ucrania reporta avances y que Rusia está en su momento más débil, las tensiones internacionales aumentan con incidentes que involucran a terceros países como Polonia, Estonia y Reino Unido. Paralelamente, las divisiones políticas internas en la UE y en Estados Unidos amenazan la continuidad de la ayuda militar a Ucrania, mientras la guerra ha provocado graves pérdidas humanas y riesgos ambientales.
 
 ## Trend summary (EN)
-Over the past month, the Russia-Ukraine conflict has intensified, with Russian attacks causing civilian casualties and significant infrastructure damage in Ukraine, while Ukraine has extended its military operations by striking Russian assets beyond its borders. The war has also had international repercussions, causing tensions within the European Union over financial aid to Ukraine and raising concerns about incidents in neighboring countries such as Poland and the UK. Additionally, leaks reveal a high number of Russian casualties and significant incidents on Russian soil, reflecting a growing intensity and complexity of the conflict.
+In recent weeks, the Russia-Ukraine conflict has intensified on multiple fronts, with ongoing Russian attacks in Kyiv and the conflict extending to areas such as Libya and the Gulf of Finland. Although Ukraine reports progress and Russia being at its weakest point, international tensions are rising with incidents involving third countries like Poland, Estonia, and the United Kingdom. Concurrently, internal political divisions within the EU and the US threaten the continuation of military aid to Ukraine, while the war has caused significant human losses and environmental risks.
 
 > [!note] Estado actual
-> Recientemente, Zelenski afirmó desde Londres que Rusia está en su momento más débil en el campo de batalla y que Ucrania ha logrado reducir sus bajas desde el verano.
+> La situación más reciente muestra que Estados Unidos condiciona la ayuda a Ucrania a acuerdos presupuestarios, mientras que los ataques rusos continúan afectando zonas civiles y hay crecientes tensiones internacionales implicando países vecinos.
 
-## Nodos recientes (18 en la ventana)
+## Nodos recientes (16 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-08 | 80 | K1 | Trump amenaza con retirar tropas en el extranjero y recortar ayu |
 | 2026-12-07 | 70 | K0 | Zelenski afirma en Londres que Rusia está en su momento más débi |
 | 2026-12-05 | 75 | K1 | Temores de derrame de petróleo por buque ruso retenido en costa  |
 | 2026-12-04 | 80 | K1 | Explosión en centro nuclear ruso causa cinco muertes, sin riesgo |
@@ -35,6 +36,5 @@ Over the past month, the Russia-Ukraine conflict has intensified, with Russian a
 | 2026-11-22 | 75 | K1 | Barco ruso sigue en llamas tras ataque con drones en golfo de Fi |
 | 2026-11-20 | 95 | K1 | Misiles y dron rusos impactan Polonia durante ejercicios militar |
 | 2026-11-20 | 90 | K0 | Rusia ataca infraestructura y puentes en Kiev tras ofensiva en e |
-| 2026-11-20 | 90 | K0 | Misil ruso impacta Polonia durante ejercicios aliados en Ucrania |
 
 [[Global Brain — Inicio|← Inicio]]
