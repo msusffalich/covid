@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-08
-nodos: 16
+actualizado: 2026-12-09
+nodos: 17
 origen: global-pulse
 ---
 # Tendencia automatica — Gobernanza y riesgo de la IA
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-08. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-09. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, el debate sobre la gobernanza y el riesgo de la inteligencia artificial ha cobrado fuerza, con múltiples actores relevantes resaltando tanto las amenazas potenciales —como la disrupción cibernética, riesgos a la seguridad nacional y extinción humana— como la necesidad de un desarrollo responsable y regulado que no frene la innovación. Paralelamente, se observan tensiones legales y desafíos en infraestructura, mientras continúan los avances tecnológicos en IA y computación cuántica.
+Durante este periodo, la gobernanza y riesgos asociados a la inteligencia artificial han ganado protagonismo con advertencias sobre amenazas cibernéticas y de extinción humana, así como con manifestaciones populares en contra de la expansión de infraestructuras para IA. Paralelamente, se observan tensiones legales entre grandes empresas del sector, avances tecnológicos significativos en despliegue y seguridad de IA, y debates sobre regulación y desarrollo responsable, mientras los gobiernos autorizan iniciativas que podrían acelerar el crecimiento de la IA, pero generan preocupaciones éticas y ambientales.
 
 ## Trend summary (EN)
-During this period, the debate on AI governance and risk intensified, with key stakeholders highlighting potential threats—including cyber disruption, national security risks, and human extinction—as well as the need for responsible, regulated development that does not hinder innovation. Simultaneously, legal tensions and infrastructure challenges have emerged alongside ongoing technological advances in AI and quantum computing.
+During this period, governance and risks related to artificial intelligence have become prominent with warnings about cyber and existential threats, alongside public protests opposing the expansion of AI infrastructure. Concurrently, legal tensions among major companies arise, significant technological advances in AI deployment and security occur, and debates on regulation and responsible development continue, as governments approve initiatives that may accelerate AI growth but raise ethical and environmental concerns.
 
 > [!note] Estado actual
-> La preocupación por riesgos graves de la IA y la necesidad de regulación continua dominan el panorama, con llamados a cautela y acciones concretas de actores clave en la industria y gobiernos.
+> En la fecha más reciente, se arrestó a al menos 11 personas en Nueva York durante protestas contra la construcción de centros de datos de IA.
 
-## Nodos recientes (16 en la ventana)
+## Nodos recientes (17 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-09 | 70 | K1 | Arrestos en protestas contra centros de datos de IA en Nueva Yor |
 | 2026-12-08 | 75 | K1 | Presidente de OpenAI recomienda cautela en inversiones a largo p |
 | 2026-12-07 | 65 | K1 | El MI6 advierte sobre la amenaza de armas de inteligencia artifi |
 | 2026-12-06 | 75 | K0 | OpenAI y Anthropic dicen que su descubrimiento motivó advertenci |
@@ -35,6 +36,5 @@ During this period, the debate on AI governance and risk intensified, with key s
 | 2026-11-28 | 70 | K1 | OpenAI contraataca con demanda contra Apple por robo de secretos |
 | 2026-11-26 | 80 | K2 | EE. UU. autoriza a SpaceX a desplegar un millón de satélites par |
 | 2026-11-24 | 60 | K1 | OpenAI y Cisco presentan Shirudo |
-| 2026-11-20 | 70 | K0 | Google Quantum AI demuestra contextualidad en algoritmos cuántic |
 
 [[Global Brain — Inicio|← Inicio]]

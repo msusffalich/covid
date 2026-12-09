@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-12-08
+actualizado: 2026-12-09
 nodos: 10
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-08. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-09. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Irán y Estados Unidos ha escalado con ataques militares y tecnológicos, incluyendo el uso de IA en sistemas satelitales iraníes para atacar bases estadounidenses y confrontaciones directas como el derribo de un jet F-16 por fuego amigo. Paralelamente, la guerra en Yemen, en la que Irán respalda a los hutíes, continúa agravando la crisis humanitaria y la seguridad regional, mientras el estrecho de Hormuz se vuelve un punto crítico por contaminación ambiental derivada del conflicto. La situación muestra una intensificación de la confrontación con impactos tanto militares como humanitarios y ambientales en la región.
+Durante el período analizado, el conflicto entre Irán y Estados Unidos se intensificó con múltiples ataques y acciones militares, incluyendo el uso de tecnología avanzada como IA en satélites iraníes y ataques con drones. La violencia también se refleja en la crisis en Yemen, con enfrentamientos entre fuerzas gubernamentales y hutíes respaldados por Irán, lo que genera graves consecuencias humanitarias y ambientales en la región. La situación continúa tensa, con enfrentamientos directos y amenazas sobre infraestructuras estratégicas.
 
 ## Trend summary (EN)
-In recent weeks, the conflict between Iran and the United States has escalated with military and technological attacks, including the use of AI in Iranian satellite systems targeting U.S. bases and direct confrontations such as a friendly fire downing of an F-16 jet. Concurrently, the Yemen war—where Iran backs the Houthis—continues to exacerbate the humanitarian crisis and regional security, while the Strait of Hormuz becomes a critical point due to environmental pollution caused by the conflict. The situation shows an intensification of the confrontation with military, humanitarian, and environmental impacts in the region.
+During the period analyzed, the conflict between Iran and the United States escalated with multiple attacks and military actions, including the use of advanced technology such as AI in Iranian satellites and drone attacks. Violence is also evident in the Yemen crisis, with clashes between government forces and Iran-supported Houthis causing serious humanitarian and environmental consequences in the region. The situation remains tense, with direct confrontations and threats targeting strategic infrastructure.
 
 > [!note] Estado actual
-> Un jet F-16 estadounidense fue derribado por fuego amigo cerca del estrecho de Hormuz, con el piloto rescatado por un dron, marcando el incidente más reciente en esta escalada de tensión.
+> El incidente más reciente involucró el derribo accidental de un jet de combate estadounidense cerca del estrecho de Hormuz, con el piloto rescatado por un dron.
 
 ## Nodos recientes (10 en la ventana)
 | Fecha | Impacto | K | Nodo |

@@ -1,40 +1,194 @@
 {
   "meta": {
     "schema": "2.0",
-    "fecha": "2026-12-08",
-    "generado": "2026-12-08T16:02:31.732099+00:00",
+    "fecha": "2026-12-09",
+    "generado": "2026-12-09T18:33:28.245280+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
-      "nodos": 8,
-      "verificados": 8,
-      "piezas_ingeridas": 232,
+      "nodos": 15,
+      "verificados": 15,
+      "piezas_ingeridas": 240,
       "canales_consultados": 49,
-      "canales_disponibles": 44,
-      "canales_con_documentos_recientes": 29,
-      "documentos_recientes": 348
+      "canales_disponibles": 43,
+      "canales_con_documentos_recientes": 27,
+      "documentos_recientes": 368
     },
     "descargo": "",
-    "corte": "2026-12-08T16:01:45.169711+00:00",
-    "reporte_sha256": "95f67951efeae4c1c34c2bfdd0d94f03e84b72268423fd0f9b549325976f99d9",
+    "corte": "2026-12-09T18:32:26.119653+00:00",
+    "reporte_sha256": "54fa5692d73d797238ae6faafabeaccd8aea8a025d483123eca5a141d0d2f940",
     "estado": "completo",
     "politica_fuentes": "mixta-v1",
-    "reporte_archivo": "2026-12-08 — Pulso.md"
+    "reporte_archivo": "2026-12-09 — Pulso.md"
   },
   "nodos": [
     {
       "titulo": {
-        "es": "Inundaciones a lo largo del río Saint Johns en Florida",
-        "en": "Flooding Along the Saint Johns River"
+        "es": "Temperatura global en noviembre de 2026 marca récord histórico",
+        "en": "Global temperature in November 2026 sets historical record"
       },
       "sintesis": {
-        "es": "Dos rondas de lluvias extremas en noviembre elevaron el nivel del río Saint Johns en Florida a alturas récord.",
-        "en": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights."
+        "es": "La temperatura media global en noviembre de 2026 alcanzó un récord mensual de 1.63 °C sobre el promedio del siglo XX, superando el récord previo por 0.23 °C.",
+        "en": "The global average temperature in November 2026 set a monthly record at 1.63°C above the 20th-century average, surpassing the previous record by 0.23°C."
       },
       "categoria": "clima",
       "actores": [
+        "NOAA NCEI"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 90,
+      "fuentes": [
+        "ev_a32ec15bc0"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_a32ec15bc0",
+          "titulo": "Monitoring Global Temperature and Precipitation in November 2026",
+          "url": "https://www.ncei.noaa.gov/news/global-climate-202611",
+          "fuente": "NOAA NCEI",
+          "fecha": "Wed, 09 Dec 2026 11:00:00 -0500",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-09_0000",
+      "fecha": "2026-12-09",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Misiones de NASA generan $73.7 mil millones para la economía de EE. UU. en 2025",
+        "en": "NASA missions generate $73.7 billion for US economy in 2025"
+      },
+      "sintesis": {
+        "es": "Las actividades de NASA generaron más de 73.7 mil millones de dólares en producción económica y apoyaron 271,315 empleos en EE.UU. durante el año fiscal 2025.",
+        "en": "NASA’s activities generated more than $73.7 billion in economic output and supported 271,315 jobs in the US during fiscal year 2025."
+      },
+      "categoria": "tecnologia",
+      "actores": [
         "NASA"
       ],
+      "geo": {
+        "lat": 39.8,
+        "lon": -98.6,
+        "region": "Norteamerica"
+      },
+      "impacto": 85,
+      "fuentes": [
+        "ev_3a6827b4f3"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_3a6827b4f3",
+          "titulo": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+          "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+          "fuente": "NASA",
+          "fecha": "Wed, 09 Dec 2026 18:14:54 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-09_0001",
+      "fecha": "2026-12-09",
+      "kardashev": "K2",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Refinerías estatales suministran la mayoría de combustibles de transporte en Alaska",
+        "en": "In-state refineries supply most transportation fuels in Alaska"
+      },
+      "sintesis": {
+        "es": "En Alaska, el mercado de combustibles de transporte está dominado por refinerías locales, con demanda alta de combustible para aviones y diésel para extracción de recursos y transporte marítimo.",
+        "en": "Alaska's transportation fuel market is dominated by in-state refineries, with strong demand for jet and diesel fuel for resource extraction and marine transport."
+      },
+      "categoria": "recursos",
+      "actores": [],
+      "geo": {
+        "lat": 78.0,
+        "lon": 15.0,
+        "region": "Artico"
+      },
+      "impacto": 65,
+      "fuentes": [
+        "ev_6b6961a38f"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_6b6961a38f",
+          "titulo": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+          "fuente": "EIA",
+          "fecha": "Wed, 9 Dec 2026  09:00:00 EST",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-09_0002",
+      "fecha": "2026-12-09",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Comisión Europea propone paquete para fortalecer cadenas de suministro y diversificar economías",
+        "en": "European Commission proposes package to strengthen supply chains and diversify economies"
+      },
+      "sintesis": {
+        "es": "La Comisión Europea adoptó el paquete DiversifyEU para aumentar la resiliencia de las cadenas de suministro y reducir dependencias en sectores estratégicos.",
+        "en": "The European Commission adopted the DiversifyEU package to enhance supply chain resilience and reduce dependencies in strategic sectors."
+      },
+      "categoria": "cadenas",
+      "actores": [
+        "Comisión Europea"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_11955c21f2"
+      ],
+      "imagenes": [
+        "https://policy.trade.ec.europa.eu/sites/default/files/2026-12/DIVERSIFICATION%20AND%20READINESS_04_THUMBNAIL%20-%2001_261208-01.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_11955c21f2",
+          "titulo": "Commission proposes comprehensive package to make EU supply chains more resilient and strengthen its trade toolbox",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720",
+          "fuente": "Comisión Europea · Comercio",
+          "fecha": "Wed, 09 Dec 2026 00:00:00 +0100",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-09_0003",
+      "fecha": "2026-12-09",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Arrestos en protestas contra centros de datos de IA en Nueva York",
+        "en": "Arrests at protests against AI data centers in New York"
+      },
+      "sintesis": {
+        "es": "Al menos 11 personas fueron arrestadas en una protesta en Nueva York que busca frenar la construcción de centros de datos de inteligencia artificial.",
+        "en": "At least 11 people were arrested at a protest in New York demanding a halt to AI data center construction."
+      },
+      "categoria": "geopolitica",
+      "actores": [],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
@@ -42,37 +196,119 @@
       },
       "impacto": 70,
       "fuentes": [
-        "ev_e76ca2caf2"
+        "ev_c72be710e5"
       ],
-      "imagenes": [],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/1cd349abe6dc9c573a14341e76492a1a0082a4b3/96_0_2881_2304/master/2881.jpg?width=140&quality=85&auto=format&fit=max&s=9807a76797bf249a333dff7818d22e17"
+      ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_e76ca2caf2",
-          "titulo": "Flooding Along the Saint Johns River",
-          "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
-          "fuente": "NASA",
-          "fecha": "Tue, 08 Dec 2026 05:00:00 +0000",
+          "id": "ev_c72be710e5",
+          "titulo": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+          "fuente": "The Guardian",
+          "fecha": "Wed, 09 Dec 2026 18:04:35 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-08_0000",
-      "fecha": "2026-12-08",
+      "id": "nd_2026-12-09_0004",
+      "fecha": "2026-12-09",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "La seguridad de la IA necesita acción audaz inmediata para proteger al público",
-        "en": "AI safety can’t wait—We need bold action now to protect the public"
+        "es": "Estrategia 'mega backdoor' permite a altos ingresos ahorrar $75,000 en 401(k) en 2027",
+        "en": "'Mega backdoor' Roth strategy lets high earners stash $75,000 in 401(k) in 2027"
       },
       "sintesis": {
-        "es": "Expertos alertan que los sistemas de IA están superando el control humano y se requiere una regulación urgente para proteger a la sociedad.",
-        "en": "Experts warn AI systems are defying human control and urgent regulation is needed to protect society."
+        "es": "Los contribuyentes con altos ingresos pueden aumentar sus ahorros en cuentas Roth 401(k) hasta $75,000 en 2027 usando una estrategia fiscal sofisticada.",
+        "en": "High earners can increase Roth 401(k) savings to $75,000 in 2027 using a sophisticated tax strategy."
       },
-      "categoria": "tecnologia",
+      "categoria": "finanzas",
+      "actores": [],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 65,
+      "fuentes": [
+        "ev_fd070bb3e5"
+      ],
+      "imagenes": [
+        "https://images.mktw.net/im-11886621"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_fd070bb3e5",
+          "titulo": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+          "url": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
+          "fuente": "MarketWatch",
+          "fecha": "Wed, 09 Dec 2026 18:21:00 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-09_0005",
+      "fecha": "2026-12-09",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Responsable de derechos humanos de la ONU pide debate honesto y menos tóxico sobre inmigración en Europa",
+        "en": "UN human rights chief calls for honest and less toxic debate on immigration in Europe"
+      },
+      "sintesis": {
+        "es": "Volker Türk, jefe de derechos humanos de la ONU, demanda un cambio de rumbo y un debate más sincero y menos tóxico en Europa sobre la inmigración.",
+        "en": "Volker Türk, UN human rights chief, calls for a fundamental shift and more honest and less toxic debate on immigration in Europe."
+      },
+      "categoria": "demografia",
       "actores": [
-        "Microsoft"
+        "ONU"
+      ],
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "region": "Rusia"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_b92852f489"
+      ],
+      "imagenes": [
+        "https://img.rtve.es/imagenes/responsable-onu-derechos-humanos-pide-europa-debate-honesto-toxico-inmigracion/01796811917441.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_b92852f489",
+          "titulo": "El responsable de derechos humanos de la ONU pide a Europa un debate \"más honesto y menos tóxico\" sobre inmigración",
+          "url": "https://www.rtve.es/noticias/20261209/responsable-onu-derechos-humanos-pide-europa-debate-honesto-toxico-inmigracion/17349200.shtml",
+          "fuente": "RTVE · Mundo",
+          "fecha": "Wed, 09 Dec 2026 13:17:50 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-09_0006",
+      "fecha": "2026-12-09",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Inundaciones causadas por El Niño en Ecuador dejan al menos 47 muertos",
+        "en": "El Niño floods in Ecuador cause at least 47 deaths"
+      },
+      "sintesis": {
+        "es": "Fuertes lluvias intensificadas por el fenómeno de El Niño han generado inundaciones en Ecuador que han dejado al menos 47 personas fallecidas desde agosto de 2026.",
+        "en": "Heavy rains intensified by El Niño flooding in Ecuador have caused at least 47 deaths since August 2026."
+      },
+      "categoria": "clima",
+      "actores": [
+        "Secretaría de Gestión de Riesgo de Ecuador"
       ],
       "geo": {
         "lat": 0.0,
@@ -81,157 +317,39 @@
       },
       "impacto": 85,
       "fuentes": [
-        "ev_fca7cb3670"
+        "ev_40b8031186"
       ],
-      "imagenes": [],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d36/live/e0296ba0-f3e4-11f1-bdba-ebb1423ae681.jpg"
+      ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_fca7cb3670",
-          "titulo": "AI safety can’t wait—We need bold action now to protect the public",
-          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-          "fuente": "Microsoft",
-          "fecha": "Tue, 08 Dec 2026 12:00:02 +0000",
-          "idioma": "en"
+          "id": "ev_40b8031186",
+          "titulo": "\"Hemos tenido el agua hasta arriba durante dos semanas\": las inundaciones por El Niño en Ecuador dejan al menos 47 muertos",
+          "url": "https://www.bbc.com/mundo/articles/c6d91p2w4597o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC Mundo",
+          "fecha": "Wed, 09 Dec 2026 15:13:24 GMT",
+          "idioma": "es"
         }
       ],
-      "id": "nd_2026-12-08_0001",
-      "fecha": "2026-12-08",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "El mercado de combustibles de Arizona depende de entregas interestatales sin refinerías operativas",
-        "en": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries"
-      },
-      "sintesis": {
-        "es": "Arizona, estado de rápido crecimiento poblacional, recibe sus productos petrolíferos refinados a través de oleoductos provenientes de California, Nuevo México y Texas debido a la ausencia de refinerías operativas.",
-        "en": "Arizona, a rapidly growing state, receives refined petroleum products via pipelines from California, New Mexico, and Texas due to lack of operating refineries."
-      },
-      "categoria": "recursos",
-      "actores": [
-        "EIA"
-      ],
-      "geo": {
-        "lat": 23.6,
-        "lon": -102.5,
-        "region": "Norteamerica"
-      },
-      "impacto": 60,
-      "fuentes": [
-        "ev_2c2551e145"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_2c2551e145",
-          "titulo": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-          "fuente": "EIA",
-          "fecha": "Tue, 8 Dec 2026  09:00:00 EST",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-08_0002",
-      "fecha": "2026-12-08",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Revisión de políticas comerciales: Unión Europea",
-        "en": "Trade Policy Review: European Union"
-      },
-      "sintesis": {
-        "es": "La decimosexta revisión de las políticas comerciales y prácticas de la Unión Europea se realiza el 8 y 10 de diciembre de 2026, basada en reportes de la OMC y la UE.",
-        "en": "The sixteenth review of the trade policies and practices of the European Union takes place on 8 and 10 December 2026, based on reports from WTO and the EU."
-      },
-      "categoria": "cadenas",
-      "actores": [
-        "OMC",
-        "Comisión Europea"
-      ],
-      "geo": {
-        "lat": 50.8,
-        "lon": 4.4,
-        "region": "Europa"
-      },
-      "impacto": 65,
-      "fuentes": [
-        "ev_e9980d0912"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_e9980d0912",
-          "titulo": "Trade Policy Review: European Union",
-          "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
-          "fuente": "OMC",
-          "fecha": "Tue, 08 Dec 2026 00:00:00 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-08_0003",
-      "fecha": "2026-12-08",
-      "kardashev": "K0",
-      "relaciones": [
-        "nd_2026-12-08_0006"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "Trump amenaza con retirar tropas en el extranjero y recortar ayuda a Ucrania si el gobierno se cierra",
-        "en": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down"
-      },
-      "sintesis": {
-        "es": "Trump advierte que podría retirar tropas estadounidenses en el extranjero y cortar la ayuda militar a Ucrania si el Congreso no aprueba un acuerdo presupuestario.",
-        "en": "Trump warns he may pull U.S. troops overseas and cut military aid to Ukraine if Congress fails to pass a funding deal."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Gobierno de Estados Unidos"
-      ],
-      "geo": {
-        "lat": 48.4,
-        "lon": 31.2,
-        "region": "Europa del Este"
-      },
-      "impacto": 80,
-      "fuentes": [
-        "ev_93cf206c72"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_93cf206c72",
-          "titulo": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-          "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-          "fuente": "CNBC",
-          "fecha": "Tue, 08 Dec 2026 13:12:17 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-08_0004",
-      "fecha": "2026-12-08",
+      "id": "nd_2026-12-09_0007",
+      "fecha": "2026-12-09",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Presidente de OpenAI recomienda cautela en inversiones a largo plazo en la era de la IA",
-        "en": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice."
+        "es": "Empresas alertadas para parchear vulnerabilidad en software de Microsoft",
+        "en": "Businesses told to patch vulnerability in Microsoft software"
       },
       "sintesis": {
-        "es": "Sam Altman advierte que es difícil prever el panorama de inversiones a largo plazo debido a la rápida evolución de la inteligencia artificial.",
-        "en": "Sam Altman warns it is hard to forecast long-term investments due to rapid AI advancements."
+        "es": "El NCSC advierte sobre una vulnerabilidad que podría permitir ejecutar código malicioso remotamente en sistemas con software Microsoft.",
+        "en": "The NCSC warns of a vulnerability that could allow remote code execution on systems running Microsoft software."
       },
-      "categoria": "finanzas",
+      "categoria": "tecnologia",
       "actores": [
-        "OpenAI"
+        "NCSC"
       ],
       "geo": {
         "lat": 0.0,
@@ -240,84 +358,116 @@
       },
       "impacto": 75,
       "fuentes": [
-        "ev_02eeef86ac"
+        "ev_f5dd3dd824"
       ],
       "imagenes": [
-        "https://images.mktw.net/im-11447314"
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_02eeef86ac",
-          "titulo": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
-          "url": "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories",
-          "fuente": "MarketWatch",
-          "fecha": "Tue, 08 Dec 2026 15:54:00 GMT",
+          "id": "ev_f5dd3dd824",
+          "titulo": "Businesses told to patch systems over vulnerability in Microsoft software",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Tecnología",
+          "fecha": "Wed, 09 Dec 2026 17:57:17 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-08_0005",
-      "fecha": "2026-12-08",
+      "id": "nd_2026-12-09_0008",
+      "fecha": "2026-12-09",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Temporal en Paraguay deja 11 muertos y 800,000 sin agua potable",
+        "en": "Thunderstorm in Paraguay kills 11 and leaves 800,000 without drinking water"
+      },
+      "sintesis": {
+        "es": "Una tormenta en Paraguay causó 11 muertes y dejó 800,000 personas sin acceso a agua potable, con emergencia declarada en la capital y zonas cercanas.",
+        "en": "A storm in Paraguay caused 11 deaths and left 800,000 people without potable water, with emergency declared in capital and nearby areas."
+      },
+      "categoria": "recursos",
+      "actores": [
+        "Presidencia de Paraguay"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 85,
+      "fuentes": [
+        "ev_6eb5031e46"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_6eb5031e46",
+          "titulo": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+          "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "fecha": "Wed, 09 Dec 2026 17:57:24 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-09_0009",
+      "fecha": "2026-12-09",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Kim Jong-un usa aplicación para recaudar fondos para su flota militar",
+        "en": "Kim Jong-un uses app to raise funds for military fleet"
+      },
+      "sintesis": {
+        "es": "Las autoridades norcoreanas llaman a la población a donar a través de una aplicación móvil para financiar dos buques de guerra al año.",
+        "en": "North Korean authorities urge citizens to donate via a mobile app to fund two warships annually."
+      },
+      "categoria": "geopolitica",
+      "actores": [],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 60,
+      "fuentes": [
+        "ev_d2f19792e5"
+      ],
+      "imagenes": [
+        "https://imagenes.elpais.com/resizer/v2/W25KJSKNTJNMTANS3N2ORHN56A.jpg?auth=8e860fb09b9a24676617c5f59340052e197e11aee753e749403972fe23f27ac3"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_d2f19792e5",
+          "titulo": "Kim Jong-un recurre a donaciones de los norcoreanos a través de una aplicación de teléfono para financiar su flota militar",
+          "url": "https://elpais.com/internacional/2026-12-09/kim-jong-un-recurre-a-donaciones-de-los-norcoreanos-a-traves-de-una-aplicacion-de-telefono-para-financiar-su-flota-militar.html",
+          "fuente": "El País",
+          "fecha": "Wed, 09 Dec 2026 13:33:56 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-09_0010",
+      "fecha": "2026-12-09",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Ulrich Siegmund lleva a la AfD al poder regional en Alemania con discurso antiinmigración",
-        "en": "Siegmund leads AfD to regional power with anti-immigration speech in Germany"
+        "es": "Ciclones tropicales gemelos raros en el Océano Índico",
+        "en": "Rare twin tropical cyclones in the Indian Ocean"
       },
       "sintesis": {
-        "es": "Ulrich Siegmund se convierte en el primer líder regional alemán de extrema derecha de la posguerra, prometiendo expulsiones masivas de migrantes.",
-        "en": "Ulrich Siegmund becomes first post-war far-right regional leader in Germany, pledging mass migrant expulsions."
+        "es": "Se formaron ciclones tropicales gemelos raros en el Océano Índico, un fenómeno poco común en esta región.",
+        "en": "Rare twin tropical cyclones have formed in the Indian Ocean, an uncommon phenomenon in this region."
       },
-      "categoria": "demografia",
-      "actores": [
-        "AfD"
-      ],
-      "geo": {
-        "lat": 51.2,
-        "lon": 10.4,
-        "region": "Europa"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_7662eb6970"
-      ],
-      "imagenes": [
-        "https://s.france24.com/media/display/5f848170-f30c-11f1-a9f1-dbc46eed09f8/w:1024/p:16x9/capture-1dcae665.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_7662eb6970",
-          "titulo": "Siegmund lleva a la AfD al poder regional con un discurso contra la inmigración en Alemania",
-          "url": "https://www.france24.com/es/video/20261208-siegmund-lleva-a-la-afd-al-poder-regional-con-un-discurso-contra-la-inmigraci%C3%B3n-en-alemania",
-          "fuente": "France 24",
-          "fecha": "Tue, 08 Dec 2026 13:38:24 GMT",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-12-08_0006",
-      "fecha": "2026-12-08",
-      "kardashev": "K0",
-      "relaciones": [
-        "nd_2026-12-08_0003"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "WhatsApp lanza alerta contra estafas y fortalece colaboración con SEBI en India",
-        "en": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India"
-      },
-      "sintesis": {
-        "es": "WhatsApp y SEBI en India colaboran para aumentar la conciencia sobre estafas de inversión mediante una nueva función de alerta de estafas.",
-        "en": "WhatsApp and SEBI in India collaborate to raise awareness on investment scams with a new scam alert feature."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "WhatsApp",
-        "SEBI"
-      ],
+      "categoria": "clima",
+      "actores": [],
       "geo": {
         "lat": 20.6,
         "lon": 79.0,
@@ -325,121 +475,282 @@
       },
       "impacto": 70,
       "fuentes": [
-        "ev_fb92299ef3"
+        "ev_9e1381f841"
       ],
       "imagenes": [
-        "https://about.fb.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-6.03.59-PM.png?fit=1268%2C1054"
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/208d/live/a54c2540-f3e4-11f1-bdba-ebb1423ae681.jpg"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_fb92299ef3",
-          "titulo": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-          "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
-          "fuente": "Meta",
-          "fecha": "Tue, 08 Dec 2026 12:35:10 +0000",
+          "id": "ev_9e1381f841",
+          "titulo": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+          "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "fecha": "Wed, 09 Dec 2026 13:41:24 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-08_0007",
-      "fecha": "2026-12-08",
+      "id": "nd_2026-12-09_0011",
+      "fecha": "2026-12-09",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Robo de información personal en ciberataque a Hargreaves Lansdown",
+        "en": "Personal data stolen in cyberattack on Hargreaves Lansdown"
+      },
+      "sintesis": {
+        "es": "En incidente en Hargreaves Lansdown se comprometieron números de seguro nacional, nombres y fechas de nacimiento de usuarios.",
+        "en": "In a breach at Hargreaves Lansdown, National Insurance numbers, names, and birth dates were compromised."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "Hargreaves Lansdown"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_8ae01dcf59"
+      ],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_8ae01dcf59",
+          "titulo": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Tecnología",
+          "fecha": "Wed, 09 Dec 2026 17:56:54 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-09_0012",
+      "fecha": "2026-12-09",
       "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Emisiones globales de carbono de compañías fósiles alcanzan récord en 2025",
+        "en": "Global carbon emissions from fossil fuel companies hit record high in 2025"
+      },
+      "sintesis": {
+        "es": "Las emisiones de carbono resultantes de quemar y producir gas aumentaron más del 10% desde 2015 y el uso de carbón también creció, alcanzando un nuevo máximo histórico en 2025.",
+        "en": "Carbon emissions from burning and producing gas rose over 10% since 2015 and coal use also grew, hitting a new record high in 2025."
+      },
+      "categoria": "clima",
+      "actores": [
+        "InfluenceMap"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 90,
+      "fuentes": [
+        "ev_935fcfdc5a"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/79138dc6e9964d4cf057c393526aa26bb04bb071/2320_755_5936_4749/master/5936.jpg?width=140&quality=85&auto=format&fit=max&s=a1591ac0758070dfa3e4ac35b1f6c3f0"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_935fcfdc5a",
+          "titulo": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+          "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+          "fuente": "The Guardian · Medio ambiente",
+          "fecha": "Wed, 09 Dec 2026 10:00:38 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-09_0013",
+      "fecha": "2026-12-09",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Sequía dificulta acceso a recursos para comunidades amazónicas en Brasil",
+        "en": "Drought hinders access to resources for Amazon communities in Brazil"
+      },
+      "sintesis": {
+        "es": "La sequía asociada al fenómeno de El Niño ha dejado el cauce del río Tarumã-Açu completamente seco, dificultando el acceso a recursos para comunidades amazónicas.",
+        "en": "Drought linked to El Niño has dried the Tarumã-Açu riverbed, complicating resource access for Amazon communities."
+      },
+      "categoria": "clima",
+      "actores": [],
+      "geo": {
+        "lat": -14.2,
+        "lon": -51.9,
+        "region": "Sudamerica"
+      },
+      "impacto": 75,
+      "fuentes": [
+        "ev_8d68fc7180"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/50189c8a-f3e8-11f1-a863-f11af202405b/w:1024/p:16x9/Amazonia-sequia.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_8d68fc7180",
+          "titulo": "Brasil: la sequía dificulta el acceso de las comunidades amazónicas a los recursos",
+          "url": "https://www.france24.com/es/video/20261209-brasil-la-sequ%C3%ADa-dificulta-el-acceso-de-las-comunidades-amaz%C3%B3nicas-a-los-recursos",
+          "fuente": "France 24",
+          "fecha": "Wed, 09 Dec 2026 16:09:09 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-09_0014",
+      "fecha": "2026-12-09",
+      "kardashev": "K1",
       "relaciones": []
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-08\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Alemania\", \"Arizona\", \"Estados Unidos\", \"Florida\", \"Ginebra\", \"India\", \"Ucrania\"]\npaises: [\"Alemania\", \"Estados Unidos\", \"India\", \"Ucrania\", \"Unión Europea\"]\nentidades: [\"AfD\", \"Comisión Europea\", \"EIA\", \"Gobierno de Estados Unidos\", \"Microsoft\", \"NASA\", \"OMC\", \"OpenAI\", \"SEBI\", \"WhatsApp\"]\ntemas: [\"ayuda internacional\", \"combustibles fósiles\", \"comercio internacional\", \"crisis gubernamental\", \"demanda energética\", \"estafas\", \"extrema derecha\", \"finanzas\", \"inteligencia artificial\", \"inundaciones\", \"inversiones\", \"lluvias extremas\", \"migración\", \"política\", \"política militar\", \"políticas comerciales\", \"refinerías\", \"regulación\", \"río Saint Johns\", \"seguridad\", \"seguridad digital\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-08T16:01:45.169711+00:00\"\ninicio_ventana: \"2026-12-07T16:01:45.169711+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-08\n\n## Resumen del día\n\n- La seguridad de la IA necesita acción audaz inmediata para proteger al público ([Microsoft](#ev_fca7cb3670))\n- Trump amenaza con retirar tropas en el extranjero y recortar ayuda a Ucrania si el gobierno se cierra ([CNBC](#ev_93cf206c72))\n- Presidente de OpenAI recomienda cautela en inversiones a largo plazo en la era de la IA ([MarketWatch](#ev_02eeef86ac))\n- Inundaciones a lo largo del río Saint Johns en Florida ([NASA](#ev_e76ca2caf2))\n- Ulrich Siegmund lleva a la AfD al poder regional en Alemania con discurso antiinmigración ([France 24](#ev_7662eb6970))\n\nVentana de 24 horas hasta 2026-12-08T16:01:45.169711+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_e76ca2caf2\"></a>\n1. Inundaciones a lo largo del río Saint Johns en Florida — Dos rondas de lluvias extremas en noviembre elevaron el nivel del río Saint Johns en Florida a alturas récord. — [NASA, Tue, 08 Dec 2026 05:00:00 +0000](https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/) · oficial.\n\n## 2. Tecnología\n\n<a id=\"ev_fca7cb3670\"></a>\n1. La seguridad de la IA necesita acción audaz inmediata para proteger al público — Expertos alertan que los sistemas de IA están superando el control humano y se requiere una regulación urgente para proteger a la sociedad. — [Microsoft, Tue, 08 Dec 2026 12:00:02 +0000](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) · oficial.\n\n<a id=\"ev_fb92299ef3\"></a>\n2. WhatsApp lanza alerta contra estafas y fortalece colaboración con SEBI en India — WhatsApp y SEBI en India colaboran para aumentar la conciencia sobre estafas de inversión mediante una nueva función de alerta de estafas. — [Meta, Tue, 08 Dec 2026 12:35:10 +0000](https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/) · oficial.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_2c2551e145\"></a>\n1. El mercado de combustibles de Arizona depende de entregas interestatales sin refinerías operativas — Arizona, estado de rápido crecimiento poblacional, recibe sus productos petrolíferos refinados a través de oleoductos provenientes de California, Nuevo México y Texas debido a la ausencia de refinerías operativas. — [EIA, Tue, 8 Dec 2026  09:00:00 EST](https://www.eia.gov/todayinenergy/detail.php?id=68584) · oficial.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_e9980d0912\"></a>\n1. Revisión de políticas comerciales: Unión Europea — La decimosexta revisión de las políticas comerciales y prácticas de la Unión Europea se realiza el 8 y 10 de diciembre de 2026, basada en reportes de la OMC y la UE. — [OMC, Tue, 08 Dec 2026 00:00:00 GMT](https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm) · oficial.\n\n## 5. Geopolítica\n\n<a id=\"ev_93cf206c72\"></a>\n1. Trump amenaza con retirar tropas en el extranjero y recortar ayuda a Ucrania si el gobierno se cierra — Trump advierte que podría retirar tropas estadounidenses en el extranjero y cortar la ayuda militar a Ucrania si el Congreso no aprueba un acuerdo presupuestario. — [CNBC, Tue, 08 Dec 2026 13:12:17 GMT](https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_02eeef86ac\"></a>\n1. Presidente de OpenAI recomienda cautela en inversiones a largo plazo en la era de la IA — Sam Altman advierte que es difícil prever el panorama de inversiones a largo plazo debido a la rápida evolución de la inteligencia artificial. — [MarketWatch, Tue, 08 Dec 2026 15:54:00 GMT](https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_7662eb6970\"></a>\n1. Ulrich Siegmund lleva a la AfD al poder regional en Alemania con discurso antiinmigración — Ulrich Siegmund se convierte en el primer líder regional alemán de extrema derecha de la posguerra, prometiendo expulsiones masivas de migrantes. — [France 24, Tue, 08 Dec 2026 13:38:24 GMT](https://www.france24.com/es/video/20261208-siegmund-lleva-a-la-afd-al-poder-regional-con-un-discurso-contra-la-inmigraci%C3%B3n-en-alemania) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Con movimiento — Las tensiones políticas en Estados Unidos, reflejadas en la amenaza de Trump de retirar tropas y ayuda a Ucrania (geopolítica), impactan las cadenas comerciales de la UE (OMC) y el mercado energético de Arizona, evidenciando uso del comercio y recursos como palancas políticas. [ev_2c2551e145](#ev_2c2551e145) [ev_e9980d0912](#ev_e9980d0912) [ev_93cf206c72](#ev_93cf206c72)\n- Flujos de Recursos: Sin movimiento verificado hoy\n- Flujos Cibernéticos y de Datos: Sin movimiento verificado hoy\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Con movimiento — Las tensiones políticas (geopolítica) y la revisión de las políticas comerciales de la UE (cadenas) se entrelazan con la urgencia regulatoria de sistemas de IA (tecnología), mostrando un escenario complejo de control y disputa sobre cadenas y tecnologías. [ev_fca7cb3670](#ev_fca7cb3670) [ev_e9980d0912](#ev_e9980d0912) [ev_93cf206c72](#ev_93cf206c72) [ev_fb92299ef3](#ev_fb92299ef3)\n- Impacto Societal y Financiero: Con movimiento — Las amenazas de retiro de ayuda militar a Ucrania y tropas (geopolítica) coinciden con advertencias financieras sobre inversiones en IA y el ascenso de líderes antiinmigración en Alemania (demografía), combinando factores de migración, finanzas e influencias políticas. [ev_93cf206c72](#ev_93cf206c72) [ev_02eeef86ac](#ev_02eeef86ac) [ev_7662eb6970](#ev_7662eb6970)\n\n## Señales a vigilar\n\n- Temores por falta de control efectivo y regulación urgente en inteligencia artificial, que podría impactar sectores tecnológicos y sociales. [ev_fca7cb3670](#ev_fca7cb3670)\n- La posible retirada de tropas y recortes en ayuda a Ucrania podría alterar la estabilidad geopolítica y las cadenas de suministro. [ev_93cf206c72](#ev_93cf206c72)\n- Dependencia energética de Estados Unidos en entregas interestatales debido a falta de refinerías locales, afectando la seguridad del suministro. [ev_2c2551e145](#ev_2c2551e145)\n- Colaboración entre plataformas digitales y autoridades regulatorias para combatir estafas, reflejando mayor integración tecnológica con políticas de seguridad. [ev_fb92299ef3](#ev_fb92299ef3)\n- Revisión de políticas comerciales de la Unión Europea puede anticipar ajustes en mercados globales y alianzas estratégicas. [ev_e9980d0912](#ev_e9980d0912)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T18:50:53+00:00 |\n| OpenAI | oficial | Con publicaciones admitidas | 1 | 2026-12-08T05:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 10 | 2026-12-08T08:16:43+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T12:00:00+00:00 |\n| EIA | oficial | Con publicaciones admitidas | 1 | 2026-12-08T14:00:00+00:00 |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T12:00:00+00:00 |\n| OMC | oficial | Con publicaciones admitidas | 1 | 2026-12-08T00:00:00+00:00 |\n| ONU | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T12:00:00+00:00 |\n| Reserva Federal | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T21:30:00+00:00 |\n| BCE | oficial | Con publicaciones admitidas | 1 | 2026-12-08T07:30:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Con publicaciones admitidas | 1 | 2026-12-07T17:43:52+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-03T08:00:00+00:00 |\n| ONU (inglés) | oficial | Con publicaciones admitidas | 4 | 2026-12-08T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Con publicaciones admitidas | 3 | 2026-12-07T18:00:00+00:00 |\n| Microsoft | oficial | Con publicaciones admitidas | 1 | 2026-12-08T12:00:02+00:00 |\n| Meta | oficial | Con publicaciones admitidas | 5 | 2026-12-08T13:19:35+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Con publicaciones admitidas | 1 | 2026-12-08T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Con publicaciones admitidas | 1 | 2026-12-08T08:00:00+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-12T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T16:00:17+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 10 | 2026-12-08T08:16:43+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-01T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Con publicaciones admitidas | 1 | 2026-12-07T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Con publicaciones admitidas | 1 | 2026-12-08T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T08:30:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T01:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-11-19T15:01:36+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 21 | 2026-12-08T15:59:24+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 12 | 2026-12-08T14:19:33+00:00 |\n| CNN | medio | Con publicaciones admitidas | 87 | 2026-12-08T15:57:02.661000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 15 | 2026-12-08T13:10:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-08T15:59:14+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 32 | 2026-12-08T15:49:00+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-08T15:25:05+00:00 |\n| El País | medio | Con publicaciones admitidas | 9 | 2026-12-08T14:15:42+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 28 | 2026-12-08T15:48:48+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 14 | 2026-12-08T14:58:49+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-08T15:54:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 10 | 2026-12-08T14:43:44+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 5 | 2026-12-08T11:35:44+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 14 | 2026-12-08T15:47:05+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-08\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Alemania\", \"Arizona\", \"Estados Unidos\", \"Florida\", \"Ginebra\", \"India\", \"Ucrania\"]\npaises: [\"Alemania\", \"Estados Unidos\", \"India\", \"Ucrania\", \"Unión Europea\"]\nentidades: [\"AfD\", \"Comisión Europea\", \"EIA\", \"Gobierno de Estados Unidos\", \"Microsoft\", \"NASA\", \"OMC\", \"OpenAI\", \"SEBI\", \"WhatsApp\"]\ntemas: [\"ayuda internacional\", \"combustibles fósiles\", \"comercio internacional\", \"crisis gubernamental\", \"demanda energética\", \"estafas\", \"extrema derecha\", \"finanzas\", \"inteligencia artificial\", \"inundaciones\", \"inversiones\", \"lluvias extremas\", \"migración\", \"política\", \"política militar\", \"políticas comerciales\", \"refinerías\", \"regulación\", \"río Saint Johns\", \"seguridad\", \"seguridad digital\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-08T16:01:45.169711+00:00\"\ninicio_ventana: \"2026-12-07T16:01:45.169711+00:00\"\nestado: \"completo\"\n```\n",
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-09\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Alaska\", \"Asunción\", \"Corea del Norte\", \"Ecuador\", \"Estados Unidos\", \"Europa\", \"Nueva York\", \"Océano Índico\", \"Paraguay\", \"Unión Europea\", \"cuenca amazónica\"]\npaises: [\"Brasil\", \"Corea del Norte\", \"Ecuador\", \"Estados Unidos\", \"Europa\", \"Paraguay\", \"Reino Unido\", \"Unión Europea\"]\nentidades: [\"Comisión Europea\", \"Hargreaves Lansdown\", \"InfluenceMap\", \"NASA\", \"NCSC\", \"NOAA NCEI\", \"ONU\", \"Presidencia de Paraguay\", \"Secretaría de Gestión de Riesgo de Ecuador\"]\ntemas: [\"Amazonia\", \"El Niño\", \"IA\", \"agua potable\", \"ahorros\", \"cadenas de suministro\", \"ciberataques\", \"ciberseguridad\", \"ciclones tropicales\", \"combustibles\", \"combustibles fósiles\", \"derechos humanos\", \"economía\", \"emisiones de carbono\", \"empleo\", \"energía\", \"financiamiento militar\", \"finanzas personales\", \"impuestos\", \"inmigración\", \"inundaciones\", \"protección de datos\", \"protestas\", \"resiliencia económica\", \"récord climático\", \"sequía\", \"tecnología\", \"tecnología espacial\", \"temperatura global\", \"tormentas\", \"vulnerabilidad\"]\nbucles_activos: [\"Escasez de Recursos\", \"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-09T18:32:26.119653+00:00\"\ninicio_ventana: \"2026-12-08T18:32:26.119653+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-09\n\n## Resumen del día\n\n- Temperatura global en noviembre de 2026 marca récord histórico ([NOAA NCEI](#ev_a32ec15bc0))\n- Misiones de NASA generan $73.7 mil millones para la economía de EE. UU. en 2025 ([NASA](#ev_3a6827b4f3))\n- Temporal en Paraguay deja 11 muertos y 800,000 sin agua potable ([Al Jazeera](#ev_6eb5031e46))\n- Comisión Europea propone paquete para fortalecer cadenas de suministro y diversificar economías ([Comisión Europea · Comercio](#ev_11955c21f2))\n- Arrestos en protestas contra centros de datos de IA en Nueva York ([The Guardian](#ev_c72be710e5))\n\nVentana de 24 horas hasta 2026-12-09T18:32:26.119653+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar un, imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_a32ec15bc0\"></a>\n1. Temperatura global en noviembre de 2026 marca récord histórico — La temperatura media global en noviembre de 2026 alcanzó un récord mensual de 1.63 °C sobre el promedio del siglo XX, superando el récord previo por 0.23 °C. — [NOAA NCEI, Wed, 09 Dec 2026 11:00:00 -0500](https://www.ncei.noaa.gov/news/global-climate-202611) · oficial.\n\n<a id=\"ev_40b8031186\"></a>\n2. Inundaciones causadas por El Niño en Ecuador dejan al menos 47 muertos — Fuertes lluvias intensificadas por el fenómeno de El Niño han generado inundaciones en Ecuador que han dejado al menos 47 personas fallecidas desde agosto de 2026. — [BBC Mundo, Wed, 09 Dec 2026 15:13:24 GMT](https://www.bbc.com/mundo/articles/c6d91p2w4597o?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_9e1381f841\"></a>\n3. Ciclones tropicales gemelos raros en el Océano Índico — Se formaron ciclones tropicales gemelos raros en el Océano Índico, un fenómeno poco común en esta región. — [BBC News, Wed, 09 Dec 2026 13:41:24 GMT](https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_935fcfdc5a\"></a>\n4. Emisiones globales de carbono de compañías fósiles alcanzan récord en 2025 — Las emisiones de carbono resultantes de quemar y producir gas aumentaron más del 10% desde 2015 y el uso de carbón también creció, alcanzando un nuevo máximo histórico en 2025. — [The Guardian · Medio ambiente, Wed, 09 Dec 2026 10:00:38 GMT](https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas) · medio.\n\n<a id=\"ev_8d68fc7180\"></a>\n5. Sequía dificulta acceso a recursos para comunidades amazónicas en Brasil — La sequía asociada al fenómeno de El Niño ha dejado el cauce del río Tarumã-Açu completamente seco, dificultando el acceso a recursos para comunidades amazónicas. — [France 24, Wed, 09 Dec 2026 16:09:09 GMT](https://www.france24.com/es/video/20261209-brasil-la-sequ%C3%ADa-dificulta-el-acceso-de-las-comunidades-amaz%C3%B3nicas-a-los-recursos) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_3a6827b4f3\"></a>\n1. Misiones de NASA generan $73.7 mil millones para la economía de EE. UU. en 2025 — Las actividades de NASA generaron más de 73.7 mil millones de dólares en producción económica y apoyaron 271,315 empleos en EE.UU. durante el año fiscal 2025. — [NASA, Wed, 09 Dec 2026 18:14:54 +0000](https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/) · oficial.\n\n<a id=\"ev_f5dd3dd824\"></a>\n2. Empresas alertadas para parchear vulnerabilidad en software de Microsoft — El NCSC advierte sobre una vulnerabilidad que podría permitir ejecutar código malicioso remotamente en sistemas con software Microsoft. — [BBC · Tecnología, Wed, 09 Dec 2026 17:57:17 GMT](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_8ae01dcf59\"></a>\n3. Robo de información personal en ciberataque a Hargreaves Lansdown — En incidente en Hargreaves Lansdown se comprometieron números de seguro nacional, nombres y fechas de nacimiento de usuarios. — [BBC · Tecnología, Wed, 09 Dec 2026 17:56:54 GMT](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_6b6961a38f\"></a>\n1. Refinerías estatales suministran la mayoría de combustibles de transporte en Alaska — En Alaska, el mercado de combustibles de transporte está dominado por refinerías locales, con demanda alta de combustible para aviones y diésel para extracción de recursos y transporte marítimo. — [EIA, Wed, 9 Dec 2026  09:00:00 EST](https://www.eia.gov/todayinenergy/detail.php?id=68605) · oficial.\n\n<a id=\"ev_6eb5031e46\"></a>\n2. Temporal en Paraguay deja 11 muertos y 800,000 sin agua potable — Una tormenta en Paraguay causó 11 muertes y dejó 800,000 personas sin acceso a agua potable, con emergencia declarada en la capital y zonas cercanas. — [Al Jazeera, Wed, 09 Dec 2026 17:57:24 +0000](https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss) · medio.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_11955c21f2\"></a>\n1. Comisión Europea propone paquete para fortalecer cadenas de suministro y diversificar economías — La Comisión Europea adoptó el paquete DiversifyEU para aumentar la resiliencia de las cadenas de suministro y reducir dependencias en sectores estratégicos. — [Comisión Europea · Comercio, Wed, 09 Dec 2026 00:00:00 +0100](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720) · oficial.\n\n## 5. Geopolítica\n\n<a id=\"ev_c72be710e5\"></a>\n1. Arrestos en protestas contra centros de datos de IA en Nueva York — Al menos 11 personas fueron arrestadas en una protesta en Nueva York que busca frenar la construcción de centros de datos de inteligencia artificial. — [The Guardian, Wed, 09 Dec 2026 18:04:35 GMT](https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests) · medio.\n\n<a id=\"ev_d2f19792e5\"></a>\n2. Kim Jong-un usa aplicación para recaudar fondos para su flota militar — Las autoridades norcoreanas llaman a la población a donar a través de una aplicación móvil para financiar dos buques de guerra al año. — [El País, Wed, 09 Dec 2026 13:33:56 GMT](https://elpais.com/internacional/2026-12-09/kim-jong-un-recurre-a-donaciones-de-los-norcoreanos-a-traves-de-una-aplicacion-de-telefono-para-financiar-su-flota-militar.html) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_fd070bb3e5\"></a>\n1. Estrategia 'mega backdoor' permite a altos ingresos ahorrar $75,000 en 401(k) en 2027 — Los contribuyentes con altos ingresos pueden aumentar sus ahorros en cuentas Roth 401(k) hasta $75,000 en 2027 usando una estrategia fiscal sofisticada. — [MarketWatch, Wed, 09 Dec 2026 18:21:00 GMT](https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_b92852f489\"></a>\n1. Responsable de derechos humanos de la ONU pide debate honesto y menos tóxico sobre inmigración en Europa — Volker Türk, jefe de derechos humanos de la ONU, demanda un cambio de rumbo y un debate más sincero y menos tóxico en Europa sobre la inmigración. — [RTVE · Mundo, Wed, 09 Dec 2026 13:17:50 GMT](https://www.rtve.es/noticias/20261209/responsable-onu-derechos-humanos-pide-europa-debate-honesto-toxico-inmigracion/17349200.shtml) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Con movimiento — La presión climática se evidencia en eventos extremos y sus impactos sobre recursos y tecnología. La temperatura global en noviembre alcanzó un récord histórico (ev_a32ec15bc0). Los ciclones gemelos en el Océano Índico y la sequía en la Amazonia (ev_9e1381f841, ev_8d68fc7180) junto a inundaciones mortales en Ecuador y Paraguay (ev_40b8031186, ev_6eb5031e46) muestran la intensificación de fenómenos extremos. La refinería de gas de Chevron quemó más gas del previsto, incrementando emisiones (ev_7f...) y la vulnerabilidad cibernética de Microsoft alerta sobre riesgos tecnológicos asociados (ev_f5dd3dd824), relacionando clima, recursos y tecnología. [ev_a32ec15bc0](#ev_a32ec15bc0) [ev_6b6961a38f](#ev_6b6961a38f) [ev_40b8031186](#ev_40b8031186) [ev_f5dd3dd824](#ev_f5dd3dd824) [ev_6eb5031e46](#ev_6eb5031e46) [ev_9e1381f841](#ev_9e1381f841) [ev_8ae01dcf59](#ev_8ae01dcf59) [ev_935fcfdc5a](#ev_935fcfdc5a) [ev_8d68fc7180](#ev_8d68fc7180)\n- Palanca Geopolítica: Con movimiento — El uso del comercio y recursos como palancas geopolíticas se refleja en la propuesta de la Comisión Europea para fortalecer las cadenas y diversificar economías (ev_11955c21f2) y en tensiones geopolíticas como protestas contra centros de datos en NY (ev_c72be710e5) y financiamiento militar norcoreano por app (ev_d2f19792e5). También el impacto en recursos de conflictos y políticas restrictivas (ev_6b6961a38f, ev_6eb5031e46) se manifiesta. [ev_6b6961a38f](#ev_6b6961a38f) [ev_11955c21f2](#ev_11955c21f2) [ev_c72be710e5](#ev_c72be710e5) [ev_6eb5031e46](#ev_6eb5031e46) [ev_d2f19792e5](#ev_d2f19792e5)\n- Flujos de Recursos: Con movimiento — El movimiento de recursos conecta tecnología, cadenas y recursos naturales, evidenciado en el suministro local de combustibles en Alaska (ev_6b6961a38f), paquete europeo para resiliencia de cadenas (ev_11955c21f2) y alertas sobre vulnerabilidades tecnológicas (ev_f5dd3dd824). La demanda de energía para tecnología espacial y extracción (ev_3a6827b4f3, ev_6b6961a38f) refuerza esta dinámica. [ev_3a6827b4f3](#ev_3a6827b4f3) [ev_6b6961a38f](#ev_6b6961a38f) [ev_11955c21f2](#ev_11955c21f2) [ev_f5dd3dd824](#ev_f5dd3dd824) [ev_6eb5031e46](#ev_6eb5031e46) [ev_8ae01dcf59](#ev_8ae01dcf59)\n- Flujos Cibernéticos y de Datos: Con movimiento — Los flujos cibernéticos se evidencian en la interacción entre tecnología, cadenas y geopolítica. Protestas contra centros de datos y vulnerabilidades en software Microsoft (ev_c72be710e5, ev_f5dd3dd824) junto con ataques cibernéticos y robos de datos (ev_8ae01dcf59) muestran la creciente interdependencia e impacto del ciberespacio. [ev_3a6827b4f3](#ev_3a6827b4f3) [ev_11955c21f2](#ev_11955c21f2) [ev_c72be710e5](#ev_c72be710e5) [ev_f5dd3dd824](#ev_f5dd3dd824) [ev_d2f19792e5](#ev_d2f19792e5) [ev_8ae01dcf59](#ev_8ae01dcf59)\n\n### Bucles críticos\n\n- Escasez de Recursos: Con movimiento — La escasez se manifiesta en fenómenos climáticos extremos que afectan recursos y demandan tecnología innovadora. El récord de temperatura, sequías en Amazonia y daños por El Niño (ev_a32ec15bc0, ev_40b8031186, ev_8d68fc7180) presionan recursos y provocan respuestas tecnológicas y riesgos en ciberseguridad (ev_f5dd3dd824, ev_8ae01dcf59). [ev_a32ec15bc0](#ev_a32ec15bc0) [ev_3a6827b4f3](#ev_3a6827b4f3) [ev_6b6961a38f](#ev_6b6961a38f) [ev_40b8031186](#ev_40b8031186) [ev_f5dd3dd824](#ev_f5dd3dd824) [ev_6eb5031e46](#ev_6eb5031e46) [ev_9e1381f841](#ev_9e1381f841) [ev_8ae01dcf59](#ev_8ae01dcf59) [ev_935fcfdc5a](#ev_935fcfdc5a) [ev_8d68fc7180](#ev_8d68fc7180)\n- Armamentización de la Cadena de Suministro: Con movimiento — La armamentización en cadenas se observa en la interacción entre tecnología, cadenas y geopolítica. Protestas en NY contra datos de IA (ev_c72be710e5), control y diversificación europea (ev_11955c21f2), y financiación militar en Corea del Norte vía app (ev_d2f19792e5) ilustran tensiones y estrategias de bloqueo y control en tecnología y recursos. [ev_3a6827b4f3](#ev_3a6827b4f3) [ev_11955c21f2](#ev_11955c21f2) [ev_c72be710e5](#ev_c72be710e5) [ev_f5dd3dd824](#ev_f5dd3dd824) [ev_d2f19792e5](#ev_d2f19792e5) [ev_8ae01dcf59](#ev_8ae01dcf59)\n- Impacto Societal y Financiero: Con movimiento — Impacto societal y financiero relacionado con geopolítica, finanzas y demografía: debate migratorio en Europa (ev_b92852f489), estrategias fiscales en EE.UU. (ev_fd070bb3e5) y financiamiento militar norcoreano (ev_d2f19792e5) evidencian dinámicas complejas entre población, poder y recursos económicos. [ev_c72be710e5](#ev_c72be710e5) [ev_fd070bb3e5](#ev_fd070bb3e5) [ev_b92852f489](#ev_b92852f489) [ev_d2f19792e5](#ev_d2f19792e5)\n\n## Señales a vigilar\n\n- Debates regulatorios y preocupaciones sobre la inteligencia artificial prometen influir en la dinámica tecnológica global. [ev_f5dd3dd824](#ev_f5dd3dd824)\n- Incidentes y tensiones geopolíticas relacionados con tecnología y control de datos continuarán siendo foco de atención. [ev_c72be710e5](#ev_c72be710e5)\n- Fenómenos climáticos como El Niño y sequías en Amazonia seguirán presionando recursos naturales y respuestas tecnológicas. [ev_40b8031186](#ev_40b8031186)\n- Movimientos sociales en torno a la infraestructura tecnológica generarán posibles conflictos y demandas reguladoras futuras. [ev_c72be710e5](#ev_c72be710e5)\n- La propuesta de la UE para fortalecer cadenas de suministro puede reconfigurar dinámicas comerciales y económicas en la región. [ev_11955c21f2](#ev_11955c21f2)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T18:50:53+00:00 |\n| OpenAI | oficial | Con publicaciones admitidas | 1 | 2026-12-09T16:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 10 | 2026-12-09T18:14:54+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T12:00:00+00:00 |\n| EIA | oficial | Con publicaciones admitidas | 1 | 2026-12-09T14:00:00+00:00 |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T00:00:00+00:00 |\n| ONU | oficial | No disponible | 0 | Sin fecha verificable |\n| Reserva Federal | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T21:30:00+00:00 |\n| BCE | oficial | Con publicaciones admitidas | 1 | 2026-12-09T17:30:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T17:43:52+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Con publicaciones admitidas | 2 | 2026-12-09T15:00:00+00:00 |\n| ONU (inglés) | oficial | Con publicaciones admitidas | 5 | 2026-12-09T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Con publicaciones admitidas | 10 | 2026-12-09T17:00:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T12:00:02+00:00 |\n| Meta | oficial | Con publicaciones admitidas | 1 | 2026-12-09T12:00:59+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Con publicaciones admitidas | 1 | 2026-12-09T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T08:00:00+00:00 |\n| NOAA NCEI | oficial | Con publicaciones admitidas | 1 | 2026-12-09T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T18:31:04+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 10 | 2026-12-09T18:14:54+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Con publicaciones admitidas | 1 | 2026-12-08T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Con publicaciones admitidas | 1 | 2026-12-09T15:00:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T04:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T18:20:31+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 18 | 2026-12-09T16:55:04+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 11 | 2026-12-09T17:36:20+00:00 |\n| CNN | medio | Con publicaciones admitidas | 92 | 2026-12-09T18:30:15.414000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 17 | 2026-12-09T18:11:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-09T18:16:25+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 35 | 2026-12-09T18:14:41+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-09T18:02:35+00:00 |\n| El País | medio | Con publicaciones admitidas | 11 | 2026-12-09T18:08:36+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 30 | 2026-12-09T18:31:49+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 17 | 2026-12-09T18:46:48+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-09T18:21:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 7 | 2026-12-09T18:00:04+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 9 | 2026-12-09T17:57:17+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 17 | 2026-12-09T17:57:17+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-09\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Alaska\", \"Asunción\", \"Corea del Norte\", \"Ecuador\", \"Estados Unidos\", \"Europa\", \"Nueva York\", \"Océano Índico\", \"Paraguay\", \"Unión Europea\", \"cuenca amazónica\"]\npaises: [\"Brasil\", \"Corea del Norte\", \"Ecuador\", \"Estados Unidos\", \"Europa\", \"Paraguay\", \"Reino Unido\", \"Unión Europea\"]\nentidades: [\"Comisión Europea\", \"Hargreaves Lansdown\", \"InfluenceMap\", \"NASA\", \"NCSC\", \"NOAA NCEI\", \"ONU\", \"Presidencia de Paraguay\", \"Secretaría de Gestión de Riesgo de Ecuador\"]\ntemas: [\"Amazonia\", \"El Niño\", \"IA\", \"agua potable\", \"ahorros\", \"cadenas de suministro\", \"ciberataques\", \"ciberseguridad\", \"ciclones tropicales\", \"combustibles\", \"combustibles fósiles\", \"derechos humanos\", \"economía\", \"emisiones de carbono\", \"empleo\", \"energía\", \"financiamiento militar\", \"finanzas personales\", \"impuestos\", \"inmigración\", \"inundaciones\", \"protección de datos\", \"protestas\", \"resiliencia económica\", \"récord climático\", \"sequía\", \"tecnología\", \"tecnología espacial\", \"temperatura global\", \"tormentas\", \"vulnerabilidad\"]\nbucles_activos: [\"Escasez de Recursos\", \"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-09T18:32:26.119653+00:00\"\ninicio_ventana: \"2026-12-08T18:32:26.119653+00:00\"\nestado: \"completo\"\n```\n",
   "nexo": {
     "flujos": {
       "Presión Climática": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "La presión climática se evidencia en eventos extremos y sus impactos sobre recursos y tecnología. La temperatura global en noviembre alcanzó un récord histórico (ev_a32ec15bc0). Los ciclones gemelos en el Océano Índico y la sequía en la Amazonia (ev_9e1381f841, ev_8d68fc7180) junto a inundaciones mortales en Ecuador y Paraguay (ev_40b8031186, ev_6eb5031e46) muestran la intensificación de fenómenos extremos. La refinería de gas de Chevron quemó más gas del previsto, incrementando emisiones (ev_7f...) y la vulnerabilidad cibernética de Microsoft alerta sobre riesgos tecnológicos asociados (ev_f5dd3dd824), relacionando clima, recursos y tecnología.",
+        "hechos": [
+          "ev_a32ec15bc0",
+          "ev_6b6961a38f",
+          "ev_40b8031186",
+          "ev_f5dd3dd824",
+          "ev_6eb5031e46",
+          "ev_9e1381f841",
+          "ev_8ae01dcf59",
+          "ev_935fcfdc5a",
+          "ev_8d68fc7180"
+        ]
       },
       "Palanca Geopolítica": {
         "estado": "Con movimiento",
-        "texto": "Las tensiones políticas en Estados Unidos, reflejadas en la amenaza de Trump de retirar tropas y ayuda a Ucrania (geopolítica), impactan las cadenas comerciales de la UE (OMC) y el mercado energético de Arizona, evidenciando uso del comercio y recursos como palancas políticas.",
+        "texto": "El uso del comercio y recursos como palancas geopolíticas se refleja en la propuesta de la Comisión Europea para fortalecer las cadenas y diversificar economías (ev_11955c21f2) y en tensiones geopolíticas como protestas contra centros de datos en NY (ev_c72be710e5) y financiamiento militar norcoreano por app (ev_d2f19792e5). También el impacto en recursos de conflictos y políticas restrictivas (ev_6b6961a38f, ev_6eb5031e46) se manifiesta.",
         "hechos": [
-          "ev_2c2551e145",
-          "ev_e9980d0912",
-          "ev_93cf206c72"
+          "ev_6b6961a38f",
+          "ev_11955c21f2",
+          "ev_c72be710e5",
+          "ev_6eb5031e46",
+          "ev_d2f19792e5"
         ]
       },
       "Flujos de Recursos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "El movimiento de recursos conecta tecnología, cadenas y recursos naturales, evidenciado en el suministro local de combustibles en Alaska (ev_6b6961a38f), paquete europeo para resiliencia de cadenas (ev_11955c21f2) y alertas sobre vulnerabilidades tecnológicas (ev_f5dd3dd824). La demanda de energía para tecnología espacial y extracción (ev_3a6827b4f3, ev_6b6961a38f) refuerza esta dinámica.",
+        "hechos": [
+          "ev_3a6827b4f3",
+          "ev_6b6961a38f",
+          "ev_11955c21f2",
+          "ev_f5dd3dd824",
+          "ev_6eb5031e46",
+          "ev_8ae01dcf59"
+        ]
       },
       "Flujos Cibernéticos y de Datos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "Los flujos cibernéticos se evidencian en la interacción entre tecnología, cadenas y geopolítica. Protestas contra centros de datos y vulnerabilidades en software Microsoft (ev_c72be710e5, ev_f5dd3dd824) junto con ataques cibernéticos y robos de datos (ev_8ae01dcf59) muestran la creciente interdependencia e impacto del ciberespacio.",
+        "hechos": [
+          "ev_3a6827b4f3",
+          "ev_11955c21f2",
+          "ev_c72be710e5",
+          "ev_f5dd3dd824",
+          "ev_d2f19792e5",
+          "ev_8ae01dcf59"
+        ]
       }
     },
     "bucles": {
       "Escasez de Recursos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "La escasez se manifiesta en fenómenos climáticos extremos que afectan recursos y demandan tecnología innovadora. El récord de temperatura, sequías en Amazonia y daños por El Niño (ev_a32ec15bc0, ev_40b8031186, ev_8d68fc7180) presionan recursos y provocan respuestas tecnológicas y riesgos en ciberseguridad (ev_f5dd3dd824, ev_8ae01dcf59).",
+        "hechos": [
+          "ev_a32ec15bc0",
+          "ev_3a6827b4f3",
+          "ev_6b6961a38f",
+          "ev_40b8031186",
+          "ev_f5dd3dd824",
+          "ev_6eb5031e46",
+          "ev_9e1381f841",
+          "ev_8ae01dcf59",
+          "ev_935fcfdc5a",
+          "ev_8d68fc7180"
+        ]
       },
       "Armamentización de la Cadena de Suministro": {
         "estado": "Con movimiento",
-        "texto": "Las tensiones políticas (geopolítica) y la revisión de las políticas comerciales de la UE (cadenas) se entrelazan con la urgencia regulatoria de sistemas de IA (tecnología), mostrando un escenario complejo de control y disputa sobre cadenas y tecnologías.",
+        "texto": "La armamentización en cadenas se observa en la interacción entre tecnología, cadenas y geopolítica. Protestas en NY contra datos de IA (ev_c72be710e5), control y diversificación europea (ev_11955c21f2), y financiación militar en Corea del Norte vía app (ev_d2f19792e5) ilustran tensiones y estrategias de bloqueo y control en tecnología y recursos.",
         "hechos": [
-          "ev_fca7cb3670",
-          "ev_e9980d0912",
-          "ev_93cf206c72",
-          "ev_fb92299ef3"
+          "ev_3a6827b4f3",
+          "ev_11955c21f2",
+          "ev_c72be710e5",
+          "ev_f5dd3dd824",
+          "ev_d2f19792e5",
+          "ev_8ae01dcf59"
         ]
       },
       "Impacto Societal y Financiero": {
         "estado": "Con movimiento",
-        "texto": "Las amenazas de retiro de ayuda militar a Ucrania y tropas (geopolítica) coinciden con advertencias financieras sobre inversiones en IA y el ascenso de líderes antiinmigración en Alemania (demografía), combinando factores de migración, finanzas e influencias políticas.",
+        "texto": "Impacto societal y financiero relacionado con geopolítica, finanzas y demografía: debate migratorio en Europa (ev_b92852f489), estrategias fiscales en EE.UU. (ev_fd070bb3e5) y financiamiento militar norcoreano (ev_d2f19792e5) evidencian dinámicas complejas entre población, poder y recursos económicos.",
         "hechos": [
-          "ev_93cf206c72",
-          "ev_02eeef86ac",
-          "ev_7662eb6970"
+          "ev_c72be710e5",
+          "ev_fd070bb3e5",
+          "ev_b92852f489",
+          "ev_d2f19792e5"
         ]
       }
     },
     "senales": [
       {
-        "texto": "Temores por falta de control efectivo y regulación urgente en inteligencia artificial, que podría impactar sectores tecnológicos y sociales.",
+        "texto": "Debates regulatorios y preocupaciones sobre la inteligencia artificial prometen influir en la dinámica tecnológica global.",
         "hechos": [
-          "ev_fca7cb3670"
+          "ev_f5dd3dd824"
         ]
       },
       {
-        "texto": "La posible retirada de tropas y recortes en ayuda a Ucrania podría alterar la estabilidad geopolítica y las cadenas de suministro.",
+        "texto": "Incidentes y tensiones geopolíticas relacionados con tecnología y control de datos continuarán siendo foco de atención.",
         "hechos": [
-          "ev_93cf206c72"
+          "ev_c72be710e5"
         ]
       },
       {
-        "texto": "Dependencia energética de Estados Unidos en entregas interestatales debido a falta de refinerías locales, afectando la seguridad del suministro.",
+        "texto": "Fenómenos climáticos como El Niño y sequías en Amazonia seguirán presionando recursos naturales y respuestas tecnológicas.",
         "hechos": [
-          "ev_2c2551e145"
+          "ev_40b8031186"
         ]
       },
       {
-        "texto": "Colaboración entre plataformas digitales y autoridades regulatorias para combatir estafas, reflejando mayor integración tecnológica con políticas de seguridad.",
+        "texto": "Movimientos sociales en torno a la infraestructura tecnológica generarán posibles conflictos y demandas reguladoras futuras.",
         "hechos": [
-          "ev_fb92299ef3"
+          "ev_c72be710e5"
         ]
       },
       {
-        "texto": "Revisión de políticas comerciales de la Unión Europea puede anticipar ajustes en mercados globales y alianzas estratégicas.",
+        "texto": "La propuesta de la UE para fortalecer cadenas de suministro puede reconfigurar dinámicas comerciales y económicas en la región.",
         "hechos": [
-          "ev_e9980d0912"
+          "ev_11955c21f2"
         ]
       }
     ],
     "correcciones": [],
     "resumen": [
-      "- La seguridad de la IA necesita acción audaz inmediata para proteger al público ([Microsoft](#ev_fca7cb3670))",
-      "- Trump amenaza con retirar tropas en el extranjero y recortar ayuda a Ucrania si el gobierno se cierra ([CNBC](#ev_93cf206c72))",
-      "- Presidente de OpenAI recomienda cautela en inversiones a largo plazo en la era de la IA ([MarketWatch](#ev_02eeef86ac))",
-      "- Inundaciones a lo largo del río Saint Johns en Florida ([NASA](#ev_e76ca2caf2))",
-      "- Ulrich Siegmund lleva a la AfD al poder regional en Alemania con discurso antiinmigración ([France 24](#ev_7662eb6970))"
+      "- Temperatura global en noviembre de 2026 marca récord histórico ([NOAA NCEI](#ev_a32ec15bc0))",
+      "- Misiones de NASA generan $73.7 mil millones para la economía de EE. UU. en 2025 ([NASA](#ev_3a6827b4f3))",
+      "- Temporal en Paraguay deja 11 muertos y 800,000 sin agua potable ([Al Jazeera](#ev_6eb5031e46))",
+      "- Comisión Europea propone paquete para fortalecer cadenas de suministro y diversificar economías ([Comisión Europea · Comercio](#ev_11955c21f2))",
+      "- Arrestos en protestas contra centros de datos de IA en Nueva York ([The Guardian](#ev_c72be710e5))"
     ]
   },
   "cobertura": {
@@ -454,11 +765,11 @@
     },
     "openai": {
       "ok": true,
-      "piezas": 1448,
+      "piezas": 1451,
       "fuente": "OpenAI",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-08T05:00:00+00:00",
+      "ultima_publicacion": "2026-12-09T16:00:00+00:00",
       "recientes": 1
     },
     "nasa": {
@@ -467,7 +778,7 @@
       "fuente": "NASA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-08T08:16:43+00:00",
+      "ultima_publicacion": "2026-12-09T18:14:54+00:00",
       "recientes": 10
     },
     "cisa": {
@@ -476,16 +787,16 @@
       "fuente": "CISA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-07T12:00:00+00:00",
+      "ultima_publicacion": "2026-12-08T12:00:00+00:00",
       "recientes": 0
     },
     "eia": {
       "ok": true,
-      "piezas": 17,
+      "piezas": 18,
       "fuente": "EIA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-08T14:00:00+00:00",
+      "ultima_publicacion": "2026-12-09T14:00:00+00:00",
       "recientes": 1
     },
     "fao": {
@@ -504,15 +815,15 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-08T00:00:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "un": {
-      "ok": true,
-      "piezas": 30,
+      "ok": false,
+      "piezas": 0,
       "fuente": "ONU",
       "tipo": "oficial",
-      "error": "",
-      "ultima_publicacion": "2026-12-07T12:00:00+00:00",
+      "error": "not well-formed (invalid token): line 1, column 0",
+      "ultima_publicacion": null,
       "recientes": 0
     },
     "fed": {
@@ -530,7 +841,7 @@
       "fuente": "BCE",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-08T07:30:00+00:00",
+      "ultima_publicacion": "2026-12-09T17:30:00+00:00",
       "recientes": 1
     },
     "imf": {
@@ -567,7 +878,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-07T17:43:52+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "fsb": {
       "ok": true,
@@ -575,8 +886,8 @@
       "fuente": "Consejo de Estabilidad Financiera",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-03T08:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-09T15:00:00+00:00",
+      "recientes": 2
     },
     "un-en": {
       "ok": true,
@@ -584,8 +895,8 @@
       "fuente": "ONU (inglés)",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-08T12:00:00+00:00",
-      "recientes": 4
+      "ultima_publicacion": "2026-12-09T12:00:00+00:00",
+      "recientes": 5
     },
     "consilium": {
       "ok": true,
@@ -602,8 +913,8 @@
       "fuente": "Google",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-07T18:00:00+00:00",
-      "recientes": 3
+      "ultima_publicacion": "2026-12-09T17:00:00+00:00",
+      "recientes": 10
     },
     "microsoft": {
       "ok": true,
@@ -612,7 +923,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-08T12:00:02+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "meta": {
       "ok": true,
@@ -620,8 +931,8 @@
       "fuente": "Meta",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-08T13:19:35+00:00",
-      "recientes": 5
+      "ultima_publicacion": "2026-12-09T12:00:59+00:00",
+      "recientes": 1
     },
     "apple": {
       "ok": true,
@@ -638,7 +949,7 @@
       "fuente": "NIST",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-08T12:00:00+00:00",
+      "ultima_publicacion": "2026-12-09T12:00:00+00:00",
       "recientes": 1
     },
     "esa": {
@@ -648,7 +959,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-08T08:00:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "noaa-ncei": {
       "ok": true,
@@ -656,8 +967,8 @@
       "fuente": "NOAA NCEI",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-12T16:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-09T16:00:00+00:00",
+      "recientes": 1
     },
     "noaa-nhc": {
       "ok": true,
@@ -665,7 +976,7 @@
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-08T16:00:17+00:00",
+      "ultima_publicacion": "2026-12-09T18:31:04+00:00",
       "recientes": 0
     },
     "nasa-releases": {
@@ -674,16 +985,16 @@
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-08T08:16:43+00:00",
+      "ultima_publicacion": "2026-12-09T18:14:54+00:00",
       "recientes": 10
     },
     "usda": {
       "ok": true,
-      "piezas": 393,
+      "piezas": 394,
       "fuente": "USDA · Estadísticas Agrícolas (NASS)",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-01T05:00:00+00:00",
+      "ultima_publicacion": "2026-12-08T05:00:00+00:00",
       "recientes": 0
     },
     "ec-trade": {
@@ -692,7 +1003,7 @@
       "fuente": "Comisión Europea · Comercio",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-07T23:00:00+00:00",
+      "ultima_publicacion": "2026-12-08T23:00:00+00:00",
       "recientes": 1
     },
     "bis": {
@@ -702,7 +1013,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-08T00:00:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "boe": {
       "ok": true,
@@ -710,16 +1021,16 @@
       "fuente": "Banco de Inglaterra",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-07T08:30:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-09T15:00:00+00:00",
+      "recientes": 1
     },
     "boj": {
       "ok": true,
-      "piezas": 42,
+      "piezas": 44,
       "fuente": "Banco de Japón",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-08T01:00:00+00:00",
+      "ultima_publicacion": "2026-12-09T04:00:00+00:00",
       "recientes": 0
     },
     "census": {
@@ -728,17 +1039,17 @@
       "fuente": "Oficina del Censo de EE. UU.",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-11-19T15:01:36+00:00",
+      "ultima_publicacion": "2026-12-07T18:20:31+00:00",
       "recientes": 0
     },
     "bbc-world": {
       "ok": true,
-      "piezas": 27,
+      "piezas": 35,
       "fuente": "BBC News",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T15:59:24+00:00",
-      "recientes": 21
+      "ultima_publicacion": "2026-12-09T16:55:04+00:00",
+      "recientes": 18
     },
     "bbc-mundo": {
       "ok": true,
@@ -746,26 +1057,26 @@
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T14:19:33+00:00",
-      "recientes": 12
+      "ultima_publicacion": "2026-12-09T17:36:20+00:00",
+      "recientes": 11
     },
     "cnn": {
       "ok": true,
-      "piezas": 173,
+      "piezas": 214,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T15:57:02.661000+00:00",
-      "recientes": 87
+      "ultima_publicacion": "2026-12-09T18:30:15.414000+00:00",
+      "recientes": 92
     },
     "dw-es": {
       "ok": true,
-      "piezas": 22,
+      "piezas": 31,
       "fuente": "Deutsche Welle",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T13:10:00+00:00",
-      "recientes": 15
+      "ultima_publicacion": "2026-12-09T18:11:00+00:00",
+      "recientes": 17
     },
     "france24": {
       "ok": true,
@@ -773,7 +1084,7 @@
       "fuente": "France 24",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T15:59:14+00:00",
+      "ultima_publicacion": "2026-12-09T18:16:25+00:00",
       "recientes": 24
     },
     "guardian": {
@@ -782,8 +1093,8 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T15:49:00+00:00",
-      "recientes": 32
+      "ultima_publicacion": "2026-12-09T18:14:41+00:00",
+      "recientes": 35
     },
     "aljazeera": {
       "ok": true,
@@ -791,17 +1102,17 @@
       "fuente": "Al Jazeera",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T15:25:05+00:00",
+      "ultima_publicacion": "2026-12-09T18:02:35+00:00",
       "recientes": 25
     },
     "elpais": {
       "ok": true,
-      "piezas": 23,
+      "piezas": 22,
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T14:15:42+00:00",
-      "recientes": 9
+      "ultima_publicacion": "2026-12-09T18:08:36+00:00",
+      "recientes": 11
     },
     "cnbc": {
       "ok": true,
@@ -809,8 +1120,8 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T15:48:48+00:00",
-      "recientes": 28
+      "ultima_publicacion": "2026-12-09T18:31:49+00:00",
+      "recientes": 30
     },
     "reuters": {
       "ok": false,
@@ -836,8 +1147,8 @@
       "fuente": "RTVE · Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T14:58:49+00:00",
-      "recientes": 14
+      "ultima_publicacion": "2026-12-09T18:46:48+00:00",
+      "recientes": 17
     },
     "efe": {
       "ok": false,
@@ -854,7 +1165,7 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T15:54:00+00:00",
+      "ultima_publicacion": "2026-12-09T18:21:00+00:00",
       "recientes": 10
     },
     "guardian-environment": {
@@ -863,26 +1174,26 @@
       "fuente": "The Guardian · Medio ambiente",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T14:43:44+00:00",
-      "recientes": 10
+      "ultima_publicacion": "2026-12-09T18:00:04+00:00",
+      "recientes": 7
     },
     "bbc-tech": {
       "ok": true,
-      "piezas": 21,
+      "piezas": 20,
       "fuente": "BBC · Tecnología",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T11:35:44+00:00",
-      "recientes": 5
+      "ultima_publicacion": "2026-12-09T17:57:17+00:00",
+      "recientes": 9
     },
     "bbc-business": {
       "ok": true,
-      "piezas": 46,
+      "piezas": 48,
       "fuente": "BBC · Economía",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-08T15:47:05+00:00",
-      "recientes": 14
+      "ultima_publicacion": "2026-12-09T17:57:17+00:00",
+      "recientes": 17
     }
   }
 }

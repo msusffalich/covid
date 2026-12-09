@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-08
-nodos: 16
+actualizado: 2026-12-09
+nodos: 15
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-08. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-09. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Rusia y Ucrania ha escalado en diversos frentes, con ataques rusos continuos en Kiev y la extensión de enfrentamientos a áreas como Libia y el golfo de Finlandia. Aunque Ucrania reporta avances y que Rusia está en su momento más débil, las tensiones internacionales aumentan con incidentes que involucran a terceros países como Polonia, Estonia y Reino Unido. Paralelamente, las divisiones políticas internas en la UE y en Estados Unidos amenazan la continuidad de la ayuda militar a Ucrania, mientras la guerra ha provocado graves pérdidas humanas y riesgos ambientales.
+Durante las últimas semanas, el conflicto entre Rusia y Ucrania ha experimentado una escalada significativa, con ataques reiterados de Rusia en Kiev y en otras zonas estratégicas como el estrecho de Kerch, mientras Ucrania amplía sus operaciones ofensivas, incluso más allá de su territorio, como en Libia. Paralelamente, se han reportado grandes pérdidas humanas en Rusia y una creciente tensión internacional, con episodios que incluyen ataques rusos en suelo aliado como Polonia y acusaciones de movimientos militares desde países como Estonia. Al mismo tiempo, factores políticos externos, especialmente en Occidente, influyen en el apoyo militar a Ucrania ante posibles recortes y desacuerdos presupuestarios.
 
 ## Trend summary (EN)
-In recent weeks, the Russia-Ukraine conflict has intensified on multiple fronts, with ongoing Russian attacks in Kyiv and the conflict extending to areas such as Libya and the Gulf of Finland. Although Ukraine reports progress and Russia being at its weakest point, international tensions are rising with incidents involving third countries like Poland, Estonia, and the United Kingdom. Concurrently, internal political divisions within the EU and the US threaten the continuation of military aid to Ukraine, while the war has caused significant human losses and environmental risks.
+In recent weeks, the conflict between Russia and Ukraine has significantly escalated, with repeated Russian attacks in Kiev and strategic areas like the Kerch Strait, while Ukraine extends offensive actions beyond its borders, including in Libya. At the same time, substantial Russian casualties have been reported alongside increasing international tensions, such as Russian strikes on allied territory like Poland and accusations involving military activities from countries like Estonia. Concurrently, external political factors, especially in the West, are impacting military support for Ukraine amid potential aid cuts and budget disagreements.
 
 > [!note] Estado actual
-> La situación más reciente muestra que Estados Unidos condiciona la ayuda a Ucrania a acuerdos presupuestarios, mientras que los ataques rusos continúan afectando zonas civiles y hay crecientes tensiones internacionales implicando países vecinos.
+> El estado más reciente muestra amenazas de Estados Unidos de retirar tropas y recortar ayuda a Ucrania si no se aprueba un acuerdo presupuestario.
 
-## Nodos recientes (16 en la ventana)
+## Nodos recientes (15 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-08 | 80 | K1 | Trump amenaza con retirar tropas en el extranjero y recortar ayu |

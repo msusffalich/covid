@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-08
+actualizado: 2026-12-09
 nodos: 8
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-08. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-09. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, la situación en Gaza y Oriente Medio ha escalado en violencia y tensión, destacándose el asesinato del jefe militar de Hamas por parte de las Fuerzas de Defensa Israelíes y múltiples ataques y vandalizaciones en Cisjordania por colonos israelíes. Paralelamente, en Israel persisten los intentos fallidos por formar un gobierno de unidad nacional, con negociaciones entre Eisenkot y Netanyahu sin acuerdos concluyentes, mientras que la región también enfrenta afectaciones ambientales vinculadas al conflicto en Irán y tensiones territoriales adicionales como el rechazo a la solicitud argentina sobre las Malvinas.
+Durante este periodo, la situación en Gaza y Oriente Medio ha escalado con un foco en la violencia protagonizada por grupos armados y colonos israelíes. Hubo un asesinato clave de un líder militar de Hamas, junto con ataques de colonos a propiedades palestinas en Cisjordania. Paralelamente, en Israel persisten las dificultades para formar un gobierno de unidad nacional, reflejando una compleja dinámica política interna.
 
 ## Trend summary (EN)
-In recent weeks, the situation in Gaza and the Middle East has escalated in violence and tension, highlighted by the assassination of Hamas' military leader by Israeli Defense Forces and multiple attacks and vandalism in the West Bank by Israeli settlers. Meanwhile, Israel continues unsuccessful attempts to form a national unity government, with negotiations between Eisenkot and Netanyahu yielding no agreements, as the region also faces environmental impacts related to the conflict in Iran and additional territorial tensions such as the rejection of Argentina's request regarding the Falklands.
+During this period, the situation in Gaza and the Middle East escalated focusing on violence involving armed groups and Israeli settlers. A key Hamas military leader was killed, alongside settler attacks on Palestinian properties in the West Bank. Meanwhile, Israel continues to face challenges in forming a national unity government, highlighting a complex internal political dynamic.
 
 > [!note] Estado actual
-> El estado más reciente refleja un aumento en las hostilidades con la muerte del jefe militar de Hamas y persistentes ataques en Cisjordania, mientras que la política israelí continúa sin formar un gobierno estable.
+> El estado más reciente es el asesinato del jefe militar de Hamas en Gaza en un ataque nocturno llevado a cabo por las Fuerzas de Defensa Israelíes.
 
 ## Nodos recientes (8 en la ventana)
 | Fecha | Impacto | K | Nodo |
