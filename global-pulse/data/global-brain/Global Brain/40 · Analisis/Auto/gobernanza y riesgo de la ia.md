@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-09
+actualizado: 2026-12-10
 nodos: 17
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-09. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-10. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, la gobernanza y riesgos asociados a la inteligencia artificial han ganado protagonismo con advertencias sobre amenazas cibernéticas y de extinción humana, así como con manifestaciones populares en contra de la expansión de infraestructuras para IA. Paralelamente, se observan tensiones legales entre grandes empresas del sector, avances tecnológicos significativos en despliegue y seguridad de IA, y debates sobre regulación y desarrollo responsable, mientras los gobiernos autorizan iniciativas que podrían acelerar el crecimiento de la IA, pero generan preocupaciones éticas y ambientales.
+Durante este periodo, la gobernanza y el riesgo de la inteligencia artificial han cobrado gran relevancia mundial, evidenciando tensiones entre avances tecnológicos y preocupaciones regulatorias, de seguridad y éticas. Se observa un aumento en las protestas contra infraestructuras de IA, advertencias sobre amenazas globales como armas basadas en IA, y también decisiones empresariales y gubernamentales que reflejan incertidumbre y necesidad de regulación. El desarrollo acelerado de la IA está generando desafíos en seguridad, inversión y impacto social, con actores clave instando a la precaución y equilibrio en el progreso tecnológico.
 
 ## Trend summary (EN)
-During this period, governance and risks related to artificial intelligence have become prominent with warnings about cyber and existential threats, alongside public protests opposing the expansion of AI infrastructure. Concurrently, legal tensions among major companies arise, significant technological advances in AI deployment and security occur, and debates on regulation and responsible development continue, as governments approve initiatives that may accelerate AI growth but raise ethical and environmental concerns.
+Over this period, governance and risk related to artificial intelligence have gained significant global attention, revealing tensions between technological advancements and regulatory, security, and ethical concerns. There is an increase in protests against AI infrastructures, warnings about global threats such as AI-based weapons, as well as business and government decisions reflecting uncertainty and the need for regulation. The rapid development of AI is creating challenges in security, investment, and social impact, with key stakeholders urging caution and balance in technological progress.
 
 > [!note] Estado actual
-> En la fecha más reciente, se arrestó a al menos 11 personas en Nueva York durante protestas contra la construcción de centros de datos de IA.
+> Recientemente, en Nueva York, al menos 11 personas fueron arrestadas durante protestas para detener la construcción de centros de datos de IA, reflejando las crecientes tensiones sociales en torno a estas infraestructuras.
 
 ## Nodos recientes (17 en la ventana)
 | Fecha | Impacto | K | Nodo |

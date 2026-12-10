@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-09
-nodos: 38
+actualizado: 2026-12-10
+nodos: 39
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-09. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-10. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante los días recientes, el impacto climático muestra una tendencia preocupante de aumento en eventos extremos y emisiones contaminantes. Las emisiones globales de carbono de compañías fósiles alcanzaron un récord histórico en 2025, mientras fenómenos naturales como El Niño intensifican eventos extremos como inundaciones en Ecuador y sequías en la Amazonia brasileña. Además, diferentes regiones del mundo reportan olas de calor, inundaciones y riesgos elevados de incendios forestales, evidenciando una creciente presión sobre los ecosistemas y comunidades vulnerables.
+En el periodo se observa un aumento significativo en eventos climáticos extremos como olas de calor, sequías e inundaciones en diversas regiones del mundo, exacerbados por fenómenos como El Niño y las elevadas emisiones de carbono. Las consecuencias incluyen pérdidas agrícolas severas y un creciente riesgo de incendios, mientras se intensifican esfuerzos internacionales por monitorear y mitigar estos efectos a través de datos satelitales y apoyo técnico. La tendencia apunta hacia una mayor vulnerabilidad climática global si no se reduce rápidamente la huella de carbono de las actividades humanas.
 
 ## Trend summary (EN)
-In recent days, the climate impact shows a concerning trend of increasing extreme events and pollutant emissions. Global carbon emissions from fossil companies hit a historic record in 2025, while natural phenomena like El Niño intensify extreme events such as floods in Ecuador and droughts in the Brazilian Amazon. Additionally, various regions worldwide are reporting heatwaves, floods, and elevated wildfire risks, reflecting growing pressure on ecosystems and vulnerable communities.
+During this period, there is a marked rise in extreme climate events such as heatwaves, droughts, and floods across various regions worldwide, intensified by phenomena like El Niño and elevated carbon emissions. Consequences include severe agricultural losses and increased fire risks, alongside growing international efforts to monitor and mitigate these effects via satellite data and technical support. The trend points toward increasing global climate vulnerability unless human carbon footprints are swiftly reduced.
 
 > [!note] Estado actual
-> Las inundaciones provocadas por el fenómeno El Niño en Ecuador han dejado al menos 47 muertos, siendo el evento climático más reciente y de mayor impacto.
+> Las recientes inundaciones en Ecuador causadas por El Niño, junto con récords de calor y sequía en el Reino Unido y Australia, reflejan el agravamiento de las crisis climáticas en distintas regiones.
 
-## Nodos recientes (38 en la ventana)
+## Nodos recientes (39 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-10 | 80 | K1 | El Reino Unido sufre la peor cosecha tras récord de calor y sequ |
+| 2026-12-10 | 65 | K2 | La FAO pone 60 años de datos hídricos y monitoreo satelital en m |
 | 2026-12-09 | 90 | K1 | Emisiones globales de carbono de compañías fósiles alcanzan réco |
 | 2026-12-09 | 85 | K1 | Inundaciones causadas por El Niño en Ecuador dejan al menos 47 m |
 | 2026-12-09 | 75 | K1 | Sequía dificulta acceso a recursos para comunidades amazónicas e |
@@ -34,7 +36,5 @@ In recent days, the climate impact shows a concerning trend of increasing extrem
 | 2026-12-06 | 70 | K1 | Las olas de calor se intensifican en Queensland y Australia Occi |
 | 2026-12-05 | 70 | K1 | Aumento de llamadas por inundaciones en Inglaterra en una década |
 | 2026-12-04 | 75 | K1 | Lluvias récord en California causan inundaciones y deslizamiento |
-| 2026-12-03 | 60 | K1 | NOAA avanza en la detección futura de incendios forestales |
-| 2026-12-03 | 30 | K1 | Temporada de huracanes en el Atlántico finalizó el 30 de noviemb |
 
 [[Global Brain — Inicio|← Inicio]]
