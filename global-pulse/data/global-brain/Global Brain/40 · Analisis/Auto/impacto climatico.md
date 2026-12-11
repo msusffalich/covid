@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-10
+actualizado: 2026-12-11
 nodos: 39
 origen: global-pulse
 ---
@@ -10,20 +10,21 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-10. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-11. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-En el periodo se observa un aumento significativo en eventos climáticos extremos como olas de calor, sequías e inundaciones en diversas regiones del mundo, exacerbados por fenómenos como El Niño y las elevadas emisiones de carbono. Las consecuencias incluyen pérdidas agrícolas severas y un creciente riesgo de incendios, mientras se intensifican esfuerzos internacionales por monitorear y mitigar estos efectos a través de datos satelitales y apoyo técnico. La tendencia apunta hacia una mayor vulnerabilidad climática global si no se reduce rápidamente la huella de carbono de las actividades humanas.
+Durante el periodo analizado, el impacto climático ha mostrado una intensificación significativa con eventos extremos como récords de emisión de carbono, olas de calor, sequías prolongadas e inundaciones mortales vinculadas al fenómeno de El Niño en diversas regiones. Las consecuencias abarcan desde desastres naturales en Maldivas y Ecuador hasta severas pérdidas agrícolas en el Reino Unido, junto con esfuerzos internacionales para mejorar el acceso a datos hídricos y monitoreo. En general, el panorama refleja un agravamiento global de las condiciones climáticas y un aumento de los riesgos asociados al cambio climático.
 
 ## Trend summary (EN)
-During this period, there is a marked rise in extreme climate events such as heatwaves, droughts, and floods across various regions worldwide, intensified by phenomena like El Niño and elevated carbon emissions. Consequences include severe agricultural losses and increased fire risks, alongside growing international efforts to monitor and mitigate these effects via satellite data and technical support. The trend points toward increasing global climate vulnerability unless human carbon footprints are swiftly reduced.
+During the analyzed period, the climate impact has shown significant intensification with extreme events such as record carbon emissions, heatwaves, prolonged droughts, and deadly floods linked to the El Niño phenomenon across various regions. Consequences range from natural disasters in the Maldives and Ecuador to severe agricultural losses in the United Kingdom, alongside international efforts to enhance access to water data and monitoring. Overall, the outlook reflects a global worsening of climatic conditions and increasing risks associated with climate change.
 
 > [!note] Estado actual
-> Las recientes inundaciones en Ecuador causadas por El Niño, junto con récords de calor y sequía en el Reino Unido y Australia, reflejan el agravamiento de las crisis climáticas en distintas regiones.
+> El estado más reciente indica que Maldivas está en estado de desastre nacional debido al ciclón Kaani, reflejando la gravedad actual de los eventos climáticos extremos.
 
 ## Nodos recientes (39 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-11 | 75 | K1 | Ciclón azota Maldivas tras provocar inundaciones en Sri Lanka |
 | 2026-12-10 | 80 | K1 | El Reino Unido sufre la peor cosecha tras récord de calor y sequ |
 | 2026-12-10 | 65 | K2 | La FAO pone 60 años de datos hídricos y monitoreo satelital en m |
 | 2026-12-09 | 90 | K1 | Emisiones globales de carbono de compañías fósiles alcanzan réco |
@@ -35,6 +36,5 @@ During this period, there is a marked rise in extreme climate events such as hea
 | 2026-12-06 | 85 | K1 | 38 muertos desde agosto: inundaciones por el fenómeno El Niño si |
 | 2026-12-06 | 70 | K1 | Las olas de calor se intensifican en Queensland y Australia Occi |
 | 2026-12-05 | 70 | K1 | Aumento de llamadas por inundaciones en Inglaterra en una década |
-| 2026-12-04 | 75 | K1 | Lluvias récord en California causan inundaciones y deslizamiento |
 
 [[Global Brain — Inicio|← Inicio]]

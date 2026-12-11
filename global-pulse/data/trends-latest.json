@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generado": "2026-12-10T20:23:09.850320+00:00",
+    "generado": "2026-12-11T21:32:53.510687+00:00",
     "ventana_dias": 21,
     "motor": "api",
     "modo": "live"
@@ -13,15 +13,15 @@
         "en": "Iran vs. USA"
       },
       "color": "#E4634F",
-      "n_nodos": 10,
-      "ultima_fecha": "2026-12-07",
+      "n_nodos": 11,
+      "ultima_fecha": "2026-12-11",
       "resumen": {
-        "es": "Durante el periodo analizado, el conflicto entre Irán y EE.UU. ha escalado con incidentes militares significativos, incluyendo ataques con drones, derribo de un jet por fuego amigo y la utilización de tecnología avanzada como chips Nvidia en satélites iraníes para ataques. Paralelamente, el conflicto en Yemen, vinculado a actores respaldados por Irán y Arabia Saudita, intensifica la crisis humanitaria y amenaza la estabilidad regional. La situación ambiental en el Golfo Pérsico también se ha deteriorado debido a estos enfrentamientos, reflejando un conflicto que avanza en complejidad y repercusiones en diversos ámbitos.",
-        "en": "During the analyzed period, the conflict between Iran and the U.S. has escalated with significant military incidents, including drone attacks, a friendly-fire jet downing, and the use of advanced technology like Nvidia chips in Iranian satellites for attacks. Meanwhile, the Yemen conflict, involving Iran and Saudi-backed forces, intensifies the humanitarian crisis and threatens regional stability. The environmental situation in the Persian Gulf has also worsened due to these clashes, reflecting a conflict growing in complexity and impact across multiple domains."
+        "es": "Durante las últimas semanas se ha observado una intensificación del conflicto entre Irán y Estados Unidos, con ataques directos apoyados por tecnología avanzada, como IA desarrollada con chips Nvidia, y un aumento de la violencia en Yemen, con consecuencias humanitarias y ambientales graves, como la contaminación en el Golfo Pérsico. Sin embargo, noticias recientes indican una posible desescalada, reflejada en la caída del precio del petróleo, ligada a cambios políticos en EE.UU. e Israel que podrían abrir paso a negociaciones o una reducción en las hostilidades.",
+        "en": "In recent weeks, the conflict between Iran and the United States has escalated, featuring direct attacks supported by advanced technology such as AI powered by Nvidia chips, alongside intensified violence in Yemen with serious humanitarian and environmental consequences, including pollution in the Persian Gulf. However, recent reports show signs of possible de-escalation, evidenced by a drop in oil prices linked to political changes in the US and Israel that may pave the way for negotiations or a reduction in hostilities."
       },
       "estado": {
-        "es": "El incidente más reciente reporta que un jet F-16 estadounidense fue derribado por fuego amigo cerca del estrecho de Hormuz, con el piloto rescatado por un dron.",
-        "en": "The most recent incident reports a U.S. F-16 jet was downed by friendly fire near the Strait of Hormuz, with the pilot rescued by a drone."
+        "es": "Actualmente, el tema refleja una esperanza de desescalada tras los últimos desarrollos políticos y un descenso en el precio del petróleo.",
+        "en": "Currently, the situation reflects hope for de-escalation following recent political developments and a decline in oil prices."
       },
       "serie": [
         {
@@ -63,9 +63,26 @@
           "fecha": "2026-12-07",
           "max": 75,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 65,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-11",
+          "titulo": {
+            "es": "Caída del precio del petróleo ante esperanza de desescalada del conflicto Irán",
+            "en": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
+          },
+          "impacto": 65,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "fuente": "CNBC"
+        },
         {
           "fecha": "2026-12-07",
           "titulo": {
@@ -196,21 +213,16 @@
       },
       "color": "#7C6FE4",
       "n_nodos": 15,
-      "ultima_fecha": "2026-12-08",
+      "ultima_fecha": "2026-12-11",
       "resumen": {
-        "es": "Durante este periodo, el conflicto entre Rusia y Ucrania ha escalado tanto en el terreno militar como en el ámbito diplomático y económico. Se observan ataques directos en territorio ucraniano y actividades extendidas que involucran a terceros países, mientras que Rusia enfrenta grandes pérdidas humanas y la oposición internacional muestra tensiones internas en la ayuda financiera a Ucrania. Además, amenazas políticas de recortes en apoyo por parte de Estados Unidos pueden influir en la dinámica futura del conflicto.",
-        "en": "During this period, the conflict between Russia and Ukraine has escalated both on the military front and in diplomatic and economic arenas. There are direct attacks on Ukrainian territory and extended activities involving third countries, while Russia faces significant human losses and international opposition shows internal tensions over financial aid to Ukraine. Additionally, political threats of support cuts by the United States may influence the future dynamics of the conflict."
+        "es": "Durante este período, el conflicto entre Rusia y Ucrania muestra una escalada en ataques militares y tensiones internacionales, con episodios de bombardeos, ataques con drones y acusaciones mutuas que amplían el alcance del conflicto más allá del territorio ucraniano. Simultáneamente, las sanciones y la ayuda internacional continúan siendo foco de disputas políticas, tanto en la Unión Europea como en Estados Unidos, mientras Rusia enfrenta pérdidas humanas significativas y desafíos internos. Los episodios críticos incluyen el hundimiento de un buque ruso en Libia y ataques rusos en territorio polaco, complicando aún más el panorama regional.",
+        "en": "During this period, the Russia-Ukraine conflict escalates with increased military attacks and international tensions, including bombings, drone strikes, and mutual accusations that extend the conflict beyond Ukrainian territory. Concurrently, sanctions and international aid remain politically contentious issues within the European Union and the United States, while Russia faces significant human losses and internal challenges. Key events include the sinking of a Russian vessel in Libya and Russian strikes in Polish territory, further complicating the regional situation."
       },
       "estado": {
-        "es": "Trump ha amenazado con retirar tropas en el extranjero y recortar la ayuda a Ucrania si no se aprueba un acuerdo presupuestario.",
-        "en": "Trump has threatened to withdraw overseas troops and cut aid to Ukraine if a budget agreement is not approved."
+        "es": "La Unión Europea ha aprobado un nuevo paquete de sanciones contra Rusia en sectores clave, mientras persisten los ataques y enfrentamientos militares en la zona de conflicto.",
+        "en": "The European Union has approved a new sanctions package against Russia targeting key sectors, while military attacks and clashes continue in the conflict zone."
       },
       "serie": [
-        {
-          "fecha": "2026-11-19",
-          "max": 85,
-          "n": 1
-        },
         {
           "fecha": "2026-11-20",
           "max": 95,
@@ -260,9 +272,26 @@
           "fecha": "2026-12-08",
           "max": 80,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 80,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-11",
+          "titulo": {
+            "es": "UE aprueba nuevo paquete de sanciones contra Rusia",
+            "en": "EU approves new sanctions package against Russia"
+          },
+          "impacto": 80,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.dw.com/es/ue-aprueba-un-nuevo-paquete-de-sanciones-contra-rusia/a-80205272?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle"
+        },
         {
           "fecha": "2026-12-08",
           "titulo": {
@@ -394,18 +423,6 @@
           "kardashev": "K1",
           "url": "https://www.theguardian.com/world/2026/nov/20/russian-missiles-drone-poland-attacks-ukraine",
           "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-11-20",
-          "titulo": {
-            "es": "Rusia ataca infraestructura y puentes en Kiev tras ofensiva en el estrecho de Kerch",
-            "en": "Russia attacks infrastructure and bridges in Kyiv after Kerch Strait offensive"
-          },
-          "impacto": 90,
-          "categoria": "geopolitica",
-          "kardashev": "K0",
-          "url": "https://elpais.com/internacional/2026-11-20/rusia-ataca-los-puentes-de-kiev-y-la-infraestructura-energetica-de-ucrania-tras-la-ofensiva-en-el-estrecho-de-kerch.html",
-          "fuente": "El País"
         }
       ]
     },
@@ -416,15 +433,15 @@
         "en": "Gaza & Middle East"
       },
       "color": "#C75FA8",
-      "n_nodos": 9,
-      "ultima_fecha": "2026-12-10",
+      "n_nodos": 10,
+      "ultima_fecha": "2026-12-11",
       "resumen": {
-        "es": "Durante las últimas semanas, la dinámica política en Israel ha experimentado un cambio significativo con la elección de Gadi Eisenkot como primer ministro, marcando el fin de la era Netanyahu. Paralelamente, persiste un clima de tensión y violencia en Cisjordania y Gaza, con ataques entre colonos israelíes y palestinos, así como acciones militares contra Hamas que mantienen la inestabilidad regional. Además, el conflicto en Irán y el Golfo Pérsico añade una dimensión ambiental y geopolítica que complica aún más la seguridad en Oriente Medio.",
-        "en": "In recent weeks, Israel's political landscape has shifted notably with Gadi Eisenkot's election as prime minister, ending Netanyahu's era. Meanwhile, tensions and violence continue in the West Bank and Gaza, with attacks by Israeli settlers and Palestinians, alongside military actions against Hamas sustaining regional instability. Furthermore, the conflict in Iran and the Persian Gulf introduces environmental and geopolitical challenges that further complicate Middle East security."
+        "es": "Durante este periodo, el escenario en Gaza y Oriente Medio ha mostrado una dinámica de cambio político en Israel con el ascenso de Gadi Eisenkot como primer ministro, lo que ha generado expectativas de desescalada en los conflictos regionales, reflejado en la caída del precio del petróleo. Sin embargo, la violencia persiste, con ataques en Cisjordania y la eliminación de un jefe militar de Hamas. Además, las negociaciones políticas en Israel han sido complejas, sin consolidar un gobierno de unidad, mientras problemas ambientales relacionados al conflicto en Irán afectan el Golfo Pérsico.",
+        "en": "During this period, the situation in Gaza and the Middle East has exhibited political change in Israel with Gadi Eisenkot's rise as prime minister, raising hopes for de-escalation in regional conflicts, as seen in the drop in oil prices. Nevertheless, violence continues with attacks in the West Bank and the killing of a Hamas military leader. Furthermore, political negotiations in Israel remain complex without a unified government, while environmental issues linked to the Iran conflict impact the Persian Gulf."
       },
       "estado": {
-        "es": "Gadi Eisenkot asumió como primer ministro de Israel mientras los ataques y tensiones en Gaza y Cisjordania persisten.",
-        "en": "Gadi Eisenkot took office as Israel's prime minister while attacks and tensions in Gaza and the West Bank continue."
+        "es": "Gadi Eisenkot fue elegido primer ministro de Israel y las tensiones continúan con incidentes violentos en Cisjordania y Gaza.",
+        "en": "Gadi Eisenkot was elected Prime Minister of Israel, and tensions persist with violent incidents in the West Bank and Gaza."
       },
       "serie": [
         {
@@ -466,9 +483,26 @@
           "fecha": "2026-12-10",
           "max": 75,
           "n": 2
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 65,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-11",
+          "titulo": {
+            "es": "Caída del precio del petróleo ante esperanza de desescalada del conflicto Irán",
+            "en": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
+          },
+          "impacto": 65,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "fuente": "CNBC"
+        },
         {
           "fecha": "2026-12-10",
           "titulo": {
@@ -586,22 +620,17 @@
         "en": "AI governance & risk"
       },
       "color": "#3D9BE4",
-      "n_nodos": 17,
-      "ultima_fecha": "2026-12-09",
+      "n_nodos": 15,
+      "ultima_fecha": "2026-12-11",
       "resumen": {
-        "es": "Durante este periodo, la gobernanza y el riesgo de la inteligencia artificial han cobrado gran relevancia mundial, evidenciando tensiones entre avances tecnológicos y preocupaciones regulatorias, de seguridad y éticas. Se observa un aumento en las protestas contra infraestructuras de IA, advertencias sobre amenazas globales como armas basadas en IA, y también decisiones empresariales y gubernamentales que reflejan incertidumbre y necesidad de regulación. El desarrollo acelerado de la IA está generando desafíos en seguridad, inversión y impacto social, con actores clave instando a la precaución y equilibrio en el progreso tecnológico.",
-        "en": "Over this period, governance and risk related to artificial intelligence have gained significant global attention, revealing tensions between technological advancements and regulatory, security, and ethical concerns. There is an increase in protests against AI infrastructures, warnings about global threats such as AI-based weapons, as well as business and government decisions reflecting uncertainty and the need for regulation. The rapid development of AI is creating challenges in security, investment, and social impact, with key stakeholders urging caution and balance in technological progress."
+        "es": "Durante el periodo, la gobernanza y riesgos asociados a la inteligencia artificial han cobrado protagonismo con avances tecnológicos como GPT-6.3 Astra, pero también con crecientes preocupaciones sobre seguridad, regulaciones y ética. Las tensiones sociales y políticas se intensifican debido a protestas contra infraestructuras de IA y denuncias de debilidades en sistemas de seguridad, mientras figuras clave advierten sobre la necesidad de cautela y regulaciones efectivas debido al potencial disruptivo y riesgos existenciales vinculados con la IA.",
+        "en": "During the period, AI governance and associated risks have gained prominence with technological advances like GPT-6.3 Astra, alongside growing concerns about security, regulation, and ethics. Social and political tensions have intensified due to protests against AI infrastructure and reports of security weaknesses, while key figures emphasize the need for caution and effective regulation given the disruptive potential and existential risks linked to AI."
       },
       "estado": {
-        "es": "Recientemente, en Nueva York, al menos 11 personas fueron arrestadas durante protestas para detener la construcción de centros de datos de IA, reflejando las crecientes tensiones sociales en torno a estas infraestructuras.",
-        "en": "Recently in New York, at least 11 people were arrested during protests aimed at halting the construction of AI data centers, reflecting growing social tensions around these infrastructures."
+        "es": "A fecha más reciente, OpenAI ha presentado GPT-6.3 Astra, consolidando avances tecnológicos en IA mientras persisten preocupaciones sobre gobernanza y seguridad.",
+        "en": "As of the latest date, OpenAI has released GPT-6.3 Astra, consolidating technological advances in AI while governance and security concerns remain."
       },
       "serie": [
-        {
-          "fecha": "2026-11-19",
-          "max": 80,
-          "n": 3
-        },
         {
           "fecha": "2026-11-20",
           "max": 70,
@@ -651,9 +680,26 @@
           "fecha": "2026-12-09",
           "max": 70,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 60,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-11",
+          "titulo": {
+            "es": "Presentación de GPT-6.3 Astra",
+            "en": "Introducing GPT‑6.3 Astra"
+          },
+          "impacto": 60,
+          "categoria": "tecnologia",
+          "kardashev": "K0",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "fuente": "OpenAI"
+        },
         {
           "fecha": "2026-12-09",
           "titulo": {
@@ -785,18 +831,6 @@
           "kardashev": "K2",
           "url": "https://www.cnn.com/2026/11/26/business/spacex-satellites-space-data-centers-intl",
           "fuente": "CNN"
-        },
-        {
-          "fecha": "2026-11-24",
-          "titulo": {
-            "es": "OpenAI y Cisco presentan Shirudo",
-            "en": "OpenAI and Cisco introduce Shirudo"
-          },
-          "impacto": 60,
-          "categoria": "tecnologia",
-          "kardashev": "K1",
-          "url": "https://openai.com/index/introducing-shirudo",
-          "fuente": "OpenAI"
         }
       ]
     },
@@ -808,21 +842,16 @@
       },
       "color": "#3FA65C",
       "n_nodos": 39,
-      "ultima_fecha": "2026-12-10",
+      "ultima_fecha": "2026-12-11",
       "resumen": {
-        "es": "En el periodo se observa un aumento significativo en eventos climáticos extremos como olas de calor, sequías e inundaciones en diversas regiones del mundo, exacerbados por fenómenos como El Niño y las elevadas emisiones de carbono. Las consecuencias incluyen pérdidas agrícolas severas y un creciente riesgo de incendios, mientras se intensifican esfuerzos internacionales por monitorear y mitigar estos efectos a través de datos satelitales y apoyo técnico. La tendencia apunta hacia una mayor vulnerabilidad climática global si no se reduce rápidamente la huella de carbono de las actividades humanas.",
-        "en": "During this period, there is a marked rise in extreme climate events such as heatwaves, droughts, and floods across various regions worldwide, intensified by phenomena like El Niño and elevated carbon emissions. Consequences include severe agricultural losses and increased fire risks, alongside growing international efforts to monitor and mitigate these effects via satellite data and technical support. The trend points toward increasing global climate vulnerability unless human carbon footprints are swiftly reduced."
+        "es": "Durante el periodo analizado, el impacto climático ha mostrado una intensificación significativa con eventos extremos como récords de emisión de carbono, olas de calor, sequías prolongadas e inundaciones mortales vinculadas al fenómeno de El Niño en diversas regiones. Las consecuencias abarcan desde desastres naturales en Maldivas y Ecuador hasta severas pérdidas agrícolas en el Reino Unido, junto con esfuerzos internacionales para mejorar el acceso a datos hídricos y monitoreo. En general, el panorama refleja un agravamiento global de las condiciones climáticas y un aumento de los riesgos asociados al cambio climático.",
+        "en": "During the analyzed period, the climate impact has shown significant intensification with extreme events such as record carbon emissions, heatwaves, prolonged droughts, and deadly floods linked to the El Niño phenomenon across various regions. Consequences range from natural disasters in the Maldives and Ecuador to severe agricultural losses in the United Kingdom, alongside international efforts to enhance access to water data and monitoring. Overall, the outlook reflects a global worsening of climatic conditions and increasing risks associated with climate change."
       },
       "estado": {
-        "es": "Las recientes inundaciones en Ecuador causadas por El Niño, junto con récords de calor y sequía en el Reino Unido y Australia, reflejan el agravamiento de las crisis climáticas en distintas regiones.",
-        "en": "Recent floods in Ecuador caused by El Niño, alongside record heat and droughts in the UK and Australia, reflect worsening climate crises in various regions."
+        "es": "El estado más reciente indica que Maldivas está en estado de desastre nacional debido al ciclón Kaani, reflejando la gravedad actual de los eventos climáticos extremos.",
+        "en": "The most recent state indicates that the Maldives is under a national disaster declaration due to Cyclone Kaani, reflecting the current severity of extreme climate events."
       },
       "serie": [
-        {
-          "fecha": "2026-11-19",
-          "max": 65,
-          "n": 1
-        },
         {
           "fecha": "2026-11-20",
           "max": 80,
@@ -917,9 +946,26 @@
           "fecha": "2026-12-10",
           "max": 80,
           "n": 2
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 75,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-11",
+          "titulo": {
+            "es": "Ciclón azota Maldivas tras provocar inundaciones en Sri Lanka",
+            "en": "Cyclone lashes Maldives after triggering floods in Sri Lanka"
+          },
+          "impacto": 75,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
         {
           "fecha": "2026-12-10",
           "titulo": {
@@ -1051,18 +1097,6 @@
           "kardashev": "K1",
           "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
           "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-12-04",
-          "titulo": {
-            "es": "Lluvias récord en California causan inundaciones y deslizamientos",
-            "en": "Record Rainfall in California Triggers Flooding and Mudslides"
-          },
-          "impacto": 75,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
-          "fuente": "The Guardian"
         }
       ]
     },
@@ -1073,22 +1107,17 @@
         "en": "Global economy"
       },
       "color": "#E4A11B",
-      "n_nodos": 31,
-      "ultima_fecha": "2026-12-07",
+      "n_nodos": 30,
+      "ultima_fecha": "2026-12-11",
       "resumen": {
-        "es": "Durante los últimos días, la economía global ha mostrado volatilidad influenciada principalmente por eventos en el sector energético y financiero. Las tensiones y conflictos en regiones productoras de petróleo han generado aumentos en los precios del crudo, mientras que las reservas de petróleo en EE.UU. alcanzan mínimos históricos, lo que podría afectar el suministro y la inflación. Por otro lado, en el ámbito financiero, la fortaleza del dólar y movimientos corporativos como la caída en las acciones de Tesla tras la cancelación de su fusión con SpaceX reflejan incertidumbres y ajustes en los mercados internacionales.",
-        "en": "In recent days, the global economy has exhibited volatility mainly driven by events in the energy and financial sectors. Tensions and conflicts in oil-producing regions have caused crude oil prices to rise, while US oil reserves hit historic lows, potentially impacting supply and inflation. Meanwhile, in the financial sphere, the strength of the dollar and corporate moves such as Tesla’s stock falling after the canceled merger with SpaceX highlight uncertainties and adjustments in international markets."
+        "es": "Durante el periodo, la economía global experimentó volatilidad en los mercados energéticos con caídas en el precio del petróleo debido a señales de desescalada en el conflicto en Irán, aunque se mantienen preocupaciones sobre la escasez, reflejada en mínimos históricos de reservas estadounidenses y tensiones geopolíticas en zonas clave como las Malvinas. Al mismo tiempo, monedas e industrias clave enfrentaron desafíos y oportunidades, ejemplificados por el rally del dólar y movimientos corporativos como los de Tesla y Bloom Energy, en un contexto de ajustes comerciales y regulatorios internacionales.",
+        "en": "During the period, the global economy experienced volatility in energy markets with oil prices falling due to signals of de-escalation in the Iran conflict, while concerns about shortages remained, evidenced by historic lows in US reserves and geopolitical tensions in key areas such as the Falklands. Simultaneously, key currencies and industries faced challenges and opportunities, exemplified by the US dollar rally and corporate moves like Tesla and Bloom Energy, amidst international trade and regulatory adjustments."
       },
       "estado": {
-        "es": "Las acciones de Tesla cayeron tras cancelar la fusión con SpaceX, mientras el dólar estadounidense se mantiene fuerte y las preocupaciones sobre el petróleo persisten.",
-        "en": "Tesla's shares fell following the cancellation of its merger with SpaceX, while the US dollar remains strong and oil concerns persist."
+        "es": "La caída del precio del petróleo ante esperanzas de desescalada en Irán marca la evolución más reciente del panorama económico global.",
+        "en": "The recent decline in oil prices due to hopes of de-escalation in Iran marks the latest development in the global economic landscape."
       },
       "serie": [
-        {
-          "fecha": "2026-11-19",
-          "max": 80,
-          "n": 2
-        },
         {
           "fecha": "2026-11-20",
           "max": 90,
@@ -1163,9 +1192,26 @@
           "fecha": "2026-12-07",
           "max": 65,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 65,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-11",
+          "titulo": {
+            "es": "Caída del precio del petróleo ante esperanza de desescalada del conflicto Irán",
+            "en": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
+          },
+          "impacto": 65,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "fuente": "CNBC"
+        },
         {
           "fecha": "2026-12-07",
           "titulo": {
@@ -1297,18 +1343,6 @@
           "kardashev": "K1",
           "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
           "fuente": "Al Jazeera"
-        },
-        {
-          "fecha": "2026-11-27",
-          "titulo": {
-            "es": "Ataques en Medio Oriente elevan nuevamente los precios del petróleo",
-            "en": "Middle East attacks send oil prices rising again"
-          },
-          "impacto": 80,
-          "categoria": "geopolitica",
-          "kardashev": "K1",
-          "url": "https://www.cnn.com/2026/11/27/business/oil-prices-rising-intl",
-          "fuente": "CNN"
         }
       ]
     }
