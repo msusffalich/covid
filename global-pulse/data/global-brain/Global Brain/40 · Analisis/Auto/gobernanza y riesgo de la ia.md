@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-11
-nodos: 15
+actualizado: 2026-12-12
+nodos: 13
 origen: global-pulse
 ---
 # Tendencia automatica — Gobernanza y riesgo de la IA
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-11. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-12. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la gobernanza y riesgos asociados a la inteligencia artificial han cobrado protagonismo con avances tecnológicos como GPT-6.3 Astra, pero también con crecientes preocupaciones sobre seguridad, regulaciones y ética. Las tensiones sociales y políticas se intensifican debido a protestas contra infraestructuras de IA y denuncias de debilidades en sistemas de seguridad, mientras figuras clave advierten sobre la necesidad de cautela y regulaciones efectivas debido al potencial disruptivo y riesgos existenciales vinculados con la IA.
+Durante el período, la gobernanza y riesgos de la IA han escalado en preocupación debido a avances tecnológicos significativos, como la presentación de GPT-6.3 Astra y el despliegue masivo de infraestructura, incluyendo satélites para centros de datos. Aumentan las tensiones sociales y políticas, reflejadas en protestas, advertencias gubernamentales y debates sobre regulación, mientras actores clave llaman a la cautela y a la preparación ante potenciales riesgos severos vinculados a la IA, incluyendo amenazas de seguridad y desafíos éticos.
 
 ## Trend summary (EN)
-During the period, AI governance and associated risks have gained prominence with technological advances like GPT-6.3 Astra, alongside growing concerns about security, regulation, and ethics. Social and political tensions have intensified due to protests against AI infrastructure and reports of security weaknesses, while key figures emphasize the need for caution and effective regulation given the disruptive potential and existential risks linked to AI.
+Over the period, AI governance and risks have heightened due to significant technological advances, such as the launch of GPT-6.3 Astra and the large-scale deployment of infrastructure including satellites for data centers. Social and political tensions are rising, reflected in protests, government warnings, and regulatory debates, while key players urge caution and preparedness for severe AI-related risks, including security threats and ethical challenges.
 
 > [!note] Estado actual
-> A fecha más reciente, OpenAI ha presentado GPT-6.3 Astra, consolidando avances tecnológicos en IA mientras persisten preocupaciones sobre gobernanza y seguridad.
+> OpenAI presentó GPT-6.3 Astra y continúa enfrentando múltiples desafíos regulatorios, sociales y legales, con advertencias crecientes sobre los riesgos de la IA.
 
-## Nodos recientes (15 en la ventana)
+## Nodos recientes (13 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-11 | 60 | K0 | Presentación de GPT-6.3 Astra |

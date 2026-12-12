@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-12-11
-nodos: 11
+actualizado: 2026-12-12
+nodos: 12
 origen: global-pulse
 ---
 # Tendencia automatica — Iran vs. EE.UU.
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-11. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-12. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas se ha observado una intensificación del conflicto entre Irán y Estados Unidos, con ataques directos apoyados por tecnología avanzada, como IA desarrollada con chips Nvidia, y un aumento de la violencia en Yemen, con consecuencias humanitarias y ambientales graves, como la contaminación en el Golfo Pérsico. Sin embargo, noticias recientes indican una posible desescalada, reflejada en la caída del precio del petróleo, ligada a cambios políticos en EE.UU. e Israel que podrían abrir paso a negociaciones o una reducción en las hostilidades.
+Durante las últimas semanas, el conflicto entre Irán y Estados Unidos ha mostrado signos de una compleja escalada y efectos colaterales significativos. Aunque hubo una ligera esperanza de desescalada que impactó en la caída del precio del petróleo, las tensiones se mantienen altas con ataques con drones fatales, uso de tecnología avanzada para ataques y consecuencias en países aliados y la economía estadounidense. Paralelamente, la crisis humanitaria y militar en Yemen, con implicaciones directas del respaldo iraní a los hutíes, sigue agravándose con ataques recurrentes y riesgos para la ayuda humanitaria.
 
 ## Trend summary (EN)
-In recent weeks, the conflict between Iran and the United States has escalated, featuring direct attacks supported by advanced technology such as AI powered by Nvidia chips, alongside intensified violence in Yemen with serious humanitarian and environmental consequences, including pollution in the Persian Gulf. However, recent reports show signs of possible de-escalation, evidenced by a drop in oil prices linked to political changes in the US and Israel that may pave the way for negotiations or a reduction in hostilities.
+In recent weeks, the conflict between Iran and the United States has demonstrated a complex escalation and significant collateral effects. Although there was some hope for de-escalation that led to a drop in oil prices, tensions remain high with deadly drone attacks, advanced technology used for assaults, and impacts on allied countries and the U.S. economy. Meanwhile, the humanitarian and military crisis in Yemen, directly involving Iranian-backed Houthi forces, continues to worsen with ongoing attacks and threats to humanitarian aid.
 
 > [!note] Estado actual
-> Actualmente, el tema refleja una esperanza de desescalada tras los últimos desarrollos políticos y un descenso en el precio del petróleo.
+> La situación sigue marcada por alta tensión con incidentes militares recientes y un impacto socioeconómico creciente tanto en la región de Medio Oriente como en Estados Unidos.
 
-## Nodos recientes (11 en la ventana)
+## Nodos recientes (12 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-12 | 85 | K0 | Irán cierra escuelas y oficinas por escasez de energía |
+| 2026-12-12 | 75 | K0 | La guerra en Irán cuesta a las familias americanas $2,340 cada u |
 | 2026-12-11 | 65 | K1 | Caída del precio del petróleo ante esperanza de desescalada del  |
 | 2026-12-07 | 75 | K1 | Incidente de fuego amigo derriba un jet de combate en Hormuz |
 | 2026-12-03 | 80 | K2 | Chips de Nvidia usados para entrenar IA de satélite iraní que at |
@@ -34,6 +36,5 @@ In recent weeks, the conflict between Iran and the United States has escalated, 
 | 2026-11-27 | 80 | K1 | Ataque saudí mata a 11 civiles en Taiz, Yemen: medios hutíes |
 | 2026-11-25 | 60 | K0 | Zonas costeras en Inglaterra con riesgo de erosión recibirán £11 |
 | 2026-11-21 | 50 | K1 | Vida en la ciudad sitiada yemení de Taiz |
-| 2026-11-20 | 75 | K1 | Conflicto en Irán provoca contaminación ambiental en el Golfo Pé |
 
 [[Global Brain — Inicio|← Inicio]]

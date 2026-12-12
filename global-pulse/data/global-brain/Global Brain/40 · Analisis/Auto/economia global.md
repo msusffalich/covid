@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-11
-nodos: 30
+actualizado: 2026-12-12
+nodos: 25
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-11. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-12. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la economía global experimentó volatilidad en los mercados energéticos con caídas en el precio del petróleo debido a señales de desescalada en el conflicto en Irán, aunque se mantienen preocupaciones sobre la escasez, reflejada en mínimos históricos de reservas estadounidenses y tensiones geopolíticas en zonas clave como las Malvinas. Al mismo tiempo, monedas e industrias clave enfrentaron desafíos y oportunidades, ejemplificados por el rally del dólar y movimientos corporativos como los de Tesla y Bloom Energy, en un contexto de ajustes comerciales y regulatorios internacionales.
+Durante el periodo, el tema de la economía global ha estado marcado por tensiones relacionadas con el conflicto en Irán que impactan la inflación y los costos familiares en EE.UU., junto con fluctuaciones significativas en precios del petróleo debido a incertidumbres geopolíticas y reservas mínimas históricas. Adicionalmente, la fortaleza del dólar estadounidense y decisiones regulatorias como aranceles a importaciones y leyes de transparencia influyen en el panorama económico, mientras se observa actividad corporativa importante como movimientos en Tesla, Bloom Energy y perspectivas para México.
 
 ## Trend summary (EN)
-During the period, the global economy experienced volatility in energy markets with oil prices falling due to signals of de-escalation in the Iran conflict, while concerns about shortages remained, evidenced by historic lows in US reserves and geopolitical tensions in key areas such as the Falklands. Simultaneously, key currencies and industries faced challenges and opportunities, exemplified by the US dollar rally and corporate moves like Tesla and Bloom Energy, amidst international trade and regulatory adjustments.
+During the period, the global economy theme has been shaped by tensions linked to the conflict in Iran, affecting inflation and household costs in the U.S., alongside significant fluctuations in oil prices due to geopolitical uncertainties and historically low reserves. Additionally, the strength of the U.S. dollar and regulatory measures such as tariffs on imports and transparency laws influence the economic landscape, while notable corporate activity is observed with movements in Tesla, Bloom Energy, and prospects for Mexico.
 
 > [!note] Estado actual
-> La caída del precio del petróleo ante esperanzas de desescalada en Irán marca la evolución más reciente del panorama económico global.
+> El impacto económico más reciente destaca en EE.UU. con un costo directo en las familias por la guerra en Irán, manteniendo presiones inflacionarias.
 
-## Nodos recientes (30 en la ventana)
+## Nodos recientes (25 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-12 | 75 | K0 | La guerra en Irán cuesta a las familias americanas $2,340 cada u |
 | 2026-12-11 | 65 | K1 | Caída del precio del petróleo ante esperanza de desescalada del  |
 | 2026-12-07 | 65 | K2 | Acciones de Tesla caen tras cancelación de fusión con SpaceX, pe |
 | 2026-12-06 | 70 | K1 | El rally del dólar estadounidense enfrenta una prueba importante |
@@ -35,6 +36,5 @@ During the period, the global economy experienced volatility in energy markets w
 | 2026-12-01 | 70 | K0 | Ley de transparencia de archivos Epstein reforzada por la Cámara |
 | 2026-12-01 | 70 | K2 | Las acciones de Bloom Energy suben ante posible acuerdo con Spac |
 | 2026-12-01 | 65 | K0 | Hawái importa combustible para complementar su única refinería d |
-| 2026-11-28 | 75 | K1 | Tribunal rechaza solicitud de Argentina para frenar proyecto pet |
 
 [[Global Brain — Inicio|← Inicio]]

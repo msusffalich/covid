@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generado": "2026-12-11T21:32:53.510687+00:00",
+    "generado": "2026-12-12T20:15:39.181262+00:00",
     "ventana_dias": 21,
     "motor": "api",
     "modo": "live"
@@ -13,22 +13,17 @@
         "en": "Iran vs. USA"
       },
       "color": "#E4634F",
-      "n_nodos": 11,
-      "ultima_fecha": "2026-12-11",
+      "n_nodos": 12,
+      "ultima_fecha": "2026-12-12",
       "resumen": {
-        "es": "Durante las últimas semanas se ha observado una intensificación del conflicto entre Irán y Estados Unidos, con ataques directos apoyados por tecnología avanzada, como IA desarrollada con chips Nvidia, y un aumento de la violencia en Yemen, con consecuencias humanitarias y ambientales graves, como la contaminación en el Golfo Pérsico. Sin embargo, noticias recientes indican una posible desescalada, reflejada en la caída del precio del petróleo, ligada a cambios políticos en EE.UU. e Israel que podrían abrir paso a negociaciones o una reducción en las hostilidades.",
-        "en": "In recent weeks, the conflict between Iran and the United States has escalated, featuring direct attacks supported by advanced technology such as AI powered by Nvidia chips, alongside intensified violence in Yemen with serious humanitarian and environmental consequences, including pollution in the Persian Gulf. However, recent reports show signs of possible de-escalation, evidenced by a drop in oil prices linked to political changes in the US and Israel that may pave the way for negotiations or a reduction in hostilities."
+        "es": "Durante las últimas semanas, el conflicto entre Irán y Estados Unidos ha mostrado signos de una compleja escalada y efectos colaterales significativos. Aunque hubo una ligera esperanza de desescalada que impactó en la caída del precio del petróleo, las tensiones se mantienen altas con ataques con drones fatales, uso de tecnología avanzada para ataques y consecuencias en países aliados y la economía estadounidense. Paralelamente, la crisis humanitaria y militar en Yemen, con implicaciones directas del respaldo iraní a los hutíes, sigue agravándose con ataques recurrentes y riesgos para la ayuda humanitaria.",
+        "en": "In recent weeks, the conflict between Iran and the United States has demonstrated a complex escalation and significant collateral effects. Although there was some hope for de-escalation that led to a drop in oil prices, tensions remain high with deadly drone attacks, advanced technology used for assaults, and impacts on allied countries and the U.S. economy. Meanwhile, the humanitarian and military crisis in Yemen, directly involving Iranian-backed Houthi forces, continues to worsen with ongoing attacks and threats to humanitarian aid."
       },
       "estado": {
-        "es": "Actualmente, el tema refleja una esperanza de desescalada tras los últimos desarrollos políticos y un descenso en el precio del petróleo.",
-        "en": "Currently, the situation reflects hope for de-escalation following recent political developments and a decline in oil prices."
+        "es": "La situación sigue marcada por alta tensión con incidentes militares recientes y un impacto socioeconómico creciente tanto en la región de Medio Oriente como en Estados Unidos.",
+        "en": "The situation remains highly tense with recent military incidents and growing socioeconomic impacts in the Middle East region and the United States."
       },
       "serie": [
-        {
-          "fecha": "2026-11-20",
-          "max": 75,
-          "n": 1
-        },
         {
           "fecha": "2026-11-21",
           "max": 50,
@@ -68,9 +63,38 @@
           "fecha": "2026-12-11",
           "max": 65,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-12",
+          "max": 85,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "Irán cierra escuelas y oficinas por escasez de energía",
+            "en": "Iran shuts down schools, offices as energy shortage bites"
+          },
+          "impacto": 85,
+          "categoria": "recursos",
+          "kardashev": "K0",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "La guerra en Irán cuesta a las familias americanas $2,340 cada una",
+            "en": "The Iran war is costing American families $2,340 each"
+          },
+          "impacto": 75,
+          "categoria": "finanzas",
+          "kardashev": "K0",
+          "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
         {
           "fecha": "2026-12-11",
           "titulo": {
@@ -190,18 +214,6 @@
           "kardashev": "K1",
           "url": "https://www.bbc.co.uk/news/articles/cx7v2d8q879eo?at_medium=RSS&at_campaign=rss",
           "fuente": "BBC News"
-        },
-        {
-          "fecha": "2026-11-20",
-          "titulo": {
-            "es": "Conflicto en Irán provoca contaminación ambiental en el Golfo Pérsico",
-            "en": "Conflict in Iran causes environmental damage in Persian Gulf"
-          },
-          "impacto": 75,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/world/video/2026/nov/20/how-the-war-in-iran-turned-the-gulf-into-a-climate-catastrophe-video-explainer",
-          "fuente": "The Guardian · Medio ambiente"
         }
       ]
     },
@@ -212,22 +224,17 @@
         "en": "Russia vs. Ukraine"
       },
       "color": "#7C6FE4",
-      "n_nodos": 15,
-      "ultima_fecha": "2026-12-11",
+      "n_nodos": 12,
+      "ultima_fecha": "2026-12-12",
       "resumen": {
-        "es": "Durante este período, el conflicto entre Rusia y Ucrania muestra una escalada en ataques militares y tensiones internacionales, con episodios de bombardeos, ataques con drones y acusaciones mutuas que amplían el alcance del conflicto más allá del territorio ucraniano. Simultáneamente, las sanciones y la ayuda internacional continúan siendo foco de disputas políticas, tanto en la Unión Europea como en Estados Unidos, mientras Rusia enfrenta pérdidas humanas significativas y desafíos internos. Los episodios críticos incluyen el hundimiento de un buque ruso en Libia y ataques rusos en territorio polaco, complicando aún más el panorama regional.",
-        "en": "During this period, the Russia-Ukraine conflict escalates with increased military attacks and international tensions, including bombings, drone strikes, and mutual accusations that extend the conflict beyond Ukrainian territory. Concurrently, sanctions and international aid remain politically contentious issues within the European Union and the United States, while Russia faces significant human losses and internal challenges. Key events include the sinking of a Russian vessel in Libya and Russian strikes in Polish territory, further complicating the regional situation."
+        "es": "Durante este periodo, el conflicto entre Rusia y Ucrania se intensifica en varios frentes, con ataques militares continuos y acusaciones diplomáticas, incluyendo bombardeos en Kiev y ataques con drones en aguas internacionales. Paralelamente, se observan intentos diplomáticos, como las conversaciones de alto el fuego apoyadas por Trump para las fiestas navideñas, mientras la Unión Europea endurece sus sanciones económicas contra Rusia. Además, las tensiones políticas internas en la UE y las amenazas de recortes en la ayuda estadounidense añaden complejidad al panorama, mientras se revelan pérdidas humanas significativas en Rusia y se extiende el conflicto a otras regiones como Libia.",
+        "en": "During this period, the Russia-Ukraine conflict escalates on multiple fronts with ongoing military attacks and diplomatic accusations, including bombings in Kiev and drone strikes in international waters. Simultaneously, diplomatic efforts appear with ceasefire talks supported by Trump for the holiday season, while the European Union tightens economic sanctions on Russia. Furthermore, internal political tensions within the EU and threats of U.S. aid cuts add complexity, as significant Russian casualties are revealed and the conflict spreads to other regions such as Libya."
       },
       "estado": {
-        "es": "La Unión Europea ha aprobado un nuevo paquete de sanciones contra Rusia en sectores clave, mientras persisten los ataques y enfrentamientos militares en la zona de conflicto.",
-        "en": "The European Union has approved a new sanctions package against Russia targeting key sectors, while military attacks and clashes continue in the conflict zone."
+        "es": "Actualmente, ambos países apoyan treguas navideñas respaldadas por Trump en medio de sanciones más estrictas de la UE y continuos ataques militares.",
+        "en": "Currently, both countries support Christmas ceasefires endorsed by Trump amidst stricter EU sanctions and ongoing military attacks."
       },
       "serie": [
-        {
-          "fecha": "2026-11-20",
-          "max": 95,
-          "n": 4
-        },
         {
           "fecha": "2026-11-22",
           "max": 75,
@@ -277,9 +284,26 @@
           "fecha": "2026-12-11",
           "max": 80,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-12",
+          "max": 70,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "Ucrania y Rusia apoyan treguas de Navidad y Año Nuevo respaldadas por Trump",
+            "en": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+          },
+          "impacto": 70,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
         {
           "fecha": "2026-12-11",
           "titulo": {
@@ -411,18 +435,6 @@
           "kardashev": "K1",
           "url": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
           "fuente": "BBC News"
-        },
-        {
-          "fecha": "2026-11-20",
-          "titulo": {
-            "es": "Misiles y dron rusos impactan Polonia durante ejercicios militares occidentales",
-            "en": "Russian missiles and drone hit Poland during Western military exercises"
-          },
-          "impacto": 95,
-          "categoria": "geopolitica",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/world/2026/nov/20/russian-missiles-drone-poland-attacks-ukraine",
-          "fuente": "The Guardian"
         }
       ]
     },
@@ -433,22 +445,17 @@
         "en": "Gaza & Middle East"
       },
       "color": "#C75FA8",
-      "n_nodos": 10,
-      "ultima_fecha": "2026-12-11",
+      "n_nodos": 11,
+      "ultima_fecha": "2026-12-12",
       "resumen": {
-        "es": "Durante este periodo, el escenario en Gaza y Oriente Medio ha mostrado una dinámica de cambio político en Israel con el ascenso de Gadi Eisenkot como primer ministro, lo que ha generado expectativas de desescalada en los conflictos regionales, reflejado en la caída del precio del petróleo. Sin embargo, la violencia persiste, con ataques en Cisjordania y la eliminación de un jefe militar de Hamas. Además, las negociaciones políticas en Israel han sido complejas, sin consolidar un gobierno de unidad, mientras problemas ambientales relacionados al conflicto en Irán afectan el Golfo Pérsico.",
-        "en": "During this period, the situation in Gaza and the Middle East has exhibited political change in Israel with Gadi Eisenkot's rise as prime minister, raising hopes for de-escalation in regional conflicts, as seen in the drop in oil prices. Nevertheless, violence continues with attacks in the West Bank and the killing of a Hamas military leader. Furthermore, political negotiations in Israel remain complex without a unified government, while environmental issues linked to the Iran conflict impact the Persian Gulf."
+        "es": "Durante las últimas semanas, el escenario en Gaza y Cisjordania ha mostrado una escalada y tensión significativas marcada por violencia entre colonos israelíes y comunidades palestinas, incluyendo ataques y vandalismo. Sin embargo, el ascenso de Gadi Eisenkot a primer ministro de Israel plantea un posible cambio en la gestión política, con promesas de controlar la violencia sin reconocer soberanía palestina y negociaciones para formar gobierno con fuerzas diversas. Paralelamente, la eliminación de un líder militar de Hamas y fluctuaciones en el precio del petróleo reflejan dinámicas regionales complejas que podrían influir en una posible desescalada o nuevos enfrentamientos.",
+        "en": "In recent weeks, the situation in Gaza and the West Bank has exhibited significant escalation and tension marked by violence between Israeli settlers and Palestinian communities, including attacks and vandalism. However, the rise of Gadi Eisenkot as Israel's prime minister suggests a potential shift in political management, with promises to control violence without recognizing Palestinian sovereignty and negotiations to form a diverse government. Simultaneously, the killing of a Hamas military leader and fluctuations in oil prices reflect complex regional dynamics that could influence potential de-escalation or new conflicts."
       },
       "estado": {
-        "es": "Gadi Eisenkot fue elegido primer ministro de Israel y las tensiones continúan con incidentes violentos en Cisjordania y Gaza.",
-        "en": "Gadi Eisenkot was elected Prime Minister of Israel, and tensions persist with violent incidents in the West Bank and Gaza."
+        "es": "El primer ministro Gadi Eisenkot propone reducir la violencia de colonos en Cisjordania mientras mantiene control de seguridad israelí.",
+        "en": "Prime Minister Gadi Eisenkot proposes reducing settler violence in the West Bank while maintaining Israeli security control."
       },
       "serie": [
-        {
-          "fecha": "2026-11-20",
-          "max": 75,
-          "n": 1
-        },
         {
           "fecha": "2026-11-22",
           "max": 80,
@@ -488,9 +495,38 @@
           "fecha": "2026-12-11",
           "max": 65,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-12",
+          "max": 65,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "Eisenkot propone reducir la violencia de colonos en Cisjordania",
+            "en": "Eisenkot proposes reducing settler violence in West Bank"
+          },
+          "impacto": 65,
+          "categoria": "demografia",
+          "kardashev": "K0",
+          "url": "https://www.france24.com/es/video/20261212-eisenkot-nuevo-premier-israel%C3%AD-propone-reducir-la-violencia-de-colonos-en-cisjordania",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "Eisenkot nombra a Ron Prosor como embajador de Israel en EE. UU.",
+            "en": "Eisenkot names Ron Prosor as Israeli ambassador to US"
+          },
+          "impacto": 65,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
         {
           "fecha": "2026-12-11",
           "titulo": {
@@ -598,18 +634,6 @@
           "kardashev": "K0",
           "url": "https://www.aljazeera.com/news/2026/11/22/israeli-settlers-attack-several-palestinian-villages-in-occupied-west-bank?traffic_source=rss",
           "fuente": "Al Jazeera"
-        },
-        {
-          "fecha": "2026-11-20",
-          "titulo": {
-            "es": "Conflicto en Irán provoca contaminación ambiental en el Golfo Pérsico",
-            "en": "Conflict in Iran causes environmental damage in Persian Gulf"
-          },
-          "impacto": 75,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/world/video/2026/nov/20/how-the-war-in-iran-turned-the-gulf-into-a-climate-catastrophe-video-explainer",
-          "fuente": "The Guardian · Medio ambiente"
         }
       ]
     },
@@ -620,22 +644,17 @@
         "en": "AI governance & risk"
       },
       "color": "#3D9BE4",
-      "n_nodos": 15,
+      "n_nodos": 13,
       "ultima_fecha": "2026-12-11",
       "resumen": {
-        "es": "Durante el periodo, la gobernanza y riesgos asociados a la inteligencia artificial han cobrado protagonismo con avances tecnológicos como GPT-6.3 Astra, pero también con crecientes preocupaciones sobre seguridad, regulaciones y ética. Las tensiones sociales y políticas se intensifican debido a protestas contra infraestructuras de IA y denuncias de debilidades en sistemas de seguridad, mientras figuras clave advierten sobre la necesidad de cautela y regulaciones efectivas debido al potencial disruptivo y riesgos existenciales vinculados con la IA.",
-        "en": "During the period, AI governance and associated risks have gained prominence with technological advances like GPT-6.3 Astra, alongside growing concerns about security, regulation, and ethics. Social and political tensions have intensified due to protests against AI infrastructure and reports of security weaknesses, while key figures emphasize the need for caution and effective regulation given the disruptive potential and existential risks linked to AI."
+        "es": "Durante el período, la gobernanza y riesgos de la IA han escalado en preocupación debido a avances tecnológicos significativos, como la presentación de GPT-6.3 Astra y el despliegue masivo de infraestructura, incluyendo satélites para centros de datos. Aumentan las tensiones sociales y políticas, reflejadas en protestas, advertencias gubernamentales y debates sobre regulación, mientras actores clave llaman a la cautela y a la preparación ante potenciales riesgos severos vinculados a la IA, incluyendo amenazas de seguridad y desafíos éticos.",
+        "en": "Over the period, AI governance and risks have heightened due to significant technological advances, such as the launch of GPT-6.3 Astra and the large-scale deployment of infrastructure including satellites for data centers. Social and political tensions are rising, reflected in protests, government warnings, and regulatory debates, while key players urge caution and preparedness for severe AI-related risks, including security threats and ethical challenges."
       },
       "estado": {
-        "es": "A fecha más reciente, OpenAI ha presentado GPT-6.3 Astra, consolidando avances tecnológicos en IA mientras persisten preocupaciones sobre gobernanza y seguridad.",
-        "en": "As of the latest date, OpenAI has released GPT-6.3 Astra, consolidating technological advances in AI while governance and security concerns remain."
+        "es": "OpenAI presentó GPT-6.3 Astra y continúa enfrentando múltiples desafíos regulatorios, sociales y legales, con advertencias crecientes sobre los riesgos de la IA.",
+        "en": "OpenAI launched GPT-6.3 Astra and continues facing multiple regulatory, social, and legal challenges, amid increasing warnings about AI risks."
       },
       "serie": [
-        {
-          "fecha": "2026-11-20",
-          "max": 70,
-          "n": 2
-        },
         {
           "fecha": "2026-11-24",
           "max": 60,
@@ -841,22 +860,17 @@
         "en": "Climate impact"
       },
       "color": "#3FA65C",
-      "n_nodos": 39,
-      "ultima_fecha": "2026-12-11",
+      "n_nodos": 38,
+      "ultima_fecha": "2026-12-12",
       "resumen": {
-        "es": "Durante el periodo analizado, el impacto climático ha mostrado una intensificación significativa con eventos extremos como récords de emisión de carbono, olas de calor, sequías prolongadas e inundaciones mortales vinculadas al fenómeno de El Niño en diversas regiones. Las consecuencias abarcan desde desastres naturales en Maldivas y Ecuador hasta severas pérdidas agrícolas en el Reino Unido, junto con esfuerzos internacionales para mejorar el acceso a datos hídricos y monitoreo. En general, el panorama refleja un agravamiento global de las condiciones climáticas y un aumento de los riesgos asociados al cambio climático.",
-        "en": "During the analyzed period, the climate impact has shown significant intensification with extreme events such as record carbon emissions, heatwaves, prolonged droughts, and deadly floods linked to the El Niño phenomenon across various regions. Consequences range from natural disasters in the Maldives and Ecuador to severe agricultural losses in the United Kingdom, alongside international efforts to enhance access to water data and monitoring. Overall, the outlook reflects a global worsening of climatic conditions and increasing risks associated with climate change."
+        "es": "Durante el periodo se observa una intensificación notable de fenómenos extremos asociados al cambio climático, como El Niño récord de 2026, que ha provocado inundaciones mortales y sequías severas en América Latina y problemas agrícolas en el Reino Unido. Paralelamente, las emisiones globales de carbono alcanzaron máximos históricos, impulsadas por la quema de combustibles fósiles, mientras las olas de calor extremas impactan regiones como Australia y Estados Unidos. Se evidencian también esfuerzos institucionales, como la FAO proporcionando datos para mitigar sequías, pero los eventos climáticos inhóspitos continúan escalando en frecuencia y severidad.",
+        "en": "During the period, a notable intensification of extreme climate-related events is observed, such as the record-breaking 2026 El Niño causing deadly floods and severe droughts in Latin America and agricultural impacts in the UK. Meanwhile, global carbon emissions reached historic highs driven by fossil fuel combustion, while extreme heatwaves affect regions like Australia and the US. Institutional efforts, such as the FAO providing data to mitigate droughts, are evident, yet harsh climate events continue to escalate in frequency and severity."
       },
       "estado": {
-        "es": "El estado más reciente indica que Maldivas está en estado de desastre nacional debido al ciclón Kaani, reflejando la gravedad actual de los eventos climáticos extremos.",
-        "en": "The most recent state indicates that the Maldives is under a national disaster declaration due to Cyclone Kaani, reflecting the current severity of extreme climate events."
+        "es": "El tema climático se mantiene crítico con inundaciones y sequías extremas causadas por El Niño, y emisiones récord que agravan la crisis ambiental global.",
+        "en": "The climate situation remains critical with extreme floods and droughts caused by El Niño, alongside record emissions exacerbating the global environmental crisis."
       },
       "serie": [
-        {
-          "fecha": "2026-11-20",
-          "max": 80,
-          "n": 3
-        },
         {
           "fecha": "2026-11-21",
           "max": 80,
@@ -951,9 +965,38 @@
           "fecha": "2026-12-11",
           "max": 75,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-12",
+          "max": 80,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "El Niño récord de 2026 provoca hambre en Centroamérica",
+            "en": "Record-breaking 2026 El Niño causes hunger in Central America"
+          },
+          "impacto": 80,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261212-el-ni%C3%B1o-de-r%C3%A9cord-de-2026-deja-hambre-en-centroam%C3%A9rica",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "Avisos de ola de calor en toda Australia a medida que se intensifica el clima caluroso",
+            "en": "Heatwave warnings issued across every part of Australia as hot weather intensifies"
+          },
+          "impacto": 70,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+          "fuente": "The Guardian"
+        },
         {
           "fecha": "2026-12-11",
           "titulo": {
@@ -1073,30 +1116,6 @@
           "kardashev": "K1",
           "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador",
           "fuente": "France 24"
-        },
-        {
-          "fecha": "2026-12-06",
-          "titulo": {
-            "es": "Las olas de calor se intensifican en Queensland y Australia Occidental mientras aumenta el riesgo de incendios forestales en el sureste de Australia",
-            "en": "Heatwaves intensify in Queensland and Western Australia as bushfire risk spikes in Australia’s southeast"
-          },
-          "impacto": 70,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
-          "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-12-05",
-          "titulo": {
-            "es": "Aumento de llamadas por inundaciones en Inglaterra en una década",
-            "en": "Rise in flood-related callouts in England over a decade"
-          },
-          "impacto": 70,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-          "fuente": "The Guardian"
         }
       ]
     },
@@ -1107,22 +1126,17 @@
         "en": "Global economy"
       },
       "color": "#E4A11B",
-      "n_nodos": 30,
-      "ultima_fecha": "2026-12-11",
+      "n_nodos": 25,
+      "ultima_fecha": "2026-12-12",
       "resumen": {
-        "es": "Durante el periodo, la economía global experimentó volatilidad en los mercados energéticos con caídas en el precio del petróleo debido a señales de desescalada en el conflicto en Irán, aunque se mantienen preocupaciones sobre la escasez, reflejada en mínimos históricos de reservas estadounidenses y tensiones geopolíticas en zonas clave como las Malvinas. Al mismo tiempo, monedas e industrias clave enfrentaron desafíos y oportunidades, ejemplificados por el rally del dólar y movimientos corporativos como los de Tesla y Bloom Energy, en un contexto de ajustes comerciales y regulatorios internacionales.",
-        "en": "During the period, the global economy experienced volatility in energy markets with oil prices falling due to signals of de-escalation in the Iran conflict, while concerns about shortages remained, evidenced by historic lows in US reserves and geopolitical tensions in key areas such as the Falklands. Simultaneously, key currencies and industries faced challenges and opportunities, exemplified by the US dollar rally and corporate moves like Tesla and Bloom Energy, amidst international trade and regulatory adjustments."
+        "es": "Durante el periodo, el tema de la economía global ha estado marcado por tensiones relacionadas con el conflicto en Irán que impactan la inflación y los costos familiares en EE.UU., junto con fluctuaciones significativas en precios del petróleo debido a incertidumbres geopolíticas y reservas mínimas históricas. Adicionalmente, la fortaleza del dólar estadounidense y decisiones regulatorias como aranceles a importaciones y leyes de transparencia influyen en el panorama económico, mientras se observa actividad corporativa importante como movimientos en Tesla, Bloom Energy y perspectivas para México.",
+        "en": "During the period, the global economy theme has been shaped by tensions linked to the conflict in Iran, affecting inflation and household costs in the U.S., alongside significant fluctuations in oil prices due to geopolitical uncertainties and historically low reserves. Additionally, the strength of the U.S. dollar and regulatory measures such as tariffs on imports and transparency laws influence the economic landscape, while notable corporate activity is observed with movements in Tesla, Bloom Energy, and prospects for Mexico."
       },
       "estado": {
-        "es": "La caída del precio del petróleo ante esperanzas de desescalada en Irán marca la evolución más reciente del panorama económico global.",
-        "en": "The recent decline in oil prices due to hopes of de-escalation in Iran marks the latest development in the global economic landscape."
+        "es": "El impacto económico más reciente destaca en EE.UU. con un costo directo en las familias por la guerra en Irán, manteniendo presiones inflacionarias.",
+        "en": "The most recent economic impact highlights direct costs to U.S. families from the war in Iran, sustaining inflationary pressures."
       },
       "serie": [
-        {
-          "fecha": "2026-11-20",
-          "max": 90,
-          "n": 6
-        },
         {
           "fecha": "2026-11-21",
           "max": 50,
@@ -1197,9 +1211,26 @@
           "fecha": "2026-12-11",
           "max": 65,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-12",
+          "max": 75,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "La guerra en Irán cuesta a las familias americanas $2,340 cada una",
+            "en": "The Iran war is costing American families $2,340 each"
+          },
+          "impacto": 75,
+          "categoria": "finanzas",
+          "kardashev": "K0",
+          "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
         {
           "fecha": "2026-12-11",
           "titulo": {
@@ -1331,18 +1362,6 @@
           "kardashev": "K0",
           "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
           "fuente": "EIA"
-        },
-        {
-          "fecha": "2026-11-28",
-          "titulo": {
-            "es": "Tribunal rechaza solicitud de Argentina para frenar proyecto petrolero británico en Malvinas",
-            "en": "Court rejects Argentina’s request to stop UK oil project near Falklands"
-          },
-          "impacto": 75,
-          "categoria": "geopolitica",
-          "kardashev": "K1",
-          "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-          "fuente": "Al Jazeera"
         }
       ]
     }
