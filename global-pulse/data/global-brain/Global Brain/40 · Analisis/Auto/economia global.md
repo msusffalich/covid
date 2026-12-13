@@ -2,28 +2,31 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-12
-nodos: 25
+actualizado: 2026-12-13
+nodos: 27
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-12. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-13. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el tema de la economía global ha estado marcado por tensiones relacionadas con el conflicto en Irán que impactan la inflación y los costos familiares en EE.UU., junto con fluctuaciones significativas en precios del petróleo debido a incertidumbres geopolíticas y reservas mínimas históricas. Adicionalmente, la fortaleza del dólar estadounidense y decisiones regulatorias como aranceles a importaciones y leyes de transparencia influyen en el panorama económico, mientras se observa actividad corporativa importante como movimientos en Tesla, Bloom Energy y perspectivas para México.
+Durante el periodo, la economía global mostró tensiones significativas derivadas de conflictos geopolíticos, especialmente en el Estrecho de Ormuz, que afectaron el mercado petrolero con fluctuaciones en los precios y reservas bajas en EE.UU. La postura más agresiva de la Reserva Federal respecto a la inflación sugiere un endurecimiento monetario que contrasta con esfuerzos comerciales y arancelarios entre naciones como Canadá, India y la Unión Europea. La guerra y sus consecuencias económicas impactan directamente en las familias americanas mientras algunos sectores, como el tecnológico, enfrentan incertidumbre.
 
 ## Trend summary (EN)
-During the period, the global economy theme has been shaped by tensions linked to the conflict in Iran, affecting inflation and household costs in the U.S., alongside significant fluctuations in oil prices due to geopolitical uncertainties and historically low reserves. Additionally, the strength of the U.S. dollar and regulatory measures such as tariffs on imports and transparency laws influence the economic landscape, while notable corporate activity is observed with movements in Tesla, Bloom Energy, and prospects for Mexico.
+During the period, the global economy exhibited significant tensions stemming from geopolitical conflicts, notably in the Strait of Hormuz, affecting the oil market with price fluctuations and low U.S. reserves. The Federal Reserve's more aggressive stance on inflation signals tighter monetary policy, contrasting with trade and tariff efforts among countries like Canada, India, and the European Union. The war and its economic consequences directly impact American families while some sectors, such as technology, face uncertainty.
 
 > [!note] Estado actual
-> El impacto económico más reciente destaca en EE.UU. con un costo directo en las familias por la guerra en Irán, manteniendo presiones inflacionarias.
+> Actualmente, la Reserva Federal mantiene su postura agresiva sobre la inflación, insinuando aumentos de tasas para controlar la economía.
 
-## Nodos recientes (25 en la ventana)
+## Nodos recientes (27 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-13 | 80 | K0 | Fed cambia postura sobre inflación y habla de aumentar tasas |
+| 2026-12-13 | 80 | K0 | Irán reporta ataques a tres petroleros en el Estrecho de Ormuz |
+| 2026-12-13 | 75 | K1 | Canadá e India acuerdan eliminar la mayoría de aranceles bilater |
 | 2026-12-12 | 75 | K0 | La guerra en Irán cuesta a las familias americanas $2,340 cada u |
 | 2026-12-11 | 65 | K1 | Caída del precio del petróleo ante esperanza de desescalada del  |
 | 2026-12-07 | 65 | K2 | Acciones de Tesla caen tras cancelación de fusión con SpaceX, pe |
@@ -33,8 +36,5 @@ During the period, the global economy theme has been shaped by tensions linked t
 | 2026-12-04 | 65 | K0 | Comisión Europea impone aranceles a importaciones chinas de pape |
 | 2026-12-03 | 70 | K0 | Reservas de petróleo en EE.UU. alcanzan mínimo en más de 40 años |
 | 2026-12-03 | 45 | K0 | FAO urge acción contra compactación de suelos para proteger prod |
-| 2026-12-01 | 70 | K0 | Ley de transparencia de archivos Epstein reforzada por la Cámara |
-| 2026-12-01 | 70 | K2 | Las acciones de Bloom Energy suben ante posible acuerdo con Spac |
-| 2026-12-01 | 65 | K0 | Hawái importa combustible para complementar su única refinería d |
 
 [[Global Brain — Inicio|← Inicio]]

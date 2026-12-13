@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-12
+actualizado: 2026-12-13
 nodos: 11
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-12. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-13. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el escenario en Gaza y Cisjordania ha mostrado una escalada y tensión significativas marcada por violencia entre colonos israelíes y comunidades palestinas, incluyendo ataques y vandalismo. Sin embargo, el ascenso de Gadi Eisenkot a primer ministro de Israel plantea un posible cambio en la gestión política, con promesas de controlar la violencia sin reconocer soberanía palestina y negociaciones para formar gobierno con fuerzas diversas. Paralelamente, la eliminación de un líder militar de Hamas y fluctuaciones en el precio del petróleo reflejan dinámicas regionales complejas que podrían influir en una posible desescalada o nuevos enfrentamientos.
+Durante el período analizado, el tema de Gaza y Oriente Medio ha mostrado una evolución hacia un cambio político significativo en Israel, con la elección de Gadi Eisenkot como primer ministro, lo que marcó el fin de la era Netanyahu. Eisenkot ha mostrado intención de reducir la violencia de los colonos en Cisjordania sin reconocer la soberanía palestina y busca formar un gobierno inclusivo, reflejando una posible desescalada de tensiones en la región, mientras persisten incidentes violentos como ataques de colonos y la eliminación de un jefe militar de Hamas en Gaza. También se observan impactos en el mercado energético, con caída en el precio del petróleo motivada por esperanzas de desescalada entre Irán e Israel.
 
 ## Trend summary (EN)
-In recent weeks, the situation in Gaza and the West Bank has exhibited significant escalation and tension marked by violence between Israeli settlers and Palestinian communities, including attacks and vandalism. However, the rise of Gadi Eisenkot as Israel's prime minister suggests a potential shift in political management, with promises to control violence without recognizing Palestinian sovereignty and negotiations to form a diverse government. Simultaneously, the killing of a Hamas military leader and fluctuations in oil prices reflect complex regional dynamics that could influence potential de-escalation or new conflicts.
+Throughout the analyzed period, the Gaza and Middle East topic has evolved towards significant political change in Israel, with Gadi Eisenkot elected as prime minister, ending Netanyahu's era. Eisenkot has expressed intentions to reduce settler violence in the West Bank without recognizing Palestinian sovereignty and seeks to form an inclusive government, reflecting a potential de-escalation of regional tensions, while violent incidents like settler attacks and the killing of a Hamas military leader in Gaza persist. Energy markets are also affected, with oil prices falling amid hopes of de-escalation between Iran and Israel.
 
 > [!note] Estado actual
-> El primer ministro Gadi Eisenkot propone reducir la violencia de colonos en Cisjordania mientras mantiene control de seguridad israelí.
+> Actualmente, Gadi Eisenkot es el primer ministro de Israel y se encuentra en proceso de formar un gobierno mientras trabaja para reducir la violencia en Cisjordania sin ceder sobre la soberanía palestina.
 
 ## Nodos recientes (11 en la ventana)
 | Fecha | Impacto | K | Nodo |
