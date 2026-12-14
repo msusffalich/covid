@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-13
-nodos: 11
+actualizado: 2026-12-14
+nodos: 10
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-13. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-14. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período analizado, el tema de Gaza y Oriente Medio ha mostrado una evolución hacia un cambio político significativo en Israel, con la elección de Gadi Eisenkot como primer ministro, lo que marcó el fin de la era Netanyahu. Eisenkot ha mostrado intención de reducir la violencia de los colonos en Cisjordania sin reconocer la soberanía palestina y busca formar un gobierno inclusivo, reflejando una posible desescalada de tensiones en la región, mientras persisten incidentes violentos como ataques de colonos y la eliminación de un jefe militar de Hamas en Gaza. También se observan impactos en el mercado energético, con caída en el precio del petróleo motivada por esperanzas de desescalada entre Irán e Israel.
+Durante este periodo, el panorama político de Israel cambió significativamente con la elección de Gadi Eisenkot como primer ministro, marcando el fin de la era Netanyahu. Eisenkot busca reducir la violencia de los colonos en Cisjordania sin reconocer la soberanía palestina, mientras negocia la formación de una coalición gubernamental que incluya a grupos árabes y ultraortodoxos. Paralelamente, en Gaza, la tensión se mantiene alta tras la eliminación del jefe militar de Hamas por parte de Israel, y el conflicto regional influye en aspectos económicos como la caída del precio del petróleo debido a esperanzas de desescalada en Irán.
 
 ## Trend summary (EN)
-Throughout the analyzed period, the Gaza and Middle East topic has evolved towards significant political change in Israel, with Gadi Eisenkot elected as prime minister, ending Netanyahu's era. Eisenkot has expressed intentions to reduce settler violence in the West Bank without recognizing Palestinian sovereignty and seeks to form an inclusive government, reflecting a potential de-escalation of regional tensions, while violent incidents like settler attacks and the killing of a Hamas military leader in Gaza persist. Energy markets are also affected, with oil prices falling amid hopes of de-escalation between Iran and Israel.
+During this period, Israel's political landscape shifted significantly with the election of Gadi Eisenkot as prime minister, ending Netanyahu's era. Eisenkot aims to reduce settler violence in the West Bank without recognizing Palestinian sovereignty, while negotiating a coalition government that includes Arab and ultra-Orthodox parties. Meanwhile, tensions remain high in Gaza following the killing of Hamas' military chief by Israel, and the regional conflict impacts economic factors such as a drop in oil prices amid hopes for de-escalation in Iran.
 
 > [!note] Estado actual
-> Actualmente, Gadi Eisenkot es el primer ministro de Israel y se encuentra en proceso de formar un gobierno mientras trabaja para reducir la violencia en Cisjordania sin ceder sobre la soberanía palestina.
+> Gadi Eisenkot es el primer ministro de Israel y trabaja en reducir la violencia de colonos en Cisjordania mientras negocia una coalición para su gobierno.
 
-## Nodos recientes (11 en la ventana)
+## Nodos recientes (10 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-12 | 65 | K0 | Eisenkot propone reducir la violencia de colonos en Cisjordania |
@@ -34,6 +34,5 @@ Throughout the analyzed period, the Gaza and Middle East topic has evolved towar
 | 2026-12-01 | 85 | K1 | Colonos israelíes atacan y vandalizan iglesias y vehículo en Cis |
 | 2026-11-29 | 85 | K1 | Reunión sin acuerdos para formar un gobierno de unidad nacional  |
 | 2026-11-28 | 75 | K1 | Tribunal rechaza solicitud de Argentina para frenar proyecto pet |
-| 2026-11-22 | 80 | K0 | Asentamientos israelíes atacan varias aldeas palestinas en Cisjo |
 
 [[Global Brain — Inicio|← Inicio]]

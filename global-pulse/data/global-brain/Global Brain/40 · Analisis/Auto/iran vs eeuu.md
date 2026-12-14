@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-12-13
-nodos: 12
+actualizado: 2026-12-14
+nodos: 14
 origen: global-pulse
 ---
 # Tendencia automatica — Iran vs. EE.UU.
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-13. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-14. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el conflicto entre Irán y Estados Unidos ha mostrado una escalada militar y política significativa, evidenciada por ataques a petroleros en el Estrecho de Ormuz y el uso de tecnología avanzada como IA satelital en acciones ofensivas. Al mismo tiempo, se observan repercusiones económicas y sociales, como la escasez de energía en Irán y el impacto financiero en familias estadounidenses, mientras que las tensiones regionales se mantienen activas con conflictos en Yemen involucrando fuerzas respaldadas por Irán y coaliciones lideradas por Arabia Saudita. Aunque hubo esperanzas momentáneas de desescalada tras movimientos políticos en EE.UU. e Israel, los incidentes recientes indican que el conflicto sigue siendo altamente tenso y complejo.
+Entre finales de noviembre y diciembre de 2026, el conflicto entre Irán y EE.UU. escaló con ataques a petroleros en el Estrecho de Ormuz, uso de tecnología avanzada iraní contra bases estadounidenses y sanciones de la UE por acciones cibernéticas iraníes. Paralelamente, la guerra generó graves consecuencias económicas y sociales para Irán y Estados Unidos, como escasez energética y costos financieros para las familias estadounidenses, mientras surgen indicios de posibles desescaladas políticas que afectaron el precio del petróleo. La región sigue siendo volátil con múltiples actores y ataques que mantienen una situación tensa y compleja.
 
 ## Trend summary (EN)
-During the period, the conflict between Iran and the United States has shown significant military and political escalation, evidenced by attacks on tankers in the Strait of Hormuz and the use of advanced technology like satellite AI in offensive actions. At the same time, economic and social repercussions are evident, such as energy shortages in Iran and financial impacts on American families, while regional tensions remain active with conflicts in Yemen involving Iran-backed forces and Saudi-led coalitions. Although there were brief hopes for de-escalation following political shifts in the US and Israel, recent incidents indicate the conflict remains highly tense and complex.
+Between late November and December 2026, the conflict between Iran and the U.S. escalated with attacks on tankers in the Strait of Hormuz, use of advanced Iranian technology against U.S. bases, and EU sanctions over Iranian cyber actions. Concurrently, the war caused severe economic and social consequences for both Iran and the U.S., including energy shortages and financial burdens on American families, while signs of potential political de-escalation influenced oil prices. The region remains volatile with multiple actors and attacks sustaining a tense and complex situation.
 
 > [!note] Estado actual
-> El estado más reciente muestra que Irán reporta ataques a tres petroleros en el Estrecho de Ormuz pese a la presencia militar estadounidense, evidenciando la persistente tensión en la región.
+> A mediados de diciembre de 2026, el conflicto sigue activo con nuevas sanciones europeas y ataques en la región, aunque existen esperanzas de desescalada tras cambios políticos en EE.UU. e Israel.
 
-## Nodos recientes (12 en la ventana)
+## Nodos recientes (14 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-14 | 65 | K0 | UE impone nuevas sanciones a Irán por hackeos a supermercados |
+| 2026-12-14 | 60 | K2 | Ciclones girando en direcciones opuestas |
 | 2026-12-13 | 80 | K0 | Irán reporta ataques a tres petroleros en el Estrecho de Ormuz |
 | 2026-12-12 | 85 | K0 | Irán cierra escuelas y oficinas por escasez de energía |
 | 2026-12-12 | 75 | K0 | La guerra en Irán cuesta a las familias americanas $2,340 cada u |
@@ -34,7 +36,5 @@ During the period, the conflict between Iran and the United States has shown sig
 | 2026-11-29 | 80 | K0 | Coalición liderada por Arabia Saudita ataca objetivos hutíes mie |
 | 2026-11-29 | 75 | K0 | Avance hutí pone en riesgo otro corredor de ayuda en Yemen |
 | 2026-11-27 | 85 | K1 | Dos italianos muertos en ataque con drones en Kuwait; Trump dice |
-| 2026-11-27 | 80 | K1 | Ataque saudí mata a 11 civiles en Taiz, Yemen: medios hutíes |
-| 2026-11-25 | 60 | K0 | Zonas costeras en Inglaterra con riesgo de erosión recibirán £11 |
 
 [[Global Brain — Inicio|← Inicio]]

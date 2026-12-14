@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-13
-nodos: 13
+actualizado: 2026-12-14
+nodos: 14
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-13. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-14. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el conflicto entre Rusia y Ucrania ha mostrado una escalada en las hostilidades con ataques continuos y pérdidas significativas, mientras las tensiones se extienden a nivel regional con acusaciones entre países vecinos. Paralelamente, se han dado esfuerzos diplomáticos y sanciones internacionales, junto con señales de posibles treguas navideñas, aunque persisten riesgos y divisiones políticas en actores clave como la UE y EE.UU.
+Durante el último mes, el conflicto entre Rusia y Ucrania ha continuado con una combinación de escaladas bélicas y esfuerzos diplomáticos. La Unión Europea ha reforzado sanciones contra Rusia mientras se reportan elevadas bajas en el ejército ruso, y se han promovido treguas temporales respaldadas por Estados Unidos. La cumbre del G20, con la participación virtual de Putin y la ausencia de Zelenski, ha evidenciado tensiones globales sobre el conflicto, junto con preocupaciones económicas y políticas relacionadas.
 
 ## Trend summary (EN)
-During the period, the Russia-Ukraine conflict has seen an escalation in hostilities with ongoing attacks and significant losses, while tensions extend regionally with accusations among neighboring countries. Concurrently, diplomatic efforts and international sanctions have been undertaken, along with indications of possible Christmas ceasefires, although risks and political divisions remain among key players such as the EU and the US.
+Over the past month, the conflict between Russia and Ukraine has persisted with a mix of military escalations and diplomatic efforts. The European Union has strengthened sanctions against Russia amidst reports of high Russian military casualties, and temporary ceasefires supported by the United States have been proposed. The G20 summit, featuring Putin's virtual participation and Zelenski's absence, highlighted global tensions over the conflict alongside economic and political concerns.
 
 > [!note] Estado actual
-> Rusia y Ucrania apoyan treguas para Navidad y Año Nuevo, con participación virtual de Putin en la cumbre del G20 y Estados Unidos condicionando su apoyo militar.
+> Actualmente, la guerra sigue activa con negociaciones diplomáticas paralelas y sanciones europeas reforzadas, en un clima de elevada tensión internacional.
 
-## Nodos recientes (13 en la ventana)
+## Nodos recientes (14 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-14 | 75 | K1 | Economía y diplomacia, platos fuertes de la cumbre del G20 |
+| 2026-12-14 | 70 | K1 | Guerra en Ucrania y críticas al proteccionismo marcan inicio de  |
 | 2026-12-13 | 75 | K1 | Putin confirmará participación virtual en la cumbre del G20 en M |
 | 2026-12-12 | 70 | K0 | Ucrania y Rusia apoyan treguas de Navidad y Año Nuevo respaldada |
 | 2026-12-11 | 80 | K0 | UE aprueba nuevo paquete de sanciones contra Rusia |
@@ -34,7 +36,5 @@ During the period, the Russia-Ukraine conflict has seen an escalation in hostili
 | 2026-12-03 | 85 | K0 | Rusia bombardea centro comercial en Kiev durante tercer día cons |
 | 2026-11-26 | 75 | K1 | Líderes de la UE distanciados en la cumbre sobre el presupuesto  |
 | 2026-11-25 | 85 | K1 | Datos internos de Rusia revelan pérdidas cercanas a 500,000 pers |
-| 2026-11-23 | 90 | K1 | Ucrania acusa haber hundido un buque ruso en Libia con drones |
-| 2026-11-23 | 75 | K0 | Moscú acusa a Estonia de estar al borde de una guerra abierta |
 
 [[Global Brain — Inicio|← Inicio]]

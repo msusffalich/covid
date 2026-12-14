@@ -1,322 +1,243 @@
 {
   "meta": {
     "schema": "2.0",
-    "fecha": "2026-12-13",
-    "generado": "2026-12-13T19:35:46.434305+00:00",
+    "fecha": "2026-12-14",
+    "generado": "2026-12-14T21:47:18.683292+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
-      "nodos": 10,
-      "verificados": 10,
-      "piezas_ingeridas": 167,
+      "nodos": 16,
+      "verificados": 16,
+      "piezas_ingeridas": 212,
       "canales_consultados": 49,
       "canales_disponibles": 43,
-      "canales_con_documentos_recientes": 16,
-      "documentos_recientes": 195
+      "canales_con_documentos_recientes": 23,
+      "documentos_recientes": 305
     },
     "descargo": "",
-    "corte": "2026-12-13T19:35:09.352524+00:00",
-    "reporte_sha256": "9801eea63b7079ad2d6eae8333d791d7b3e75dd2295f54072b851ed452eeccc7",
+    "corte": "2026-12-14T21:46:14.034083+00:00",
+    "reporte_sha256": "ddce3798ffec74a420a73aeae03d5295fdb3f111a2078981a46ad3be7b972d49",
     "estado": "completo",
     "politica_fuentes": "mixta-v1",
-    "reporte_archivo": "2026-12-13 — Pulso.md"
+    "reporte_archivo": "2026-12-14 — Pulso.md"
   },
   "nodos": [
     {
       "titulo": {
-        "es": "Olas de calor en Australia con advertencias de condiciones peligrosas",
-        "en": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions"
+        "es": "Ciclones girando en direcciones opuestas",
+        "en": "Cyclones Spinning in Opposite Directions"
       },
       "sintesis": {
-        "es": "Advertencias de calor extremo en todos los estados y territorios de Australia, con temperaturas entre 6 y 15°C por encima del promedio en áreas afectadas.",
-        "en": "Severe heat warnings in place for every mainland state and territory in Australia, with temperatures 6 to 15°C above average in affected areas."
+        "es": "Dos ciclones tropicales, Kaani y Bertrand, giran en direcciones opuestas cerca del ecuador en el Océano Índico, capturados por satélite el 10 de diciembre de 2026.",
+        "en": "Two tropical cyclones, Kaani and Bertrand, spin in opposite directions near the equator in the Indian Ocean, captured by satellite on December 10, 2026."
       },
       "categoria": "clima",
       "actores": [
-        "Bureau of Meteorology"
+        "NASA",
+        "NOAA-20"
       ],
-      "geo": {
-        "lat": -25.3,
-        "lon": 133.8,
-        "region": "Oceania"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_747189960a"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/49a342801990dad753997f6f0bd419bd7b290c84/32_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=b7c6fabc9119f46cd59700643b30cf48"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_747189960a",
-          "titulo": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
-          "fuente": "The Guardian · Medio ambiente",
-          "fecha": "Sun, 13 Dec 2026 01:13:28 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-13_0000",
-      "fecha": "2026-12-13",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Kazajistán se une a los Acuerdos Artemis en un año récord de adhesiones a NASA",
-        "en": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year"
-      },
-      "sintesis": {
-        "es": "Kazajistán se convirtió en el país número 79 en firmar los Acuerdos Artemis, expandiendo la coalición internacional para la exploración espacial segura y transparente.",
-        "en": "Kazakhstan became the 79th signatory to the Artemis Accords, expanding the coalition of like-minded nations for safe and transparent space exploration."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "NASA"
-      ],
-      "geo": {
-        "lat": 39.8,
-        "lon": -98.6,
-        "region": "Norteamerica"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_4a1f34e659"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_4a1f34e659",
-          "titulo": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-          "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-          "fuente": "NASA",
-          "fecha": "Sun, 13 Dec 2026 16:59:26 +0000",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-13_0001",
-      "fecha": "2026-12-13",
-      "kardashev": "K2",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Perú: protestas de mineros contra el fin del plan de minería informal",
-        "en": "Peru: miners protest against end of informal mining plan"
-      },
-      "sintesis": {
-        "es": "El Senado peruano decidió finalizar el programa de regularización minera, lo que provocó protestas del sector informal que reclama su continuidad.",
-        "en": "The Peruvian Senate ended the mining regularization program, prompting protests from informal miners demanding its continuation."
-      },
-      "categoria": "recursos",
-      "actores": [
-        "Senado de Perú"
-      ],
-      "geo": {
-        "lat": -9.2,
-        "lon": -75.0,
-        "region": "Sudamerica"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_4d8fc00a93"
-      ],
-      "imagenes": [
-        "https://s.france24.com/media/display/1cacca00-f722-11f1-9c2c-79671445f994/w:1024/p:16x9/ES-20261213-091301-091446-CS.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_4d8fc00a93",
-          "titulo": "Perú: mineros protestan contra el fin del plan de mineria informal",
-          "url": "https://www.france24.com/es/video/20261213-per%C3%BA-mineros-protestan-contra-el-fin-del-programa-de-regularizaci%C3%B3n",
-          "fuente": "France 24",
-          "fecha": "Sun, 13 Dec 2026 18:57:31 GMT",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-12-13_0002",
-      "fecha": "2026-12-13",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Canadá e India acuerdan eliminar la mayoría de aranceles bilaterales",
-        "en": "Canada and India will cut or eliminate most bilateral tariffs, Carney says"
-      },
-      "sintesis": {
-        "es": "Ambos países concluyeron exitosamente negociaciones para un acuerdo comercial que reducirá o eliminará la mayoría de los aranceles entre Canadá e India.",
-        "en": "Canada and India have successfully concluded negotiations for a trade deal to cut or eliminate most bilateral tariffs."
-      },
-      "categoria": "cadenas",
-      "actores": [],
       "geo": {
         "lat": 20.6,
         "lon": 79.0,
         "region": "Asia Meridional"
       },
-      "impacto": 75,
-      "fuentes": [
-        "ev_acd14e6e19"
-      ],
-      "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_acd14e6e19",
-          "titulo": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "fecha": "Sun, 13 Dec 2026 03:36:30 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-13_0003",
-      "fecha": "2026-12-13",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Serbia declara luto nacional tras explosiones devastadoras en fábrica militar",
-        "en": "Serbia mourns after devastating explosions at military factory"
-      },
-      "sintesis": {
-        "es": "Serbia declaró duelo nacional luego de explosiones en una fábrica de explosivos militares que causaron miles de heridos y evacuaciones, investigándose un posible sabotaje.",
-        "en": "Serbia declared national mourning after explosions in a military explosives factory causing thousands of injuries and evacuations, with sabotage under investigation."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Gobierno de Serbia"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 85,
-      "fuentes": [
-        "ev_802e8f2857"
-      ],
-      "imagenes": [
-        "https://s.france24.com/media/display/bae345ca-f720-11f1-8bd1-af8654021c81/w:1024/p:16x9/ES-20261213-090143-090326-CS.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_802e8f2857",
-          "titulo": "Serbia de luto tras devastadoras explosiones en una fábrica militar: no se descarta sabotaje",
-          "url": "https://www.france24.com/es/video/20261213-serbia-de-luto-tras-devastadoras-explosiones-en-una-f%C3%A1brica-militar-no-se-descarta-sabotaje",
-          "fuente": "France 24",
-          "fecha": "Sun, 13 Dec 2026 18:53:09 GMT",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-12-13_0004",
-      "fecha": "2026-12-13",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Fed cambia postura sobre inflación y habla de aumentar tasas",
-        "en": "What made the Fed change its tune on inflation — and start talking tough about raising rates"
-      },
-      "sintesis": {
-        "es": "La Reserva Federal de EE.UU. ha adoptado una postura más agresiva respecto a la inflación, insinuando posibles aumentos de tasas para controlar la economía.",
-        "en": "The U.S. Federal Reserve has taken a tougher stance on inflation, hinting at potential rate hikes to manage the economy."
-      },
-      "categoria": "finanzas",
-      "actores": [
-        "Federal Reserve"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 80,
-      "fuentes": [
-        "ev_e825b9afcc"
-      ],
-      "imagenes": [
-        "https://images.mktw.net/im-86144657"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_e825b9afcc",
-          "titulo": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-          "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-          "fuente": "MarketWatch",
-          "fecha": "Sun, 13 Dec 2026 15:56:00 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-13_0005",
-      "fecha": "2026-12-13",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "David Lisnard propone menos impuestos y políticas migratorias duras en Francia",
-        "en": "David Lisnard talks about fewer taxes and tough migration policies"
-      },
-      "sintesis": {
-        "es": "El candidato presidencial francés David Lisnard presentó propuestas para reducir el tamaño del Estado y endurecer las políticas migratorias y de seguridad.",
-        "en": "French presidential candidate David Lisnard proposed reducing the size of the state and toughening migration and security policies."
-      },
-      "categoria": "demografia",
-      "actores": [
-        "David Lisnard"
-      ],
-      "geo": {
-        "lat": 46.6,
-        "lon": 2.2,
-        "region": "Europa"
-      },
       "impacto": 60,
       "fuentes": [
-        "ev_496624b746"
+        "ev_b930bc7e49"
       ],
-      "imagenes": [
-        "https://s.france24.com/media/display/053a5562-f723-11f1-a42f-efe0e62d6892/w:1024/p:16x9/ES-20261213-113152-113624-CS.jpg"
-      ],
+      "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_496624b746",
-          "titulo": "Informe desde Lyon: David Lisnard habla de menos impuestos y mano dura con la migración",
-          "url": "https://www.france24.com/es/video/20261213-informe-desde-lyon-david-lisnard-habla-de-menos-impuestos-y-mano-dura-con-la-migraci%C3%B3n-en-su-mitin",
-          "fuente": "France 24",
-          "fecha": "Sun, 13 Dec 2026 19:00:03 GMT",
-          "idioma": "es"
+          "id": "ev_b930bc7e49",
+          "titulo": "Cyclones Spinning in Opposite Directions",
+          "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+          "fuente": "NASA",
+          "fecha": "Mon, 14 Dec 2026 19:08:48 +0000",
+          "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-13_0006",
-      "fecha": "2026-12-13",
-      "kardashev": "K0",
-      "relaciones": []
+      "id": "nd_2026-12-14_0000",
+      "fecha": "2026-12-14",
+      "kardashev": "K2",
+      "relaciones": [
+        "nd_2026-12-14_0012"
+      ]
     },
     {
       "titulo": {
-        "es": "El CEO de Anthropic advierte sobre la imprevisibilidad de la tecnología de IA",
-        "en": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned"
+        "es": "Conozca Skydive",
+        "en": "Meet Skydive"
       },
       "sintesis": {
-        "es": "El CEO de Anthropic, Dario Amodei, señala que líderes de la industria tecnológica no comprenden plenamente la naturaleza de los sistemas de IA.",
-        "en": "Anthropic CEO Dario Amodei states that industry leaders do not fully understand the nature of AI systems."
+        "es": "Skydive permite que ChatGPT vea y opere tu Mac en tiempo real con instrucciones escritas o de voz.",
+        "en": "Skydive lets ChatGPT see and operate your Mac in real time with typed or voice instructions."
       },
       "categoria": "tecnologia",
       "actores": [
-        "Anthropic"
+        "OpenAI"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 50,
+      "fuentes": [
+        "ev_0b9a3dc631"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_0b9a3dc631",
+          "titulo": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "fuente": "OpenAI",
+          "fecha": "Mon, 14 Dec 2026 18:00:00 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-14_0001",
+      "fecha": "2026-12-14",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "‘Sé lo que significa despertar sin agua’: conferencia de la ONU destaca el efecto de la escasez",
+        "en": "‘I know what it means to wake up without water’: UN conference shines light on effect of scarcity"
+      },
+      "sintesis": {
+        "es": "Funcionarios y líderes se reunieron en conferencia de la ONU para abordar el acceso al agua en países en desarrollo, destacando testimonios de escasez extrema.",
+        "en": "Officials and leaders met at UN conference to address water access in developing countries, highlighting testimonies of extreme scarcity."
+      },
+      "categoria": "recursos",
+      "actores": [
+        "ONU"
+      ],
+      "geo": {
+        "lat": -30.6,
+        "lon": 22.9,
+        "region": "Africa Austral"
+      },
+      "impacto": 65,
+      "fuentes": [
+        "ev_16f1543bba"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/75d58148f71eb78ff05499dbf740e48839d45864/803_0_1926_1541/master/1926.jpg?width=140&quality=85&auto=format&fit=max&s=cbf251d0866f36dcd31db7cab14a2cd1"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_16f1543bba",
+          "titulo": "‘I know what it means to wake up without water’: UN conference shines light on effect of scarcity",
+          "url": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
+          "fuente": "The Guardian · Medio ambiente",
+          "fecha": "Mon, 14 Dec 2026 19:20:29 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-14_0002",
+      "fecha": "2026-12-14",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2026-12-14_0006"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Guerra en Ucrania y críticas al proteccionismo marcan inicio de la cumbre del G20",
+        "en": "War in Ukraine and protectionism criticism mark start of G20 summit"
+      },
+      "sintesis": {
+        "es": "El inicio del G20 en Miami estuvo marcado por la guerra en Ucrania, tensiones comerciales y críticas al proteccionismo económico de EE.UU.",
+        "en": "The start of the G20 in Miami was marked by the war in Ukraine, trade tensions, and criticism of US economic protectionism."
+      },
+      "categoria": "cadenas",
+      "actores": [],
+      "geo": {
+        "lat": 48.4,
+        "lon": 31.2,
+        "region": "Europa del Este"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_0a7702689e"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/749d08c6-f7d9-11f1-a7ca-af8654021c81/w:1024/p:16x9/AP26348578908020.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_0a7702689e",
+          "titulo": "La guerra en Ucrania y las críticas al proteccionismo marcan el inicio de la cumbre del G20 en EE. UU.",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261214-la-guerra-en-ucrania-y-las-cr%C3%ADticas-al-proteccionismo-marcan-el-inicio-de-la-cumbre-del-g20-en-ee-uu",
+          "fuente": "France 24",
+          "fecha": "Mon, 14 Dec 2026 21:06:04 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-14_0003",
+      "fecha": "2026-12-14",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Economía y diplomacia, platos fuertes de la cumbre del G20",
+        "en": "Economy and diplomacy key topics at G20 summit"
+      },
+      "sintesis": {
+        "es": "Trump convierte el G20 en plataforma diplomática, recibiendo a líderes en Florida y enfrentando tensiones comerciales y políticas como la ausencia de Zelenski y la invitación a Putin.",
+        "en": "Trump uses G20 as diplomatic platform, hosting leaders in Florida amid trade tensions and political controversies like Zelenski's absence and Putin's invitation."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Donald Trump"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 75,
+      "fuentes": [
+        "ev_4da301588b"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/f1235ae2-f7d1-11f1-a970-2733bb4eb9ba/w:1024/p:16x9/capture-6037814c.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_4da301588b",
+          "titulo": "Economía y diplomacia, platos fuertes de la cumbre del G20",
+          "url": "https://www.france24.com/es/video/20261214-econom%C3%ADa-y-diplomacia-platos-fuertes-de-la-cumbre-del-g20",
+          "fuente": "France 24",
+          "fecha": "Mon, 14 Dec 2026 15:22:13 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-14_0004",
+      "fecha": "2026-12-14",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "El resurgimiento de Boeing enfrenta turbulencias por problemas en motores",
+        "en": "Boeing’s turnaround hits turbulence due to engine fix issues"
+      },
+      "sintesis": {
+        "es": "Nuevos retrasos en producción afectan a Boeing, impactando en flujo de caja y modelo de avión emblemático.",
+        "en": "New production delays impact Boeing, affecting cash flow and a key airplane model."
+      },
+      "categoria": "finanzas",
+      "actores": [
+        "Boeing"
       ],
       "geo": {
         "lat": 0.0,
@@ -325,210 +246,566 @@
       },
       "impacto": 65,
       "fuentes": [
-        "ev_7a85298bef"
+        "ev_675d2e1e2d"
       ],
-      "imagenes": [],
+      "imagenes": [
+        "https://images.mktw.net/im-44020216"
+      ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_7a85298bef",
-          "titulo": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-          "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-          "fuente": "CNBC",
-          "fecha": "Sun, 13 Dec 2026 15:46:31 GMT",
+          "id": "ev_675d2e1e2d",
+          "titulo": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+          "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+          "fuente": "MarketWatch",
+          "fecha": "Mon, 14 Dec 2026 21:39:00 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-13_0007",
-      "fecha": "2026-12-13",
+      "id": "nd_2026-12-14_0005",
+      "fecha": "2026-12-14",
       "kardashev": "K0",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Irán reporta ataques a tres petroleros en el Estrecho de Ormuz",
-        "en": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz"
+        "es": "Violencia creciente en el Nilo Azul de Sudán desplaza a miles",
+        "en": "Growing violence in Sudan's Blue Nile displaces thousands"
       },
       "sintesis": {
-        "es": "La Guardia Revolucionaria de Irán informó que tres petroleros sufrieron ataques con minas en el estratégico Estrecho de Ormuz a pesar de escoltas militares de EE.UU.",
-        "en": "Iran's Revolutionary Guard reports three oil tankers hit mines and caught fire in the strategically crucial Strait of Hormuz despite U.S. military escorts."
+        "es": "En seis semanas más personas huyeron en el Nilo Azul de Sudán que en nueve meses previos, con hospitales destruidos y crisis humanitaria creciente.",
+        "en": "In six weeks, more people fled Sudan's Blue Nile than in previous nine months, with hospitals destroyed and escalating humanitarian crisis."
+      },
+      "categoria": "demografia",
+      "actores": [
+        "ONU"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_c736951ee1"
+      ],
+      "imagenes": [
+        "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Sudan-UNICEF.jpg/image560x340cropped.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_c736951ee1",
+          "titulo": "La violencia creciente en el Nilo Azul de Sudán desplaza a miles de personas",
+          "url": "https://news.un.org/feed/view/es/story/2026/12/1542293",
+          "fuente": "ONU",
+          "fecha": "Mon, 14 Dec 2026 12:00:00 +0000",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-14_0006",
+      "fecha": "2026-12-14",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-14_0002"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "El Niño amenaza a más de dos millones de niños en Burundi",
+        "en": "El Niño threatens over two million children in Burundi"
+      },
+      "sintesis": {
+        "es": "El Niño pone en riesgo a más de dos millones de niños en Burundi con inundaciones, desplazamientos y enfermedades, agravado por refugiados congoleños y brotes de cólera.",
+        "en": "El Niño threatens over two million children in Burundi with floods, displacement, and disease, aggravated by Congolese refugees and cholera outbreaks."
+      },
+      "categoria": "clima",
+      "actores": [
+        "UNICEF"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_6131b84396"
+      ],
+      "imagenes": [
+        "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_6131b84396",
+          "titulo": "El Niño amenaza a más de dos millones de niños en Burundi",
+          "url": "https://news.un.org/feed/view/es/story/2026/12/1542294",
+          "fuente": "ONU",
+          "fecha": "Mon, 14 Dec 2026 12:00:00 +0000",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-14_0007",
+      "fecha": "2026-12-14",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Conozca el nuevo agente Gemini, diseñado para adelantarse a los demás",
+        "en": "Meet the new Gemini agent, built to stay steps ahead"
+      },
+      "sintesis": {
+        "es": "Google presenta nuevas capacidades proactivas para su agente Gemini Live, disponible globalmente sin costo en algunos países.",
+        "en": "Google introduces new proactive capabilities for its Gemini Live agent, available globally at no cost in select countries."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "Google"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 55,
+      "fuentes": [
+        "ev_ef0f5b80a7"
+      ],
+      "imagenes": [
+        "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-ac.max-600x600.format-webp.webp"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_ef0f5b80a7",
+          "titulo": "Meet the new Gemini agent, built to stay steps ahead",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "fuente": "Google",
+          "fecha": "Mon, 14 Dec 2026 17:00:00 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-14_0008",
+      "fecha": "2026-12-14",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2026-12-14_0011"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "India busca aliados para disputar el dominio de tierras raras a China",
+        "en": "India seeks partners to challenge China’s rare earths dominance"
+      },
+      "sintesis": {
+        "es": "India posee recursos minerales pero no capacidad de procesamiento, busca socios internacionales mientras desarrolla el sector de tierras raras internamente.",
+        "en": "India has mineral resources but lacks processing capacity, seeks international partners while developing domestic rare earths sector."
+      },
+      "categoria": "recursos",
+      "actores": [],
+      "geo": {
+        "lat": 35.9,
+        "lon": 104.2,
+        "region": "Asia Oriental"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_6f52e2a47d"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_6f52e2a47d",
+          "titulo": "India busca aliados para disputar el dominio de tierras raras a China",
+          "url": "https://www.dw.com/es/india-busca-aliados-para-disputar-el-dominio-de-tierras-raras-a-china/a-80213862?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle",
+          "fecha": "2026-12-14T21:04:00Z",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-14_0009",
+      "fecha": "2026-12-14",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Australianos recurren a tiendas independientes ante ciberataque a Woolworths",
+        "en": "Australians turn to independent grocers as cyber-attack on Woolworths continues"
+      },
+      "sintesis": {
+        "es": "Ciberataques continúan afectando la cadena de suministro de Woolworths, impulsando a los consumidores australianos a buscar tiendas alternativas para productos frescos.",
+        "en": "Cyberattacks continue affecting Woolworths' supply chain, driving Australian consumers to seek alternative stores for fresh products."
+      },
+      "categoria": "cadenas",
+      "actores": [
+        "Woolworths"
+      ],
+      "geo": {
+        "lat": -25.3,
+        "lon": 133.8,
+        "region": "Oceania"
+      },
+      "impacto": 60,
+      "fuentes": [
+        "ev_961da90edb"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/a47724ce3ffb2d402e91c1c3b7d63dd1a4999bbd/638_0_6090_4875/master/6090.jpg?width=140&quality=85&auto=format&fit=max&s=ab1d8f002603e9f70284cb71e2ab75c3"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_961da90edb",
+          "titulo": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
+          "url": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
+          "fuente": "The Guardian",
+          "fecha": "Mon, 14 Dec 2026 14:12:53 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-14_0010",
+      "fecha": "2026-12-14",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Acciones de Oracle suben tras resultados positivos y nuevos acuerdos en la nube",
+        "en": "Oracle shares jump after earnings beat and new cloud deals"
+      },
+      "sintesis": {
+        "es": "Los contratos en la nube con Google y Meta impulsan la confianza de inversores en el empuje de Oracle en inteligencia artificial.",
+        "en": "Cloud contracts with Google and Meta boost investor confidence in Oracle’s AI push."
+      },
+      "categoria": "finanzas",
+      "actores": [
+        "Oracle",
+        "Google",
+        "Meta"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 60,
+      "fuentes": [
+        "ev_ce1f44104a"
+      ],
+      "imagenes": [
+        "https://images.mktw.net/im-49193114"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_ce1f44104a",
+          "titulo": "Oracle’s shares jump after earnings beat and new cloud deals",
+          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+          "fuente": "MarketWatch",
+          "fecha": "Mon, 14 Dec 2026 21:30:00 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-14_0011",
+      "fecha": "2026-12-14",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2026-12-14_0008"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Calor récord en aguas costeras de California",
+        "en": "Record Heat in California’s Coastal Waters"
+      },
+      "sintesis": {
+        "es": "La llegada de El Niño y una prolongada ola de calor marina elevaron las temperaturas superficiales del mar a niveles récord en California.",
+        "en": "El Niño's arrival and a prolonged marine heat wave raised sea surface temperatures to record highs in California."
+      },
+      "categoria": "clima",
+      "actores": [
+        "NASA"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 65,
+      "fuentes": [
+        "ev_4c5efbd1b4"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_4c5efbd1b4",
+          "titulo": "Record Heat in California’s Coastal Waters",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+          "fuente": "NASA",
+          "fecha": "Mon, 14 Dec 2026 05:01:00 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-14_0012",
+      "fecha": "2026-12-14",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2026-12-14_0000"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Firma de inversión AJ Bell afectada por posible ciberataque",
+        "en": "Investment firm AJ Bell latest to be hit by suspected cyber-attack"
+      },
+      "sintesis": {
+        "es": "La firma de inversión AJ Bell detectó un incidente de seguridad y contacta a clientes afectados tras un posible ciberataque.",
+        "en": "Investment firm AJ Bell identified a security incident and is contacting affected customers following a suspected cyber-attack."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "AJ Bell"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 60,
+      "fuentes": [
+        "ev_e1b425c195"
+      ],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_e1b425c195",
+          "titulo": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Economía",
+          "fecha": "Mon, 14 Dec 2026 17:52:09 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-14_0013",
+      "fecha": "2026-12-14",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Perforadores de petróleo y gas del Mar del Norte podrían financiar esquema de captura de carbono",
+        "en": "North Sea oil and gas drillers may be forced to fund carbon capture scheme"
+      },
+      "sintesis": {
+        "es": "Ministros consideran obligar a productores a financiar captura y almacenamiento de CO2 para compensar impacto climático en operaciones marinas.",
+        "en": "Ministers consider requiring producers to fund CO2 capture and storage to offset climate impact of offshore operations."
       },
       "categoria": "recursos",
       "actores": [
-        "Guardia Revolucionaria de Irán"
+        "gobierno del Reino Unido"
       ],
       "geo": {
-        "lat": 32.4,
-        "lon": 53.7,
-        "region": "Oriente Medio"
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
       },
-      "impacto": 80,
+      "impacto": 60,
       "fuentes": [
-        "ev_0ad1bf392a"
+        "ev_f9b321ed7d"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/8abecf2a5696be0ddd28291b3d68dfd80e4013a5/291_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=4da85ab05c63ebe218231c6bc93bc1b1"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_f9b321ed7d",
+          "titulo": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+          "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+          "fuente": "The Guardian · Medio ambiente",
+          "fecha": "Mon, 14 Dec 2026 07:00:28 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-14_0014",
+      "fecha": "2026-12-14",
+      "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "UE impone nuevas sanciones a Irán por hackeos a supermercados",
+        "en": "EU imposes new sanctions on Iran over supermarket hacks"
+      },
+      "sintesis": {
+        "es": "La UE sancionó a la unidad cibernética ofensiva del IRGC iraní por ataques que causaron incendios y desperdicio de alimentos en varios países europeos.",
+        "en": "EU sanctioned Iran's IRGC cyber unit for attacks causing fires and food waste in multiple European countries."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Unión Europea",
+        "IRGC"
+      ],
+      "geo": {
+        "lat": 50.8,
+        "lon": 4.4,
+        "region": "Europa"
+      },
+      "impacto": 65,
+      "fuentes": [
+        "ev_b53b6627db"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_0ad1bf392a",
-          "titulo": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-          "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-          "fuente": "CNBC",
-          "fecha": "Sun, 13 Dec 2026 13:40:54 GMT",
+          "id": "ev_b53b6627db",
+          "titulo": "EU imposes new sanctions on Iran citing supermarket hacks",
+          "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "fecha": "Mon, 14 Dec 2026 18:44:48 +0000",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-13_0008",
-      "fecha": "2026-12-13",
+      "id": "nd_2026-12-14_0015",
+      "fecha": "2026-12-14",
       "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Putin confirmará participación virtual en la cumbre del G20 en Miami",
-        "en": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit"
-      },
-      "sintesis": {
-        "es": "El Kremlin confirmó que Vladimir Putin participará en la cumbre del G20 por videoconferencia, mientras Donald Trump prepara la reunión en Miami con líderes globales.",
-        "en": "The Kremlin confirmed Vladimir Putin will join the G20 summit via video link as Trump prepares to host the meeting with global leaders."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Kremlin",
-        "G20"
-      ],
-      "geo": {
-        "lat": 48.4,
-        "lon": 31.2,
-        "region": "Europa del Este"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_aea1e0a29e"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/4711ed9aee5fc8ac7bcd109b38928c9dd8926fc9/376_10_4391_3513/master/4391.jpg?width=140&quality=85&auto=format&fit=max&s=87974a636197b4c82a6ed77501fb6621"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_aea1e0a29e",
-          "titulo": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
-          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-          "fuente": "The Guardian",
-          "fecha": "Sun, 13 Dec 2026 12:11:11 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-13_0009",
-      "fecha": "2026-12-13",
-      "kardashev": "K1",
       "relaciones": []
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-13\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Australia\", \"Baric\", \"Canadá\", \"Estados Unidos\", \"Estrecho de Ormuz\", \"Francia\", \"India\", \"Kazajistán\", \"Lyon\", \"Miami\", \"Perú\", \"Serbia\"]\npaises: [\"Australia\", \"Canadá\", \"Estados Unidos\", \"Francia\", \"India\", \"Irán\", \"Kazajistán\", \"Perú\", \"Rusia\", \"Serbia\"]\nentidades: [\"Anthropic\", \"Bureau of Meteorology\", \"David Lisnard\", \"Federal Reserve\", \"G20\", \"Gobierno de Serbia\", \"Guardia Revolucionaria de Irán\", \"Kremlin\", \"NASA\", \"Senado de Perú\"]\ntemas: [\"acuerdos internacionales\", \"aranceles\", \"comercio internacional\", \"condiciones peligrosas\", \"cumbres internacionales\", \"diplomacia\", \"exploración espacial\", \"explosiones\", \"impuestos\", \"inflación\", \"inteligencia artificial\", \"minería informal\", \"olas de calor\", \"politicas migratorias\", \"política monetaria\", \"protestas\", \"sabotaje\", \"seguridad\", \"seguridad marítima\", \"seguridad militar\", \"tasas de interés\", \"tecnología imprevisible\", \"temperatura extrema\", \"transporte de petróleo\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-13T19:35:09.352524+00:00\"\ninicio_ventana: \"2026-12-12T19:35:09.352524+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-13\n\n## Resumen del día\n\n- Serbia declara luto nacional tras explosiones devastadoras en fábrica militar ([France 24](#ev_802e8f2857))\n- Fed cambia postura sobre inflación y habla de aumentar tasas ([MarketWatch](#ev_e825b9afcc))\n- Irán reporta ataques a tres petroleros en el Estrecho de Ormuz ([CNBC](#ev_0ad1bf392a))\n- Olas de calor en Australia con advertencias de condiciones peligrosas ([The Guardian · Medio ambiente](#ev_747189960a))\n- Canadá e India acuerdan eliminar la mayoría de aranceles bilaterales ([BBC News](#ev_acd14e6e19))\n\nVentana de 24 horas hasta 2026-12-13T19:35:09.352524+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar un, imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_747189960a\"></a>\n1. Olas de calor en Australia con advertencias de condiciones peligrosas — Advertencias de calor extremo en todos los estados y territorios de Australia, con temperaturas entre 6 y 15°C por encima del promedio en áreas afectadas. — [The Guardian · Medio ambiente, Sun, 13 Dec 2026 01:13:28 GMT](https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_4a1f34e659\"></a>\n1. Kazajistán se une a los Acuerdos Artemis en un año récord de adhesiones a NASA — Kazajistán se convirtió en el país número 79 en firmar los Acuerdos Artemis, expandiendo la coalición internacional para la exploración espacial segura y transparente. — [NASA, Sun, 13 Dec 2026 16:59:26 +0000](https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/) · oficial.\n\n<a id=\"ev_7a85298bef\"></a>\n2. El CEO de Anthropic advierte sobre la imprevisibilidad de la tecnología de IA — El CEO de Anthropic, Dario Amodei, señala que líderes de la industria tecnológica no comprenden plenamente la naturaleza de los sistemas de IA. — [CNBC, Sun, 13 Dec 2026 15:46:31 GMT](https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_4d8fc00a93\"></a>\n1. Perú: protestas de mineros contra el fin del plan de minería informal — El Senado peruano decidió finalizar el programa de regularización minera, lo que provocó protestas del sector informal que reclama su continuidad. — [France 24, Sun, 13 Dec 2026 18:57:31 GMT](https://www.france24.com/es/video/20261213-per%C3%BA-mineros-protestan-contra-el-fin-del-programa-de-regularizaci%C3%B3n) · medio.\n\n<a id=\"ev_0ad1bf392a\"></a>\n2. Irán reporta ataques a tres petroleros en el Estrecho de Ormuz — La Guardia Revolucionaria de Irán informó que tres petroleros sufrieron ataques con minas en el estratégico Estrecho de Ormuz a pesar de escoltas militares de EE.UU. — [CNBC, Sun, 13 Dec 2026 13:40:54 GMT](https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html) · medio.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_acd14e6e19\"></a>\n1. Canadá e India acuerdan eliminar la mayoría de aranceles bilaterales — Ambos países concluyeron exitosamente negociaciones para un acuerdo comercial que reducirá o eliminará la mayoría de los aranceles entre Canadá e India. — [BBC News, Sun, 13 Dec 2026 03:36:30 GMT](https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss) · medio.\n\n## 5. Geopolítica\n\n<a id=\"ev_802e8f2857\"></a>\n1. Serbia declara luto nacional tras explosiones devastadoras en fábrica militar — Serbia declaró duelo nacional luego de explosiones en una fábrica de explosivos militares que causaron miles de heridos y evacuaciones, investigándose un posible sabotaje. — [France 24, Sun, 13 Dec 2026 18:53:09 GMT](https://www.france24.com/es/video/20261213-serbia-de-luto-tras-devastadoras-explosiones-en-una-f%C3%A1brica-militar-no-se-descarta-sabotaje) · medio.\n\n<a id=\"ev_aea1e0a29e\"></a>\n2. Putin confirmará participación virtual en la cumbre del G20 en Miami — El Kremlin confirmó que Vladimir Putin participará en la cumbre del G20 por videoconferencia, mientras Donald Trump prepara la reunión en Miami con líderes globales. — [The Guardian, Sun, 13 Dec 2026 12:11:11 GMT](https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_e825b9afcc\"></a>\n1. Fed cambia postura sobre inflación y habla de aumentar tasas — La Reserva Federal de EE.UU. ha adoptado una postura más agresiva respecto a la inflación, insinuando posibles aumentos de tasas para controlar la economía. — [MarketWatch, Sun, 13 Dec 2026 15:56:00 GMT](https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_496624b746\"></a>\n1. David Lisnard propone menos impuestos y políticas migratorias duras en Francia — El candidato presidencial francés David Lisnard presentó propuestas para reducir el tamaño del Estado y endurecer las políticas migratorias y de seguridad. — [France 24, Sun, 13 Dec 2026 19:00:03 GMT](https://www.france24.com/es/video/20261213-informe-desde-lyon-david-lisnard-habla-de-menos-impuestos-y-mano-dura-con-la-migraci%C3%B3n-en-su-mitin) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Con movimiento — Los ataques a petroleros en el Estrecho de Ormuz, la crisis de seguridad en Serbia y las negociaciones comerciales entre Canadá e India muestran el uso activo de recursos y cadenas de suministro en la estrategia geopolítica, junto con la diplomacia en el G20. [ev_4d8fc00a93](#ev_4d8fc00a93) [ev_acd14e6e19](#ev_acd14e6e19) [ev_802e8f2857](#ev_802e8f2857) [ev_0ad1bf392a](#ev_0ad1bf392a) [ev_aea1e0a29e](#ev_aea1e0a29e)\n- Flujos de Recursos: Con movimiento — Movimientos destacados de recursos y tecnología incluyen la escalada de protestas en minería informal en Perú, la adhesión de Kazajistán a acuerdos espaciales que implican recursos tecnológicos, y acuerdos comerciales que facilitan el flujo de bienes entre países. [ev_4a1f34e659](#ev_4a1f34e659) [ev_4d8fc00a93](#ev_4d8fc00a93) [ev_acd14e6e19](#ev_acd14e6e19) [ev_7a85298bef](#ev_7a85298bef) [ev_0ad1bf392a](#ev_0ad1bf392a)\n- Flujos Cibernéticos y de Datos: Sin movimiento verificado hoy\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Con movimiento — Las explosiones en Serbia, la adhesión tecnológica, y el acuerdo comercial entre Canadá e India indican un campo de batalla activo en tecnología, cadenas y geopolítica por control y seguridad. [ev_4a1f34e659](#ev_4a1f34e659) [ev_acd14e6e19](#ev_acd14e6e19) [ev_802e8f2857](#ev_802e8f2857) [ev_7a85298bef](#ev_7a85298bef) [ev_aea1e0a29e](#ev_aea1e0a29e)\n- Impacto Societal y Financiero: Con movimiento — El duelo nacional en Serbia por explosiones, el cambio en la política monetaria de la Fed y las propuestas migratorias en Francia subrayan la relevancia del entrelazamiento demográfico, financiero y geopolítico. [ev_802e8f2857](#ev_802e8f2857) [ev_e825b9afcc](#ev_e825b9afcc) [ev_496624b746](#ev_496624b746) [ev_aea1e0a29e](#ev_aea1e0a29e)\n\n## Señales a vigilar\n\n- El aumento de la tensión en el Estrecho de Ormuz por ataques a petroleros y su impacto en la seguridad energética global. [ev_0ad1bf392a](#ev_0ad1bf392a)\n- La posible volatilidad en la política energética rusa y sanciones de la UE que puedan afectar la estabilidad geopolítica y cadenas de suministro. [ev_aea1e0a29e](#ev_aea1e0a29e)\n- El debate y regulación creciente sobre la inteligencia artificial tras las advertencias de líderes tecnológicos como Anthropic. [ev_7a85298bef](#ev_7a85298bef)\n- El impacto de los tratados espaciales con la incorporación de Kazajistán en los Acuerdos Artemis para la colaboración internacional en tecnología. [ev_4a1f34e659](#ev_4a1f34e659)\n- El efecto de las políticas migratorias duras propuestas por candidatos en Francia y su posible influencia en la estabilidad social y política europea. [ev_496624b746](#ev_496624b746)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T18:50:53+00:00 |\n| OpenAI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T19:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 2 | 2026-12-13T16:59:26+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T12:00:00+00:00 |\n| EIA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T14:00:00+00:00 |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T00:00:00+00:00 |\n| ONU | oficial | No disponible | 0 | Sin fecha verificable |\n| Reserva Federal | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T16:00:00+00:00 |\n| BCE | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-10T07:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T17:43:52+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-10T15:07:31+00:00 |\n| ONU (inglés) | oficial | Con publicaciones admitidas | 1 | 2026-12-13T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T17:00:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T12:00:02+00:00 |\n| Meta | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-10T16:00:49+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T14:00:37+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-13T18:50:08+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 2 | 2026-12-13T16:59:26+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T10:00:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T05:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T18:20:31+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 13 | 2026-12-13T19:22:18+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 8 | 2026-12-13T18:11:56+00:00 |\n| CNN | medio | Con publicaciones admitidas | 36 | 2026-12-13T18:56:46.642000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 11 | 2026-12-13T19:15:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 22 | 2026-12-13T19:18:44+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 22 | 2026-12-13T19:17:55+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-13T18:21:32+00:00 |\n| El País | medio | Con publicaciones admitidas | 14 | 2026-12-13T18:47:27+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 15 | 2026-12-13T17:42:59+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 6 | 2026-12-13T16:23:02+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 9 | 2026-12-13T18:15:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 2 | 2026-12-13T06:00:01+00:00 |\n| BBC · Tecnología | medio | Sin publicaciones admitidas en 24 h | 0 | 2026-12-12T11:14:55+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 7 | 2026-12-13T07:13:08+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-13\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Australia\", \"Baric\", \"Canadá\", \"Estados Unidos\", \"Estrecho de Ormuz\", \"Francia\", \"India\", \"Kazajistán\", \"Lyon\", \"Miami\", \"Perú\", \"Serbia\"]\npaises: [\"Australia\", \"Canadá\", \"Estados Unidos\", \"Francia\", \"India\", \"Irán\", \"Kazajistán\", \"Perú\", \"Rusia\", \"Serbia\"]\nentidades: [\"Anthropic\", \"Bureau of Meteorology\", \"David Lisnard\", \"Federal Reserve\", \"G20\", \"Gobierno de Serbia\", \"Guardia Revolucionaria de Irán\", \"Kremlin\", \"NASA\", \"Senado de Perú\"]\ntemas: [\"acuerdos internacionales\", \"aranceles\", \"comercio internacional\", \"condiciones peligrosas\", \"cumbres internacionales\", \"diplomacia\", \"exploración espacial\", \"explosiones\", \"impuestos\", \"inflación\", \"inteligencia artificial\", \"minería informal\", \"olas de calor\", \"politicas migratorias\", \"política monetaria\", \"protestas\", \"sabotaje\", \"seguridad\", \"seguridad marítima\", \"seguridad militar\", \"tasas de interés\", \"tecnología imprevisible\", \"temperatura extrema\", \"transporte de petróleo\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-13T19:35:09.352524+00:00\"\ninicio_ventana: \"2026-12-12T19:35:09.352524+00:00\"\nestado: \"completo\"\n```\n",
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-14\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Burundi\", \"California\", \"Europa\", \"Florida\", \"India\", \"Maldivas\", \"Mar del Norte\", \"Melbourne\", \"Miami\", \"Nilo Azul\", \"Océano Índico\", \"Sudáfrica\"]\npaises: [\"Australia\", \"Burundi\", \"Estados Unidos\", \"India\", \"Irán\", \"Maldivas\", \"Reino Unido\", \"Sudáfrica\", \"Sudán\"]\nentidades: [\"AJ Bell\", \"Boeing\", \"Donald Trump\", \"Google\", \"IRGC\", \"Meta\", \"NASA\", \"NOAA-20\", \"ONU\", \"OpenAI\", \"Oracle\", \"UNICEF\", \"Unión Europea\", \"Woolworths\", \"gobierno del Reino Unido\"]\ntemas: [\"El Niño\", \"G20\", \"asistentes personales\", \"ataques informáticos\", \"cadena de suministro\", \"captura de carbono\", \"ciberataques\", \"ciberseguridad\", \"ciclones tropicales\", \"clima extremo\", \"comercio internacional\", \"conflicto\", \"conflicto Ucrania\", \"crisis humanitaria\", \"desplazamiento\", \"diplomacia\", \"energía fósil\", \"escasez de agua\", \"industria aeroespacial\", \"inteligencia artificial\", \"interfaz hombre-máquina\", \"inundaciones\", \"mercados financieros\", \"minerales críticos\", \"olas de calor marinas\", \"producción\", \"proteccionismo\", \"recursos naturales\", \"sanciones\", \"tecnología\", \"tierras raras\"]\nbucles_activos: [\"Escasez de Recursos\", \"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-14T21:46:14.034083+00:00\"\ninicio_ventana: \"2026-12-13T21:46:14.034083+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-14\n\n## Resumen del día\n\n- Economía y diplomacia, platos fuertes de la cumbre del G20 ([France 24](#ev_4da301588b))\n- Guerra en Ucrania y críticas al proteccionismo marcan inicio de la cumbre del G20 ([France 24](#ev_0a7702689e))\n- Violencia creciente en el Nilo Azul de Sudán desplaza a miles ([ONU](#ev_c736951ee1))\n- El Niño amenaza a más de dos millones de niños en Burundi ([ONU](#ev_6131b84396))\n- India busca aliados para disputar el dominio de tierras raras a China ([Deutsche Welle](#ev_6f52e2a47d))\n\nVentana de 24 horas hasta 2026-12-14T21:46:14.034083+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar imf, iom, unhcr, un-en, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_b930bc7e49\"></a>\n1. Ciclones girando en direcciones opuestas — Dos ciclones tropicales, Kaani y Bertrand, giran en direcciones opuestas cerca del ecuador en el Océano Índico, capturados por satélite el 10 de diciembre de 2026. — [NASA, Mon, 14 Dec 2026 19:08:48 +0000](https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/) · oficial.\n\n<a id=\"ev_6131b84396\"></a>\n2. El Niño amenaza a más de dos millones de niños en Burundi — El Niño pone en riesgo a más de dos millones de niños en Burundi con inundaciones, desplazamientos y enfermedades, agravado por refugiados congoleños y brotes de cólera. — [ONU, Mon, 14 Dec 2026 12:00:00 +0000](https://news.un.org/feed/view/es/story/2026/12/1542294) · oficial.\n\n<a id=\"ev_4c5efbd1b4\"></a>\n3. Calor récord en aguas costeras de California — La llegada de El Niño y una prolongada ola de calor marina elevaron las temperaturas superficiales del mar a niveles récord en California. — [NASA, Mon, 14 Dec 2026 05:01:00 +0000](https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/) · oficial.\n\n## 2. Tecnología\n\n<a id=\"ev_0b9a3dc631\"></a>\n1. Conozca Skydive — Skydive permite que ChatGPT vea y opere tu Mac en tiempo real con instrucciones escritas o de voz. — [OpenAI, Mon, 14 Dec 2026 18:00:00 GMT](https://openai.com/index/meet-skydive) · oficial.\n\n<a id=\"ev_ef0f5b80a7\"></a>\n2. Conozca el nuevo agente Gemini, diseñado para adelantarse a los demás — Google presenta nuevas capacidades proactivas para su agente Gemini Live, disponible globalmente sin costo en algunos países. — [Google, Mon, 14 Dec 2026 17:00:00 +0000](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) · oficial.\n\n<a id=\"ev_e1b425c195\"></a>\n3. Firma de inversión AJ Bell afectada por posible ciberataque — La firma de inversión AJ Bell detectó un incidente de seguridad y contacta a clientes afectados tras un posible ciberataque. — [BBC · Economía, Mon, 14 Dec 2026 17:52:09 GMT](https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_16f1543bba\"></a>\n1. ‘Sé lo que significa despertar sin agua’: conferencia de la ONU destaca el efecto de la escasez — Funcionarios y líderes se reunieron en conferencia de la ONU para abordar el acceso al agua en países en desarrollo, destacando testimonios de escasez extrema. — [The Guardian · Medio ambiente, Mon, 14 Dec 2026 19:20:29 GMT](https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access) · medio.\n\n<a id=\"ev_6f52e2a47d\"></a>\n2. India busca aliados para disputar el dominio de tierras raras a China — India posee recursos minerales pero no capacidad de procesamiento, busca socios internacionales mientras desarrolla el sector de tierras raras internamente. — [Deutsche Welle, 2026-12-14T21:04:00Z](https://www.dw.com/es/india-busca-aliados-para-disputar-el-dominio-de-tierras-raras-a-china/a-80213862?maca=spa-rss-sp-all-1122-rdf) · medio.\n\n<a id=\"ev_f9b321ed7d\"></a>\n3. Perforadores de petróleo y gas del Mar del Norte podrían financiar esquema de captura de carbono — Ministros consideran obligar a productores a financiar captura y almacenamiento de CO2 para compensar impacto climático en operaciones marinas. — [The Guardian · Medio ambiente, Mon, 14 Dec 2026 07:00:28 GMT](https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme) · medio.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_0a7702689e\"></a>\n1. Guerra en Ucrania y críticas al proteccionismo marcan inicio de la cumbre del G20 — El inicio del G20 en Miami estuvo marcado por la guerra en Ucrania, tensiones comerciales y críticas al proteccionismo económico de EE.UU. — [France 24, Mon, 14 Dec 2026 21:06:04 GMT](https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261214-la-guerra-en-ucrania-y-las-cr%C3%ADticas-al-proteccionismo-marcan-el-inicio-de-la-cumbre-del-g20-en-ee-uu) · medio.\n\n<a id=\"ev_961da90edb\"></a>\n2. Australianos recurren a tiendas independientes ante ciberataque a Woolworths — Ciberataques continúan afectando la cadena de suministro de Woolworths, impulsando a los consumidores australianos a buscar tiendas alternativas para productos frescos. — [The Guardian, Mon, 14 Dec 2026 14:12:53 GMT](https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite) · medio.\n\n## 5. Geopolítica\n\n<a id=\"ev_4da301588b\"></a>\n1. Economía y diplomacia, platos fuertes de la cumbre del G20 — Trump convierte el G20 en plataforma diplomática, recibiendo a líderes en Florida y enfrentando tensiones comerciales y políticas como la ausencia de Zelenski y la invitación a Putin. — [France 24, Mon, 14 Dec 2026 15:22:13 GMT](https://www.france24.com/es/video/20261214-econom%C3%ADa-y-diplomacia-platos-fuertes-de-la-cumbre-del-g20) · medio.\n\n<a id=\"ev_b53b6627db\"></a>\n2. UE impone nuevas sanciones a Irán por hackeos a supermercados — La UE sancionó a la unidad cibernética ofensiva del IRGC iraní por ataques que causaron incendios y desperdicio de alimentos en varios países europeos. — [Al Jazeera, Mon, 14 Dec 2026 18:44:48 +0000](https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_675d2e1e2d\"></a>\n1. El resurgimiento de Boeing enfrenta turbulencias por problemas en motores — Nuevos retrasos en producción afectan a Boeing, impactando en flujo de caja y modelo de avión emblemático. — [MarketWatch, Mon, 14 Dec 2026 21:39:00 GMT](https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories) · medio.\n\n<a id=\"ev_ce1f44104a\"></a>\n2. Acciones de Oracle suben tras resultados positivos y nuevos acuerdos en la nube — Los contratos en la nube con Google y Meta impulsan la confianza de inversores en el empuje de Oracle en inteligencia artificial. — [MarketWatch, Mon, 14 Dec 2026 21:30:00 GMT](https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_c736951ee1\"></a>\n1. Violencia creciente en el Nilo Azul de Sudán desplaza a miles — En seis semanas más personas huyeron en el Nilo Azul de Sudán que en nueve meses previos, con hospitales destruidos y crisis humanitaria creciente. — [ONU, Mon, 14 Dec 2026 12:00:00 +0000](https://news.un.org/feed/view/es/story/2026/12/1542293) · oficial.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Con movimiento — Los eventos climáticos extremos, como los ciclones tropicales Kaani y Bertrand en el Océano Índico, junto con el fenómeno de El Niño que afecta a zonas como Burundi y California, presionan directamente los recursos naturales y estimulan respuestas tecnológicas como la provisión de datos satelitales y sistemas de monitoreo del agua para enfrentar sequías. [ev_b930bc7e49](#ev_b930bc7e49) [ev_16f1543bba](#ev_16f1543bba) [ev_6131b84396](#ev_6131b84396) [ev_4c5efbd1b4](#ev_4c5efbd1b4) [ev_f9b321ed7d](#ev_f9b321ed7d) [ev_0b9a3dc631](#ev_0b9a3dc631) [ev_ef0f5b80a7](#ev_ef0f5b80a7) [ev_e1b425c195](#ev_e1b425c195)\n- Palanca Geopolítica: Con movimiento — Las tensiones geopolíticas en la cumbre del G20, incluyendo exclusión de Sudáfrica, sanciones de la UE contra Irán y tensiones comerciales entre EE.UU. y Rusia, impactan las cadenas de suministro y los recursos naturales mediante sanciones, proteccionismo y conflictos regionales. [ev_0a7702689e](#ev_0a7702689e) [ev_4da301588b](#ev_4da301588b) [ev_16f1543bba](#ev_16f1543bba) [ev_961da90edb](#ev_961da90edb) [ev_f9b321ed7d](#ev_f9b321ed7d) [ev_b53b6627db](#ev_b53b6627db)\n- Flujos de Recursos: Con movimiento — Los recursos naturales afectados como el agua y minerales críticos se están movilizando y gestionando frente a demandas y escasez, mientras que la cadena de suministro y la tecnología enfrentan impactos por ciberataques y tensiones comerciales en sectores estratégicos. [ev_16f1543bba](#ev_16f1543bba) [ev_0a7702689e](#ev_0a7702689e) [ev_6f52e2a47d](#ev_6f52e2a47d) [ev_961da90edb](#ev_961da90edb) [ev_f9b321ed7d](#ev_f9b321ed7d) [ev_0b9a3dc631](#ev_0b9a3dc631) [ev_ef0f5b80a7](#ev_ef0f5b80a7) [ev_e1b425c195](#ev_e1b425c195)\n- Flujos Cibernéticos y de Datos: Con movimiento — Incidentes cibernéticos afectaron la cadena de suministro y la esfera geopolítica, incluyendo ataques a la cadena australiana Woolworths, sanciones europeas a Irán por hackeos y amenazas a firmes de inversión y servicios públicos que potencian controles y vulnerabilidades en la infraestructura digital. [ev_961da90edb](#ev_961da90edb) [ev_b53b6627db](#ev_b53b6627db) [ev_0b9a3dc631](#ev_0b9a3dc631) [ev_e1b425c195](#ev_e1b425c195) [ev_0a7702689e](#ev_0a7702689e) [ev_4da301588b](#ev_4da301588b)\n\n### Bucles críticos\n\n- Escasez de Recursos: Con movimiento — La escasez hídrica y eventos climáticos extremos impulsan la demanda de soluciones tecnológicas y la presión sobre los recursos naturales. Las sequías, ciclones y fenómenos como El Niño complican el acceso a agua y minerales críticos, mientras la tecnología como IA y sistemas de monitoreo enfrenta retos y genera mayor consumo de recursos. [ev_16f1543bba](#ev_16f1543bba) [ev_b930bc7e49](#ev_b930bc7e49) [ev_0b9a3dc631](#ev_0b9a3dc631) [ev_6131b84396](#ev_6131b84396) [ev_ef0f5b80a7](#ev_ef0f5b80a7) [ev_6f52e2a47d](#ev_6f52e2a47d) [ev_4c5efbd1b4](#ev_4c5efbd1b4) [ev_e1b425c195](#ev_e1b425c195) [ev_f9b321ed7d](#ev_f9b321ed7d)\n- Armamentización de la Cadena de Suministro: Con movimiento — Las tensiones geopolíticas se trasladan a la cadena de suministro, evidenciada en ataques cibernéticos a grandes empresas, sanciones a Irán y proteccionismo en la cumbre del G20, con tecnología y logística como campos de batalla para controlar flujos estratégicos. [ev_0b9a3dc631](#ev_0b9a3dc631) [ev_0a7702689e](#ev_0a7702689e) [ev_4da301588b](#ev_4da301588b) [ev_ef0f5b80a7](#ev_ef0f5b80a7) [ev_961da90edb](#ev_961da90edb) [ev_e1b425c195](#ev_e1b425c195) [ev_b53b6627db](#ev_b53b6627db)\n- Impacto Societal y Financiero: Con movimiento — El conflicto en regiones como Sudán genera desplazamientos masivos y crisis humanitarias que repercuten en finanzas, mientras problemas en grandes empresas como Boeing y Oracle reflejan tensiones económicas y sociales globales vinculadas a conflictos y tecnologías disruptivas. [ev_4da301588b](#ev_4da301588b) [ev_675d2e1e2d](#ev_675d2e1e2d) [ev_c736951ee1](#ev_c736951ee1) [ev_ce1f44104a](#ev_ce1f44104a) [ev_b53b6627db](#ev_b53b6627db)\n\n## Señales a vigilar\n\n- La proliferación de olas de calor extremas en Australia y fenómenos de El Niño siguen poniendo presión sobre recursos naturales y sistemas tecnológicos de mitigación. [ev_4c5efbd1b4](#ev_4c5efbd1b4) [ev_6131b84396](#ev_6131b84396)\n- Las sanciones europeas a Irán por ciberataques y la respuesta del país podrían escalar los riesgos cibernéticos y afectar flujos de recursos y cadenas de suministro. [ev_b53b6627db](#ev_b53b6627db)\n- La vulnerabilidad detectada en software de Microsoft y otros incidentes cibernéticos resaltan la necesidad de fortalecer la ciberseguridad en infraestructuras críticas. [ev_e1b425c195](#ev_e1b425c195)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-04T18:50:53+00:00 |\n| OpenAI | oficial | Con publicaciones admitidas | 3 | 2026-12-14T20:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 4 | 2026-12-14T19:08:48+00:00 |\n| CISA | oficial | Con publicaciones admitidas | 1 | 2026-12-14T12:00:00+00:00 |\n| EIA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T14:00:00+00:00 |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T00:00:00+00:00 |\n| ONU | oficial | Con publicaciones admitidas | 3 | 2026-12-14T12:00:00+00:00 |\n| Reserva Federal | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T16:00:00+00:00 |\n| BCE | oficial | Con publicaciones admitidas | 2 | 2026-12-14T16:40:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T17:43:52+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Con publicaciones admitidas | 2 | 2026-12-14T06:00:01+00:00 |\n| ONU (inglés) | oficial | No disponible | 0 | Sin fecha verificable |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Con publicaciones admitidas | 3 | 2026-12-14T17:00:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T12:00:02+00:00 |\n| Meta | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-10T16:00:49+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Con publicaciones admitidas | 2 | 2026-12-14T14:13:53+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-14T21:26:02+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 4 | 2026-12-14T19:08:48+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-11T10:00:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-14T08:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-07T18:20:31+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 21 | 2026-12-14T19:37:42+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 10 | 2026-12-14T18:41:28+00:00 |\n| CNN | medio | Con publicaciones admitidas | 71 | 2026-12-14T21:00:39.136000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 13 | 2026-12-14T21:17:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 23 | 2026-12-14T21:06:04+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 32 | 2026-12-14T21:32:26+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-14T21:30:34+00:00 |\n| El País | medio | Con publicaciones admitidas | 8 | 2026-12-14T19:10:59+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 28 | 2026-12-14T21:45:50+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 12 | 2026-12-14T22:05:34+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-14T21:39:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 9 | 2026-12-14T20:52:48+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 4 | 2026-12-14T15:57:56+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 15 | 2026-12-14T17:52:09+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-14\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Burundi\", \"California\", \"Europa\", \"Florida\", \"India\", \"Maldivas\", \"Mar del Norte\", \"Melbourne\", \"Miami\", \"Nilo Azul\", \"Océano Índico\", \"Sudáfrica\"]\npaises: [\"Australia\", \"Burundi\", \"Estados Unidos\", \"India\", \"Irán\", \"Maldivas\", \"Reino Unido\", \"Sudáfrica\", \"Sudán\"]\nentidades: [\"AJ Bell\", \"Boeing\", \"Donald Trump\", \"Google\", \"IRGC\", \"Meta\", \"NASA\", \"NOAA-20\", \"ONU\", \"OpenAI\", \"Oracle\", \"UNICEF\", \"Unión Europea\", \"Woolworths\", \"gobierno del Reino Unido\"]\ntemas: [\"El Niño\", \"G20\", \"asistentes personales\", \"ataques informáticos\", \"cadena de suministro\", \"captura de carbono\", \"ciberataques\", \"ciberseguridad\", \"ciclones tropicales\", \"clima extremo\", \"comercio internacional\", \"conflicto\", \"conflicto Ucrania\", \"crisis humanitaria\", \"desplazamiento\", \"diplomacia\", \"energía fósil\", \"escasez de agua\", \"industria aeroespacial\", \"inteligencia artificial\", \"interfaz hombre-máquina\", \"inundaciones\", \"mercados financieros\", \"minerales críticos\", \"olas de calor marinas\", \"producción\", \"proteccionismo\", \"recursos naturales\", \"sanciones\", \"tecnología\", \"tierras raras\"]\nbucles_activos: [\"Escasez de Recursos\", \"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-14T21:46:14.034083+00:00\"\ninicio_ventana: \"2026-12-13T21:46:14.034083+00:00\"\nestado: \"completo\"\n```\n",
   "nexo": {
     "flujos": {
       "Presión Climática": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "Los eventos climáticos extremos, como los ciclones tropicales Kaani y Bertrand en el Océano Índico, junto con el fenómeno de El Niño que afecta a zonas como Burundi y California, presionan directamente los recursos naturales y estimulan respuestas tecnológicas como la provisión de datos satelitales y sistemas de monitoreo del agua para enfrentar sequías.",
+        "hechos": [
+          "ev_b930bc7e49",
+          "ev_16f1543bba",
+          "ev_6131b84396",
+          "ev_4c5efbd1b4",
+          "ev_f9b321ed7d",
+          "ev_0b9a3dc631",
+          "ev_ef0f5b80a7",
+          "ev_e1b425c195"
+        ]
       },
       "Palanca Geopolítica": {
         "estado": "Con movimiento",
-        "texto": "Los ataques a petroleros en el Estrecho de Ormuz, la crisis de seguridad en Serbia y las negociaciones comerciales entre Canadá e India muestran el uso activo de recursos y cadenas de suministro en la estrategia geopolítica, junto con la diplomacia en el G20.",
+        "texto": "Las tensiones geopolíticas en la cumbre del G20, incluyendo exclusión de Sudáfrica, sanciones de la UE contra Irán y tensiones comerciales entre EE.UU. y Rusia, impactan las cadenas de suministro y los recursos naturales mediante sanciones, proteccionismo y conflictos regionales.",
         "hechos": [
-          "ev_4d8fc00a93",
-          "ev_acd14e6e19",
-          "ev_802e8f2857",
-          "ev_0ad1bf392a",
-          "ev_aea1e0a29e"
+          "ev_0a7702689e",
+          "ev_4da301588b",
+          "ev_16f1543bba",
+          "ev_961da90edb",
+          "ev_f9b321ed7d",
+          "ev_b53b6627db"
         ]
       },
       "Flujos de Recursos": {
         "estado": "Con movimiento",
-        "texto": "Movimientos destacados de recursos y tecnología incluyen la escalada de protestas en minería informal en Perú, la adhesión de Kazajistán a acuerdos espaciales que implican recursos tecnológicos, y acuerdos comerciales que facilitan el flujo de bienes entre países.",
+        "texto": "Los recursos naturales afectados como el agua y minerales críticos se están movilizando y gestionando frente a demandas y escasez, mientras que la cadena de suministro y la tecnología enfrentan impactos por ciberataques y tensiones comerciales en sectores estratégicos.",
         "hechos": [
-          "ev_4a1f34e659",
-          "ev_4d8fc00a93",
-          "ev_acd14e6e19",
-          "ev_7a85298bef",
-          "ev_0ad1bf392a"
+          "ev_16f1543bba",
+          "ev_0a7702689e",
+          "ev_6f52e2a47d",
+          "ev_961da90edb",
+          "ev_f9b321ed7d",
+          "ev_0b9a3dc631",
+          "ev_ef0f5b80a7",
+          "ev_e1b425c195"
         ]
       },
       "Flujos Cibernéticos y de Datos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "Incidentes cibernéticos afectaron la cadena de suministro y la esfera geopolítica, incluyendo ataques a la cadena australiana Woolworths, sanciones europeas a Irán por hackeos y amenazas a firmes de inversión y servicios públicos que potencian controles y vulnerabilidades en la infraestructura digital.",
+        "hechos": [
+          "ev_961da90edb",
+          "ev_b53b6627db",
+          "ev_0b9a3dc631",
+          "ev_e1b425c195",
+          "ev_0a7702689e",
+          "ev_4da301588b"
+        ]
       }
     },
     "bucles": {
       "Escasez de Recursos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "La escasez hídrica y eventos climáticos extremos impulsan la demanda de soluciones tecnológicas y la presión sobre los recursos naturales. Las sequías, ciclones y fenómenos como El Niño complican el acceso a agua y minerales críticos, mientras la tecnología como IA y sistemas de monitoreo enfrenta retos y genera mayor consumo de recursos.",
+        "hechos": [
+          "ev_16f1543bba",
+          "ev_b930bc7e49",
+          "ev_0b9a3dc631",
+          "ev_6131b84396",
+          "ev_ef0f5b80a7",
+          "ev_6f52e2a47d",
+          "ev_4c5efbd1b4",
+          "ev_e1b425c195",
+          "ev_f9b321ed7d"
+        ]
       },
       "Armamentización de la Cadena de Suministro": {
         "estado": "Con movimiento",
-        "texto": "Las explosiones en Serbia, la adhesión tecnológica, y el acuerdo comercial entre Canadá e India indican un campo de batalla activo en tecnología, cadenas y geopolítica por control y seguridad.",
+        "texto": "Las tensiones geopolíticas se trasladan a la cadena de suministro, evidenciada en ataques cibernéticos a grandes empresas, sanciones a Irán y proteccionismo en la cumbre del G20, con tecnología y logística como campos de batalla para controlar flujos estratégicos.",
         "hechos": [
-          "ev_4a1f34e659",
-          "ev_acd14e6e19",
-          "ev_802e8f2857",
-          "ev_7a85298bef",
-          "ev_aea1e0a29e"
+          "ev_0b9a3dc631",
+          "ev_0a7702689e",
+          "ev_4da301588b",
+          "ev_ef0f5b80a7",
+          "ev_961da90edb",
+          "ev_e1b425c195",
+          "ev_b53b6627db"
         ]
       },
       "Impacto Societal y Financiero": {
         "estado": "Con movimiento",
-        "texto": "El duelo nacional en Serbia por explosiones, el cambio en la política monetaria de la Fed y las propuestas migratorias en Francia subrayan la relevancia del entrelazamiento demográfico, financiero y geopolítico.",
+        "texto": "El conflicto en regiones como Sudán genera desplazamientos masivos y crisis humanitarias que repercuten en finanzas, mientras problemas en grandes empresas como Boeing y Oracle reflejan tensiones económicas y sociales globales vinculadas a conflictos y tecnologías disruptivas.",
         "hechos": [
-          "ev_802e8f2857",
-          "ev_e825b9afcc",
-          "ev_496624b746",
-          "ev_aea1e0a29e"
+          "ev_4da301588b",
+          "ev_675d2e1e2d",
+          "ev_c736951ee1",
+          "ev_ce1f44104a",
+          "ev_b53b6627db"
         ]
       }
     },
     "senales": [
       {
-        "texto": "El aumento de la tensión en el Estrecho de Ormuz por ataques a petroleros y su impacto en la seguridad energética global.",
+        "texto": "La proliferación de olas de calor extremas en Australia y fenómenos de El Niño siguen poniendo presión sobre recursos naturales y sistemas tecnológicos de mitigación.",
         "hechos": [
-          "ev_0ad1bf392a"
+          "ev_4c5efbd1b4",
+          "ev_6131b84396"
         ]
       },
       {
-        "texto": "La posible volatilidad en la política energética rusa y sanciones de la UE que puedan afectar la estabilidad geopolítica y cadenas de suministro.",
+        "texto": "Las sanciones europeas a Irán por ciberataques y la respuesta del país podrían escalar los riesgos cibernéticos y afectar flujos de recursos y cadenas de suministro.",
         "hechos": [
-          "ev_aea1e0a29e"
+          "ev_b53b6627db"
         ]
       },
       {
-        "texto": "El debate y regulación creciente sobre la inteligencia artificial tras las advertencias de líderes tecnológicos como Anthropic.",
+        "texto": "La vulnerabilidad detectada en software de Microsoft y otros incidentes cibernéticos resaltan la necesidad de fortalecer la ciberseguridad en infraestructuras críticas.",
         "hechos": [
-          "ev_7a85298bef"
-        ]
-      },
-      {
-        "texto": "El impacto de los tratados espaciales con la incorporación de Kazajistán en los Acuerdos Artemis para la colaboración internacional en tecnología.",
-        "hechos": [
-          "ev_4a1f34e659"
-        ]
-      },
-      {
-        "texto": "El efecto de las políticas migratorias duras propuestas por candidatos en Francia y su posible influencia en la estabilidad social y política europea.",
-        "hechos": [
-          "ev_496624b746"
+          "ev_e1b425c195"
         ]
       }
     ],
     "correcciones": [],
     "resumen": [
-      "- Serbia declara luto nacional tras explosiones devastadoras en fábrica militar ([France 24](#ev_802e8f2857))",
-      "- Fed cambia postura sobre inflación y habla de aumentar tasas ([MarketWatch](#ev_e825b9afcc))",
-      "- Irán reporta ataques a tres petroleros en el Estrecho de Ormuz ([CNBC](#ev_0ad1bf392a))",
-      "- Olas de calor en Australia con advertencias de condiciones peligrosas ([The Guardian · Medio ambiente](#ev_747189960a))",
-      "- Canadá e India acuerdan eliminar la mayoría de aranceles bilaterales ([BBC News](#ev_acd14e6e19))"
+      "- Economía y diplomacia, platos fuertes de la cumbre del G20 ([France 24](#ev_4da301588b))",
+      "- Guerra en Ucrania y críticas al proteccionismo marcan inicio de la cumbre del G20 ([France 24](#ev_0a7702689e))",
+      "- Violencia creciente en el Nilo Azul de Sudán desplaza a miles ([ONU](#ev_c736951ee1))",
+      "- El Niño amenaza a más de dos millones de niños en Burundi ([ONU](#ev_6131b84396))",
+      "- India busca aliados para disputar el dominio de tierras raras a China ([Deutsche Welle](#ev_6f52e2a47d))"
     ]
   },
   "cobertura": {
@@ -543,12 +820,12 @@
     },
     "openai": {
       "ok": true,
-      "piezas": 1459,
+      "piezas": 1462,
       "fuente": "OpenAI",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-11T19:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-14T20:00:00+00:00",
+      "recientes": 3
     },
     "nasa": {
       "ok": true,
@@ -556,8 +833,8 @@
       "fuente": "NASA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-13T16:59:26+00:00",
-      "recientes": 2
+      "ultima_publicacion": "2026-12-14T19:08:48+00:00",
+      "recientes": 4
     },
     "cisa": {
       "ok": true,
@@ -565,8 +842,8 @@
       "fuente": "CISA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-11T12:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-14T12:00:00+00:00",
+      "recientes": 1
     },
     "eia": {
       "ok": true,
@@ -596,13 +873,13 @@
       "recientes": 0
     },
     "un": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 30,
       "fuente": "ONU",
       "tipo": "oficial",
-      "error": "not well-formed (invalid token): line 1, column 0",
-      "ultima_publicacion": null,
-      "recientes": 0
+      "error": "",
+      "ultima_publicacion": "2026-12-14T12:00:00+00:00",
+      "recientes": 3
     },
     "fed": {
       "ok": true,
@@ -619,8 +896,8 @@
       "fuente": "BCE",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-10T07:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-14T16:40:00+00:00",
+      "recientes": 2
     },
     "imf": {
       "ok": false,
@@ -645,7 +922,7 @@
       "piezas": 0,
       "fuente": "ACNUR",
       "tipo": "oficial",
-      "error": "HTTP Error 403: Forbidden",
+      "error": "HTTP Error 404: Not Found",
       "ultima_publicacion": null,
       "recientes": 0
     },
@@ -664,17 +941,17 @@
       "fuente": "Consejo de Estabilidad Financiera",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-10T15:07:31+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-14T06:00:01+00:00",
+      "recientes": 2
     },
     "un-en": {
-      "ok": true,
-      "piezas": 30,
+      "ok": false,
+      "piezas": 0,
       "fuente": "ONU (inglés)",
       "tipo": "oficial",
-      "error": "",
-      "ultima_publicacion": "2026-12-13T12:00:00+00:00",
-      "recientes": 1
+      "error": "not well-formed (invalid token): line 1, column 0",
+      "ultima_publicacion": null,
+      "recientes": 0
     },
     "consilium": {
       "ok": true,
@@ -691,8 +968,8 @@
       "fuente": "Google",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-11T17:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-14T17:00:00+00:00",
+      "recientes": 3
     },
     "microsoft": {
       "ok": true,
@@ -736,8 +1013,8 @@
       "fuente": "Agencia Espacial Europea",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-11T14:00:37+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-14T14:13:53+00:00",
+      "recientes": 2
     },
     "noaa-ncei": {
       "ok": true,
@@ -754,7 +1031,7 @@
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-13T18:50:08+00:00",
+      "ultima_publicacion": "2026-12-14T21:26:02+00:00",
       "recientes": 0
     },
     "nasa-releases": {
@@ -763,8 +1040,8 @@
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-13T16:59:26+00:00",
-      "recientes": 2
+      "ultima_publicacion": "2026-12-14T19:08:48+00:00",
+      "recientes": 4
     },
     "usda": {
       "ok": true,
@@ -804,11 +1081,11 @@
     },
     "boj": {
       "ok": true,
-      "piezas": 43,
+      "piezas": 41,
       "fuente": "Banco de Japón",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-11T05:00:00+00:00",
+      "ultima_publicacion": "2026-12-14T08:00:00+00:00",
       "recientes": 0
     },
     "census": {
@@ -822,12 +1099,12 @@
     },
     "bbc-world": {
       "ok": true,
-      "piezas": 27,
+      "piezas": 26,
       "fuente": "BBC News",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T19:22:18+00:00",
-      "recientes": 13
+      "ultima_publicacion": "2026-12-14T19:37:42+00:00",
+      "recientes": 21
     },
     "bbc-mundo": {
       "ok": true,
@@ -835,26 +1112,26 @@
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T18:11:56+00:00",
-      "recientes": 8
+      "ultima_publicacion": "2026-12-14T18:41:28+00:00",
+      "recientes": 10
     },
     "cnn": {
       "ok": true,
-      "piezas": 119,
+      "piezas": 130,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T18:56:46.642000+00:00",
-      "recientes": 36
+      "ultima_publicacion": "2026-12-14T21:00:39.136000+00:00",
+      "recientes": 71
     },
     "dw-es": {
       "ok": true,
-      "piezas": 24,
+      "piezas": 16,
       "fuente": "Deutsche Welle",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T19:15:00+00:00",
-      "recientes": 11
+      "ultima_publicacion": "2026-12-14T21:17:00+00:00",
+      "recientes": 13
     },
     "france24": {
       "ok": true,
@@ -862,8 +1139,8 @@
       "fuente": "France 24",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T19:18:44+00:00",
-      "recientes": 22
+      "ultima_publicacion": "2026-12-14T21:06:04+00:00",
+      "recientes": 23
     },
     "guardian": {
       "ok": true,
@@ -871,8 +1148,8 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T19:17:55+00:00",
-      "recientes": 22
+      "ultima_publicacion": "2026-12-14T21:32:26+00:00",
+      "recientes": 32
     },
     "aljazeera": {
       "ok": true,
@@ -880,7 +1157,7 @@
       "fuente": "Al Jazeera",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T18:21:32+00:00",
+      "ultima_publicacion": "2026-12-14T21:30:34+00:00",
       "recientes": 25
     },
     "elpais": {
@@ -889,8 +1166,8 @@
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T18:47:27+00:00",
-      "recientes": 14
+      "ultima_publicacion": "2026-12-14T19:10:59+00:00",
+      "recientes": 8
     },
     "cnbc": {
       "ok": true,
@@ -898,8 +1175,8 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T17:42:59+00:00",
-      "recientes": 15
+      "ultima_publicacion": "2026-12-14T21:45:50+00:00",
+      "recientes": 28
     },
     "reuters": {
       "ok": false,
@@ -925,15 +1202,15 @@
       "fuente": "RTVE · Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T16:23:02+00:00",
-      "recientes": 6
+      "ultima_publicacion": "2026-12-14T22:05:34+00:00",
+      "recientes": 12
     },
     "efe": {
       "ok": false,
       "piezas": 0,
       "fuente": "Agencia EFE",
       "tipo": "agencia",
-      "error": "HTTP Error 403: Forbidden",
+      "error": "HTTP Error 500: Internal Server Error",
       "ultima_publicacion": null,
       "recientes": 0
     },
@@ -943,8 +1220,8 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T18:15:00+00:00",
-      "recientes": 9
+      "ultima_publicacion": "2026-12-14T21:39:00+00:00",
+      "recientes": 10
     },
     "guardian-environment": {
       "ok": true,
@@ -952,8 +1229,8 @@
       "fuente": "The Guardian · Medio ambiente",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T06:00:01+00:00",
-      "recientes": 2
+      "ultima_publicacion": "2026-12-14T20:52:48+00:00",
+      "recientes": 9
     },
     "bbc-tech": {
       "ok": true,
@@ -961,17 +1238,17 @@
       "fuente": "BBC · Tecnología",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-12T11:14:55+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-14T15:57:56+00:00",
+      "recientes": 4
     },
     "bbc-business": {
       "ok": true,
-      "piezas": 55,
+      "piezas": 54,
       "fuente": "BBC · Economía",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-13T07:13:08+00:00",
-      "recientes": 7
+      "ultima_publicacion": "2026-12-14T17:52:09+00:00",
+      "recientes": 15
     }
   }
 }

@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-13
-nodos: 34
+actualizado: 2026-12-14
+nodos: 33
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-13. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-14. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este período, el impacto climático ha mostrado una intensificación marcada por fenómenos extremos asociados a El Niño, como olas de calor severas en Australia y sequías e inundaciones en América Latina. Paralelamente, las emisiones de carbono continúan en aumento, alcanzando niveles récord, lo que agrava la situación global. Se observan esfuerzos técnicos para combatir sequías, pero los desastres naturales y las pérdidas agrícolas se han incrementado significativamente.
+Durante los últimos días, el impacto climático se ha intensificado globalmente, evidenciado por fenómenos extremos como El Niño, que ha provocado inundaciones mortales en Ecuador y Burundi, elevadas temperaturas récord en California y Australia, y sequías severas en Centroamérica y la Amazonía. Al mismo tiempo, las emisiones globales de carbono alcanzaron niveles históricos, agravando el cambio climático y afectando la producción agrícola en regiones como el Reino Unido. Se observa una escalada en desastres ambientales vinculados a eventos climáticos extremos, mientras esfuerzos como la provisión de datos hídricos por la FAO buscan mitigar sus efectos.
 
 ## Trend summary (EN)
-During this period, the climatic impact has intensified markedly due to extreme events linked to El Niño, such as severe heatwaves in Australia and droughts and floods in Latin America. Meanwhile, carbon emissions continue to rise, reaching record levels, worsening the global situation. Technical efforts to combat droughts are underway, but natural disasters and agricultural losses have increased significantly.
+In recent days, the climate impact has intensified globally, highlighted by extreme events such as El Niño causing deadly floods in Ecuador and Burundi, record high temperatures in California and Australia, and severe droughts in Central America and the Amazon. Simultaneously, global carbon emissions reached historic levels, worsening climate change and impacting agricultural production in regions like the UK. There is a rising trend in environmental disasters linked to extreme weather events, while efforts like FAO's provision of water data aim to mitigate these effects.
 
 > [!note] Estado actual
-> El estado más reciente evidencia olas de calor extremas con advertencias en toda Australia y la declaratoria de desastre nacional en Maldivas tras un ciclón.
+> El impacto climático reciente está dominado por eventos extremos relacionados con El Niño que causan inundaciones y olas de calor récord en varias regiones del mundo.
 
-## Nodos recientes (34 en la ventana)
+## Nodos recientes (33 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-14 | 70 | K1 | El Niño amenaza a más de dos millones de niños en Burundi |
+| 2026-12-14 | 65 | K1 | Calor récord en aguas costeras de California |
 | 2026-12-13 | 75 | K1 | Olas de calor en Australia con advertencias de condiciones pelig |
 | 2026-12-12 | 80 | K1 | El Niño récord de 2026 provoca hambre en Centroamérica |
 | 2026-12-12 | 70 | K1 | Avisos de ola de calor en toda Australia a medida que se intensi |
@@ -34,7 +36,5 @@ During this period, the climatic impact has intensified markedly due to extreme 
 | 2026-12-09 | 85 | K1 | Inundaciones causadas por El Niño en Ecuador dejan al menos 47 m |
 | 2026-12-09 | 75 | K1 | Sequía dificulta acceso a recursos para comunidades amazónicas e |
 | 2026-12-08 | 70 | K1 | Inundaciones a lo largo del río Saint Johns en Florida |
-| 2026-12-07 | 80 | K1 | Planta de GNL de Chevron en Australia quemó seis veces más gas d |
-| 2026-12-07 | 50 | K1 | Calor primaveral inusual en el centro y este de EE. UU. |
 
 [[Global Brain — Inicio|← Inicio]]

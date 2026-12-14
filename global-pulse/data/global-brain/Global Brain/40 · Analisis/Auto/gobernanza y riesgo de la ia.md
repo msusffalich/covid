@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-13
-nodos: 13
+actualizado: 2026-12-14
+nodos: 15
 origen: global-pulse
 ---
 # Tendencia automatica — Gobernanza y riesgo de la IA
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-13. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-14. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la gobernanza y el riesgo asociados a la inteligencia artificial han generado una creciente preocupación global, evidenciada tanto en medidas regulatorias y advertencias de líderes y agencias de seguridad, como en protestas sociales contra infraestructuras clave. Mientras las inversiones y avances tecnológicos, incluyendo el lanzamiento de GPT-6.3 Astra, continúan a ritmo acelerado, persisten tensiones entre la necesidad de regulación y los riesgos de desacelerar el desarrollo tecnológico.
+Durante el periodo, la gobernanza y riesgos asociados a la inteligencia artificial han generado preocupación creciente tanto por sus impactos sociales y económicos como por la rápida evolución tecnológica. Se observa un aumento en las tensiones sociales y regulatorias, reflejado en protestas y advertencias de expertos e inversionistas sobre posibles riesgos existenciales y ciberamenazas. Al mismo tiempo, avances e inversiones importantes continúan impulsando el desarrollo de la IA, generando debates sobre la necesidad de regulación equilibrada para no frenar la innovación.
 
 ## Trend summary (EN)
-Over the period, governance and risks related to artificial intelligence have sparked increasing global concern, reflected in regulatory actions and warnings from leaders and security agencies, as well as social protests against key infrastructures. While investments and technological advances, including the launch of GPT-6.3 Astra, proceed rapidly, tensions remain between the need for regulation and the risks of slowing technological progress.
+During the period, governance and risks associated with artificial intelligence have raised growing concerns regarding social and economic impacts as well as rapid technological evolution. There is an increase in social and regulatory tensions, reflected in protests and warnings from experts and investors about potential existential risks and cyber threats. Meanwhile, significant advances and investments continue to drive AI development, sparking debates about the need for balanced regulation to avoid hindering innovation.
 
 > [!note] Estado actual
-> OpenAI ha presentado recientemente GPT-6.3 Astra y continúan las discusiones y acciones tanto sobre los riesgos de la IA como sobre el desarrollo y regulación del sector.
+> La situación más reciente muestra avances tecnológicos destacados junto a crecientes advertencias y protestas relacionadas con la gobernanza y riesgos de la IA.
 
-## Nodos recientes (13 en la ventana)
+## Nodos recientes (15 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-14 | 60 | K1 | Acciones de Oracle suben tras resultados positivos y nuevos acue |
+| 2026-12-14 | 50 | K0 | Conozca Skydive |
 | 2026-12-11 | 60 | K0 | Presentación de GPT-6.3 Astra |
 | 2026-12-09 | 70 | K1 | Arrestos en protestas contra centros de datos de IA en Nueva Yor |
 | 2026-12-08 | 75 | K1 | Presidente de OpenAI recomienda cautela en inversiones a largo p |
@@ -34,7 +36,5 @@ Over the period, governance and risks related to artificial intelligence have sp
 | 2026-12-05 | 60 | K1 | Chatbot de IA basado en persona real se vuelve viral |
 | 2026-11-29 | 65 | K1 | Google detiene construcción ilegal de centro de datos de IA en B |
 | 2026-11-29 | 60 | K1 | El auge de centros de datos de IA presiona la mano de obra en la |
-| 2026-11-28 | 70 | K1 | OpenAI contraataca con demanda contra Apple por robo de secretos |
-| 2026-11-26 | 80 | K2 | EE. UU. autoriza a SpaceX a desplegar un millón de satélites par |
 
 [[Global Brain — Inicio|← Inicio]]

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generado": "2026-12-13T19:36:12.025026+00:00",
+    "generado": "2026-12-14T21:47:44.938883+00:00",
     "ventana_dias": 21,
     "motor": "api",
     "modo": "live"
@@ -13,15 +13,15 @@
         "en": "Iran vs. USA"
       },
       "color": "#E4634F",
-      "n_nodos": 12,
-      "ultima_fecha": "2026-12-13",
+      "n_nodos": 14,
+      "ultima_fecha": "2026-12-14",
       "resumen": {
-        "es": "Durante el periodo, el conflicto entre Irán y Estados Unidos ha mostrado una escalada militar y política significativa, evidenciada por ataques a petroleros en el Estrecho de Ormuz y el uso de tecnología avanzada como IA satelital en acciones ofensivas. Al mismo tiempo, se observan repercusiones económicas y sociales, como la escasez de energía en Irán y el impacto financiero en familias estadounidenses, mientras que las tensiones regionales se mantienen activas con conflictos en Yemen involucrando fuerzas respaldadas por Irán y coaliciones lideradas por Arabia Saudita. Aunque hubo esperanzas momentáneas de desescalada tras movimientos políticos en EE.UU. e Israel, los incidentes recientes indican que el conflicto sigue siendo altamente tenso y complejo.",
-        "en": "During the period, the conflict between Iran and the United States has shown significant military and political escalation, evidenced by attacks on tankers in the Strait of Hormuz and the use of advanced technology like satellite AI in offensive actions. At the same time, economic and social repercussions are evident, such as energy shortages in Iran and financial impacts on American families, while regional tensions remain active with conflicts in Yemen involving Iran-backed forces and Saudi-led coalitions. Although there were brief hopes for de-escalation following political shifts in the US and Israel, recent incidents indicate the conflict remains highly tense and complex."
+        "es": "Entre finales de noviembre y diciembre de 2026, el conflicto entre Irán y EE.UU. escaló con ataques a petroleros en el Estrecho de Ormuz, uso de tecnología avanzada iraní contra bases estadounidenses y sanciones de la UE por acciones cibernéticas iraníes. Paralelamente, la guerra generó graves consecuencias económicas y sociales para Irán y Estados Unidos, como escasez energética y costos financieros para las familias estadounidenses, mientras surgen indicios de posibles desescaladas políticas que afectaron el precio del petróleo. La región sigue siendo volátil con múltiples actores y ataques que mantienen una situación tensa y compleja.",
+        "en": "Between late November and December 2026, the conflict between Iran and the U.S. escalated with attacks on tankers in the Strait of Hormuz, use of advanced Iranian technology against U.S. bases, and EU sanctions over Iranian cyber actions. Concurrently, the war caused severe economic and social consequences for both Iran and the U.S., including energy shortages and financial burdens on American families, while signs of potential political de-escalation influenced oil prices. The region remains volatile with multiple actors and attacks sustaining a tense and complex situation."
       },
       "estado": {
-        "es": "El estado más reciente muestra que Irán reporta ataques a tres petroleros en el Estrecho de Ormuz pese a la presencia militar estadounidense, evidenciando la persistente tensión en la región.",
-        "en": "The most recent status shows Iran reporting attacks on three tankers in the Strait of Hormuz despite US military presence, highlighting the ongoing tension in the region."
+        "es": "A mediados de diciembre de 2026, el conflicto sigue activo con nuevas sanciones europeas y ataques en la región, aunque existen esperanzas de desescalada tras cambios políticos en EE.UU. e Israel.",
+        "en": "As of mid-December 2026, the conflict remains active with new European sanctions and attacks in the region, though hopes for de-escalation arise following political changes in the U.S. and Israel."
       },
       "serie": [
         {
@@ -68,9 +68,38 @@
           "fecha": "2026-12-13",
           "max": 80,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-14",
+          "max": 65,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "UE impone nuevas sanciones a Irán por hackeos a supermercados",
+            "en": "EU imposes new sanctions on Iran over supermarket hacks"
+          },
+          "impacto": 65,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Ciclones girando en direcciones opuestas",
+            "en": "Cyclones Spinning in Opposite Directions"
+          },
+          "impacto": 60,
+          "categoria": "clima",
+          "kardashev": "K2",
+          "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+          "fuente": "NASA"
+        },
         {
           "fecha": "2026-12-13",
           "titulo": {
@@ -190,30 +219,6 @@
           "kardashev": "K1",
           "url": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
           "fuente": "CNBC"
-        },
-        {
-          "fecha": "2026-11-27",
-          "titulo": {
-            "es": "Ataque saudí mata a 11 civiles en Taiz, Yemen: medios hutíes",
-            "en": "Saudi strike kills 11 civilians in Yemen’s Taiz: Houthi media"
-          },
-          "impacto": 80,
-          "categoria": "geopolitica",
-          "kardashev": "K1",
-          "url": "https://www.aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media?traffic_source=rss",
-          "fuente": "Al Jazeera"
-        },
-        {
-          "fecha": "2026-11-25",
-          "titulo": {
-            "es": "Zonas costeras en Inglaterra con riesgo de erosión recibirán £11 millones en nuevos fondos",
-            "en": "Coastal areas in England at risk of erosion to receive £11m in new funding"
-          },
-          "impacto": 60,
-          "categoria": "cadenas",
-          "kardashev": "K0",
-          "url": "https://www.theguardian.com/environment/2026/nov/25/coastal-areas-england-at-risk-erosion-11m-funding-drones-ea",
-          "fuente": "The Guardian · Medio ambiente"
         }
       ]
     },
@@ -224,22 +229,17 @@
         "en": "Russia vs. Ukraine"
       },
       "color": "#7C6FE4",
-      "n_nodos": 13,
-      "ultima_fecha": "2026-12-13",
+      "n_nodos": 14,
+      "ultima_fecha": "2026-12-14",
       "resumen": {
-        "es": "Durante el periodo, el conflicto entre Rusia y Ucrania ha mostrado una escalada en las hostilidades con ataques continuos y pérdidas significativas, mientras las tensiones se extienden a nivel regional con acusaciones entre países vecinos. Paralelamente, se han dado esfuerzos diplomáticos y sanciones internacionales, junto con señales de posibles treguas navideñas, aunque persisten riesgos y divisiones políticas en actores clave como la UE y EE.UU.",
-        "en": "During the period, the Russia-Ukraine conflict has seen an escalation in hostilities with ongoing attacks and significant losses, while tensions extend regionally with accusations among neighboring countries. Concurrently, diplomatic efforts and international sanctions have been undertaken, along with indications of possible Christmas ceasefires, although risks and political divisions remain among key players such as the EU and the US."
+        "es": "Durante el último mes, el conflicto entre Rusia y Ucrania ha continuado con una combinación de escaladas bélicas y esfuerzos diplomáticos. La Unión Europea ha reforzado sanciones contra Rusia mientras se reportan elevadas bajas en el ejército ruso, y se han promovido treguas temporales respaldadas por Estados Unidos. La cumbre del G20, con la participación virtual de Putin y la ausencia de Zelenski, ha evidenciado tensiones globales sobre el conflicto, junto con preocupaciones económicas y políticas relacionadas.",
+        "en": "Over the past month, the conflict between Russia and Ukraine has persisted with a mix of military escalations and diplomatic efforts. The European Union has strengthened sanctions against Russia amidst reports of high Russian military casualties, and temporary ceasefires supported by the United States have been proposed. The G20 summit, featuring Putin's virtual participation and Zelenski's absence, highlighted global tensions over the conflict alongside economic and political concerns."
       },
       "estado": {
-        "es": "Rusia y Ucrania apoyan treguas para Navidad y Año Nuevo, con participación virtual de Putin en la cumbre del G20 y Estados Unidos condicionando su apoyo militar.",
-        "en": "Russia and Ukraine support ceasefires for Christmas and New Year, with Putin participating virtually in the G20 summit and the US conditioning its military aid."
+        "es": "Actualmente, la guerra sigue activa con negociaciones diplomáticas paralelas y sanciones europeas reforzadas, en un clima de elevada tensión internacional.",
+        "en": "Currently, the war remains active with parallel diplomatic negotiations and enhanced European sanctions, amid high international tensions."
       },
       "serie": [
-        {
-          "fecha": "2026-11-22",
-          "max": 75,
-          "n": 1
-        },
         {
           "fecha": "2026-11-23",
           "max": 90,
@@ -294,9 +294,38 @@
           "fecha": "2026-12-13",
           "max": 75,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-14",
+          "max": 75,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Economía y diplomacia, platos fuertes de la cumbre del G20",
+            "en": "Economy and diplomacy key topics at G20 summit"
+          },
+          "impacto": 75,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/video/20261214-econom%C3%ADa-y-diplomacia-platos-fuertes-de-la-cumbre-del-g20",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Guerra en Ucrania y críticas al proteccionismo marcan inicio de la cumbre del G20",
+            "en": "War in Ukraine and protectionism criticism mark start of G20 summit"
+          },
+          "impacto": 70,
+          "categoria": "cadenas",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261214-la-guerra-en-ucrania-y-las-cr%C3%ADticas-al-proteccionismo-marcan-el-inicio-de-la-cumbre-del-g20-en-ee-uu",
+          "fuente": "France 24"
+        },
         {
           "fecha": "2026-12-13",
           "titulo": {
@@ -416,30 +445,6 @@
           "kardashev": "K1",
           "url": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
           "fuente": "BBC News"
-        },
-        {
-          "fecha": "2026-11-23",
-          "titulo": {
-            "es": "Ucrania acusa haber hundido un buque ruso en Libia con drones",
-            "en": "Ukraine claims drone strikes on Russian ships off Libya"
-          },
-          "impacto": 90,
-          "categoria": "geopolitica",
-          "kardashev": "K1",
-          "url": "https://elpais.com/internacional/2026-11-23/ucrania-asume-la-autoria-del-ataque-con-drones-que-hundio-en-libia-un-barco-de-guerra-ruso.html",
-          "fuente": "El País"
-        },
-        {
-          "fecha": "2026-11-23",
-          "titulo": {
-            "es": "Moscú acusa a Estonia de estar al borde de una guerra abierta",
-            "en": "Moscow accuses Estonia of acting ‘on verge of unleashing open war with Russia’"
-          },
-          "impacto": 75,
-          "categoria": "geopolitica",
-          "kardashev": "K0",
-          "url": "https://www.theguardian.com/world/live/2026/nov/23/russia-ukraine-war-zelenskyy-libya-benghazi-drone-attack-ship-merkury-un-nato-europe-latest-news-updates",
-          "fuente": "The Guardian"
         }
       ]
     },
@@ -450,22 +455,17 @@
         "en": "Gaza & Middle East"
       },
       "color": "#C75FA8",
-      "n_nodos": 11,
+      "n_nodos": 10,
       "ultima_fecha": "2026-12-12",
       "resumen": {
-        "es": "Durante el período analizado, el tema de Gaza y Oriente Medio ha mostrado una evolución hacia un cambio político significativo en Israel, con la elección de Gadi Eisenkot como primer ministro, lo que marcó el fin de la era Netanyahu. Eisenkot ha mostrado intención de reducir la violencia de los colonos en Cisjordania sin reconocer la soberanía palestina y busca formar un gobierno inclusivo, reflejando una posible desescalada de tensiones en la región, mientras persisten incidentes violentos como ataques de colonos y la eliminación de un jefe militar de Hamas en Gaza. También se observan impactos en el mercado energético, con caída en el precio del petróleo motivada por esperanzas de desescalada entre Irán e Israel.",
-        "en": "Throughout the analyzed period, the Gaza and Middle East topic has evolved towards significant political change in Israel, with Gadi Eisenkot elected as prime minister, ending Netanyahu's era. Eisenkot has expressed intentions to reduce settler violence in the West Bank without recognizing Palestinian sovereignty and seeks to form an inclusive government, reflecting a potential de-escalation of regional tensions, while violent incidents like settler attacks and the killing of a Hamas military leader in Gaza persist. Energy markets are also affected, with oil prices falling amid hopes of de-escalation between Iran and Israel."
+        "es": "Durante este periodo, el panorama político de Israel cambió significativamente con la elección de Gadi Eisenkot como primer ministro, marcando el fin de la era Netanyahu. Eisenkot busca reducir la violencia de los colonos en Cisjordania sin reconocer la soberanía palestina, mientras negocia la formación de una coalición gubernamental que incluya a grupos árabes y ultraortodoxos. Paralelamente, en Gaza, la tensión se mantiene alta tras la eliminación del jefe militar de Hamas por parte de Israel, y el conflicto regional influye en aspectos económicos como la caída del precio del petróleo debido a esperanzas de desescalada en Irán.",
+        "en": "During this period, Israel's political landscape shifted significantly with the election of Gadi Eisenkot as prime minister, ending Netanyahu's era. Eisenkot aims to reduce settler violence in the West Bank without recognizing Palestinian sovereignty, while negotiating a coalition government that includes Arab and ultra-Orthodox parties. Meanwhile, tensions remain high in Gaza following the killing of Hamas' military chief by Israel, and the regional conflict impacts economic factors such as a drop in oil prices amid hopes for de-escalation in Iran."
       },
       "estado": {
-        "es": "Actualmente, Gadi Eisenkot es el primer ministro de Israel y se encuentra en proceso de formar un gobierno mientras trabaja para reducir la violencia en Cisjordania sin ceder sobre la soberanía palestina.",
-        "en": "Currently, Gadi Eisenkot is Israel's prime minister and is in the process of forming a government while working to reduce violence in the West Bank without conceding Palestinian sovereignty."
+        "es": "Gadi Eisenkot es el primer ministro de Israel y trabaja en reducir la violencia de colonos en Cisjordania mientras negocia una coalición para su gobierno.",
+        "en": "Gadi Eisenkot is Israel's prime minister and is working to reduce settler violence in the West Bank while negotiating a coalition for his government."
       },
       "serie": [
-        {
-          "fecha": "2026-11-22",
-          "max": 80,
-          "n": 1
-        },
         {
           "fecha": "2026-11-28",
           "max": 75,
@@ -627,18 +627,6 @@
           "kardashev": "K1",
           "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
           "fuente": "Al Jazeera"
-        },
-        {
-          "fecha": "2026-11-22",
-          "titulo": {
-            "es": "Asentamientos israelíes atacan varias aldeas palestinas en Cisjordania ocupada",
-            "en": "Israeli settlers attack several Palestinian villages in occupied West Bank"
-          },
-          "impacto": 80,
-          "categoria": "geopolitica",
-          "kardashev": "K0",
-          "url": "https://www.aljazeera.com/news/2026/11/22/israeli-settlers-attack-several-palestinian-villages-in-occupied-west-bank?traffic_source=rss",
-          "fuente": "Al Jazeera"
         }
       ]
     },
@@ -649,15 +637,15 @@
         "en": "AI governance & risk"
       },
       "color": "#3D9BE4",
-      "n_nodos": 13,
-      "ultima_fecha": "2026-12-11",
+      "n_nodos": 15,
+      "ultima_fecha": "2026-12-14",
       "resumen": {
-        "es": "Durante el periodo, la gobernanza y el riesgo asociados a la inteligencia artificial han generado una creciente preocupación global, evidenciada tanto en medidas regulatorias y advertencias de líderes y agencias de seguridad, como en protestas sociales contra infraestructuras clave. Mientras las inversiones y avances tecnológicos, incluyendo el lanzamiento de GPT-6.3 Astra, continúan a ritmo acelerado, persisten tensiones entre la necesidad de regulación y los riesgos de desacelerar el desarrollo tecnológico.",
-        "en": "Over the period, governance and risks related to artificial intelligence have sparked increasing global concern, reflected in regulatory actions and warnings from leaders and security agencies, as well as social protests against key infrastructures. While investments and technological advances, including the launch of GPT-6.3 Astra, proceed rapidly, tensions remain between the need for regulation and the risks of slowing technological progress."
+        "es": "Durante el periodo, la gobernanza y riesgos asociados a la inteligencia artificial han generado preocupación creciente tanto por sus impactos sociales y económicos como por la rápida evolución tecnológica. Se observa un aumento en las tensiones sociales y regulatorias, reflejado en protestas y advertencias de expertos e inversionistas sobre posibles riesgos existenciales y ciberamenazas. Al mismo tiempo, avances e inversiones importantes continúan impulsando el desarrollo de la IA, generando debates sobre la necesidad de regulación equilibrada para no frenar la innovación.",
+        "en": "During the period, governance and risks associated with artificial intelligence have raised growing concerns regarding social and economic impacts as well as rapid technological evolution. There is an increase in social and regulatory tensions, reflected in protests and warnings from experts and investors about potential existential risks and cyber threats. Meanwhile, significant advances and investments continue to drive AI development, sparking debates about the need for balanced regulation to avoid hindering innovation."
       },
       "estado": {
-        "es": "OpenAI ha presentado recientemente GPT-6.3 Astra y continúan las discusiones y acciones tanto sobre los riesgos de la IA como sobre el desarrollo y regulación del sector.",
-        "en": "OpenAI recently launched GPT-6.3 Astra, and discussions and actions concerning AI risks as well as the development and regulation of the sector continue."
+        "es": "La situación más reciente muestra avances tecnológicos destacados junto a crecientes advertencias y protestas relacionadas con la gobernanza y riesgos de la IA.",
+        "en": "The most recent situation shows notable technological advances alongside increasing warnings and protests related to AI governance and risks."
       },
       "serie": [
         {
@@ -709,9 +697,38 @@
           "fecha": "2026-12-11",
           "max": 60,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-14",
+          "max": 60,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Acciones de Oracle suben tras resultados positivos y nuevos acuerdos en la nube",
+            "en": "Oracle shares jump after earnings beat and new cloud deals"
+          },
+          "impacto": 60,
+          "categoria": "finanzas",
+          "kardashev": "K1",
+          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Conozca Skydive",
+            "en": "Meet Skydive"
+          },
+          "impacto": 50,
+          "categoria": "tecnologia",
+          "kardashev": "K0",
+          "url": "https://openai.com/index/meet-skydive",
+          "fuente": "OpenAI"
+        },
         {
           "fecha": "2026-12-11",
           "titulo": {
@@ -831,30 +848,6 @@
           "kardashev": "K1",
           "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
           "fuente": "CNBC"
-        },
-        {
-          "fecha": "2026-11-28",
-          "titulo": {
-            "es": "OpenAI contraataca con demanda contra Apple por robo de secretos comerciales",
-            "en": "OpenAI countersues Apple over alleged trade secret theft"
-          },
-          "impacto": 70,
-          "categoria": "tecnologia",
-          "kardashev": "K1",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News"
-        },
-        {
-          "fecha": "2026-11-26",
-          "titulo": {
-            "es": "EE. UU. autoriza a SpaceX a desplegar un millón de satélites para centros de datos de IA en el espacio",
-            "en": "US authorizes SpaceX to deploy 1 million satellites for AI data centers in space"
-          },
-          "impacto": 80,
-          "categoria": "tecnologia",
-          "kardashev": "K2",
-          "url": "https://www.cnn.com/2026/11/26/business/spacex-satellites-space-data-centers-intl",
-          "fuente": "CNN"
         }
       ]
     },
@@ -865,22 +858,17 @@
         "en": "Climate impact"
       },
       "color": "#3FA65C",
-      "n_nodos": 34,
-      "ultima_fecha": "2026-12-13",
+      "n_nodos": 33,
+      "ultima_fecha": "2026-12-14",
       "resumen": {
-        "es": "Durante este período, el impacto climático ha mostrado una intensificación marcada por fenómenos extremos asociados a El Niño, como olas de calor severas en Australia y sequías e inundaciones en América Latina. Paralelamente, las emisiones de carbono continúan en aumento, alcanzando niveles récord, lo que agrava la situación global. Se observan esfuerzos técnicos para combatir sequías, pero los desastres naturales y las pérdidas agrícolas se han incrementado significativamente.",
-        "en": "During this period, the climatic impact has intensified markedly due to extreme events linked to El Niño, such as severe heatwaves in Australia and droughts and floods in Latin America. Meanwhile, carbon emissions continue to rise, reaching record levels, worsening the global situation. Technical efforts to combat droughts are underway, but natural disasters and agricultural losses have increased significantly."
+        "es": "Durante los últimos días, el impacto climático se ha intensificado globalmente, evidenciado por fenómenos extremos como El Niño, que ha provocado inundaciones mortales en Ecuador y Burundi, elevadas temperaturas récord en California y Australia, y sequías severas en Centroamérica y la Amazonía. Al mismo tiempo, las emisiones globales de carbono alcanzaron niveles históricos, agravando el cambio climático y afectando la producción agrícola en regiones como el Reino Unido. Se observa una escalada en desastres ambientales vinculados a eventos climáticos extremos, mientras esfuerzos como la provisión de datos hídricos por la FAO buscan mitigar sus efectos.",
+        "en": "In recent days, the climate impact has intensified globally, highlighted by extreme events such as El Niño causing deadly floods in Ecuador and Burundi, record high temperatures in California and Australia, and severe droughts in Central America and the Amazon. Simultaneously, global carbon emissions reached historic levels, worsening climate change and impacting agricultural production in regions like the UK. There is a rising trend in environmental disasters linked to extreme weather events, while efforts like FAO's provision of water data aim to mitigate these effects."
       },
       "estado": {
-        "es": "El estado más reciente evidencia olas de calor extremas con advertencias en toda Australia y la declaratoria de desastre nacional en Maldivas tras un ciclón.",
-        "en": "The most recent status shows extreme heatwaves with warnings across Australia and a national disaster declaration in the Maldives following a cyclone."
+        "es": "El impacto climático reciente está dominado por eventos extremos relacionados con El Niño que causan inundaciones y olas de calor récord en varias regiones del mundo.",
+        "en": "The recent climate impact is dominated by extreme El Niño-related events causing floods and record heatwaves in various regions worldwide."
       },
       "serie": [
-        {
-          "fecha": "2026-11-22",
-          "max": 85,
-          "n": 3
-        },
         {
           "fecha": "2026-11-23",
           "max": 85,
@@ -975,9 +963,38 @@
           "fecha": "2026-12-13",
           "max": 75,
           "n": 1
+        },
+        {
+          "fecha": "2026-12-14",
+          "max": 70,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "El Niño amenaza a más de dos millones de niños en Burundi",
+            "en": "El Niño threatens over two million children in Burundi"
+          },
+          "impacto": 70,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://news.un.org/feed/view/es/story/2026/12/1542294",
+          "fuente": "ONU"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Calor récord en aguas costeras de California",
+            "en": "Record Heat in California’s Coastal Waters"
+          },
+          "impacto": 65,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+          "fuente": "NASA"
+        },
         {
           "fecha": "2026-12-13",
           "titulo": {
@@ -1097,30 +1114,6 @@
           "kardashev": "K1",
           "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
           "fuente": "NASA"
-        },
-        {
-          "fecha": "2026-12-07",
-          "titulo": {
-            "es": "Planta de GNL de Chevron en Australia quemó seis veces más gas de lo esperado, revela FOI",
-            "en": "Chevron’s LNG plant in WA burned off six times more gas than expected, FOI reveals"
-          },
-          "impacto": 80,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
-          "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-12-07",
-          "titulo": {
-            "es": "Calor primaveral inusual en el centro y este de EE. UU.",
-            "en": "Spring-like warmth sweeps across central and eastern US"
-          },
-          "impacto": 50,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino",
-          "fuente": "The Guardian · Medio ambiente"
         }
       ]
     },
@@ -1131,22 +1124,17 @@
         "en": "Global economy"
       },
       "color": "#E4A11B",
-      "n_nodos": 27,
-      "ultima_fecha": "2026-12-13",
+      "n_nodos": 28,
+      "ultima_fecha": "2026-12-14",
       "resumen": {
-        "es": "Durante el periodo, la economía global mostró tensiones significativas derivadas de conflictos geopolíticos, especialmente en el Estrecho de Ormuz, que afectaron el mercado petrolero con fluctuaciones en los precios y reservas bajas en EE.UU. La postura más agresiva de la Reserva Federal respecto a la inflación sugiere un endurecimiento monetario que contrasta con esfuerzos comerciales y arancelarios entre naciones como Canadá, India y la Unión Europea. La guerra y sus consecuencias económicas impactan directamente en las familias americanas mientras algunos sectores, como el tecnológico, enfrentan incertidumbre.",
-        "en": "During the period, the global economy exhibited significant tensions stemming from geopolitical conflicts, notably in the Strait of Hormuz, affecting the oil market with price fluctuations and low U.S. reserves. The Federal Reserve's more aggressive stance on inflation signals tighter monetary policy, contrasting with trade and tariff efforts among countries like Canada, India, and the European Union. The war and its economic consequences directly impact American families while some sectors, such as technology, face uncertainty."
+        "es": "Durante el periodo, la economía global mostró señales mixtas con una postura más agresiva de la Reserva Federal para controlar la inflación y movimientos relevantes en el sector energético, incluyendo tensiones en el Estrecho de Ormuz y preocupaciones ambientales en el Mar del Norte. Paralelamente, hubo avances en acuerdos comerciales, como la reducción de aranceles entre Canadá e India y expectativas positivas para México, mientras compañías tecnológicas como Oracle mostraron crecimiento impulsado por la nube y la inteligencia artificial.",
+        "en": "During the period, the global economy exhibited mixed signals with the Federal Reserve adopting a more aggressive stance to control inflation and notable developments in the energy sector, including tensions in the Strait of Hormuz and environmental concerns in the North Sea. Meanwhile, progress was made in trade agreements such as tariff reductions between Canada and India and positive expectations for Mexico, while tech companies like Oracle demonstrated growth driven by cloud and artificial intelligence."
       },
       "estado": {
-        "es": "Actualmente, la Reserva Federal mantiene su postura agresiva sobre la inflación, insinuando aumentos de tasas para controlar la economía.",
-        "en": "Currently, the Federal Reserve maintains its aggressive stance on inflation, hinting at interest rate hikes to manage the economy."
+        "es": "La Reserva Federal mantiene una postura firme sobre la inflación y considera aumentar las tasas para controlar la economía.",
+        "en": "The Federal Reserve maintains a firm stance on inflation and is considering raising rates to control the economy."
       },
       "serie": [
-        {
-          "fecha": "2026-11-22",
-          "max": 80,
-          "n": 1
-        },
         {
           "fecha": "2026-11-23",
           "max": 85,
@@ -1221,9 +1209,38 @@
           "fecha": "2026-12-13",
           "max": 80,
           "n": 3
+        },
+        {
+          "fecha": "2026-12-14",
+          "max": 60,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Acciones de Oracle suben tras resultados positivos y nuevos acuerdos en la nube",
+            "en": "Oracle shares jump after earnings beat and new cloud deals"
+          },
+          "impacto": 60,
+          "categoria": "finanzas",
+          "kardashev": "K1",
+          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Perforadores de petróleo y gas del Mar del Norte podrían financiar esquema de captura de carbono",
+            "en": "North Sea oil and gas drillers may be forced to fund carbon capture scheme"
+          },
+          "impacto": 60,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+          "fuente": "The Guardian · Medio ambiente"
+        },
         {
           "fecha": "2026-12-13",
           "titulo": {
@@ -1343,30 +1360,6 @@
           "kardashev": "K0",
           "url": "https://policy.trade.ec.europa.eu/news/commission-imposes-duties-unfairly-subsidised-imports-lightweight-thermal-paper-2026-12-04_en",
           "fuente": "Comisión Europea · Comercio"
-        },
-        {
-          "fecha": "2026-12-03",
-          "titulo": {
-            "es": "Reservas de petróleo en EE.UU. alcanzan mínimo en más de 40 años",
-            "en": "US oil reserves hit lowest level in over four decades"
-          },
-          "impacto": 70,
-          "categoria": "geopolitica",
-          "kardashev": "K0",
-          "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss",
-          "fuente": "Al Jazeera"
-        },
-        {
-          "fecha": "2026-12-03",
-          "titulo": {
-            "es": "FAO urge acción contra compactación de suelos para proteger producción de alimentos",
-            "en": "FAO urges action on soil compaction to protect food production"
-          },
-          "impacto": 45,
-          "categoria": "recursos",
-          "kardashev": "K0",
-          "url": "https://www.fao.org/newsroom/detail/fao-urges-action-on-soil-compaction-to-protect-food-production/en",
-          "fuente": "FAO"
         }
       ]
     }
