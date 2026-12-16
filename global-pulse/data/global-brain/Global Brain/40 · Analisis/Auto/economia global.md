@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la economía global muestra signos de tensión con la Fed adoptando una postura más agresiva para controlar la inflación, mientras que conflictos en el Estrecho de Ormuz inciden en los precios del petróleo. Paralelamente, se observan movimientos hacia acuerdos comerciales como el de Canadá e India, y esfuerzos regulatorios y ambientales, como la posible financiación de captura de carbono por parte de perforadores en el Mar del Norte.
+Durante el periodo analizado, la economía global ha mostrado señales mixtas con cambios en las políticas monetarias, tensiones geopolíticas en regiones clave como el Estrecho de Ormuz y medidas para mitigar impactos climáticos en sectores como el petróleo. Además, avances en acuerdos comerciales, fluctuaciones en los precios del petróleo y movimientos significativos en mercados bursátiles reflejan un escenario complejo que combina incertidumbre y oportunidades de crecimiento. El fortalecimiento del dólar y ajustes en aranceles también marcan tendencias importantes en el comercio internacional.
 
 ## Trend summary (EN)
-Over the period, the global economy exhibits tensions with the Fed taking a more aggressive stance to curb inflation, while conflicts in the Strait of Hormuz impact oil prices. Meanwhile, there are movements toward trade agreements like the one between Canada and India, and regulatory and environmental efforts such as potential carbon capture funding by North Sea drillers.
+During the analyzed period, the global economy has exhibited mixed signals with shifts in monetary policies, geopolitical tensions in key areas like the Strait of Hormuz, and measures to mitigate climate impacts in sectors such as oil. Furthermore, progress in trade agreements, fluctuations in oil prices, and significant movements in stock markets reflect a complex scenario combining uncertainty and growth opportunities. The strengthening US dollar and tariff adjustments also highlight important trends in international trade.
 
 > [!note] Estado actual
-> La Reserva Federal ha adoptado una posición más firme sobre la inflación, insinuando posibles aumentos de tasas para controlar la economía.
+> La Reserva Federal de EE.UU. ha adoptado una postura más agresiva respecto a la inflación, insinuando posibles aumentos de tasas para controlar la economía.
 
 ## Nodos recientes (27 en la ventana)
 | Fecha | Impacto | K | Nodo |

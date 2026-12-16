@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo se observa un cambio significativo en el liderazgo de Israel, con la elección de Gadi Eisenkot como primer ministro, terminando la era Netanyahu. Eisenkot propone reducir la violencia de colonos en Cisjordania sin reconocer soberanía palestina y busca formar una coalición amplia para estabilizar su gobierno. Paralelamente, la región muestra señales de posible desescalada en torno al conflicto con Irán, reflejado en la caída del petróleo, mientras persisten tensiones en Cisjordania con ataques de colonos y operaciones militares en Gaza.
+En las últimas semanas, el panorama en Gaza y Oriente Medio ha mostrado una transición política significativa en Israel con el ascenso de Gadi Eisenkot como primer ministro, reemplazando a Netanyahu. Este cambio ha venido acompañado de intentos de reducir la violencia en Cisjordania y fortalecer relaciones internacionales, mientras que la violencia relacionada con colonos y ataques en Gaza continúa siendo un foco de tensión. Además, la dinámica geopolítica regional ha influido en aspectos como el precio del petróleo y disputas territoriales en zonas como las Malvinas.
 
 ## Trend summary (EN)
-During the period, a significant leadership change in Israel is observed with Gadi Eisenkot elected as prime minister, ending Netanyahu's era. Eisenkot proposes reducing settler violence in the West Bank without recognizing Palestinian sovereignty and seeks to form a broad coalition to stabilize his government. Meanwhile, the region shows signs of possible de-escalation regarding the conflict with Iran, reflected in falling oil prices, while tensions persist in the West Bank with settler attacks and military operations in Gaza.
+In recent weeks, the situation in Gaza and the Middle East has seen a significant political transition in Israel with Gadi Eisenkot becoming prime minister, replacing Netanyahu. This change has been accompanied by efforts to reduce violence in the West Bank and strengthen international relations, while settler-related violence and attacks in Gaza remain points of tension. Furthermore, regional geopolitical dynamics have impacted elements such as oil prices and territorial disputes in areas like the Falkland Islands.
 
 > [!note] Estado actual
-> Gadi Eisenkot es actualmente el primer ministro de Israel y mantiene una postura para reducir la violencia de colonos en Cisjordania mientras busca consolidar su gobierno.
+> Gadi Eisenkot es actualmente el primer ministro de Israel y propone reducir la violencia de los colonos en Cisjordania sin reconocer soberanía palestina.
 
 ## Nodos recientes (10 en la ventana)
 | Fecha | Impacto | K | Nodo |

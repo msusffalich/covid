@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, el conflicto entre Irán y EE.UU. ha escalado con ataques directos en el Estrecho de Ormuz y el uso tecnológico avanzado por parte de Irán, incluyendo IA satelital. Mientras tanto, la región enfrenta tensiones crecientes con ataques continuos en Yemen por grupos respaldados por Irán y sanciones por actividades cibernéticas. A pesar de estos episodios, hay señales mixtas con esperanzas de desescalada reflejadas en precios del petróleo y declaraciones políticas.
+Durante el último mes, el conflicto entre Irán y Estados Unidos se ha intensificado con ataques en el Estrecho de Ormuz y el uso de tecnología avanzada, como IA en satélites iraníes, provocando sanciones europeas y afectando la estabilidad regional y económica global. La escalada se combina con una crisis interna en Irán, que enfrenta cortes de energía, mientras las tensiones regionales se agravan con enfrentamientos en Yemen y amenazas a puertos estratégicos, aunque ciertos indicios de posibles desescaladas bajaron temporalmente el precio del petróleo.
 
 ## Trend summary (EN)
-Over the period, the conflict between Iran and the U.S. has escalated with direct attacks in the Strait of Hormuz and Iran's advanced technological use, including satellite AI. Meanwhile, the region faces growing tensions with ongoing attacks in Yemen by Iran-backed groups and sanctions for cyber activities. Despite these episodes, there are mixed signals with hopes for de-escalation reflected in oil prices and political statements.
+Over the past month, the conflict between Iran and the United States has escalated with attacks in the Strait of Hormuz and the deployment of advanced technologies such as AI in Iranian satellites, leading to European sanctions and affecting regional stability and the global economy. The escalation coincides with internal crises in Iran, including energy shortages, while regional tensions rise with clashes in Yemen and threats to strategic ports, although certain signs of potential de-escalation briefly lowered oil prices.
 
 > [!note] Estado actual
-> La Unión Europea impuso nuevas sanciones a Irán por hackeos cibernéticos vinculados al IRGC, intensificando la presión internacional sobre Teherán.
+> La situación sigue siendo tensa con recientes sanciones europeas a Irán y ataques continuos cerca del Estrecho de Ormuz.
 
 ## Nodos recientes (14 en la ventana)
 | Fecha | Impacto | K | Nodo |

@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, el conflicto entre Rusia y Ucrania muestra una dinámica compleja marcada por continuos ataques, sanciones severas y esfuerzos diplomáticos como treguas navideñas y la mediación estadounidense en la cumbre del G20. Mientras Ucrania afirma haber debilitado a Rusia en el campo de batalla, documentos filtrados revelan pérdidas significativas rusas; sin embargo, la guerra sigue activa con bombardeos y tensiones económicas y políticas globales que reflejan un enfrentamiento prolongado y multifacético.
+Durante el periodo, el conflicto entre Rusia y Ucrania continúa siendo un foco central en la geopolítica. Se observa una evolución hacia negociaciones diplomáticas con propuestas de treguas festivas y participación en cumbres internacionales, mientras que persisten las hostilidades en el terreno con ataques y altas pérdidas humanas. Paralelamente, las sanciones internacionales se endurecen y se generan tensiones internas en actores clave como la UE y EE.UU. sobre la ayuda a Ucrania.
 
 ## Trend summary (EN)
-During the analyzed period, the conflict between Russia and Ukraine presents a complex dynamic marked by ongoing attacks, severe sanctions, and diplomatic efforts such as Christmas truces and US mediation at the G20 summit. While Ukraine claims to have weakened Russia on the battlefield, leaked documents reveal significant Russian casualties; nonetheless, the war remains active with bombings and global economic and political tensions reflecting a prolonged and multifaceted confrontation.
+During the period, the conflict between Russia and Ukraine remains a central geopolitical focus. There is a movement towards diplomatic negotiations with ceasefire proposals during holidays and involvement in international summits, while hostilities on the ground with attacks and high human losses persist. Simultaneously, international sanctions are tightened and internal tensions arise within key players like the EU and the US over aid to Ukraine.
 
 > [!note] Estado actual
-> En el momento más reciente, la cumbre del G20 en Miami destacó la guerra y la diplomacia con la participación virtual de Putin y la ausencia de Zelenski, manteniendo el conflicto en la agenda internacional.
+> La situación en Ucrania sigue siendo crítica con combates activos y sanciones internacionales reforzadas, mientras se realizan esfuerzos diplomáticos durante la cumbre del G20.
 
 ## Nodos recientes (12 en la ventana)
 | Fecha | Impacto | K | Nodo |

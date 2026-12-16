@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período analizado, los impactos climáticos relacionados con El Niño han generado efectos devastadores a nivel global, desde emergencias por inundaciones y brotes de enfermedades en Ecuador y Burundi, hasta olas de calor extremas en Australia y récords de calor y sequías que afectan la agricultura en el Reino Unido y Centroamérica. Además, se observa un aumento continuo en las emisiones globales de carbono, alcanzando máximos históricos, lo que agrava el cambio climático y sus consecuencias. La evolución destaca una intensificación de eventos climáticos extremos y una respuesta internacional que incluye mejores herramientas de monitoreo para combatir las sequías.
+Durante este período, el impacto climático global ha ido en aumento, evidenciado por récords de calor, sequías extendidas y fenómenos extremos como El Niño que ocasionan graves inundaciones, pérdidas agrícolas y problemas sanitarios en diversas regiones. La evolución muestra un agravamiento de los efectos de El Niño en distintos continentes, que se combinan con el incremento de emisiones de carbono, empeorando la crisis climática. La respuesta internacional incluye esfuerzos tecnológicos para monitorear sequías y preparar a las comunidades ante estos eventos extremos.
 
 ## Trend summary (EN)
-During the analyzed period, climate impacts related to El Niño have caused devastating effects worldwide, from emergencies due to flooding and disease outbreaks in Ecuador and Burundi to extreme heatwaves in Australia and record heat and droughts affecting agriculture in the UK and Central America. Additionally, global carbon emissions continue rising, reaching historic highs, exacerbating climate change and its consequences. The trend shows an intensification of extreme climate events along with international responses including improved monitoring tools to address droughts.
+During this period, the global climate impact has been increasing, marked by record heat, extended droughts, and extreme events like El Niño causing severe flooding, crop losses, and health issues in various regions. The evolution shows worsening effects of El Niño across continents, combined with rising carbon emissions, exacerbating the climate crisis. International response includes technological efforts to monitor droughts and prepare communities for these extreme events.
 
 > [!note] Estado actual
-> Ecuador mantiene la emergencia nacional debido a las graves inundaciones y afectaciones causadas por El Niño, con reportes recientes de 63 muertos y más de 237,000 afectados.
+> Ecuador mantiene la emergencia nacional debido a graves inundaciones y consecuencias sanitarias por El Niño, afectando a más de 237,000 personas.
 
 ## Nodos recientes (34 en la ventana)
 | Fecha | Impacto | K | Nodo |

@@ -13,13 +13,13 @@ origen: global-pulse
 > Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-En el periodo reciente, la gobernanza y los riesgos asociados a la inteligencia artificial han ganado relevancia debido a avances tecnológicos significativos como el lanzamiento de GPT-6.3 Astra y nuevas aplicaciones prácticas (ChatGPT con control total de dispositivos). Al mismo tiempo, surgen preocupaciones sobre la seguridad, ética y regulación, evidenciadas por protestas contra infraestructuras de IA, advertencias de agencias de seguridad y figuras clave del sector, y debates sobre legislación que equilibre innovación y precaución.
+Durante el periodo se observa una rápida expansión y adopción de tecnologías de inteligencia artificial, con lanzamientos de nuevos modelos y servicios públicos, como el chatbot oficial gratuito en Corea del Sur. Sin embargo, también emergen preocupaciones sobre riesgos y gobernanza, incluyendo advertencias sobre amenazas a la seguridad, llamados a prudencia en inversiones y regulaciones, así como protestas y problemas medioambientales relacionados con infraestructuras de IA. El debate entre impulso a la innovación y la necesidad de regulación se intensifica, reflejando una fase de transición con mucha incertidumbre.
 
 ## Trend summary (EN)
-Recently, governance and risks related to artificial intelligence have become prominent due to significant technological advances such as the launch of GPT-6.3 Astra and practical applications (ChatGPT with full device control). Meanwhile, concerns about security, ethics, and regulation have emerged, highlighted by protests against AI infrastructures, warnings from security agencies and key industry figures, and debates on legislation balancing innovation with caution.
+Throughout the period, there is rapid expansion and adoption of artificial intelligence technologies, including the release of new models and public services like South Korea's official free chatbot. Nonetheless, concerns emerge about risks and governance, including warnings on security threats, calls for caution in investments and regulation, as well as protests and environmental issues related to AI infrastructure. The debate between fostering innovation and the need for regulation intensifies, reflecting a transitional phase full of uncertainty.
 
 > [!note] Estado actual
-> Corea del Sur ha lanzado un chatbot oficial gratuito impulsando el acceso gubernamental a IA, mientras persisten advertencias y discusiones regulatorias sobre los riesgos e impactos a largo plazo de la tecnología.
+> Corea del Sur ha lanzado un chatbot oficial gratuito de IA para amplificar el acceso público, mientras las advertencias sobre riesgos y regulaciones permanecen centrales en el debate.
 
 ## Nodos recientes (16 en la ventana)
 | Fecha | Impacto | K | Nodo |
