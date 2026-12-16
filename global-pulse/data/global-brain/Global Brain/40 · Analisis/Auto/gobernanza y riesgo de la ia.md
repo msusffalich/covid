@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-14
-nodos: 15
+actualizado: 2026-12-16
+nodos: 16
 origen: global-pulse
 ---
 # Tendencia automatica — Gobernanza y riesgo de la IA
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-14. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la gobernanza y riesgos asociados a la inteligencia artificial han generado preocupación creciente tanto por sus impactos sociales y económicos como por la rápida evolución tecnológica. Se observa un aumento en las tensiones sociales y regulatorias, reflejado en protestas y advertencias de expertos e inversionistas sobre posibles riesgos existenciales y ciberamenazas. Al mismo tiempo, avances e inversiones importantes continúan impulsando el desarrollo de la IA, generando debates sobre la necesidad de regulación equilibrada para no frenar la innovación.
+En el periodo reciente, la gobernanza y los riesgos asociados a la inteligencia artificial han ganado relevancia debido a avances tecnológicos significativos como el lanzamiento de GPT-6.3 Astra y nuevas aplicaciones prácticas (ChatGPT con control total de dispositivos). Al mismo tiempo, surgen preocupaciones sobre la seguridad, ética y regulación, evidenciadas por protestas contra infraestructuras de IA, advertencias de agencias de seguridad y figuras clave del sector, y debates sobre legislación que equilibre innovación y precaución.
 
 ## Trend summary (EN)
-During the period, governance and risks associated with artificial intelligence have raised growing concerns regarding social and economic impacts as well as rapid technological evolution. There is an increase in social and regulatory tensions, reflected in protests and warnings from experts and investors about potential existential risks and cyber threats. Meanwhile, significant advances and investments continue to drive AI development, sparking debates about the need for balanced regulation to avoid hindering innovation.
+Recently, governance and risks related to artificial intelligence have become prominent due to significant technological advances such as the launch of GPT-6.3 Astra and practical applications (ChatGPT with full device control). Meanwhile, concerns about security, ethics, and regulation have emerged, highlighted by protests against AI infrastructures, warnings from security agencies and key industry figures, and debates on legislation balancing innovation with caution.
 
 > [!note] Estado actual
-> La situación más reciente muestra avances tecnológicos destacados junto a crecientes advertencias y protestas relacionadas con la gobernanza y riesgos de la IA.
+> Corea del Sur ha lanzado un chatbot oficial gratuito impulsando el acceso gubernamental a IA, mientras persisten advertencias y discusiones regulatorias sobre los riesgos e impactos a largo plazo de la tecnología.
 
-## Nodos recientes (15 en la ventana)
+## Nodos recientes (16 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-16 | 55 | K1 | Corea del Sur lanza chatbot oficial gratuito de IA |
 | 2026-12-14 | 60 | K1 | Acciones de Oracle suben tras resultados positivos y nuevos acue |
 | 2026-12-14 | 50 | K0 | Conozca Skydive |
 | 2026-12-11 | 60 | K0 | Presentación de GPT-6.3 Astra |
@@ -35,6 +36,5 @@ During the period, governance and risks associated with artificial intelligence 
 | 2026-12-05 | 85 | K1 | Inversionista de Anthropic advierte sobre amenaza de extinción h |
 | 2026-12-05 | 60 | K1 | Chatbot de IA basado en persona real se vuelve viral |
 | 2026-11-29 | 65 | K1 | Google detiene construcción ilegal de centro de datos de IA en B |
-| 2026-11-29 | 60 | K1 | El auge de centros de datos de IA presiona la mano de obra en la |
 
 [[Global Brain — Inicio|← Inicio]]

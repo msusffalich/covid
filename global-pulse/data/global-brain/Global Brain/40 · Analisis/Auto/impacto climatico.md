@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-14
-nodos: 33
+actualizado: 2026-12-16
+nodos: 34
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-14. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante los últimos días, el impacto climático se ha intensificado globalmente, evidenciado por fenómenos extremos como El Niño, que ha provocado inundaciones mortales en Ecuador y Burundi, elevadas temperaturas récord en California y Australia, y sequías severas en Centroamérica y la Amazonía. Al mismo tiempo, las emisiones globales de carbono alcanzaron niveles históricos, agravando el cambio climático y afectando la producción agrícola en regiones como el Reino Unido. Se observa una escalada en desastres ambientales vinculados a eventos climáticos extremos, mientras esfuerzos como la provisión de datos hídricos por la FAO buscan mitigar sus efectos.
+Durante el período analizado, los impactos climáticos relacionados con El Niño han generado efectos devastadores a nivel global, desde emergencias por inundaciones y brotes de enfermedades en Ecuador y Burundi, hasta olas de calor extremas en Australia y récords de calor y sequías que afectan la agricultura en el Reino Unido y Centroamérica. Además, se observa un aumento continuo en las emisiones globales de carbono, alcanzando máximos históricos, lo que agrava el cambio climático y sus consecuencias. La evolución destaca una intensificación de eventos climáticos extremos y una respuesta internacional que incluye mejores herramientas de monitoreo para combatir las sequías.
 
 ## Trend summary (EN)
-In recent days, the climate impact has intensified globally, highlighted by extreme events such as El Niño causing deadly floods in Ecuador and Burundi, record high temperatures in California and Australia, and severe droughts in Central America and the Amazon. Simultaneously, global carbon emissions reached historic levels, worsening climate change and impacting agricultural production in regions like the UK. There is a rising trend in environmental disasters linked to extreme weather events, while efforts like FAO's provision of water data aim to mitigate these effects.
+During the analyzed period, climate impacts related to El Niño have caused devastating effects worldwide, from emergencies due to flooding and disease outbreaks in Ecuador and Burundi to extreme heatwaves in Australia and record heat and droughts affecting agriculture in the UK and Central America. Additionally, global carbon emissions continue rising, reaching historic highs, exacerbating climate change and its consequences. The trend shows an intensification of extreme climate events along with international responses including improved monitoring tools to address droughts.
 
 > [!note] Estado actual
-> El impacto climático reciente está dominado por eventos extremos relacionados con El Niño que causan inundaciones y olas de calor récord en varias regiones del mundo.
+> Ecuador mantiene la emergencia nacional debido a las graves inundaciones y afectaciones causadas por El Niño, con reportes recientes de 63 muertos y más de 237,000 afectados.
 
-## Nodos recientes (33 en la ventana)
+## Nodos recientes (34 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-16 | 85 | K1 | Ecuador declara emergencia por lluvias, dengue y daños por El Ni |
+| 2026-12-16 | 60 | K1 | Calamar gigante podría invadir aguas de California por calentami |
 | 2026-12-14 | 70 | K1 | El Niño amenaza a más de dos millones de niños en Burundi |
 | 2026-12-14 | 65 | K1 | Calor récord en aguas costeras de California |
 | 2026-12-13 | 75 | K1 | Olas de calor en Australia con advertencias de condiciones pelig |
@@ -34,7 +36,5 @@ In recent days, the climate impact has intensified globally, highlighted by extr
 | 2026-12-10 | 65 | K2 | La FAO pone 60 años de datos hídricos y monitoreo satelital en m |
 | 2026-12-09 | 90 | K1 | Emisiones globales de carbono de compañías fósiles alcanzan réco |
 | 2026-12-09 | 85 | K1 | Inundaciones causadas por El Niño en Ecuador dejan al menos 47 m |
-| 2026-12-09 | 75 | K1 | Sequía dificulta acceso a recursos para comunidades amazónicas e |
-| 2026-12-08 | 70 | K1 | Inundaciones a lo largo del río Saint Johns en Florida |
 
 [[Global Brain — Inicio|← Inicio]]

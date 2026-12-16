@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-14
-nodos: 14
+actualizado: 2026-12-16
+nodos: 12
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-14. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el último mes, el conflicto entre Rusia y Ucrania ha continuado con una combinación de escaladas bélicas y esfuerzos diplomáticos. La Unión Europea ha reforzado sanciones contra Rusia mientras se reportan elevadas bajas en el ejército ruso, y se han promovido treguas temporales respaldadas por Estados Unidos. La cumbre del G20, con la participación virtual de Putin y la ausencia de Zelenski, ha evidenciado tensiones globales sobre el conflicto, junto con preocupaciones económicas y políticas relacionadas.
+Durante el periodo analizado, el conflicto entre Rusia y Ucrania muestra una dinámica compleja marcada por continuos ataques, sanciones severas y esfuerzos diplomáticos como treguas navideñas y la mediación estadounidense en la cumbre del G20. Mientras Ucrania afirma haber debilitado a Rusia en el campo de batalla, documentos filtrados revelan pérdidas significativas rusas; sin embargo, la guerra sigue activa con bombardeos y tensiones económicas y políticas globales que reflejan un enfrentamiento prolongado y multifacético.
 
 ## Trend summary (EN)
-Over the past month, the conflict between Russia and Ukraine has persisted with a mix of military escalations and diplomatic efforts. The European Union has strengthened sanctions against Russia amidst reports of high Russian military casualties, and temporary ceasefires supported by the United States have been proposed. The G20 summit, featuring Putin's virtual participation and Zelenski's absence, highlighted global tensions over the conflict alongside economic and political concerns.
+During the analyzed period, the conflict between Russia and Ukraine presents a complex dynamic marked by ongoing attacks, severe sanctions, and diplomatic efforts such as Christmas truces and US mediation at the G20 summit. While Ukraine claims to have weakened Russia on the battlefield, leaked documents reveal significant Russian casualties; nonetheless, the war remains active with bombings and global economic and political tensions reflecting a prolonged and multifaceted confrontation.
 
 > [!note] Estado actual
-> Actualmente, la guerra sigue activa con negociaciones diplomáticas paralelas y sanciones europeas reforzadas, en un clima de elevada tensión internacional.
+> En el momento más reciente, la cumbre del G20 en Miami destacó la guerra y la diplomacia con la participación virtual de Putin y la ausencia de Zelenski, manteniendo el conflicto en la agenda internacional.
 
-## Nodos recientes (14 en la ventana)
+## Nodos recientes (12 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-14 | 75 | K1 | Economía y diplomacia, platos fuertes de la cumbre del G20 |

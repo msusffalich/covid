@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-14
+actualizado: 2026-12-16
 nodos: 10
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-14. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este periodo, el panorama político de Israel cambió significativamente con la elección de Gadi Eisenkot como primer ministro, marcando el fin de la era Netanyahu. Eisenkot busca reducir la violencia de los colonos en Cisjordania sin reconocer la soberanía palestina, mientras negocia la formación de una coalición gubernamental que incluya a grupos árabes y ultraortodoxos. Paralelamente, en Gaza, la tensión se mantiene alta tras la eliminación del jefe militar de Hamas por parte de Israel, y el conflicto regional influye en aspectos económicos como la caída del precio del petróleo debido a esperanzas de desescalada en Irán.
+Durante el periodo se observa un cambio significativo en el liderazgo de Israel, con la elección de Gadi Eisenkot como primer ministro, terminando la era Netanyahu. Eisenkot propone reducir la violencia de colonos en Cisjordania sin reconocer soberanía palestina y busca formar una coalición amplia para estabilizar su gobierno. Paralelamente, la región muestra señales de posible desescalada en torno al conflicto con Irán, reflejado en la caída del petróleo, mientras persisten tensiones en Cisjordania con ataques de colonos y operaciones militares en Gaza.
 
 ## Trend summary (EN)
-During this period, Israel's political landscape shifted significantly with the election of Gadi Eisenkot as prime minister, ending Netanyahu's era. Eisenkot aims to reduce settler violence in the West Bank without recognizing Palestinian sovereignty, while negotiating a coalition government that includes Arab and ultra-Orthodox parties. Meanwhile, tensions remain high in Gaza following the killing of Hamas' military chief by Israel, and the regional conflict impacts economic factors such as a drop in oil prices amid hopes for de-escalation in Iran.
+During the period, a significant leadership change in Israel is observed with Gadi Eisenkot elected as prime minister, ending Netanyahu's era. Eisenkot proposes reducing settler violence in the West Bank without recognizing Palestinian sovereignty and seeks to form a broad coalition to stabilize his government. Meanwhile, the region shows signs of possible de-escalation regarding the conflict with Iran, reflected in falling oil prices, while tensions persist in the West Bank with settler attacks and military operations in Gaza.
 
 > [!note] Estado actual
-> Gadi Eisenkot es el primer ministro de Israel y trabaja en reducir la violencia de colonos en Cisjordania mientras negocia una coalición para su gobierno.
+> Gadi Eisenkot es actualmente el primer ministro de Israel y mantiene una postura para reducir la violencia de colonos en Cisjordania mientras busca consolidar su gobierno.
 
 ## Nodos recientes (10 en la ventana)
 | Fecha | Impacto | K | Nodo |

@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-14
-nodos: 28
+actualizado: 2026-12-16
+nodos: 27
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-14. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la economía global mostró señales mixtas con una postura más agresiva de la Reserva Federal para controlar la inflación y movimientos relevantes en el sector energético, incluyendo tensiones en el Estrecho de Ormuz y preocupaciones ambientales en el Mar del Norte. Paralelamente, hubo avances en acuerdos comerciales, como la reducción de aranceles entre Canadá e India y expectativas positivas para México, mientras compañías tecnológicas como Oracle mostraron crecimiento impulsado por la nube y la inteligencia artificial.
+Durante el periodo, la economía global muestra signos de tensión con la Fed adoptando una postura más agresiva para controlar la inflación, mientras que conflictos en el Estrecho de Ormuz inciden en los precios del petróleo. Paralelamente, se observan movimientos hacia acuerdos comerciales como el de Canadá e India, y esfuerzos regulatorios y ambientales, como la posible financiación de captura de carbono por parte de perforadores en el Mar del Norte.
 
 ## Trend summary (EN)
-During the period, the global economy exhibited mixed signals with the Federal Reserve adopting a more aggressive stance to control inflation and notable developments in the energy sector, including tensions in the Strait of Hormuz and environmental concerns in the North Sea. Meanwhile, progress was made in trade agreements such as tariff reductions between Canada and India and positive expectations for Mexico, while tech companies like Oracle demonstrated growth driven by cloud and artificial intelligence.
+Over the period, the global economy exhibits tensions with the Fed taking a more aggressive stance to curb inflation, while conflicts in the Strait of Hormuz impact oil prices. Meanwhile, there are movements toward trade agreements like the one between Canada and India, and regulatory and environmental efforts such as potential carbon capture funding by North Sea drillers.
 
 > [!note] Estado actual
-> La Reserva Federal mantiene una postura firme sobre la inflación y considera aumentar las tasas para controlar la economía.
+> La Reserva Federal ha adoptado una posición más firme sobre la inflación, insinuando posibles aumentos de tasas para controlar la economía.
 
-## Nodos recientes (28 en la ventana)
+## Nodos recientes (27 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-14 | 60 | K1 | Acciones de Oracle suben tras resultados positivos y nuevos acue |
