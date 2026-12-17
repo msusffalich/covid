@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-16
-nodos: 27
+actualizado: 2026-12-17
+nodos: 28
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-17. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, la economía global ha mostrado señales mixtas con cambios en las políticas monetarias, tensiones geopolíticas en regiones clave como el Estrecho de Ormuz y medidas para mitigar impactos climáticos en sectores como el petróleo. Además, avances en acuerdos comerciales, fluctuaciones en los precios del petróleo y movimientos significativos en mercados bursátiles reflejan un escenario complejo que combina incertidumbre y oportunidades de crecimiento. El fortalecimiento del dólar y ajustes en aranceles también marcan tendencias importantes en el comercio internacional.
+Durante el periodo, la economía global mostró señales de ajustes significativos en comercio e inflación. Se destacaron acuerdos bilaterales para eliminar aranceles entre varios países, mientras la Reserva Federal de EE.UU. adoptó una postura más agresiva para controlar la inflación, lo que impacta los mercados financieros. También hubo preocupaciones geopolíticas y ambientales que afectan los precios del petróleo y generan incertidumbre económica.
 
 ## Trend summary (EN)
-During the analyzed period, the global economy has exhibited mixed signals with shifts in monetary policies, geopolitical tensions in key areas like the Strait of Hormuz, and measures to mitigate climate impacts in sectors such as oil. Furthermore, progress in trade agreements, fluctuations in oil prices, and significant movements in stock markets reflect a complex scenario combining uncertainty and growth opportunities. The strengthening US dollar and tariff adjustments also highlight important trends in international trade.
+During the period, the global economy showed significant adjustments in trade and inflation. Bilateral agreements to eliminate tariffs between several countries stood out, while the US Federal Reserve adopted a more aggressive stance to control inflation, impacting financial markets. Geopolitical and environmental concerns also affected oil prices and generated economic uncertainty.
 
 > [!note] Estado actual
-> La Reserva Federal de EE.UU. ha adoptado una postura más agresiva respecto a la inflación, insinuando posibles aumentos de tasas para controlar la economía.
+> El acuerdo entre Estados Unidos y Colombia para eliminar aranceles fue el desarrollo más reciente y destacado en la economía global.
 
-## Nodos recientes (27 en la ventana)
+## Nodos recientes (28 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-17 | 70 | K1 | Estados Unidos y Colombia cierran acuerdo para eliminar arancele |
+| 2026-12-17 | 60 | K1 | Altos niveles de ‘químicos para siempre’ encontrados tras incend |
 | 2026-12-14 | 60 | K1 | Acciones de Oracle suben tras resultados positivos y nuevos acue |
 | 2026-12-14 | 60 | K1 | Perforadores de petróleo y gas del Mar del Norte podrían financi |
 | 2026-12-13 | 80 | K0 | Fed cambia postura sobre inflación y habla de aumentar tasas |
@@ -34,7 +36,5 @@ During the analyzed period, the global economy has exhibited mixed signals with 
 | 2026-12-07 | 65 | K2 | Acciones de Tesla caen tras cancelación de fusión con SpaceX, pe |
 | 2026-12-06 | 70 | K1 | El rally del dólar estadounidense enfrenta una prueba importante |
 | 2026-12-05 | 75 | K1 | Temores de derrame de petróleo por buque ruso retenido en costa  |
-| 2026-12-05 | 65 | K0 | Expectativa de reducción arancelaria en EE.UU. beneficiaría a Mé |
-| 2026-12-04 | 65 | K0 | Comisión Europea impone aranceles a importaciones chinas de pape |
 
 [[Global Brain — Inicio|← Inicio]]

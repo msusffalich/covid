@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-12-16
+actualizado: 2026-12-17
 nodos: 14
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-17. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el último mes, el conflicto entre Irán y Estados Unidos se ha intensificado con ataques en el Estrecho de Ormuz y el uso de tecnología avanzada, como IA en satélites iraníes, provocando sanciones europeas y afectando la estabilidad regional y económica global. La escalada se combina con una crisis interna en Irán, que enfrenta cortes de energía, mientras las tensiones regionales se agravan con enfrentamientos en Yemen y amenazas a puertos estratégicos, aunque ciertos indicios de posibles desescaladas bajaron temporalmente el precio del petróleo.
+Durante el periodo, el conflicto entre Irán y EE.UU. muestra una escalada de ataques y represalias, incluyendo ataques a petroleros en el Estrecho de Ormuz y operaciones cibernéticas sancionadas por la UE. A pesar de ciertas esperanzas de desescalada que afectaron los precios del petróleo, la tensión permanece alta con pérdidas humanas, uso de tecnología avanzada y dificultades energéticas en Irán, además de conflictos vinculados en la región, como en Yemen.
 
 ## Trend summary (EN)
-Over the past month, the conflict between Iran and the United States has escalated with attacks in the Strait of Hormuz and the deployment of advanced technologies such as AI in Iranian satellites, leading to European sanctions and affecting regional stability and the global economy. The escalation coincides with internal crises in Iran, including energy shortages, while regional tensions rise with clashes in Yemen and threats to strategic ports, although certain signs of potential de-escalation briefly lowered oil prices.
+During the period, the conflict between Iran and the U.S. shows an escalation of attacks and retaliations, including assaults on tankers in the Strait of Hormuz and cyber operations sanctioned by the EU. Despite some hopes for de-escalation affecting oil prices, tensions remain high with human losses, use of advanced technology, and energy shortages in Iran, along with related conflicts in the region such as in Yemen.
 
 > [!note] Estado actual
-> La situación sigue siendo tensa con recientes sanciones europeas a Irán y ataques continuos cerca del Estrecho de Ormuz.
+> En la fecha más reciente, la UE impuso nuevas sanciones a Irán por ataques cibernéticos que impactaron supermercados en Europa.
 
 ## Nodos recientes (14 en la ventana)
 | Fecha | Impacto | K | Nodo |

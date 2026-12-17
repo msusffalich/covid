@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-16
-nodos: 10
+actualizado: 2026-12-17
+nodos: 12
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-16. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-17. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-En las últimas semanas, el panorama en Gaza y Oriente Medio ha mostrado una transición política significativa en Israel con el ascenso de Gadi Eisenkot como primer ministro, reemplazando a Netanyahu. Este cambio ha venido acompañado de intentos de reducir la violencia en Cisjordania y fortalecer relaciones internacionales, mientras que la violencia relacionada con colonos y ataques en Gaza continúa siendo un foco de tensión. Además, la dinámica geopolítica regional ha influido en aspectos como el precio del petróleo y disputas territoriales en zonas como las Malvinas.
+Durante las últimas semanas, el panorama en Gaza y Oriente Medio ha estado marcado por un cambio significativo con la llegada de Gadi Eisenkot al poder en Israel, quien busca moderar la violencia local mientras intenta formar un gobierno de coalición. Las tensiones aumentaron con ataques militares israelíes, incluido el asesinato de un líder militar de Hamas y la muerte de cascos azules de la ONU en los Altos del Golán. Además, los enfrentamientos en Cisjordania y la ocupación militar israelí en Siria siguen generando preocupaciones regionales y diplomáticas.
 
 ## Trend summary (EN)
-In recent weeks, the situation in Gaza and the Middle East has seen a significant political transition in Israel with Gadi Eisenkot becoming prime minister, replacing Netanyahu. This change has been accompanied by efforts to reduce violence in the West Bank and strengthen international relations, while settler-related violence and attacks in Gaza remain points of tension. Furthermore, regional geopolitical dynamics have impacted elements such as oil prices and territorial disputes in areas like the Falkland Islands.
+In recent weeks, the situation in Gaza and the Middle East has undergone notable changes with Gadi Eisenkot's rise to power in Israel, aiming to reduce local violence while trying to form a coalition government. Tensions escalated with Israeli military actions, including the assassination of a Hamas military leader and the deaths of UN peacekeepers in the Golan Heights. Furthermore, clashes in the West Bank and Israeli military presence in Syria continue to raise regional and diplomatic concerns.
 
 > [!note] Estado actual
-> Gadi Eisenkot es actualmente el primer ministro de Israel y propone reducir la violencia de los colonos en Cisjordania sin reconocer soberanía palestina.
+> Actualmente, Eisenkot lidera la formación de un nuevo gobierno en Israel en medio de una creciente tensión regional marcada por incidentes militares y violencia en Cisjordania y Siria.
 
-## Nodos recientes (10 en la ventana)
+## Nodos recientes (12 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-17 | 80 | K1 | Cuatro cascos azules nepalíes mueren tras ataque militar israelí |
+| 2026-12-17 | 75 | K1 | Ataque a cascos azules de la ONU: ¿Por qué tropas israelíes está |
 | 2026-12-12 | 65 | K0 | Eisenkot propone reducir la violencia de colonos en Cisjordania |
 | 2026-12-12 | 65 | K0 | Eisenkot nombra a Ron Prosor como embajador de Israel en EE. UU. |
 | 2026-12-11 | 65 | K1 | Caída del precio del petróleo ante esperanza de desescalada del  |

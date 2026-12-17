@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generado": "2026-12-16T15:41:44.812858+00:00",
+    "generado": "2026-12-17T11:20:11.770998+00:00",
     "ventana_dias": 21,
     "motor": "api",
     "modo": "live"
@@ -16,12 +16,12 @@
       "n_nodos": 14,
       "ultima_fecha": "2026-12-14",
       "resumen": {
-        "es": "Durante el último mes, el conflicto entre Irán y Estados Unidos se ha intensificado con ataques en el Estrecho de Ormuz y el uso de tecnología avanzada, como IA en satélites iraníes, provocando sanciones europeas y afectando la estabilidad regional y económica global. La escalada se combina con una crisis interna en Irán, que enfrenta cortes de energía, mientras las tensiones regionales se agravan con enfrentamientos en Yemen y amenazas a puertos estratégicos, aunque ciertos indicios de posibles desescaladas bajaron temporalmente el precio del petróleo.",
-        "en": "Over the past month, the conflict between Iran and the United States has escalated with attacks in the Strait of Hormuz and the deployment of advanced technologies such as AI in Iranian satellites, leading to European sanctions and affecting regional stability and the global economy. The escalation coincides with internal crises in Iran, including energy shortages, while regional tensions rise with clashes in Yemen and threats to strategic ports, although certain signs of potential de-escalation briefly lowered oil prices."
+        "es": "Durante el periodo, el conflicto entre Irán y EE.UU. muestra una escalada de ataques y represalias, incluyendo ataques a petroleros en el Estrecho de Ormuz y operaciones cibernéticas sancionadas por la UE. A pesar de ciertas esperanzas de desescalada que afectaron los precios del petróleo, la tensión permanece alta con pérdidas humanas, uso de tecnología avanzada y dificultades energéticas en Irán, además de conflictos vinculados en la región, como en Yemen.",
+        "en": "During the period, the conflict between Iran and the U.S. shows an escalation of attacks and retaliations, including assaults on tankers in the Strait of Hormuz and cyber operations sanctioned by the EU. Despite some hopes for de-escalation affecting oil prices, tensions remain high with human losses, use of advanced technology, and energy shortages in Iran, along with related conflicts in the region such as in Yemen."
       },
       "estado": {
-        "es": "La situación sigue siendo tensa con recientes sanciones europeas a Irán y ataques continuos cerca del Estrecho de Ormuz.",
-        "en": "The situation remains tense with recent European sanctions on Iran and ongoing attacks near the Strait of Hormuz."
+        "es": "En la fecha más reciente, la UE impuso nuevas sanciones a Irán por ataques cibernéticos que impactaron supermercados en Europa.",
+        "en": "On the most recent date, the EU imposed new sanctions on Iran for cyberattacks impacting supermarkets in Europe."
       },
       "serie": [
         {
@@ -229,15 +229,15 @@
         "en": "Russia vs. Ukraine"
       },
       "color": "#7C6FE4",
-      "n_nodos": 12,
-      "ultima_fecha": "2026-12-14",
+      "n_nodos": 13,
+      "ultima_fecha": "2026-12-17",
       "resumen": {
-        "es": "Durante el periodo, el conflicto entre Rusia y Ucrania continúa siendo un foco central en la geopolítica. Se observa una evolución hacia negociaciones diplomáticas con propuestas de treguas festivas y participación en cumbres internacionales, mientras que persisten las hostilidades en el terreno con ataques y altas pérdidas humanas. Paralelamente, las sanciones internacionales se endurecen y se generan tensiones internas en actores clave como la UE y EE.UU. sobre la ayuda a Ucrania.",
-        "en": "During the period, the conflict between Russia and Ukraine remains a central geopolitical focus. There is a movement towards diplomatic negotiations with ceasefire proposals during holidays and involvement in international summits, while hostilities on the ground with attacks and high human losses persist. Simultaneously, international sanctions are tightened and internal tensions arise within key players like the EU and the US over aid to Ukraine."
+        "es": "Durante este período, la situación en la guerra entre Rusia y Ucrania se mantiene tensa con continuos enfrentamientos y bombardeos en Ucrania, mientras que en el plano diplomático se observan intentos de alto el fuego temporales respaldados por Estados Unidos. Al mismo tiempo, la comunidad internacional, especialmente la Unión Europea, refuerza sanciones económicas contra Rusia y enfrenta desafíos políticos internos respecto a la ayuda financiera a Ucrania. Además, la cumbre del G20 se convierte en un escenario clave de tensiones diplomáticas, con la participación remota de Putin y declaraciones controvertidas de Trump que provocan reacciones de Zelensky.",
+        "en": "During this period, the conflict between Russia and Ukraine remains tense with ongoing fighting and bombings in Ukraine, while diplomatic efforts for temporary ceasefires supported by the US are underway. At the same time, the international community, particularly the European Union, is increasing economic sanctions against Russia and dealing with internal political disputes regarding financial aid to Ukraine. Furthermore, the G20 summit emerges as a key stage for diplomatic tensions, featuring Putin's remote participation and controversial remarks by Trump provoking responses from Zelensky."
       },
       "estado": {
-        "es": "La situación en Ucrania sigue siendo crítica con combates activos y sanciones internacionales reforzadas, mientras se realizan esfuerzos diplomáticos durante la cumbre del G20.",
-        "en": "The situation in Ukraine remains critical with ongoing fighting and reinforced international sanctions, while diplomatic efforts take place during the G20 summit."
+        "es": "La situación actual sigue caracterizada por ataques rusos en Ucrania, sanciones europeas reforzadas y esfuerzos diplomáticos inciertos en medio de tensiones en la cumbre del G20.",
+        "en": "The current status remains marked by Russian attacks in Ukraine, strengthened European sanctions, and uncertain diplomatic efforts amid tensions at the G20 summit."
       },
       "serie": [
         {
@@ -294,9 +294,26 @@
           "fecha": "2026-12-14",
           "max": 75,
           "n": 2
+        },
+        {
+          "fecha": "2026-12-17",
+          "max": 70,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Comentario de Trump sobre Ucrania provoca reacción de Zelensky",
+            "en": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says"
+          },
+          "impacto": 70,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
         {
           "fecha": "2026-12-14",
           "titulo": {
@@ -428,18 +445,6 @@
           "kardashev": "K1",
           "url": "https://www.theguardian.com/world/live/2026/nov/26/eu-budget-summit-ukraine-russia-spain-serbia-elections-latest-news-updates",
           "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-11-25",
-          "titulo": {
-            "es": "Datos internos de Rusia revelan pérdidas cercanas a 500,000 personas en guerra de Ucrania",
-            "en": "Russia's own figures show it has lost nearly 500,000 people in Ukraine war"
-          },
-          "impacto": 85,
-          "categoria": "geopolitica",
-          "kardashev": "K1",
-          "url": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News"
         }
       ]
     },
@@ -450,15 +455,15 @@
         "en": "Gaza & Middle East"
       },
       "color": "#C75FA8",
-      "n_nodos": 10,
-      "ultima_fecha": "2026-12-12",
+      "n_nodos": 12,
+      "ultima_fecha": "2026-12-17",
       "resumen": {
-        "es": "En las últimas semanas, el panorama en Gaza y Oriente Medio ha mostrado una transición política significativa en Israel con el ascenso de Gadi Eisenkot como primer ministro, reemplazando a Netanyahu. Este cambio ha venido acompañado de intentos de reducir la violencia en Cisjordania y fortalecer relaciones internacionales, mientras que la violencia relacionada con colonos y ataques en Gaza continúa siendo un foco de tensión. Además, la dinámica geopolítica regional ha influido en aspectos como el precio del petróleo y disputas territoriales en zonas como las Malvinas.",
-        "en": "In recent weeks, the situation in Gaza and the Middle East has seen a significant political transition in Israel with Gadi Eisenkot becoming prime minister, replacing Netanyahu. This change has been accompanied by efforts to reduce violence in the West Bank and strengthen international relations, while settler-related violence and attacks in Gaza remain points of tension. Furthermore, regional geopolitical dynamics have impacted elements such as oil prices and territorial disputes in areas like the Falkland Islands."
+        "es": "Durante las últimas semanas, el panorama en Gaza y Oriente Medio ha estado marcado por un cambio significativo con la llegada de Gadi Eisenkot al poder en Israel, quien busca moderar la violencia local mientras intenta formar un gobierno de coalición. Las tensiones aumentaron con ataques militares israelíes, incluido el asesinato de un líder militar de Hamas y la muerte de cascos azules de la ONU en los Altos del Golán. Además, los enfrentamientos en Cisjordania y la ocupación militar israelí en Siria siguen generando preocupaciones regionales y diplomáticas.",
+        "en": "In recent weeks, the situation in Gaza and the Middle East has undergone notable changes with Gadi Eisenkot's rise to power in Israel, aiming to reduce local violence while trying to form a coalition government. Tensions escalated with Israeli military actions, including the assassination of a Hamas military leader and the deaths of UN peacekeepers in the Golan Heights. Furthermore, clashes in the West Bank and Israeli military presence in Syria continue to raise regional and diplomatic concerns."
       },
       "estado": {
-        "es": "Gadi Eisenkot es actualmente el primer ministro de Israel y propone reducir la violencia de los colonos en Cisjordania sin reconocer soberanía palestina.",
-        "en": "Gadi Eisenkot is currently the prime minister of Israel and proposes reducing settler violence in the West Bank without recognizing Palestinian sovereignty."
+        "es": "Actualmente, Eisenkot lidera la formación de un nuevo gobierno en Israel en medio de una creciente tensión regional marcada por incidentes militares y violencia en Cisjordania y Siria.",
+        "en": "Currently, Eisenkot is leading efforts to form a new government in Israel amid rising regional tensions marked by military incidents and violence in the West Bank and Syria."
       },
       "serie": [
         {
@@ -500,9 +505,38 @@
           "fecha": "2026-12-12",
           "max": 65,
           "n": 2
+        },
+        {
+          "fecha": "2026-12-17",
+          "max": 80,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Cuatro cascos azules nepalíes mueren tras ataque militar israelí en los Altos del Golán",
+            "en": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan"
+          },
+          "impacto": 80,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+          "fuente": "ONU (inglés)"
+        },
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Ataque a cascos azules de la ONU: ¿Por qué tropas israelíes están en Siria?",
+            "en": "Strike on UN peacekeepers: Why are Israeli troops in Syria?"
+          },
+          "impacto": 75,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
         {
           "fecha": "2026-12-12",
           "titulo": {
@@ -632,22 +666,17 @@
         "en": "AI governance & risk"
       },
       "color": "#3D9BE4",
-      "n_nodos": 16,
+      "n_nodos": 15,
       "ultima_fecha": "2026-12-16",
       "resumen": {
-        "es": "Durante el periodo se observa una rápida expansión y adopción de tecnologías de inteligencia artificial, con lanzamientos de nuevos modelos y servicios públicos, como el chatbot oficial gratuito en Corea del Sur. Sin embargo, también emergen preocupaciones sobre riesgos y gobernanza, incluyendo advertencias sobre amenazas a la seguridad, llamados a prudencia en inversiones y regulaciones, así como protestas y problemas medioambientales relacionados con infraestructuras de IA. El debate entre impulso a la innovación y la necesidad de regulación se intensifica, reflejando una fase de transición con mucha incertidumbre.",
-        "en": "Throughout the period, there is rapid expansion and adoption of artificial intelligence technologies, including the release of new models and public services like South Korea's official free chatbot. Nonetheless, concerns emerge about risks and governance, including warnings on security threats, calls for caution in investments and regulation, as well as protests and environmental issues related to AI infrastructure. The debate between fostering innovation and the need for regulation intensifies, reflecting a transitional phase full of uncertainty."
+        "es": "Durante el periodo analizado, la gobernanza y el riesgo de la inteligencia artificial han ganado relevancia tanto en desarrollo tecnológico como en debates regulatorios y sociales. Mientras empresas líderes presentan avances y nuevos modelos de IA, surgen preocupaciones por la seguridad, impactos éticos y sociales, incluyendo protestas y advertencias sobre amenazas potenciales de la IA. Al mismo tiempo, hay esfuerzos gubernamentales para facilitar acceso controlado y discusiones sobre la regulación que equilibre innovación y seguridad.",
+        "en": "Throughout the analyzed period, AI governance and risk have gained prominence both in technological development and regulatory and social debates. While leading companies unveil advancements and new AI models, concerns arise about security, ethical and social impacts, including protests and warnings about potential AI threats. Meanwhile, governmental efforts aim to provide controlled access and discussions about regulation balancing innovation and safety."
       },
       "estado": {
-        "es": "Corea del Sur ha lanzado un chatbot oficial gratuito de IA para amplificar el acceso público, mientras las advertencias sobre riesgos y regulaciones permanecen centrales en el debate.",
-        "en": "South Korea has launched an official free AI chatbot to increase public access, while warnings about risks and regulations remain central to the discourse."
+        "es": "Corea del Sur ha lanzado un chatbot oficial gratuito de IA para promover el acceso público, reflejando una tendencia hacia la democratización y regulación del acceso a la inteligencia artificial.",
+        "en": "South Korea has launched an official free AI chatbot to promote public access, reflecting a trend toward democratization and regulation of access to artificial intelligence."
       },
       "serie": [
-        {
-          "fecha": "2026-11-24",
-          "max": 60,
-          "n": 1
-        },
         {
           "fecha": "2026-11-26",
           "max": 80,
@@ -858,22 +887,17 @@
         "en": "Climate impact"
       },
       "color": "#3FA65C",
-      "n_nodos": 34,
-      "ultima_fecha": "2026-12-16",
+      "n_nodos": 33,
+      "ultima_fecha": "2026-12-17",
       "resumen": {
-        "es": "Durante este período, el impacto climático global ha ido en aumento, evidenciado por récords de calor, sequías extendidas y fenómenos extremos como El Niño que ocasionan graves inundaciones, pérdidas agrícolas y problemas sanitarios en diversas regiones. La evolución muestra un agravamiento de los efectos de El Niño en distintos continentes, que se combinan con el incremento de emisiones de carbono, empeorando la crisis climática. La respuesta internacional incluye esfuerzos tecnológicos para monitorear sequías y preparar a las comunidades ante estos eventos extremos.",
-        "en": "During this period, the global climate impact has been increasing, marked by record heat, extended droughts, and extreme events like El Niño causing severe flooding, crop losses, and health issues in various regions. The evolution shows worsening effects of El Niño across continents, combined with rising carbon emissions, exacerbating the climate crisis. International response includes technological efforts to monitor droughts and prepare communities for these extreme events."
+        "es": "Durante el periodo analizado, el impacto climático global ha mostrado una tendencia acentuada hacia eventos extremos y consecuencias graves, como olas de calor récord, sequías severas y daños masivos por El Niño en diversas regiones del mundo. Se observa un aumento significativo en las emisiones de carbono de industrias fósiles que exacerban estas condiciones, mientras que los gobiernos y organizaciones intentan responder mediante nuevas capacidades de monitoreo y gestión. En conjunto, la situación refleja un empeoramiento de las condiciones climáticas y un aumento en los efectos socioeconómicos y ambientales relacionados con el cambio climático.",
+        "en": "Throughout the analyzed period, global climate impact has shown a marked trend towards extreme events and severe consequences, such as record heatwaves, severe droughts, and extensive damages caused by El Niño in various regions worldwide. There is a notable increase in carbon emissions from fossil fuel industries exacerbating these conditions, while governments and organizations seek to respond through enhanced monitoring and management capabilities. Overall, the situation reflects worsening climate conditions and increasing socioeconomic and environmental impacts linked to climate change."
       },
       "estado": {
-        "es": "Ecuador mantiene la emergencia nacional debido a graves inundaciones y consecuencias sanitarias por El Niño, afectando a más de 237,000 personas.",
-        "en": "Ecuador remains in a national emergency due to severe flooding and health consequences from El Niño, affecting over 237,000 people."
+        "es": "El estado más reciente reporta una emergencia nacional en Ecuador debido a lluvias intensas, dengue y daños por El Niño, afectando a más de 237,000 personas.",
+        "en": "The most recent status reports a national emergency in Ecuador due to heavy rains, dengue, and damages from El Niño, affecting over 237,000 people."
       },
       "serie": [
-        {
-          "fecha": "2026-11-24",
-          "max": 85,
-          "n": 2
-        },
         {
           "fecha": "2026-11-25",
           "max": 90,
@@ -968,9 +992,26 @@
           "fecha": "2026-12-16",
           "max": 85,
           "n": 2
+        },
+        {
+          "fecha": "2026-12-17",
+          "max": 60,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Altos niveles de ‘químicos para siempre’ encontrados tras incendios de Los Ángeles en 2025",
+            "en": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires"
+          },
+          "impacto": 60,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+          "fuente": "The Guardian · Medio ambiente"
+        },
         {
           "fecha": "2026-12-16",
           "titulo": {
@@ -1102,18 +1143,6 @@
           "kardashev": "K1",
           "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
           "fuente": "The Guardian · Medio ambiente"
-        },
-        {
-          "fecha": "2026-12-09",
-          "titulo": {
-            "es": "Inundaciones causadas por El Niño en Ecuador dejan al menos 47 muertos",
-            "en": "El Niño floods in Ecuador cause at least 47 deaths"
-          },
-          "impacto": 85,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.bbc.com/mundo/articles/c6d91p2w4597o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC Mundo"
         }
       ]
     },
@@ -1124,22 +1153,17 @@
         "en": "Global economy"
       },
       "color": "#E4A11B",
-      "n_nodos": 27,
-      "ultima_fecha": "2026-12-14",
+      "n_nodos": 28,
+      "ultima_fecha": "2026-12-17",
       "resumen": {
-        "es": "Durante el periodo analizado, la economía global ha mostrado señales mixtas con cambios en las políticas monetarias, tensiones geopolíticas en regiones clave como el Estrecho de Ormuz y medidas para mitigar impactos climáticos en sectores como el petróleo. Además, avances en acuerdos comerciales, fluctuaciones en los precios del petróleo y movimientos significativos en mercados bursátiles reflejan un escenario complejo que combina incertidumbre y oportunidades de crecimiento. El fortalecimiento del dólar y ajustes en aranceles también marcan tendencias importantes en el comercio internacional.",
-        "en": "During the analyzed period, the global economy has exhibited mixed signals with shifts in monetary policies, geopolitical tensions in key areas like the Strait of Hormuz, and measures to mitigate climate impacts in sectors such as oil. Furthermore, progress in trade agreements, fluctuations in oil prices, and significant movements in stock markets reflect a complex scenario combining uncertainty and growth opportunities. The strengthening US dollar and tariff adjustments also highlight important trends in international trade."
+        "es": "Durante el periodo, la economía global mostró señales de ajustes significativos en comercio e inflación. Se destacaron acuerdos bilaterales para eliminar aranceles entre varios países, mientras la Reserva Federal de EE.UU. adoptó una postura más agresiva para controlar la inflación, lo que impacta los mercados financieros. También hubo preocupaciones geopolíticas y ambientales que afectan los precios del petróleo y generan incertidumbre económica.",
+        "en": "During the period, the global economy showed significant adjustments in trade and inflation. Bilateral agreements to eliminate tariffs between several countries stood out, while the US Federal Reserve adopted a more aggressive stance to control inflation, impacting financial markets. Geopolitical and environmental concerns also affected oil prices and generated economic uncertainty."
       },
       "estado": {
-        "es": "La Reserva Federal de EE.UU. ha adoptado una postura más agresiva respecto a la inflación, insinuando posibles aumentos de tasas para controlar la economía.",
-        "en": "The US Federal Reserve has adopted a more aggressive stance on inflation, hinting at possible rate hikes to manage the economy."
+        "es": "El acuerdo entre Estados Unidos y Colombia para eliminar aranceles fue el desarrollo más reciente y destacado en la economía global.",
+        "en": "The agreement between the United States and Colombia to eliminate tariffs was the most recent and prominent development in the global economy."
       },
       "serie": [
-        {
-          "fecha": "2026-11-24",
-          "max": 85,
-          "n": 1
-        },
         {
           "fecha": "2026-11-25",
           "max": 80,
@@ -1209,9 +1233,38 @@
           "fecha": "2026-12-14",
           "max": 60,
           "n": 2
+        },
+        {
+          "fecha": "2026-12-17",
+          "max": 70,
+          "n": 2
         }
       ],
       "nodos": [
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Estados Unidos y Colombia cierran acuerdo para eliminar aranceles recíprocos en exportaciones clave",
+            "en": "EE. UU. y Colombia cierran un acuerdo que pone fin a aranceles de exportaciones claves"
+          },
+          "impacto": 70,
+          "categoria": "cadenas",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/econom%C3%ADa-y-tecnolog%C3%ADa/20261217-ee-uu-y-colombia-cierran-un-acuerdo-que-pone-fin-a-los-aranceles-de-exportaciones-claves",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Altos niveles de ‘químicos para siempre’ encontrados tras incendios de Los Ángeles en 2025",
+            "en": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires"
+          },
+          "impacto": 60,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+          "fuente": "The Guardian · Medio ambiente"
+        },
         {
           "fecha": "2026-12-14",
           "titulo": {
@@ -1331,30 +1384,6 @@
           "kardashev": "K1",
           "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
           "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-12-05",
-          "titulo": {
-            "es": "Expectativa de reducción arancelaria en EE.UU. beneficiaría a México",
-            "en": "Anticipated U.S. tariff reduction expected to benefit Mexico"
-          },
-          "impacto": 65,
-          "categoria": "cadenas",
-          "kardashev": "K0",
-          "url": "https://elpais.com/mexico/economia/2026-12-05/emilio-romano-director-de-bank-of-america-en-mexico-esperamos-una-reduccion-arancelaria-por-parte-de-estados-unidos.html",
-          "fuente": "El País"
-        },
-        {
-          "fecha": "2026-12-04",
-          "titulo": {
-            "es": "Comisión Europea impone aranceles a importaciones chinas de papel térmico ligero",
-            "en": "Commission Imposes Duties on Unfairly Subsidised Imports of Lightweight Thermal Paper"
-          },
-          "impacto": 65,
-          "categoria": "cadenas",
-          "kardashev": "K0",
-          "url": "https://policy.trade.ec.europa.eu/news/commission-imposes-duties-unfairly-subsidised-imports-lightweight-thermal-paper-2026-12-04_en",
-          "fuente": "Comisión Europea · Comercio"
         }
       ]
     }
