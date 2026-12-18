@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-17
-nodos: 28
+actualizado: 2026-12-18
+nodos: 27
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-17. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-18. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la economía global mostró señales de ajustes significativos en comercio e inflación. Se destacaron acuerdos bilaterales para eliminar aranceles entre varios países, mientras la Reserva Federal de EE.UU. adoptó una postura más agresiva para controlar la inflación, lo que impacta los mercados financieros. También hubo preocupaciones geopolíticas y ambientales que afectan los precios del petróleo y generan incertidumbre económica.
+Durante el período, la economía global ha mostrado una dinámica compleja, con avances en acuerdos comerciales bilaterales que buscan eliminar aranceles entre países como Estados Unidos, Colombia, Canadá e India, mientras que se perciben tensiones geopolíticas en la región de Oriente Medio que afectan los precios del petróleo y generan preocupaciones inflacionarias. Al mismo tiempo, la Reserva Federal de EE.UU. adopta una postura más agresiva para controlar la inflación mediante posibles aumentos de tasas, y sectores tecnológicos y ambientales muestran movimientos significativos, como los avances de Oracle en inteligencia artificial y propuestas de financiamiento para captura de carbono en el Mar del Norte.
 
 ## Trend summary (EN)
-During the period, the global economy showed significant adjustments in trade and inflation. Bilateral agreements to eliminate tariffs between several countries stood out, while the US Federal Reserve adopted a more aggressive stance to control inflation, impacting financial markets. Geopolitical and environmental concerns also affected oil prices and generated economic uncertainty.
+During the period, the global economy exhibited a complex dynamic, with progress in bilateral trade agreements aiming to remove tariffs between countries such as the United States, Colombia, Canada, and India, while geopolitical tensions in the Middle East affected oil prices and raised inflation concerns. Meanwhile, the U.S. Federal Reserve adopted a more aggressive stance to control inflation through potential interest rate hikes, and significant movements occurred in technology and environmental sectors, including Oracle's advances in artificial intelligence and proposals to finance carbon capture in the North Sea.
 
 > [!note] Estado actual
-> El acuerdo entre Estados Unidos y Colombia para eliminar aranceles fue el desarrollo más reciente y destacado en la economía global.
+> El estado más reciente destaca la eliminación de aranceles bilaterales entre Estados Unidos y Colombia para impulsar relaciones comerciales.
 
-## Nodos recientes (28 en la ventana)
+## Nodos recientes (27 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-17 | 70 | K1 | Estados Unidos y Colombia cierran acuerdo para eliminar arancele |

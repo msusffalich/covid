@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-17
-nodos: 33
+actualizado: 2026-12-18
+nodos: 30
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-17. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-18. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, el impacto climático global ha mostrado una tendencia acentuada hacia eventos extremos y consecuencias graves, como olas de calor récord, sequías severas y daños masivos por El Niño en diversas regiones del mundo. Se observa un aumento significativo en las emisiones de carbono de industrias fósiles que exacerban estas condiciones, mientras que los gobiernos y organizaciones intentan responder mediante nuevas capacidades de monitoreo y gestión. En conjunto, la situación refleja un empeoramiento de las condiciones climáticas y un aumento en los efectos socioeconómicos y ambientales relacionados con el cambio climático.
+Durante el periodo, el impacto climático se ha intensificado globalmente con eventos extremos vinculados a El Niño que afectan a diversas regiones, desde inundaciones y enfermedades en Ecuador y Burundi hasta olas de calor récord en Australia y California. Paralelamente, se evidencian consecuencias medioambientales graves como el aumento de contaminantes tóxicos tras incendios y nuevas amenazas ecológicas, mientras que la actividad humana contribuye a un aumento récord en las emisiones de carbono, exacerbando la crisis. Se observa además un esfuerzo institucional para mitigar los efectos mediante el acceso a datos hídricos y monitoreo satelital para gestionar sequías.
 
 ## Trend summary (EN)
-Throughout the analyzed period, global climate impact has shown a marked trend towards extreme events and severe consequences, such as record heatwaves, severe droughts, and extensive damages caused by El Niño in various regions worldwide. There is a notable increase in carbon emissions from fossil fuel industries exacerbating these conditions, while governments and organizations seek to respond through enhanced monitoring and management capabilities. Overall, the situation reflects worsening climate conditions and increasing socioeconomic and environmental impacts linked to climate change.
+During the period, climate impact has intensified globally with extreme events linked to El Niño affecting various regions, from floods and diseases in Ecuador and Burundi to record heatwaves in Australia and California. Concurrently, severe environmental consequences are apparent such as elevated toxic pollutants after fires and emerging ecological threats, while human activity drives a record increase in carbon emissions, worsening the crisis. There is also an institutional effort to mitigate effects through access to hydrological data and satellite monitoring for drought management.
 
 > [!note] Estado actual
-> El estado más reciente reporta una emergencia nacional en Ecuador debido a lluvias intensas, dengue y daños por El Niño, afectando a más de 237,000 personas.
+> El informe más reciente destaca altos niveles de químicos tóxicos PFAS tras incendios en Los Ángeles en 2025, evidenciando un riesgo persistente a largo plazo.
 
-## Nodos recientes (33 en la ventana)
+## Nodos recientes (30 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-17 | 60 | K1 | Altos niveles de ‘químicos para siempre’ encontrados tras incend |
