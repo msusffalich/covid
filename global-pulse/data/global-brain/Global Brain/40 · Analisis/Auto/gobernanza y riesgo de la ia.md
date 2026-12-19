@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-18
-nodos: 15
+actualizado: 2026-12-19
+nodos: 14
 origen: global-pulse
 ---
 # Tendencia automatica — Gobernanza y riesgo de la IA
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-18. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-19. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, la gobernanza y riesgos asociados a la inteligencia artificial muestran una evolución marcada por avances tecnológicos y preocupaciones crecientes. Mientras países como Corea del Sur impulsan el acceso público con chatbots gratuitos y empresas como OpenAI lanzan modelos avanzados, surgen alertas importantes sobre amenazas de seguridad, impactos sociales y éticos, y la necesidad urgente de regulación coordinada. También se observa una tensión entre promover el desarrollo tecnológico y atender los riesgos, con protestas ciudadanas y advertencias de actores clave sobre posibles consecuencias negativas del uso descontrolado de IA.
+Durante el periodo observado, el tema de la gobernanza y riesgo de la IA ha evolucionado hacia una mayor conciencia pública y gubernamental sobre los potenciales peligros y beneficios de la inteligencia artificial. Se percibe una tensión creciente entre el impulso innovador de grandes empresas y gobiernos, evidenciado por lanzamientos y colaboraciones en IA, y la preocupación persistente por cuestiones de seguridad, ética y regulación, reflejada en protestas, advertencias oficiales y llamados a la cautela e intervención regulatoria. La tendencia apunta hacia un equilibrio complejo entre desarrollo tecnológico acelerado y la necesidad de establecer marcos normativos para mitigar riesgos, especialmente en ámbitos como seguridad cibernética y aplicaciones militares.
 
 ## Trend summary (EN)
-Throughout the period, governance and risks related to artificial intelligence demonstrate an evolution characterized by technological advancements and growing concerns. While countries like South Korea promote public access with free chatbots and companies like OpenAI release advanced models, significant warnings arise about security threats, social and ethical impacts, and the urgent need for coordinated regulation. There is a clear tension between fostering technological development and addressing risks, reflected in public protests and key stakeholders' cautions about the potential negative consequences of uncontrolled AI use.
+During the observed period, the topic of AI governance and risk has evolved towards increased public and governmental awareness of the potential dangers and benefits of artificial intelligence. There is a rising tension between the innovative drive of major companies and governments, evidenced by launches and collaborations in AI, and ongoing concerns about security, ethics, and regulation, reflected in protests, official warnings, and calls for caution and regulatory intervention. The trend points to a complex balance between accelerated technological development and the need to establish normative frameworks to mitigate risks, especially in areas like cybersecurity and military applications.
 
 > [!note] Estado actual
-> Corea del Sur lanzó su chatbot oficial gratuito de IA, promoviendo el acceso público a la inteligencia artificial bajo supervisión gubernamental.
+> A mediados de diciembre de 2026, el lanzamiento oficial del chatbot gratuito en Corea del Sur marca el esfuerzo gubernamental más reciente para ampliar el acceso a la IA, mientras persisten las manifestaciones, advertencias y debates sobre sus riesgos y regulaciones.
 
-## Nodos recientes (15 en la ventana)
+## Nodos recientes (14 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-16 | 55 | K1 | Corea del Sur lanza chatbot oficial gratuito de IA |

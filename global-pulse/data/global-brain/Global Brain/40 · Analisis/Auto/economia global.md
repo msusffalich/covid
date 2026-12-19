@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-18
-nodos: 27
+actualizado: 2026-12-19
+nodos: 25
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-18. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-19. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, la economía global ha mostrado una dinámica compleja, con avances en acuerdos comerciales bilaterales que buscan eliminar aranceles entre países como Estados Unidos, Colombia, Canadá e India, mientras que se perciben tensiones geopolíticas en la región de Oriente Medio que afectan los precios del petróleo y generan preocupaciones inflacionarias. Al mismo tiempo, la Reserva Federal de EE.UU. adopta una postura más agresiva para controlar la inflación mediante posibles aumentos de tasas, y sectores tecnológicos y ambientales muestran movimientos significativos, como los avances de Oracle en inteligencia artificial y propuestas de financiamiento para captura de carbono en el Mar del Norte.
+Durante este período, la economía global mostró tensiones significativas debido a factores como la guerra en Irán, que ha provocado contracciones económicas y ataques en rutas petroleras estratégicas, afectando los precios del petróleo y la inflación global. Paralelamente, se observan movimientos hacia acuerdos comerciales bilaterales entre países como Estados Unidos, Colombia, Canadá e India que buscan reducir aranceles y fortalecer el comercio. Además, instituciones financieras como la Reserva Federal de EE.UU. adoptan posturas más agresivas para controlar la inflación, mientras que sectores tecnológicos presentan dinamismo con impulsos en inteligencia artificial y retos empresariales.
 
 ## Trend summary (EN)
-During the period, the global economy exhibited a complex dynamic, with progress in bilateral trade agreements aiming to remove tariffs between countries such as the United States, Colombia, Canada, and India, while geopolitical tensions in the Middle East affected oil prices and raised inflation concerns. Meanwhile, the U.S. Federal Reserve adopted a more aggressive stance to control inflation through potential interest rate hikes, and significant movements occurred in technology and environmental sectors, including Oracle's advances in artificial intelligence and proposals to finance carbon capture in the North Sea.
+During this period, the global economy exhibited significant tensions due to factors such as the war in Iran, which caused economic contractions and attacks on strategic oil routes, impacting oil prices and global inflation. Meanwhile, there were moves towards bilateral trade agreements between countries like the United States, Colombia, Canada, and India aiming to reduce tariffs and strengthen trade. Additionally, financial institutions like the U.S. Federal Reserve have adopted more aggressive stances to control inflation, while technology sectors show dynamism with advances in artificial intelligence and business challenges.
 
 > [!note] Estado actual
-> El estado más reciente destaca la eliminación de aranceles bilaterales entre Estados Unidos y Colombia para impulsar relaciones comerciales.
+> La economía iraní se sigue contrayendo severamente en medio del conflicto, mientras la Reserva Federal sugiere aumentos de tasas para controlar la inflación.
 
-## Nodos recientes (27 en la ventana)
+## Nodos recientes (25 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-19 | 50 | K1 | Economía iraní se contrae un 10,8 % en seis meses en plena guerr |
 | 2026-12-17 | 70 | K1 | Estados Unidos y Colombia cierran acuerdo para eliminar arancele |
 | 2026-12-17 | 60 | K1 | Altos niveles de ‘químicos para siempre’ encontrados tras incend |
 | 2026-12-14 | 60 | K1 | Acciones de Oracle suben tras resultados positivos y nuevos acue |
@@ -35,6 +36,5 @@ During the period, the global economy exhibited a complex dynamic, with progress
 | 2026-12-11 | 65 | K1 | Caída del precio del petróleo ante esperanza de desescalada del  |
 | 2026-12-07 | 65 | K2 | Acciones de Tesla caen tras cancelación de fusión con SpaceX, pe |
 | 2026-12-06 | 70 | K1 | El rally del dólar estadounidense enfrenta una prueba importante |
-| 2026-12-05 | 75 | K1 | Temores de derrame de petróleo por buque ruso retenido en costa  |
 
 [[Global Brain — Inicio|← Inicio]]

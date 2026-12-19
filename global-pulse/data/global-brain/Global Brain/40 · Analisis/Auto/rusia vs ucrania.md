@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-18
-nodos: 13
+actualizado: 2026-12-19
+nodos: 12
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-18. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-19. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante diciembre de 2026, el conflicto entre Rusia y Ucrania mostró señales mixtas, con intensos ataques continuos en Kiev y sanciones europeas más duras contra Rusia. Simultáneamente, hubo esfuerzos diplomáticos impulsados por Trump para promover treguas navideñas y negociaciones en el G20, mientras Ucrania mantenía una postura optimista sobre la debilidad militar rusa. En el frente económico, las interrupciones en las exportaciones globales de diésel comenzaron a recuperarse.
+Durante el periodo, la situación en Rusia y Ucrania mostró una escalada en el conflicto con ataques militares activos acompañados de impactos humanitarios y ambientales, mientras la diplomacia internacional se intensificó con sanciones más severas por parte de la Unión Europea y esfuerzos de mediación liderados por Donald Trump, incluyendo propuestas de tregua navideña y participación en la cumbre del G20. Las tensiones políticas siguieron presentes a nivel global, con críticas y declaraciones encontradas entre los líderes involucrados, reflejando una dinámica compleja entre confrontación y diálogo.
 
 ## Trend summary (EN)
-During December 2026, the Russia-Ukraine conflict exhibited mixed developments, with continued intense attacks in Kiev and tougher European sanctions against Russia. Simultaneously, diplomatic efforts led by Trump aimed at Christmas ceasefires and G20 negotiations took place, while Ukraine maintained an optimistic stance on Russia's military weakness. On the economic front, global diesel exports disruptions began to recover.
+During the period, the situation between Russia and Ukraine showed an escalation in active military conflict accompanied by humanitarian and environmental impacts, while international diplomacy intensified with tougher sanctions from the European Union and mediation efforts led by Donald Trump, including Christmas truce proposals and participation in the G20 summit. Political tensions remained evident globally, with criticism and conflicting statements among involved leaders, reflecting a complex dynamic between confrontation and dialogue.
 
 > [!note] Estado actual
-> A mediados de diciembre, la situación sigue marcada por ataques en Ucrania y sanciones, aunque hay intentos diplomáticos para un alto al fuego durante las fiestas.
+> El enfrentamiento sigue activo con recientes ataques en Kiev y sanciones europeas reforzadas, mientras las negociaciones diplomáticas continúan con la participación virtual de Putin en el G20 y propuestas de tregua temporales.
 
-## Nodos recientes (13 en la ventana)
+## Nodos recientes (12 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-18 | 70 | K1 | Las exportaciones globales de diésel por mar se recuperaron en o |
