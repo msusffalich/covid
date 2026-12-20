@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-19
-nodos: 25
+actualizado: 2026-12-20
+nodos: 21
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-19. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-20. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este período, la economía global mostró tensiones significativas debido a factores como la guerra en Irán, que ha provocado contracciones económicas y ataques en rutas petroleras estratégicas, afectando los precios del petróleo y la inflación global. Paralelamente, se observan movimientos hacia acuerdos comerciales bilaterales entre países como Estados Unidos, Colombia, Canadá e India que buscan reducir aranceles y fortalecer el comercio. Además, instituciones financieras como la Reserva Federal de EE.UU. adoptan posturas más agresivas para controlar la inflación, mientras que sectores tecnológicos presentan dinamismo con impulsos en inteligencia artificial y retos empresariales.
+Durante el periodo, la economía global muestra signos de tensión debido a conflictos geopolíticos, como la contracción económica severa en Irán y ataques en el estrecho de Ormuz, que impactan los mercados petroleros. Mientras tanto, existen señales de apertura comercial con acuerdos para eliminar aranceles entre EE.UU. y Colombia, así como Canadá e India, contrastando con la política monetaria más restrictiva de la Reserva Federal de EE.UU. que apunta a elevar tasas para controlar la inflación. Además, el impulso en sectores tecnológicos y ambientales, como la nube y la captura de carbono, indica áreas de crecimiento e innovación en la economía global.
 
 ## Trend summary (EN)
-During this period, the global economy exhibited significant tensions due to factors such as the war in Iran, which caused economic contractions and attacks on strategic oil routes, impacting oil prices and global inflation. Meanwhile, there were moves towards bilateral trade agreements between countries like the United States, Colombia, Canada, and India aiming to reduce tariffs and strengthen trade. Additionally, financial institutions like the U.S. Federal Reserve have adopted more aggressive stances to control inflation, while technology sectors show dynamism with advances in artificial intelligence and business challenges.
+During the period, the global economy shows signs of strain due to geopolitical conflicts such as severe economic contraction in Iran and attacks in the Strait of Hormuz affecting oil markets. Meanwhile, there are signs of trade openness with tariff elimination agreements between the US and Colombia, as well as Canada and India, contrasting with the US Federal Reserve's tighter monetary policy signaling rate hikes to control inflation. Additionally, momentum in technology and environmental sectors, like cloud services and carbon capture, indicates areas of growth and innovation in the global economy.
 
 > [!note] Estado actual
-> La economía iraní se sigue contrayendo severamente en medio del conflicto, mientras la Reserva Federal sugiere aumentos de tasas para controlar la inflación.
+> La situación más reciente refleja una postura más agresiva de la Reserva Federal estadounidense, con expectativas de aumento de tasas para controlar la inflación.
 
-## Nodos recientes (25 en la ventana)
+## Nodos recientes (21 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-19 | 50 | K1 | Economía iraní se contrae un 10,8 % en seis meses en plena guerr |

@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-12-19
-nodos: 14
+actualizado: 2026-12-20
+nodos: 12
 origen: global-pulse
 ---
 # Tendencia automatica — Iran vs. EE.UU.
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-19. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-20. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Irán y Estados Unidos se ha intensificado, evidenciándose en ataques a petroleros en el Estrecho de Ormuz y el uso de tecnología avanzada iraní en ataques contra bases estadounidenses. Paralelamente, la economía iraní sufre una fuerte contracción debido a sanciones europeas y problemas internos como la escasez de energía, mientras el impacto económico y social del conflicto también afecta a familias estadounidenses. Aunque hubo momentos de esperanzas de desescalada y caídas en los precios del petróleo, la situación sigue siendo tensa con enfrentamientos indirectos en la región, incluyendo incursiones y amenazas en Yemen y sanciones por ataques cibernéticos.
+Durante el periodo analizado, la tensión entre Irán y EE.UU. se ha intensificado con ataques a petroleros en el Estrecho de Ormuz y una creciente presión internacional, incluida la imposición de sanciones de la UE por actividades cibernéticas iraníes. Al mismo tiempo, la economía iraní sufre una significativa contracción debido a la guerra, mientras que perspectivas de una posible desescalada han impactado el precio del petróleo. Además, el conflicto regional, con la participación de actores como los hutíes en Yemen y Arabia Saudita, sigue activo y contribuye a la complejidad del escenario.
 
 ## Trend summary (EN)
-In recent weeks, the conflict between Iran and the United States has escalated, marked by attacks on oil tankers in the Strait of Hormuz and Iran's advanced technology used in attacks on U.S. bases. Simultaneously, Iran's economy is sharply contracting due to European sanctions and internal issues like energy shortages, while the conflict's economic and social impacts also affect American families. Despite some moments of hope for de-escalation and falling oil prices, tensions remain high with indirect confrontations in the region, including incursions and threats in Yemen and sanctions for cyber attacks.
+Over the analyzed period, tensions between Iran and the U.S. have escalated with attacks on tankers in the Strait of Hormuz and increasing international pressure, including EU sanctions on Iran's cyber units. Meanwhile, Iran’s economy is significantly contracting due to the war, while hopes for a potential de-escalation have influenced oil prices. Additionally, the regional conflict involving actors such as the Houthis in Yemen and Saudi Arabia remains active, adding complexity to the situation.
 
 > [!note] Estado actual
-> Actualmente, el conflicto entre Irán y Estados Unidos sigue siendo tenso, con recientes ataques a petroleros y sanciones europeas vigentes, mientras la economía iraní continúa deteriorándose.
+> El estado más reciente muestra una economía iraní en fuerte contracción y continuos ataques y sanciones que mantienen alta la tensión con Estados Unidos.
 
-## Nodos recientes (14 en la ventana)
+## Nodos recientes (12 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-19 | 50 | K1 | Economía iraní se contrae un 10,8 % en seis meses en plena guerr |

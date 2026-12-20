@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-19
+actualizado: 2026-12-20
 nodos: 30
 origen: global-pulse
 ---
@@ -10,20 +10,21 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-19. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-20. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, se observa una intensificación de fenómenos relacionados con El Niño que provocan efectos adversos como inundaciones, sequías y olas de calor extremas en diversas regiones del mundo, incluyendo América Latina, Australia y Europa. A la par, emergen problemas legales y ambientales vinculados al impacto climático, como la demanda contra una empresa energética alemana por inundaciones en Perú y la contaminación tras incendios en California. La disponibilidad de datos y monitoreo satelital aumenta, buscando apoyar la adaptación y mitigación ante estas adversidades climáticas.
+Durante las últimas semanas se ha observado un empeoramiento notable de fenómenos climáticos extremos vinculados al impacto climático, especialmente el evento de El Niño, que ha causado muertes, desplazamientos y daños en distintas regiones como Ecuador, Paraguay y Burundi. Se han registrado olas de calor récord y desastres naturales vinculados a estas condiciones, con demandas legales contra empresas por su rol en la crisis, mientras que los ecosistemas y la agricultura global sufren las consecuencias. La situación evidencia un aumento en la frecuencia y gravedad de estos impactos, afectando tanto a la población como a los recursos naturales y económicos.
 
 ## Trend summary (EN)
-Throughout the period, there is a clear intensification of El Niño-related phenomena causing adverse effects such as floods, droughts, and extreme heat waves across different regions including Latin America, Australia, and Europe. Concurrently, legal and environmental issues emerge linked to climate impact, such as the lawsuit against a German energy company over flooding in Peru and pollution following wildfires in California. Increased access to data and satellite monitoring aims to support adaptation and mitigation efforts against these climatic challenges.
+In recent weeks, there has been a notable worsening of extreme climate events linked to climate impact, particularly the El Niño event, causing fatalities, displacement, and damage in regions such as Ecuador, Paraguay, and Burundi. Record heat waves and natural disasters related to these conditions have been reported, along with legal actions against companies for their roles in the crisis, while ecosystems and global agriculture suffer the consequences. The situation shows an increase in the frequency and severity of these impacts, affecting both populations and natural and economic resources.
 
 > [!note] Estado actual
-> Actualmente, Ecuador mantiene la declaración de emergencia nacional debido a las severas consecuencias del fenómeno de El Niño, incluyendo inundaciones, dengue y daños graves.
+> El fenómeno de El Niño continúa generando emergencias graves en Ecuador y Paraguay, con impactos humanitarios significativos y riesgos cada vez mayores a nivel global.
 
 ## Nodos recientes (30 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-20 | 90 | K1 | El Niño deja casi un centenar de muertos y miles de damnificados |
 | 2026-12-19 | 50 | K2 | RWE ante la Justicia: ¿quién paga por el deshielo de los Andes? |
 | 2026-12-17 | 60 | K1 | Altos niveles de ‘químicos para siempre’ encontrados tras incend |
 | 2026-12-16 | 85 | K1 | Ecuador declara emergencia por lluvias, dengue y daños por El Ni |
@@ -35,6 +36,5 @@ Throughout the period, there is a clear intensification of El Niño-related phen
 | 2026-12-12 | 70 | K1 | Avisos de ola de calor en toda Australia a medida que se intensi |
 | 2026-12-11 | 75 | K1 | Ciclón azota Maldivas tras provocar inundaciones en Sri Lanka |
 | 2026-12-10 | 80 | K1 | El Reino Unido sufre la peor cosecha tras récord de calor y sequ |
-| 2026-12-10 | 65 | K2 | La FAO pone 60 años de datos hídricos y monitoreo satelital en m |
 
 [[Global Brain — Inicio|← Inicio]]

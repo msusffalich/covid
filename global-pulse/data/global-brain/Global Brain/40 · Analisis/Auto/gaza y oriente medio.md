@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-19
-nodos: 12
+actualizado: 2026-12-20
+nodos: 13
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-19. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-20. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, la situación en Gaza y Oriente Medio ha evolucionado con un aumento significativo de tensiones, marcado por un ataque israelí que causó la muerte de cascos azules de la ONU en los Altos del Golán y acciones militares contra líderes de Hamas en Gaza. Políticamente, Israel ha vivido un cambio importante con la elección de Gadi Eisenkot como primer ministro, quien busca reducir la violencia interna y formar un gobierno inclusivo, mientras las conversaciones con Netanyahu para un gobierno de unidad han fracasado. Además, la violencia de colonos en Cisjordania ha aumentado, afectando lugares religiosos y exacerbando el conflicto regional.
+Durante las últimas semanas, el conflicto en Gaza y la región de Oriente Medio ha mostrado una dinámica de violencia continua, marcada por ataques israelíes en Gaza y la eliminación de líderes militares de Hamas, mientras que en Israel, la transición política con la llegada de Gadi Eisenkot como primer ministro ha generado expectativas de cambio, incluyendo intentos fallidos de formar un gobierno de unidad y propuestas para reducir la violencia de colonos en Cisjordania. Paralelamente, la presencia militar israelí en Siria y ataques a cascos azules de la ONU han incrementado las tensiones internacionales, contrastando con ciertos indicios económicos optimistas como la caída del precio del petróleo por posibles desescaladas en la región.
 
 ## Trend summary (EN)
-In recent weeks, the situation in Gaza and the Middle East has evolved with increased tensions, highlighted by an Israeli attack that killed UN peacekeepers in the Golan Heights and military actions against Hamas leadership in Gaza. Politically, Israel has undergone a significant shift with Gadi Eisenkot elected as prime minister, aiming to reduce internal violence and form an inclusive government, although unity talks with Netanyahu have failed. Furthermore, settler violence in the West Bank has escalated, targeting religious sites and intensifying the regional conflict.
+In recent weeks, the conflict in Gaza and the Middle East has shown continued violence, marked by Israeli attacks in Gaza and the killing of Hamas military leaders, while in Israel, the political transition with Gadi Eisenkot becoming prime minister has raised hopes for change, including unsuccessful attempts to form a unity government and proposals to reduce settler violence in the West Bank. Meanwhile, Israeli military presence in Syria and attacks on UN peacekeepers have heightened international tensions, contrasting with some economic optimism such as falling oil prices due to potential regional de-escalation.
 
 > [!note] Estado actual
-> El estado más reciente refleja un ataque israelí mortal contra cascos azules en los Altos del Golán, aumentando gravemente las tensiones regionales.
+> Los ataques israelíes en Gaza continúan pese a críticas y la inestabilidad política persiste con negociaciones estancadas para un gobierno de unidad en Israel.
 
-## Nodos recientes (12 en la ventana)
+## Nodos recientes (13 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-20 | 80 | K0 | Nuevos ataques israelíes continúan la estrategia militar en Gaza |
 | 2026-12-17 | 80 | K1 | Cuatro cascos azules nepalíes mueren tras ataque militar israelí |
 | 2026-12-17 | 75 | K1 | Ataque a cascos azules de la ONU: ¿Por qué tropas israelíes está |
 | 2026-12-12 | 65 | K0 | Eisenkot propone reducir la violencia de colonos en Cisjordania |
@@ -35,6 +36,5 @@ In recent weeks, the situation in Gaza and the Middle East has evolved with incr
 | 2026-12-04 | 70 | K0 | Eisenkot busca formar gobierno en Israel antes de fecha límite |
 | 2026-12-01 | 85 | K1 | Colonos israelíes atacan y vandalizan iglesias y vehículo en Cis |
 | 2026-11-29 | 85 | K1 | Reunión sin acuerdos para formar un gobierno de unidad nacional  |
-| 2026-11-28 | 75 | K1 | Tribunal rechaza solicitud de Argentina para frenar proyecto pet |
 
 [[Global Brain — Inicio|← Inicio]]

@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-19
-nodos: 12
+actualizado: 2026-12-20
+nodos: 13
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-19. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-20. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la situación en Rusia y Ucrania mostró una escalada en el conflicto con ataques militares activos acompañados de impactos humanitarios y ambientales, mientras la diplomacia internacional se intensificó con sanciones más severas por parte de la Unión Europea y esfuerzos de mediación liderados por Donald Trump, incluyendo propuestas de tregua navideña y participación en la cumbre del G20. Las tensiones políticas siguieron presentes a nivel global, con críticas y declaraciones encontradas entre los líderes involucrados, reflejando una dinámica compleja entre confrontación y diálogo.
+Durante el período, la crisis entre Rusia y Ucrania mantuvo un perfil alto con actos de violencia, sanciones económicas y tensiones diplomáticas. Se observaron diálogos con posible tregua navideña respaldada por Trump, junto con sanciones europeas reforzadas y preocupaciones humanitarias. Además, la cumbre del G20 reflejó la complejidad del conflicto, con interacciones diplomáticas entre líderes y posturas enfrentadas, mientras que incidentes de seguridad en Rusia y Ucrania incrementaron la tensión general.
 
 ## Trend summary (EN)
-During the period, the situation between Russia and Ukraine showed an escalation in active military conflict accompanied by humanitarian and environmental impacts, while international diplomacy intensified with tougher sanctions from the European Union and mediation efforts led by Donald Trump, including Christmas truce proposals and participation in the G20 summit. Political tensions remained evident globally, with criticism and conflicting statements among involved leaders, reflecting a complex dynamic between confrontation and dialogue.
+During the period, the Russia-Ukraine crisis remained prominent with violent acts, economic sanctions, and diplomatic tensions. There were dialogues regarding a potential Christmas truce supported by Trump, alongside enhanced European sanctions and humanitarian concerns. Furthermore, the G20 summit highlighted the complexity of the conflict with interactions between leaders and opposing stances, while security incidents in Russia and Ukraine heightened overall tension.
 
 > [!note] Estado actual
-> El enfrentamiento sigue activo con recientes ataques en Kiev y sanciones europeas reforzadas, mientras las negociaciones diplomáticas continúan con la participación virtual de Putin en el G20 y propuestas de tregua temporales.
+> La situación más reciente indica la acusación en Ucrania contra un hombre por un atentado con bomba en Kyiv, atribuido a inteligencia rusa.
 
-## Nodos recientes (12 en la ventana)
+## Nodos recientes (13 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-20 | 85 | K1 | Ucrania acusa a hombre por atentado con bomba en Kyiv |
 | 2026-12-18 | 70 | K1 | Las exportaciones globales de diésel por mar se recuperaron en o |
 | 2026-12-17 | 70 | K0 | Comentario de Trump sobre Ucrania provoca reacción de Zelensky |
 | 2026-12-14 | 75 | K1 | Economía y diplomacia, platos fuertes de la cumbre del G20 |
@@ -35,6 +36,5 @@ During the period, the situation between Russia and Ukraine showed an escalation
 | 2026-12-07 | 70 | K0 | Zelenski afirma en Londres que Rusia está en su momento más débi |
 | 2026-12-05 | 75 | K1 | Temores de derrame de petróleo por buque ruso retenido en costa  |
 | 2026-12-04 | 80 | K1 | Explosión en centro nuclear ruso causa cinco muertes, sin riesgo |
-| 2026-12-03 | 85 | K0 | Rusia bombardea centro comercial en Kiev durante tercer día cons |
 
 [[Global Brain — Inicio|← Inicio]]
