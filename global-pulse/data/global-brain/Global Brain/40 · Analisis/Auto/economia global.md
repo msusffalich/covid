@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-20
+actualizado: 2026-12-21
 nodos: 21
 origen: global-pulse
 ---
@@ -10,20 +10,21 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-20. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-21. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la economía global muestra signos de tensión debido a conflictos geopolíticos, como la contracción económica severa en Irán y ataques en el estrecho de Ormuz, que impactan los mercados petroleros. Mientras tanto, existen señales de apertura comercial con acuerdos para eliminar aranceles entre EE.UU. y Colombia, así como Canadá e India, contrastando con la política monetaria más restrictiva de la Reserva Federal de EE.UU. que apunta a elevar tasas para controlar la inflación. Además, el impulso en sectores tecnológicos y ambientales, como la nube y la captura de carbono, indica áreas de crecimiento e innovación en la economía global.
+Durante el período, la economía global muestra una dinámica compleja marcada por tensiones geopolíticas y avances comerciales. Se observan impactos negativos significativos en la economía iraní debido a conflictos y ataques a infraestructuras petroleras, mientras que países como Canadá, Estados Unidos, Colombia e India avanzan en acuerdos para eliminar aranceles y fortalecer relaciones comerciales. Además, la Reserva Federal estadounidense adopta una postura más agresiva para controlar la inflación, afectando el mercado financiero y energético.
 
 ## Trend summary (EN)
-During the period, the global economy shows signs of strain due to geopolitical conflicts such as severe economic contraction in Iran and attacks in the Strait of Hormuz affecting oil markets. Meanwhile, there are signs of trade openness with tariff elimination agreements between the US and Colombia, as well as Canada and India, contrasting with the US Federal Reserve's tighter monetary policy signaling rate hikes to control inflation. Additionally, momentum in technology and environmental sectors, like cloud services and carbon capture, indicates areas of growth and innovation in the global economy.
+During the period, the global economy exhibits a complex dynamic characterized by geopolitical tensions and commercial progress. Significant negative impacts are seen in Iran's economy due to conflicts and attacks on oil infrastructure, while countries such as Canada, the United States, Colombia, and India advance in tariff elimination agreements to strengthen trade relations. Additionally, the U.S. Federal Reserve adopts a more aggressive stance to control inflation, affecting financial and energy markets.
 
 > [!note] Estado actual
-> La situación más reciente refleja una postura más agresiva de la Reserva Federal estadounidense, con expectativas de aumento de tasas para controlar la inflación.
+> El estado más reciente indica un avance en acuerdos comerciales bilaterales para reducir aranceles, mientras persisten tensiones en Medio Oriente y la Reserva Federal considera aumentar las tasas para controlar la inflación.
 
 ## Nodos recientes (21 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-21 | 60 | K1 | El oleoducto Pacific Link mostrará al mundo que Canadá está abie |
 | 2026-12-19 | 50 | K1 | Economía iraní se contrae un 10,8 % en seis meses en plena guerr |
 | 2026-12-17 | 70 | K1 | Estados Unidos y Colombia cierran acuerdo para eliminar arancele |
 | 2026-12-17 | 60 | K1 | Altos niveles de ‘químicos para siempre’ encontrados tras incend |
@@ -35,6 +36,5 @@ During the period, the global economy shows signs of strain due to geopolitical 
 | 2026-12-12 | 75 | K0 | La guerra en Irán cuesta a las familias americanas $2,340 cada u |
 | 2026-12-11 | 65 | K1 | Caída del precio del petróleo ante esperanza de desescalada del  |
 | 2026-12-07 | 65 | K2 | Acciones de Tesla caen tras cancelación de fusión con SpaceX, pe |
-| 2026-12-06 | 70 | K1 | El rally del dólar estadounidense enfrenta una prueba importante |
 
 [[Global Brain — Inicio|← Inicio]]

@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-20
-nodos: 13
+actualizado: 2026-12-21
+nodos: 12
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-20. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-21. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto en Gaza y la región de Oriente Medio ha mostrado una dinámica de violencia continua, marcada por ataques israelíes en Gaza y la eliminación de líderes militares de Hamas, mientras que en Israel, la transición política con la llegada de Gadi Eisenkot como primer ministro ha generado expectativas de cambio, incluyendo intentos fallidos de formar un gobierno de unidad y propuestas para reducir la violencia de colonos en Cisjordania. Paralelamente, la presencia militar israelí en Siria y ataques a cascos azules de la ONU han incrementado las tensiones internacionales, contrastando con ciertos indicios económicos optimistas como la caída del precio del petróleo por posibles desescaladas en la región.
+Durante el periodo, la situación en Gaza y Oriente Medio se ha mantenido tensa y conflictiva, con ataques militares significativos por parte de Israel que incluyen la eliminación de líderes de Hamas y bombardeos considerables en Gaza, generando víctimas civiles. Políticamente, en Israel, Gadi Eisenkot ha ido consolidando su poder como nuevo primer ministro, intentando formar gobierno y reducir la violencia interna, aunque persisten tensiones internas y regionales, como los ataques contra cascos azules y la presencia militar israelí en zonas sensibles. El conflicto ha impactado también en la economía regional, como la caída del precio del petróleo ante esperanzas de desescalada en Irán.
 
 ## Trend summary (EN)
-In recent weeks, the conflict in Gaza and the Middle East has shown continued violence, marked by Israeli attacks in Gaza and the killing of Hamas military leaders, while in Israel, the political transition with Gadi Eisenkot becoming prime minister has raised hopes for change, including unsuccessful attempts to form a unity government and proposals to reduce settler violence in the West Bank. Meanwhile, Israeli military presence in Syria and attacks on UN peacekeepers have heightened international tensions, contrasting with some economic optimism such as falling oil prices due to potential regional de-escalation.
+During the period, the situation in Gaza and the Middle East remained tense and conflict-ridden, with significant Israeli military actions including the killing of Hamas leaders and substantial bombings in Gaza causing civilian casualties. Politically, in Israel, Gadi Eisenkot has been consolidating his power as the new prime minister, attempting to form a government and reduce internal violence, though internal and regional tensions persist, such as attacks on UN peacekeepers and Israeli military presence in sensitive areas. The conflict has also impacted the regional economy, including a drop in oil prices amid hopes for de-escalation in Iran.
 
 > [!note] Estado actual
-> Los ataques israelíes en Gaza continúan pese a críticas y la inestabilidad política persiste con negociaciones estancadas para un gobierno de unidad en Israel.
+> Los ataques israelíes en Gaza continúan con alta intensidad y sin planes de retirada militar, mientras Eisenkot sigue buscando formar un gobierno estable.
 
-## Nodos recientes (13 en la ventana)
+## Nodos recientes (12 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-20 | 80 | K0 | Nuevos ataques israelíes continúan la estrategia militar en Gaza |
