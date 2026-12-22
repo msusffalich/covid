@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-21
+actualizado: 2026-12-22
 nodos: 13
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-21. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-22. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante diciembre de 2026, el conflicto entre Rusia y Ucrania mostró una complejización entre enfrentamientos directos, como el atentado con bomba en Kyiv, y esfuerzos diplomáticos impulsados por líderes internacionales como Donald Trump. Paralelamente, la Unión Europea intensificó sanciones contra Rusia mientras los intercambios económicos globales, como las exportaciones de diésel, comenzaron a recuperarse. La temporada también evidenció tensiones en foros internacionales como el G20, donde la guerra en Ucrania fue un tema central, y preocupaciones por incidentes en infraestructura rusa, incluyendo explosiones en un centro nuclear y riesgos ambientales en buques retenidos.
+Durante las semanas en torno a mediados y finales de diciembre de 2026, el conflicto entre Rusia y Ucrania mostró una combinación de tensiones bélicas, diplomáticas y económicas. Por un lado, Ucrania acusó a un individuo vinculado a inteligencia rusa de un atentado en Kyiv, mientras que la Unión Europea intensificó sanciones contra Rusia. Paralelamente, se llevaron a cabo esfuerzos diplomáticos, incluidos planes de tregua navideña y participación en la cumbre del G20, aunque la situación política en EE.UU. puso en duda la continuidad del apoyo militar a Ucrania. También se destacaron riesgos ambientales relacionados con activos rusos en Europa y eventos dentro de territorio ruso, como la explosión en un centro nuclear sin consecuencias ambientales.
 
 ## Trend summary (EN)
-During December 2026, the conflict between Russia and Ukraine evolved with a mix of direct confrontations, such as the bomb attack in Kyiv, and diplomatic efforts led by international figures like Donald Trump. Meanwhile, the European Union intensified sanctions against Russia as global economic flows, including diesel exports, began to recover. The period also highlighted tensions at international forums like the G20, where the Ukraine war remained a focal point, along with concerns over incidents at Russian infrastructure, including a nuclear facility explosion and environmental risks from detained vessels.
+During the weeks around mid to late December 2026, the Russia-Ukraine conflict exhibited a mix of military, diplomatic, and economic tensions. Ukraine accused an individual linked to Russian intelligence of a bombing in Kyiv, while the European Union escalated sanctions against Russia. Simultaneously, diplomatic efforts included Christmas ceasefire plans and participation in the G20 summit, although U.S. political uncertainty threatened continued military aid to Ukraine. Environmental risks involving Russian assets in Europe and events within Russia, such as an explosion at a nuclear facility without environmental danger, also stood out.
 
 > [!note] Estado actual
-> Ucrania formalizó cargos contra un hombre implicado en el atentado con bomba en Kyiv, mientras continúan las sanciones y la diplomacia activa entre las partes involucradas.
+> En los hechos más recientes, Ucrania ha imputado a un hombre por un atentado con bomba en Kyiv atribuido a inteligencia rusa.
 
 ## Nodos recientes (13 en la ventana)
 | Fecha | Impacto | K | Nodo |

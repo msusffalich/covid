@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-21
-nodos: 12
+actualizado: 2026-12-22
+nodos: 11
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-21. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-22. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la situación en Gaza y Oriente Medio se ha mantenido tensa y conflictiva, con ataques militares significativos por parte de Israel que incluyen la eliminación de líderes de Hamas y bombardeos considerables en Gaza, generando víctimas civiles. Políticamente, en Israel, Gadi Eisenkot ha ido consolidando su poder como nuevo primer ministro, intentando formar gobierno y reducir la violencia interna, aunque persisten tensiones internas y regionales, como los ataques contra cascos azules y la presencia militar israelí en zonas sensibles. El conflicto ha impactado también en la economía regional, como la caída del precio del petróleo ante esperanzas de desescalada en Irán.
+Durante el mes, la situación en Gaza y Oriente Medio ha mostrado una escalada significativa en la violencia, con ataques israelíes contra líderes militares de Hamas y zonas estratégicas, incluyendo posiciones en Siria donde se produjo un ataque a cascos azules de la ONU. Paralelamente, la política israelí experimentó un cambio notable con la llegada de Gadi Eisenkot como primer ministro, quien intenta consolidar un gobierno apoyado en partidos diversos y aborda la violencia de colonos en Cisjordania sin reconocer soberanía palestina. La región sigue inmersa en tensiones militares y diplomáticas, afectadas también por dinámicas globales señaladas en la variación de precios del petróleo relacionada con un posible distensionamiento en Irán.
 
 ## Trend summary (EN)
-During the period, the situation in Gaza and the Middle East remained tense and conflict-ridden, with significant Israeli military actions including the killing of Hamas leaders and substantial bombings in Gaza causing civilian casualties. Politically, in Israel, Gadi Eisenkot has been consolidating his power as the new prime minister, attempting to form a government and reduce internal violence, though internal and regional tensions persist, such as attacks on UN peacekeepers and Israeli military presence in sensitive areas. The conflict has also impacted the regional economy, including a drop in oil prices amid hopes for de-escalation in Iran.
+Throughout the month, the situation in Gaza and the Middle East has seen a significant escalation in violence, including Israeli attacks on Hamas military leaders and strategic locations, as well as an assault on UN peacekeepers in Syrian territory. Concurrently, Israeli politics underwent a notable shift with Gadi Eisenkot becoming prime minister, seeking to form a coalition supported by diverse parties and addressing settler violence in the West Bank without recognizing Palestinian sovereignty. The region remains engulfed in military and diplomatic tensions, also influenced by global dynamics reflected in oil price fluctuations tied to potential de-escalation in Iran.
 
 > [!note] Estado actual
-> Los ataques israelíes en Gaza continúan con alta intensidad y sin planes de retirada militar, mientras Eisenkot sigue buscando formar un gobierno estable.
+> A finales de diciembre de 2026, continúan los ataques militares israelíes en Gaza, sin indicios de retirada, y Eisenkot sigue intentando estabilizar su gobierno en medio de tensiones crecientes.
 
-## Nodos recientes (12 en la ventana)
+## Nodos recientes (11 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-20 | 80 | K0 | Nuevos ataques israelíes continúan la estrategia militar en Gaza |
@@ -35,6 +35,5 @@ During the period, the situation in Gaza and the Middle East remained tense and 
 | 2026-12-06 | 90 | K0 | Jefe militar de Hamas asesinado en ataque nocturno en Gaza |
 | 2026-12-04 | 70 | K0 | Eisenkot busca formar gobierno en Israel antes de fecha límite |
 | 2026-12-01 | 85 | K1 | Colonos israelíes atacan y vandalizan iglesias y vehículo en Cis |
-| 2026-11-29 | 85 | K1 | Reunión sin acuerdos para formar un gobierno de unidad nacional  |
 
 [[Global Brain — Inicio|← Inicio]]

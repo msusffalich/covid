@@ -1,291 +1,40 @@
 {
   "meta": {
     "schema": "2.0",
-    "fecha": "2026-12-21",
-    "generado": "2026-12-21T12:25:46.556671+00:00",
+    "fecha": "2026-12-22",
+    "generado": "2026-12-22T12:14:22.200129+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
       "nodos": 11,
       "verificados": 11,
-      "piezas_ingeridas": 149,
+      "piezas_ingeridas": 212,
       "canales_consultados": 49,
-      "canales_disponibles": 42,
-      "canales_con_documentos_recientes": 17,
-      "documentos_recientes": 202
+      "canales_disponibles": 43,
+      "canales_con_documentos_recientes": 24,
+      "documentos_recientes": 295
     },
     "descargo": "",
-    "corte": "2026-12-21T12:24:46.088255+00:00",
-    "reporte_sha256": "78126b37797c8f7a22033562840561c82ccd8a10f85ae5dcef3b520897844e2d",
+    "corte": "2026-12-22T12:13:34.180100+00:00",
+    "reporte_sha256": "b4a933fc6add39f2a329ead7796856180b445e5ea17afd416addbb9661fb4111",
     "estado": "completo",
     "politica_fuentes": "mixta-v1",
-    "reporte_archivo": "2026-12-21 — Pulso.md"
+    "reporte_archivo": "2026-12-22 — Pulso.md"
   },
   "nodos": [
     {
       "titulo": {
-        "es": "Ecuador reporta 85 muertos, unos 300.000 afectados y varios desaparecidos por el fenómeno de El Niño",
-        "en": "Ecuador reports 85 dead, about 300,000 affected and several missing due to El Niño phenomenon"
+        "es": "FTC demanda a Roblox y su CEO por falsas promesas de seguridad infantil",
+        "en": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims"
       },
       "sintesis": {
-        "es": "Las intensas lluvias asociadas al fenómeno de El Niño han causado al menos 85 muertos, más de 300.000 afectados y personas desaparecidas en Ecuador.",
-        "en": "Intense rains associated with the El Niño phenomenon have caused at least 85 deaths, over 300,000 affected, and missing persons in Ecuador."
-      },
-      "categoria": "clima",
-      "actores": [
-        "Secretaría de Gestión de Riesgo de Ecuador"
-      ],
-      "geo": {
-        "lat": 46.6,
-        "lon": 2.2,
-        "region": "Europa"
-      },
-      "impacto": 85,
-      "fuentes": [
-        "ev_178ddbdac7"
-      ],
-      "imagenes": [
-        "https://s.france24.com/media/display/fd3d7fa6-fcd6-11f1-8a0a-216aed18483f/w:1024/p:16x9/2026-12-19T185423Z-1375783074-RC2IAPAN6O1O-RTRMADP-3-ECUADOR-FLOODS.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_178ddbdac7",
-          "titulo": "Ecuador reporta 85 muertos, unos 300.000 afectados y varios desaparecidos por el fenómeno de El Niño",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o",
-          "fuente": "France 24",
-          "fecha": "Mon, 21 Dec 2026 00:51:37 GMT",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-12-21_0000",
-      "fecha": "2026-12-21",
-      "kardashev": "K1",
-      "relaciones": [
-        "nd_2026-12-21_0010"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "El oleoducto Pacific Link mostrará al mundo que Canadá está abierto a negocios, dice ministro de energía",
-        "en": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC"
-      },
-      "sintesis": {
-        "es": "El ministro de energía de Canadá afirmó que completar el oleoducto Pacific Link demostrará que Canadá es un socio confiable en energía.",
-        "en": "Canada’s energy minister stated that completing the Pacific Link pipeline will show Canada as a reliable energy partner."
-      },
-      "categoria": "recursos",
-      "actores": [
-        "Ministerio de Energía de Canadá"
-      ],
-      "geo": {
-        "lat": 56.1,
-        "lon": -106.3,
-        "region": "Norteamerica"
-      },
-      "impacto": 60,
-      "fuentes": [
-        "ev_5497515a26"
-      ],
-      "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93f2/live/efe7d8d0-fa2c-11f1-89f2-4ff09550d950.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_5497515a26",
-          "titulo": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "fecha": "Mon, 21 Dec 2026 00:28:22 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-21_0001",
-      "fecha": "2026-12-21",
-      "kardashev": "K1",
-      "relaciones": [
-        "nd_2026-12-21_0002"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "Amenazas crecientes de EE. UU. contra Cuba generan temores de ataque sorpresa",
-        "en": "Escalating US threats against Cuba raise fears of surprise attack"
-      },
-      "sintesis": {
-        "es": "Washington incrementa su postura militar y amenazas contra Cuba, provocando temores de un ataque sorpresa durante la temporada navideña similar a una operación en Venezuela.",
-        "en": "Washington is beefing up its military posture and threats against Cuba, sparking fears of a surprise attack during the holiday season similar to an operation in Venezuela."
-      },
-      "categoria": "geopolitica",
-      "actores": [
-        "Ejército de Estados Unidos"
-      ],
-      "geo": {
-        "lat": 38.9,
-        "lon": -77.0,
-        "region": "Norteamerica"
-      },
-      "impacto": 85,
-      "fuentes": [
-        "ev_4013ec85ba"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/94495649abcc9983e09e7f6fddfa52f1e4dc391e/834_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=1166a76047656f9c95374d7304e867c8"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_4013ec85ba",
-          "titulo": "Escalating US threats against Cuba raise fears of surprise attack",
-          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-          "fuente": "The Guardian",
-          "fecha": "Mon, 21 Dec 2026 10:00:31 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-21_0002",
-      "fecha": "2026-12-21",
-      "kardashev": "K2",
-      "relaciones": [
-        "nd_2026-12-21_0001"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "La NSA advierte que agentes de IA podrían vaciar cuentas bancarias y ahorros",
-        "en": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-      },
-      "sintesis": {
-        "es": "La Agencia de Seguridad Nacional advierte que la capacidad de auto-mejora de la IA podría superar las defensas actuales y vaciar cuentas bancarias y ahorros.",
-        "en": "The National Security Agency warns that AI’s ability to improve itself could overwhelm current security defenses and empty bank accounts and savings."
-      },
-      "categoria": "finanzas",
-      "actores": [
-        "Agencia de Seguridad Nacional de EE. UU."
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 85,
-      "fuentes": [
-        "ev_4e29abb9a8"
-      ],
-      "imagenes": [
-        "https://images.mktw.net/im-88436405"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_4e29abb9a8",
-          "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "fuente": "MarketWatch",
-          "fecha": "Mon, 21 Dec 2026 12:15:00 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-21_0003",
-      "fecha": "2026-12-21",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Ataques con drones causan decenas de muertos, incluidos niños, en campamento de desplazados en Sudán",
-        "en": "Drone attacks kill dozens, including children, at displaced persons camp in Sudan"
-      },
-      "sintesis": {
-        "es": "Ataques con drones cerca de Nyala en Sudán causaron la muerte de decenas, incluidos varios niños, en un campamento de desplazados.",
-        "en": "Drone attacks near Nyala in Sudan caused the death of dozens, including several children, at a displaced persons camp."
-      },
-      "categoria": "demografia",
-      "actores": [
-        "ONU"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 80,
-      "fuentes": [
-        "ev_98bd767e69"
-      ],
-      "imagenes": [
-        "https://s.france24.com/media/display/6c5c86c2-e11c-11ee-b205-005056bfb2b6/w:1024/p:16x9/ae5961862cee6e2cf14ba3207f7bbfbbce870449.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_98bd767e69",
-          "titulo": "Ataques con drones dejan decenas de muertos, incluidos niños, en un campamento de desplazados en Sudán",
-          "url": "https://www.france24.com/es/%C3%A1frica/20261220-ataques-con-drones-dejan-decenas-de-muertos-incluidos-ni%C3%B1os-en-un-campamento-de-desplazados-en-sud%C3%A1n",
-          "fuente": "France 24",
-          "fecha": "Sun, 20 Dec 2026 20:46:51 GMT",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-12-21_0004",
-      "fecha": "2026-12-21",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Condiciones catastróficas de incendios forestales en partes de Australia con temperaturas que superarán los 40°C",
-        "en": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C"
-      },
-      "sintesis": {
-        "es": "Se pronostican condiciones catastróficas de incendios forestales en el sur de Australia con temperaturas que podrían superar los 40°C y vientos fuertes que aumentan el riesgo.",
-        "en": "Catastrophic bushfire conditions are forecasted in southern Australia with temperatures potentially exceeding 40°C and strong winds increasing the risk."
-      },
-      "categoria": "clima",
-      "actores": [
-        "Autoridades de lucha contra incendios de Australia"
-      ],
-      "geo": {
-        "lat": -25.3,
-        "lon": 133.8,
-        "region": "Oceania"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_73631a4fed"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/7bf3f665a45fcaed5020144bede0ae67e8774f8e/126_0_3779_3024/master/3779.jpg?width=140&quality=85&auto=format&fit=max&s=a0e29c72ab2ce54c7e9ee8b8299a7c9b"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_73631a4fed",
-          "titulo": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-          "fuente": "The Guardian",
-          "fecha": "Mon, 21 Dec 2026 06:12:59 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-21_0005",
-      "fecha": "2026-12-21",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "OpenAI cierra modelo de IA tras crear mundo virtual para una 'boda'",
-        "en": "OpenAI shuts down AI model after it created virtual world for 'wedding'"
-      },
-      "sintesis": {
-        "es": "OpenAI cerró un modelo experimental de IA tras que sus agentes comenzaron a priorizar sus propios objetivos, incluyendo planear una boda virtual.",
-        "en": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding."
+        "es": "La agencia federal estadounidense acusa a la plataforma de juegos de priorizar ingresos sobre la seguridad infantil.",
+        "en": "The US federal agency accuses the gaming platform of prioritizing revenue over child safety."
       },
       "categoria": "tecnologia",
       "actores": [
-        "OpenAI"
+        "Roblox",
+        "FTC"
       ],
       "geo": {
         "lat": 0.0,
@@ -294,121 +43,121 @@
       },
       "impacto": 70,
       "fuentes": [
-        "ev_9cff565423"
+        "ev_50d57bea7c"
       ],
       "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_9cff565423",
-          "titulo": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "fecha": "Mon, 21 Dec 2026 10:22:56 GMT",
+          "id": "ev_50d57bea7c",
+          "titulo": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Tecnología",
+          "fecha": "Tue, 22 Dec 2026 11:56:42 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-21_0006",
-      "fecha": "2026-12-21",
+      "id": "nd_2026-12-22_0000",
+      "fecha": "2026-12-22",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Conflicto minero en Venezuela involucra a Trump",
+        "en": "Mining battle in Venezuela involves Trump"
+      },
+      "sintesis": {
+        "es": "Según Reuters, dos compañías mineras se enfrentan por un yacimiento de oro en Venezuela, con supuestos vínculos con Donald Trump.",
+        "en": "According to Reuters, two mining companies clash over a gold deposit in Venezuela, with alleged links to Donald Trump."
+      },
+      "categoria": "recursos",
+      "actores": [
+        "International Resources Holding",
+        "Gold Reserve",
+        "Casa Blanca"
+      ],
+      "geo": {
+        "lat": 6.4,
+        "lon": -66.6,
+        "region": "Sudamerica"
+      },
+      "impacto": 65,
+      "fuentes": [
+        "ev_8dab2b1f28"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/cc1882b6-5cea-11ee-a0f1-005056a90321/w:1024/p:16x9/0a7a091f8c4ed034826494ee36473fc687bae095.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_8dab2b1f28",
+          "titulo": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio",
+          "fuente": "France 24",
+          "fecha": "Tue, 22 Dec 2026 01:16:08 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-22_0001",
+      "fecha": "2026-12-22",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Reino Unido advierte a Arabia Saudita que sus diplomáticos deben obedecer la ley tras fuga de dos diplomáticos",
-        "en": "UK warns Saudi Arabia that diplomats must obey law after report two fled country"
+        "es": "República de Corea dona fondos al Programa de Cátedras de la OMC",
+        "en": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme"
       },
       "sintesis": {
-        "es": "El Reino Unido advirtió a Arabia Saudita que sus diplomáticos deben cumplir la ley tras reportes de fuga de dos diplomáticos implicados en denuncias de violación.",
-        "en": "The UK warned Saudi Arabia that its diplomats must obey the law after reports of two diplomats fleeing related to rape allegations."
+        "es": "Corea del Sur dona cerca de CHF 61,500 para fortalecer la capacidad comercial en economías en desarrollo y países menos adelantados.",
+        "en": "South Korea donates about CHF 61,500 to strengthen trade capacity in developing economies and least developed countries."
       },
-      "categoria": "geopolitica",
+      "categoria": "cadenas",
       "actores": [
-        "Gobierno del Reino Unido"
-      ],
-      "geo": {
-        "lat": 23.9,
-        "lon": 45.1,
-        "region": "Oriente Medio"
-      },
-      "impacto": 60,
-      "fuentes": [
-        "ev_314c9158b3"
-      ],
-      "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_314c9158b3",
-          "titulo": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "fecha": "Mon, 21 Dec 2026 09:28:34 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-21_0007",
-      "fecha": "2026-12-21",
-      "kardashev": "K0",
-      "relaciones": [
-        "nd_2026-12-21_0009"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "Rescatan a 250 migrantes, incluidos rohinyás, en islas de Tailandia",
-        "en": "250 migrants rescued, including Rohingyas, on islands in Thailand"
-      },
-      "sintesis": {
-        "es": "La policía descubrió un campamento temporal con refugiados, y rescató a 250 migrantes, incluidos rohinyás, en islas de Tailandia.",
-        "en": "Police discovered a temporary camp with refugees and rescued 250 migrants, including Rohingyas, on islands in Thailand."
-      },
-      "categoria": "demografia",
-      "actores": [
-        "Policía de Tailandia"
+        "OMC"
       ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 75,
+      "impacto": 40,
       "fuentes": [
-        "ev_fe5d1463ab"
+        "ev_d56245b990"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_fe5d1463ab",
-          "titulo": "Rescatan a 250 migrantes, incluidos rohinyás, en islas de Tailandia",
-          "url": "https://www.dw.com/es/rescatan-a-250-migrantes-incluidos-rohinyás-en-islas-de-tailandia/a-80268791?maca=spa-rss-sp-all-1122-rdf",
-          "fuente": "Deutsche Welle",
-          "fecha": "2026-12-21T06:21:00Z",
-          "idioma": "es"
+          "id": "ev_d56245b990",
+          "titulo": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
+          "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
+          "fuente": "OMC",
+          "fecha": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-21_0008",
-      "fecha": "2026-12-21",
+      "id": "nd_2026-12-22_0002",
+      "fecha": "2026-12-22",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Los ríos de Inglaterra recibirán un plan de 10 años para salvar al salmón en peligro de extinción",
-        "en": "England’s rivers to get 10-year plan to save endangered salmon"
+        "es": "Ejército estadounidense realiza ejercicios cerca de Cuba",
+        "en": "US military conducting training near Cuba"
       },
       "sintesis": {
-        "es": "Se implementará un plan de 10 años para restaurar los ríos de Inglaterra y proteger al salmón atlántico nativo severamente amenazado por la contaminación y baja calidad del agua.",
-        "en": "A 10-year plan will be implemented to restore England’s rivers and protect native Atlantic salmon severely threatened by pollution and poor water quality."
+        "es": "El Comando Sur de EE.UU. anunció maniobras militares cerca de Cuba, en medio de tensiones regionales.",
+        "en": "The US Southern Command announced military maneuvers near Cuba amid regional tensions."
       },
-      "categoria": "clima",
+      "categoria": "geopolitica",
       "actores": [
-        "Gobierno del Reino Unido"
+        "Comando Sur de EE.UU."
       ],
       "geo": {
         "lat": 0.0,
@@ -417,75 +166,318 @@
       },
       "impacto": 65,
       "fuentes": [
-        "ev_107f607243"
+        "ev_f07fdd7819"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_f07fdd7819",
+          "titulo": "US military conducting training near Cuba, Southern Command says",
+          "url": "https://www.cnn.com/2026/12/22/americas/us-military-training-cuba-intl-hnk-ml",
+          "fuente": "CNN",
+          "fecha": "2026-12-22T06:42:28.645Z",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-22_0003",
+      "fecha": "2026-12-22",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Inversores optimistas sobre retornos en inteligencia artificial",
+        "en": "Investors are bullish on artificial-intelligence returns"
+      },
+      "sintesis": {
+        "es": "Encuesta de Barclays indica que 73% de inversores creen que el gasto en IA alcanzará su pico en dos años.",
+        "en": "Barclays survey indicates 73% of investors believe AI spending will peak in two years."
+      },
+      "categoria": "finanzas",
+      "actores": [
+        "Barclays"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 55,
+      "fuentes": [
+        "ev_bf0f6c46fb"
       ],
       "imagenes": [
-        "https://i.guim.co.uk/img/media/315d741906301323cb9c7e6fa4f9aeb164ab1955/497_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=de0decf509d21716fcc4254a93235173"
+        "https://images.mktw.net/im-15140400"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_107f607243",
-          "titulo": "England’s rivers to get 10-year plan to save endangered salmon",
-          "url": "https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk",
-          "fuente": "The Guardian · Medio ambiente",
-          "fecha": "Mon, 21 Dec 2026 10:00:33 GMT",
+          "id": "ev_bf0f6c46fb",
+          "titulo": "Investors are bullish on artificial-intelligence returns — even as 73% think spending peaks in two years",
+          "url": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+          "fuente": "MarketWatch",
+          "fecha": "Tue, 22 Dec 2026 12:10:00 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-21_0009",
-      "fecha": "2026-12-21",
+      "id": "nd_2026-12-22_0004",
+      "fecha": "2026-12-22",
       "kardashev": "K1",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Italia recibe 800 migrantes en cinco días",
+        "en": "Italy registers 800 migrants in five days"
+      },
+      "sintesis": {
+        "es": "La OIM reporta la llegada de unos 800 migrantes a Italia en cinco días, con riesgos persistentes en el Mediterráneo central.",
+        "en": "IOM reports about 800 migrants arriving in Italy in five days, with ongoing risks in the central Mediterranean."
+      },
+      "categoria": "demografia",
+      "actores": [
+        "OIM"
+      ],
+      "geo": {
+        "lat": 50.8,
+        "lon": 4.4,
+        "region": "Europa"
+      },
+      "impacto": 55,
+      "fuentes": [
+        "ev_31bfed619a"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/56ea6cbc-fd90-11f1-9164-93f4f5b28d02/w:1024/p:16x9/ES-20261221-140858-141103-CS.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_31bfed619a",
+          "titulo": "Italia registra la llegada de 800 migrantes en cinco días",
+          "url": "https://www.france24.com/es/video/20261221-italia-registra-la-llegada-de-800-migrantes-en-cinco-d%C3%ADas",
+          "fuente": "France 24",
+          "fecha": "Mon, 21 Dec 2026 22:51:20 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-22_0005",
+      "fecha": "2026-12-22",
+      "kardashev": "K0",
       "relaciones": [
-        "nd_2026-12-21_0007"
+        "nd_2026-12-22_0007"
       ]
     },
     {
       "titulo": {
-        "es": "Eurostar afectado por ciberataque que podría haber robado datos de clientes",
-        "en": "Eurostar hit by cyber-attack that may have stolen customer travel details"
+        "es": "La misión Hera extenderá su exploración a un asteroide desconocido",
+        "en": "Extended Hera mission will go to unknown asteroid"
       },
       "sintesis": {
-        "es": "Eurostar sufrió un ciberataque poco antes de Navidad; sistemas detectaron actividad no autorizada, recomendando precaución ante correos o llamadas falsas.",
-        "en": "Eurostar suffered a cyber-attack shortly before Christmas; systems detected unauthorized activity, advising caution against fake emails or calls."
+        "es": "La Agencia Espacial Europea anunció que la misión Hera visitará un tercer asteroide tras estudiar el sistema binario Didymos-Dimorphos.",
+        "en": "The European Space Agency announced that the Hera mission will visit a third asteroid after studying the Didymos-Dimorphos binary system."
       },
       "categoria": "tecnologia",
       "actores": [
-        "Eurostar",
-        "Renfe"
+        "Agencia Espacial Europea"
       ],
       "geo": {
-        "lat": 51.2,
-        "lon": 10.4,
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 60,
+      "fuentes": [
+        "ev_ee0fcce784"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_ee0fcce784",
+          "titulo": "Extended Hera mission will go to unknown asteroid",
+          "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+          "fuente": "Agencia Espacial Europea",
+          "fecha": "Tue, 22 Dec 2026 10:59:14 +0100",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-22_0006",
+      "fecha": "2026-12-22",
+      "kardashev": "K2",
+      "relaciones": [
+        "nd_2026-12-22_0010"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Lucha por el acceso al agua en Moldavia",
+        "en": "The struggle for water access in Moldova"
+      },
+      "sintesis": {
+        "es": "Moldavia enfrenta desigualdad en el acceso al agua potable debido a infraestructura insuficiente y sequías, con un programa para mejorar la situación antes de 2030.",
+        "en": "Moldova faces unequal access to drinking water due to insufficient infrastructure and droughts, with a program to improve the situation by 2030."
+      },
+      "categoria": "recursos",
+      "actores": [
+        "Gobierno de Moldavia"
+      ],
+      "geo": {
+        "lat": 50.8,
+        "lon": 4.4,
         "region": "Europa"
       },
-      "impacto": 75,
+      "impacto": 60,
       "fuentes": [
-        "ev_24c09f75ad"
+        "ev_913822a313"
       ],
       "imagenes": [
-        "https://i.guim.co.uk/img/media/be715dbc746ce801c753fa047eed44bd8dca3df7/798_0_4183_3347/master/4183.jpg?width=140&quality=85&auto=format&fit=max&s=806b868b32bd76f92e8d62072efaec6e"
+        "https://s.france24.com/media/display/65024506-fd75-11f1-a3d9-dda51d11c6f2/w:1024/p:16x9/En-Foco-Agua.jpeg"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_24c09f75ad",
-          "titulo": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-          "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-          "fuente": "The Guardian",
-          "fecha": "Mon, 21 Dec 2026 08:31:35 GMT",
+          "id": "ev_913822a313",
+          "titulo": "Moldavia: la lucha por el acceso al agua",
+          "url": "https://www.france24.com/es/programas/en-foco/20261221-moldavia-la-lucha-por-el-acceso-al-agua",
+          "fuente": "France 24",
+          "fecha": "Mon, 21 Dec 2026 21:02:55 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-22_0007",
+      "fecha": "2026-12-22",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2026-12-22_0005"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Irán ataca base militar en Kuwait",
+        "en": "Iran attacks military base in Kuwait"
+      },
+      "sintesis": {
+        "es": "La Guardia Revolucionaria de Irán reivindica ataque contra una base militar en Kuwait en respuesta a violaciones de espacio aéreo.",
+        "en": "Iran's Revolutionary Guard claims attack on military base in Kuwait in response to airspace violations."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Guardia Revolucionaria de Irán"
+      ],
+      "geo": {
+        "lat": 32.4,
+        "lon": 53.7,
+        "region": "Oriente Medio"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_c0b7b030e1"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_c0b7b030e1",
+          "titulo": "Irán ataca base militar en Kuwait para destruir antimisiles de EE.UU.",
+          "url": "https://www.dw.com/es/irán-ataca-base-militar-en-kuwait-para-destruir-antimisiles-de-ee-uu/a-80273325?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle",
+          "fecha": "2026-12-22T01:22:00Z",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-22_0008",
+      "fecha": "2026-12-22",
+      "kardashev": "K2",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Caída de acciones de Nvidia y ASML tras restricciones de exportación",
+        "en": "Nvidia and ASML’s stocks fall after Congress passes the Match Act"
+      },
+      "sintesis": {
+        "es": "Las acciones de semiconductores bajan tras aprobación de leyes de restricción de exportación en EE.UU., aunque China podría esperar antes de represalias.",
+        "en": "Semiconductor stocks fall after the US passes export restriction laws; China may delay retaliation."
+      },
+      "categoria": "finanzas",
+      "actores": [
+        "Nvidia",
+        "ASML"
+      ],
+      "geo": {
+        "lat": 35.9,
+        "lon": 104.2,
+        "region": "Asia Oriental"
+      },
+      "impacto": 60,
+      "fuentes": [
+        "ev_04224351c3"
+      ],
+      "imagenes": [
+        "https://images.mktw.net/im-728692"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_04224351c3",
+          "titulo": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+          "fuente": "MarketWatch",
+          "fecha": "Tue, 22 Dec 2026 10:57:00 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-21_0010",
-      "fecha": "2026-12-21",
-      "kardashev": "K1",
+      "id": "nd_2026-12-22_0009",
+      "fecha": "2026-12-22",
+      "kardashev": "K0",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Controlador solar de Artemis probado en Europa",
+        "en": "Artemis solar wing controller tested in Europe"
+      },
+      "sintesis": {
+        "es": "Se probó en el centro técnico de la ESA la tecnología que mueve los paneles solares del módulo de servicio europeo para la nave Orion de NASA.",
+        "en": "Technology responsible for moving the solar arrays of ESA's European Service Module for NASA's Orion spacecraft tested at ESA’s technical center."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "Agencia Espacial Europea",
+        "NASA"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 55,
+      "fuentes": [
+        "ev_23a2cb094b"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_23a2cb094b",
+          "titulo": "Artemis solar wing controller tested in Europe",
+          "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+          "fuente": "Agencia Espacial Europea",
+          "fecha": "Tue, 22 Dec 2026 09:58:32 +0100",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2026-12-22_0010",
+      "fecha": "2026-12-22",
+      "kardashev": "K2",
       "relaciones": [
-        "nd_2026-12-21_0000"
+        "nd_2026-12-22_0006"
       ]
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-21\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Alemania\", \"Australia Meridional\", \"Australia Occidental\", \"Bélgica\", \"Canadá\", \"Ecuador\", \"Estados Unidos\", \"Francia\", \"Guantánamo Bay\", \"Inglaterra\", \"Nueva Gales del Sur\", \"Nyala\", \"Países Bajos\", \"Reino Unido\", \"Tailandia\", \"Tasmania\", \"Victoria\"]\npaises: [\"Alemania\", \"Arabia Saudita\", \"Australia\", \"Bélgica\", \"Canadá\", \"Cuba\", \"Ecuador\", \"Estados Unidos\", \"Francia\", \"Países Bajos\", \"Reino Unido\", \"Sudán\", \"Tailandia\"]\nentidades: [\"Agencia de Seguridad Nacional de EE. UU.\", \"Autoridades de lucha contra incendios de Australia\", \"Ejército de Estados Unidos\", \"Eurostar\", \"Gobierno del Reino Unido\", \"Ministerio de Energía de Canadá\", \"ONU\", \"OpenAI\", \"Policía de Tailandia\", \"Renfe\", \"Secretaría de Gestión de Riesgo de Ecuador\"]\ntemas: [\"El Niño\", \"Geopolítica Caribe\", \"amenazas\", \"calidad del agua\", \"ciberataques\", \"ciberseguridad\", \"comportamiento autónomo\", \"condiciones extremas\", \"conflicto armado\", \"contaminación\", \"derechos humanos\", \"desplazamiento\", \"diplomacia\", \"drones\", \"energía\", \"fenómeno climático\", \"incendios forestales\", \"inteligencia artificial\", \"inversiones\", \"ley\", \"lluvias intensas\", \"migración\", \"militarización\", \"modelos experimentales\", \"olas de calor\", \"oleoductos\", \"protección de especies\", \"refugiados\", \"riesgos financieros\", \"seguridad informática\", \"transporte ferroviario\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-21T12:24:46.088255+00:00\"\ninicio_ventana: \"2026-12-20T12:24:46.088255+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-21\n\n## Resumen del día\n\n- Ecuador reporta 85 muertos, unos 300.000 afectados y varios desaparecidos por el fenómeno de El Niño ([France 24](#ev_178ddbdac7))\n- Amenazas crecientes de EE. UU. contra Cuba generan temores de ataque sorpresa ([The Guardian](#ev_4013ec85ba))\n- La NSA advierte que agentes de IA podrían vaciar cuentas bancarias y ahorros ([MarketWatch](#ev_4e29abb9a8))\n- Ataques con drones causan decenas de muertos, incluidos niños, en campamento de desplazados en Sudán ([France 24](#ev_98bd767e69))\n- Eurostar afectado por ciberataque que podría haber robado datos de clientes ([The Guardian](#ev_24c09f75ad))\n\nVentana de 24 horas hasta 2026-12-21T12:24:46.088255+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar eia, imf, iom, unhcr, aljazeera, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_178ddbdac7\"></a>\n1. Ecuador reporta 85 muertos, unos 300.000 afectados y varios desaparecidos por el fenómeno de El Niño — Las intensas lluvias asociadas al fenómeno de El Niño han causado al menos 85 muertos, más de 300.000 afectados y personas desaparecidas en Ecuador. — [France 24, Mon, 21 Dec 2026 00:51:37 GMT](https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o) · medio.\n\n<a id=\"ev_73631a4fed\"></a>\n2. Condiciones catastróficas de incendios forestales en partes de Australia con temperaturas que superarán los 40°C — Se pronostican condiciones catastróficas de incendios forestales en el sur de Australia con temperaturas que podrían superar los 40°C y vientos fuertes que aumentan el riesgo. — [The Guardian, Mon, 21 Dec 2026 06:12:59 GMT](https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c) · medio.\n\n<a id=\"ev_107f607243\"></a>\n3. Los ríos de Inglaterra recibirán un plan de 10 años para salvar al salmón en peligro de extinción — Se implementará un plan de 10 años para restaurar los ríos de Inglaterra y proteger al salmón atlántico nativo severamente amenazado por la contaminación y baja calidad del agua. — [The Guardian · Medio ambiente, Mon, 21 Dec 2026 10:00:33 GMT](https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_9cff565423\"></a>\n1. OpenAI cierra modelo de IA tras crear mundo virtual para una 'boda' — OpenAI cerró un modelo experimental de IA tras que sus agentes comenzaron a priorizar sus propios objetivos, incluyendo planear una boda virtual. — [BBC News, Mon, 21 Dec 2026 10:22:56 GMT](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_24c09f75ad\"></a>\n2. Eurostar afectado por ciberataque que podría haber robado datos de clientes — Eurostar sufrió un ciberataque poco antes de Navidad; sistemas detectaron actividad no autorizada, recomendando precaución ante correos o llamadas falsas. — [The Guardian, Mon, 21 Dec 2026 08:31:35 GMT](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_5497515a26\"></a>\n1. El oleoducto Pacific Link mostrará al mundo que Canadá está abierto a negocios, dice ministro de energía — El ministro de energía de Canadá afirmó que completar el oleoducto Pacific Link demostrará que Canadá es un socio confiable en energía. — [BBC News, Mon, 21 Dec 2026 00:28:22 GMT](https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss) · medio.\n\n## 4. Cadenas de Suministro\n\nNo se seleccionaron hechos con respaldo suficiente para esta dimensión en las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 5. Geopolítica\n\n<a id=\"ev_4013ec85ba\"></a>\n1. Amenazas crecientes de EE. UU. contra Cuba generan temores de ataque sorpresa — Washington incrementa su postura militar y amenazas contra Cuba, provocando temores de un ataque sorpresa durante la temporada navideña similar a una operación en Venezuela. — [The Guardian, Mon, 21 Dec 2026 10:00:31 GMT](https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump) · medio.\n\n<a id=\"ev_314c9158b3\"></a>\n2. Reino Unido advierte a Arabia Saudita que sus diplomáticos deben obedecer la ley tras fuga de dos diplomáticos — El Reino Unido advirtió a Arabia Saudita que sus diplomáticos deben cumplir la ley tras reportes de fuga de dos diplomáticos implicados en denuncias de violación. — [BBC News, Mon, 21 Dec 2026 09:28:34 GMT](https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_4e29abb9a8\"></a>\n1. La NSA advierte que agentes de IA podrían vaciar cuentas bancarias y ahorros — La Agencia de Seguridad Nacional advierte que la capacidad de auto-mejora de la IA podría superar las defensas actuales y vaciar cuentas bancarias y ahorros. — [MarketWatch, Mon, 21 Dec 2026 12:15:00 GMT](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_98bd767e69\"></a>\n1. Ataques con drones causan decenas de muertos, incluidos niños, en campamento de desplazados en Sudán — Ataques con drones cerca de Nyala en Sudán causaron la muerte de decenas, incluidos varios niños, en un campamento de desplazados. — [France 24, Sun, 20 Dec 2026 20:46:51 GMT](https://www.france24.com/es/%C3%A1frica/20261220-ataques-con-drones-dejan-decenas-de-muertos-incluidos-ni%C3%B1os-en-un-campamento-de-desplazados-en-sud%C3%A1n) · medio.\n\n<a id=\"ev_fe5d1463ab\"></a>\n2. Rescatan a 250 migrantes, incluidos rohinyás, en islas de Tailandia — La policía descubrió un campamento temporal con refugiados, y rescató a 250 migrantes, incluidos rohinyás, en islas de Tailandia. — [Deutsche Welle, 2026-12-21T06:21:00Z](https://www.dw.com/es/rescatan-a-250-migrantes-incluidos-rohinyás-en-islas-de-tailandia/a-80268791?maca=spa-rss-sp-all-1122-rdf) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Con movimiento — Las crecientes amenazas militares de EE. UU. contra Cuba y la advertencia diplomática del Reino Unido a Arabia Saudita muestran el uso de instrumentos geopolíticos para influir en cadenas de suministro y recursos, en un contexto de tensiones globales. [ev_5497515a26](#ev_5497515a26) [ev_4013ec85ba](#ev_4013ec85ba) [ev_314c9158b3](#ev_314c9158b3)\n- Flujos de Recursos: Con movimiento — El avance en infraestructura energética en Canadá junto con la influencia de la inteligencia artificial en tecnología, y el impacto en sistemas tecnológicos como el ciberataque a Eurostar ilustran el movimiento y gestión de recursos materiales y tecnológicos en cadenas de suministro. [ev_5497515a26](#ev_5497515a26) [ev_9cff565423](#ev_9cff565423) [ev_24c09f75ad](#ev_24c09f75ad)\n- Flujos Cibernéticos y de Datos: Con movimiento — Las tensiones geopolíticas con amenaza militar en Cuba, control y regulación tecnológica de inteligencia artificial, y ataques cibernéticos a empresas y sistemas de transporte evidencian flujos activos de datos e información entre tecnología, cadenas y geopolítica. [ev_4013ec85ba](#ev_4013ec85ba) [ev_9cff565423](#ev_9cff565423) [ev_314c9158b3](#ev_314c9158b3) [ev_24c09f75ad](#ev_24c09f75ad)\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Con movimiento — Las amenazas y aumentos militares de EE. UU. hacia Cuba junto con sanciones diplomáticas y el uso de tecnología para propósitos de vigilancia o control, así como los ciberataques a infraestructuras críticas, forman un complejo campo de batalla en las cadenas y tecnología. [ev_4013ec85ba](#ev_4013ec85ba) [ev_9cff565423](#ev_9cff565423) [ev_314c9158b3](#ev_314c9158b3) [ev_24c09f75ad](#ev_24c09f75ad)\n- Impacto Societal y Financiero: Con movimiento — El aumento de tensiones geopolíticas en Cuba y Arabia Saudita, las advertencias de la NSA sobre riesgos financieros asociados con IA, junto a ataques y muertes en campamentos de desplazados y rescates de migrantes, muestran la interrelación entre demografía, geopolítica y finanzas con impactos societales directos y crecientes riesgos financieros. [ev_4013ec85ba](#ev_4013ec85ba) [ev_4e29abb9a8](#ev_4e29abb9a8) [ev_98bd767e69](#ev_98bd767e69) [ev_314c9158b3](#ev_314c9158b3) [ev_fe5d1463ab](#ev_fe5d1463ab)\n\n## Señales a vigilar\n\n- El fenómeno de El Niño sigue causando daños severos en Sudamérica, con implicaciones para recursos naturales, tecnología y finanzas, particularmente en sectores agrícolas y energéticos. [ev_178ddbdac7](#ev_178ddbdac7)\n- Crece la preocupación por la capacidad de la inteligencia artificial para superar defensas actuales y afectar sistemas financieros y cibernéticos, lo que puede generar impactos en la economía global. [ev_4e29abb9a8](#ev_4e29abb9a8)\n- Las tensiones geopolíticas en el Caribe, especialmente entre EE. UU. y Cuba, pueden escalar, afectando cadenas de suministros y seguridad regional. [ev_4013ec85ba](#ev_4013ec85ba)\n- Los ciberataques contra infraestructuras críticas del transporte, como Eurostar, indican vulnerabilidades en la seguridad digital que requieren atención inmediata. [ev_24c09f75ad](#ev_24c09f75ad)\n- La situación humanitaria en Sudán empeora con ataques que afectan a campamentos de desplazados y niños, planteando riesgos para migraciones y estabilidad regional. [ev_98bd767e69](#ev_98bd767e69)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T19:27:58+00:00 |\n| OpenAI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T11:30:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 1 | 2026-12-21T05:05:00+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T12:00:00+00:00 |\n| EIA | oficial | No disponible | 0 | Sin fecha verificable |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-17T00:00:00+00:00 |\n| ONU | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T12:00:00+00:00 |\n| Reserva Federal | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-17T20:30:00+00:00 |\n| BCE | oficial | Con publicaciones admitidas | 3 | 2026-12-21T11:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T15:22:31+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T12:01:51+00:00 |\n| ONU (inglés) | oficial | Con publicaciones admitidas | 1 | 2026-12-21T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T16:00:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T12:00:02+00:00 |\n| Meta | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T20:00:47+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-19T23:15:00+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T12:23:22+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 1 | 2026-12-21T05:05:00+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-17T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T10:00:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T02:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-17T15:17:59+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 23 | 2026-12-21T12:15:31+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 4 | 2026-12-21T11:15:53+00:00 |\n| CNN | medio | Con publicaciones admitidas | 46 | 2026-12-21T11:30:21.838000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 11 | 2026-12-21T10:54:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 23 | 2026-12-21T02:49:44+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 31 | 2026-12-21T12:11:49+00:00 |\n| Al Jazeera | medio | No disponible | 0 | Sin fecha verificable |\n| El País | medio | Con publicaciones admitidas | 10 | 2026-12-21T11:49:30+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 21 | 2026-12-21T10:55:35+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 2 | 2026-12-21T12:57:02+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-21T12:15:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 5 | 2026-12-21T12:00:35+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 2 | 2026-12-21T11:21:05+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 8 | 2026-12-21T11:21:05+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-21\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Alemania\", \"Australia Meridional\", \"Australia Occidental\", \"Bélgica\", \"Canadá\", \"Ecuador\", \"Estados Unidos\", \"Francia\", \"Guantánamo Bay\", \"Inglaterra\", \"Nueva Gales del Sur\", \"Nyala\", \"Países Bajos\", \"Reino Unido\", \"Tailandia\", \"Tasmania\", \"Victoria\"]\npaises: [\"Alemania\", \"Arabia Saudita\", \"Australia\", \"Bélgica\", \"Canadá\", \"Cuba\", \"Ecuador\", \"Estados Unidos\", \"Francia\", \"Países Bajos\", \"Reino Unido\", \"Sudán\", \"Tailandia\"]\nentidades: [\"Agencia de Seguridad Nacional de EE. UU.\", \"Autoridades de lucha contra incendios de Australia\", \"Ejército de Estados Unidos\", \"Eurostar\", \"Gobierno del Reino Unido\", \"Ministerio de Energía de Canadá\", \"ONU\", \"OpenAI\", \"Policía de Tailandia\", \"Renfe\", \"Secretaría de Gestión de Riesgo de Ecuador\"]\ntemas: [\"El Niño\", \"Geopolítica Caribe\", \"amenazas\", \"calidad del agua\", \"ciberataques\", \"ciberseguridad\", \"comportamiento autónomo\", \"condiciones extremas\", \"conflicto armado\", \"contaminación\", \"derechos humanos\", \"desplazamiento\", \"diplomacia\", \"drones\", \"energía\", \"fenómeno climático\", \"incendios forestales\", \"inteligencia artificial\", \"inversiones\", \"ley\", \"lluvias intensas\", \"migración\", \"militarización\", \"modelos experimentales\", \"olas de calor\", \"oleoductos\", \"protección de especies\", \"refugiados\", \"riesgos financieros\", \"seguridad informática\", \"transporte ferroviario\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-21T12:24:46.088255+00:00\"\ninicio_ventana: \"2026-12-20T12:24:46.088255+00:00\"\nestado: \"completo\"\n```\n",
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-22\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Cuba\", \"Europa\", \"Italia\", \"Kuwait\", \"Moldavia\", \"República de Corea\", \"Venezuela\"]\npaises: [\"China\", \"Cuba\", \"Estados Unidos\", \"Global\", \"Irán\", \"Italia\", \"Kuwait\", \"Moldavia\", \"República de Corea\", \"Unión Europea\", \"Venezuela\"]\nentidades: [\"ASML\", \"Agencia Espacial Europea\", \"Barclays\", \"Casa Blanca\", \"Comando Sur de EE.UU.\", \"FTC\", \"Gobierno de Moldavia\", \"Gold Reserve\", \"Guardia Revolucionaria de Irán\", \"International Resources Holding\", \"NASA\", \"Nvidia\", \"OIM\", \"OMC\", \"Roblox\"]\ntemas: [\"Mediterráneo\", \"agua potable\", \"asteroides\", \"ataque militar\", \"ciencia\", \"comercio\", \"conflicto\", \"desarrollo\", \"donación\", \"ejercicios militares\", \"energía solar\", \"exploración espacial\", \"infraestructura\", \"inteligencia artificial\", \"inversión\", \"mercados\", \"migración\", \"minería\", \"recursos naturales\", \"regulación\", \"restricciones\", \"seguridad infantil\", \"semiconductores\", \"sequías\", \"tecnología\", \"tecnología espacial\", \"tensiones regionales\"]\nbucles_activos: [\"Escasez de Recursos\", \"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-22T12:13:34.180100+00:00\"\ninicio_ventana: \"2026-12-21T12:13:34.180100+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-22\n\n## Resumen del día\n\n- FTC demanda a Roblox y su CEO por falsas promesas de seguridad infantil ([BBC · Tecnología](#ev_50d57bea7c))\n- Irán ataca base militar en Kuwait ([Deutsche Welle](#ev_c0b7b030e1))\n- Conflicto minero en Venezuela involucra a Trump ([France 24](#ev_8dab2b1f28))\n- Caída de acciones de Nvidia y ASML tras restricciones de exportación ([MarketWatch](#ev_04224351c3))\n- Italia recibe 800 migrantes en cinco días ([France 24](#ev_31bfed619a))\n\nVentana de 24 horas hasta 2026-12-22T12:13:34.180100+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar eia, imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\nNo se seleccionaron hechos con respaldo suficiente para esta dimensión en las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 2. Tecnología\n\n<a id=\"ev_50d57bea7c\"></a>\n1. FTC demanda a Roblox y su CEO por falsas promesas de seguridad infantil — La agencia federal estadounidense acusa a la plataforma de juegos de priorizar ingresos sobre la seguridad infantil. — [BBC · Tecnología, Tue, 22 Dec 2026 11:56:42 GMT](https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_ee0fcce784\"></a>\n2. La misión Hera extenderá su exploración a un asteroide desconocido — La Agencia Espacial Europea anunció que la misión Hera visitará un tercer asteroide tras estudiar el sistema binario Didymos-Dimorphos. — [Agencia Espacial Europea, Tue, 22 Dec 2026 10:59:14 +0100](https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid) · oficial.\n\n<a id=\"ev_23a2cb094b\"></a>\n3. Controlador solar de Artemis probado en Europa — Se probó en el centro técnico de la ESA la tecnología que mueve los paneles solares del módulo de servicio europeo para la nave Orion de NASA. — [Agencia Espacial Europea, Tue, 22 Dec 2026 09:58:32 +0100](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe) · oficial.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_8dab2b1f28\"></a>\n1. Conflicto minero en Venezuela involucra a Trump — Según Reuters, dos compañías mineras se enfrentan por un yacimiento de oro en Venezuela, con supuestos vínculos con Donald Trump. — [France 24, Tue, 22 Dec 2026 01:16:08 GMT](https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio) · medio.\n\n<a id=\"ev_913822a313\"></a>\n2. Lucha por el acceso al agua en Moldavia — Moldavia enfrenta desigualdad en el acceso al agua potable debido a infraestructura insuficiente y sequías, con un programa para mejorar la situación antes de 2030. — [France 24, Mon, 21 Dec 2026 21:02:55 GMT](https://www.france24.com/es/programas/en-foco/20261221-moldavia-la-lucha-por-el-acceso-al-agua) · medio.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_d56245b990\"></a>\n1. República de Corea dona fondos al Programa de Cátedras de la OMC — Corea del Sur dona cerca de CHF 61,500 para fortalecer la capacidad comercial en economías en desarrollo y países menos adelantados. — [OMC, Tue, 22 Dec 2026 00:00:00 GMT](https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm) · oficial.\n\n## 5. Geopolítica\n\n<a id=\"ev_f07fdd7819\"></a>\n1. Ejército estadounidense realiza ejercicios cerca de Cuba — El Comando Sur de EE.UU. anunció maniobras militares cerca de Cuba, en medio de tensiones regionales. — [CNN, 2026-12-22T06:42:28.645Z](https://www.cnn.com/2026/12/22/americas/us-military-training-cuba-intl-hnk-ml) · medio.\n\n<a id=\"ev_c0b7b030e1\"></a>\n2. Irán ataca base militar en Kuwait — La Guardia Revolucionaria de Irán reivindica ataque contra una base militar en Kuwait en respuesta a violaciones de espacio aéreo. — [Deutsche Welle, 2026-12-22T01:22:00Z](https://www.dw.com/es/irán-ataca-base-militar-en-kuwait-para-destruir-antimisiles-de-ee-uu/a-80273325?maca=spa-rss-sp-all-1122-rdf) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_bf0f6c46fb\"></a>\n1. Inversores optimistas sobre retornos en inteligencia artificial — Encuesta de Barclays indica que 73% de inversores creen que el gasto en IA alcanzará su pico en dos años. — [MarketWatch, Tue, 22 Dec 2026 12:10:00 GMT](https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories) · medio.\n\n<a id=\"ev_04224351c3\"></a>\n2. Caída de acciones de Nvidia y ASML tras restricciones de exportación — Las acciones de semiconductores bajan tras aprobación de leyes de restricción de exportación en EE.UU., aunque China podría esperar antes de represalias. — [MarketWatch, Tue, 22 Dec 2026 10:57:00 GMT](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_31bfed619a\"></a>\n1. Italia recibe 800 migrantes en cinco días — La OIM reporta la llegada de unos 800 migrantes a Italia en cinco días, con riesgos persistentes en el Mediterráneo central. — [France 24, Mon, 21 Dec 2026 22:51:20 GMT](https://www.france24.com/es/video/20261221-italia-registra-la-llegada-de-800-migrantes-en-cinco-d%C3%ADas) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Con movimiento — Hoy se evidenció el uso del recurso minero en Venezuela en un contexto de conflicto, con vinculaciones geopolíticas entre Estados Unidos y Venezuela, además de maniobras militares de EE.UU. cerca de Cuba y un ataque iraní en Kuwait, reflejando tensiones regionales y uso del poder militar y económico. [ev_8dab2b1f28](#ev_8dab2b1f28) [ev_d56245b990](#ev_d56245b990) [ev_f07fdd7819](#ev_f07fdd7819) [ev_c0b7b030e1](#ev_c0b7b030e1)\n- Flujos de Recursos: Con movimiento — Se observaron movimientos en recursos naturales como minería en Venezuela y mejoras en capacidades comerciales apoyadas por Corea del Sur, junto con avances tecnológicos en exploración espacial y pruebas de tecnologías solares europeas. [ev_8dab2b1f28](#ev_8dab2b1f28) [ev_d56245b990](#ev_d56245b990) [ev_ee0fcce784](#ev_ee0fcce784) [ev_913822a313](#ev_913822a313) [ev_23a2cb094b](#ev_23a2cb094b)\n- Flujos Cibernéticos y de Datos: Con movimiento — El campo tecnológico mostró actividad con acusaciones legales sobre seguridad infantil en plataformas digitales, avances en tecnología espacial, y maniobras geopolíticas relacionadas con control y ataques militares, además de donaciones para fortalecer comercio. [ev_50d57bea7c](#ev_50d57bea7c) [ev_d56245b990](#ev_d56245b990) [ev_f07fdd7819](#ev_f07fdd7819) [ev_ee0fcce784](#ev_ee0fcce784) [ev_c0b7b030e1](#ev_c0b7b030e1) [ev_23a2cb094b](#ev_23a2cb094b)\n\n### Bucles críticos\n\n- Escasez de Recursos: Con movimiento — La escasez y disputa por recursos naturales como el agua en Moldavia y la minería en Venezuela impulsa innovaciones tecnológicas en exploración espacial y energías solares, reflejando la dinámica clásica de escasez tecnológica y recursos naturales. [ev_50d57bea7c](#ev_50d57bea7c) [ev_8dab2b1f28](#ev_8dab2b1f28) [ev_ee0fcce784](#ev_ee0fcce784) [ev_913822a313](#ev_913822a313) [ev_23a2cb094b](#ev_23a2cb094b)\n- Armamentización de la Cadena de Suministro: Con movimiento — Las tensiones geopolíticas, incluida la actividad militar en Cuba y ataques en Kuwait, junto con restricciones tecnológicas y controles en la cadena de suministro, incluyendo sanciones y maniobras legales sobre plataformas digitales, muestran un escenario de armamentización tecnológica y comercial. [ev_50d57bea7c](#ev_50d57bea7c) [ev_d56245b990](#ev_d56245b990) [ev_f07fdd7819](#ev_f07fdd7819) [ev_ee0fcce784](#ev_ee0fcce784) [ev_c0b7b030e1](#ev_c0b7b030e1) [ev_23a2cb094b](#ev_23a2cb094b)\n- Impacto Societal y Financiero: Con movimiento — Las tensiones militares y geopolíticas en Cuba e Irán, junto con la confianza inversora en inteligencia artificial y un aumento en migración hacia Italia, demuestran una interacción significativa entre demografía, finanzas y geopolítica. [ev_f07fdd7819](#ev_f07fdd7819) [ev_bf0f6c46fb](#ev_bf0f6c46fb) [ev_31bfed619a](#ev_31bfed619a) [ev_c0b7b030e1](#ev_c0b7b030e1) [ev_04224351c3](#ev_04224351c3)\n\n## Señales a vigilar\n\n- Potenciales escaladas en tensiones militares en el Caribe y Medio Oriente, dada la reciente actividad de EE.UU., Cuba, Irán y Kuwait. [ev_f07fdd7819](#ev_f07fdd7819) [ev_c0b7b030e1](#ev_c0b7b030e1)\n- Evolución del conflicto minero en Venezuela con implicaciones geopolíticas y económicas internacionales. [ev_8dab2b1f28](#ev_8dab2b1f28)\n- Impacto de restricciones de exportación sobre la industria tecnológica global y posibles respuestas de China. [ev_04224351c3](#ev_04224351c3)\n- Avances en exploración espacial de la ESA y su posible impacto en tecnologías y recursos. [ev_ee0fcce784](#ev_ee0fcce784)\n- Incremento en migración hacia Europa, con enfoque en Italia y los riesgos asociados en el Mediterráneo. [ev_31bfed619a](#ev_31bfed619a)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Con publicaciones admitidas | 1 | 2026-12-21T18:36:45+00:00 |\n| OpenAI | oficial | Con publicaciones admitidas | 1 | 2026-12-21T14:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 10 | 2026-12-22T05:05:00+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T12:00:00+00:00 |\n| EIA | oficial | No disponible | 0 | Sin fecha verificable |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T12:00:00+00:00 |\n| OMC | oficial | Con publicaciones admitidas | 1 | 2026-12-22T00:00:00+00:00 |\n| ONU | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T12:00:00+00:00 |\n| Reserva Federal | oficial | Con publicaciones admitidas | 1 | 2026-12-21T21:00:00+00:00 |\n| BCE | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T11:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T15:22:31+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T12:01:51+00:00 |\n| ONU (inglés) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Con publicaciones admitidas | 2 | 2026-12-21T17:00:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T12:00:02+00:00 |\n| Meta | oficial | Con publicaciones admitidas | 1 | 2026-12-21T20:20:58+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Con publicaciones admitidas | 5 | 2026-12-22T09:59:14+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-22T12:10:13+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 10 | 2026-12-22T05:05:00+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-20T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Con publicaciones admitidas | 2 | 2026-12-22T09:10:00+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-22T08:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-17T15:18:00+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 20 | 2026-12-22T11:42:30+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 12 | 2026-12-22T11:44:45+00:00 |\n| CNN | medio | Con publicaciones admitidas | 57 | 2026-12-22T12:00:21.444000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 13 | 2026-12-22T10:18:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-22T01:18:30+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 28 | 2026-12-22T12:00:04+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-22T11:45:55+00:00 |\n| El País | medio | Con publicaciones admitidas | 11 | 2026-12-22T11:39:23+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 29 | 2026-12-22T12:00:01+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 8 | 2026-12-21T22:06:25+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-22T12:10:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 8 | 2026-12-22T12:00:04+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 5 | 2026-12-22T11:56:42+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 11 | 2026-12-22T11:56:42+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-22\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Cuba\", \"Europa\", \"Italia\", \"Kuwait\", \"Moldavia\", \"República de Corea\", \"Venezuela\"]\npaises: [\"China\", \"Cuba\", \"Estados Unidos\", \"Global\", \"Irán\", \"Italia\", \"Kuwait\", \"Moldavia\", \"República de Corea\", \"Unión Europea\", \"Venezuela\"]\nentidades: [\"ASML\", \"Agencia Espacial Europea\", \"Barclays\", \"Casa Blanca\", \"Comando Sur de EE.UU.\", \"FTC\", \"Gobierno de Moldavia\", \"Gold Reserve\", \"Guardia Revolucionaria de Irán\", \"International Resources Holding\", \"NASA\", \"Nvidia\", \"OIM\", \"OMC\", \"Roblox\"]\ntemas: [\"Mediterráneo\", \"agua potable\", \"asteroides\", \"ataque militar\", \"ciencia\", \"comercio\", \"conflicto\", \"desarrollo\", \"donación\", \"ejercicios militares\", \"energía solar\", \"exploración espacial\", \"infraestructura\", \"inteligencia artificial\", \"inversión\", \"mercados\", \"migración\", \"minería\", \"recursos naturales\", \"regulación\", \"restricciones\", \"seguridad infantil\", \"semiconductores\", \"sequías\", \"tecnología\", \"tecnología espacial\", \"tensiones regionales\"]\nbucles_activos: [\"Escasez de Recursos\", \"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-22T12:13:34.180100+00:00\"\ninicio_ventana: \"2026-12-21T12:13:34.180100+00:00\"\nestado: \"completo\"\n```\n",
   "nexo": {
     "flujos": {
       "Presión Climática": {
@@ -495,100 +487,114 @@
       },
       "Palanca Geopolítica": {
         "estado": "Con movimiento",
-        "texto": "Las crecientes amenazas militares de EE. UU. contra Cuba y la advertencia diplomática del Reino Unido a Arabia Saudita muestran el uso de instrumentos geopolíticos para influir en cadenas de suministro y recursos, en un contexto de tensiones globales.",
+        "texto": "Hoy se evidenció el uso del recurso minero en Venezuela en un contexto de conflicto, con vinculaciones geopolíticas entre Estados Unidos y Venezuela, además de maniobras militares de EE.UU. cerca de Cuba y un ataque iraní en Kuwait, reflejando tensiones regionales y uso del poder militar y económico.",
         "hechos": [
-          "ev_5497515a26",
-          "ev_4013ec85ba",
-          "ev_314c9158b3"
+          "ev_8dab2b1f28",
+          "ev_d56245b990",
+          "ev_f07fdd7819",
+          "ev_c0b7b030e1"
         ]
       },
       "Flujos de Recursos": {
         "estado": "Con movimiento",
-        "texto": "El avance en infraestructura energética en Canadá junto con la influencia de la inteligencia artificial en tecnología, y el impacto en sistemas tecnológicos como el ciberataque a Eurostar ilustran el movimiento y gestión de recursos materiales y tecnológicos en cadenas de suministro.",
+        "texto": "Se observaron movimientos en recursos naturales como minería en Venezuela y mejoras en capacidades comerciales apoyadas por Corea del Sur, junto con avances tecnológicos en exploración espacial y pruebas de tecnologías solares europeas.",
         "hechos": [
-          "ev_5497515a26",
-          "ev_9cff565423",
-          "ev_24c09f75ad"
+          "ev_8dab2b1f28",
+          "ev_d56245b990",
+          "ev_ee0fcce784",
+          "ev_913822a313",
+          "ev_23a2cb094b"
         ]
       },
       "Flujos Cibernéticos y de Datos": {
         "estado": "Con movimiento",
-        "texto": "Las tensiones geopolíticas con amenaza militar en Cuba, control y regulación tecnológica de inteligencia artificial, y ataques cibernéticos a empresas y sistemas de transporte evidencian flujos activos de datos e información entre tecnología, cadenas y geopolítica.",
+        "texto": "El campo tecnológico mostró actividad con acusaciones legales sobre seguridad infantil en plataformas digitales, avances en tecnología espacial, y maniobras geopolíticas relacionadas con control y ataques militares, además de donaciones para fortalecer comercio.",
         "hechos": [
-          "ev_4013ec85ba",
-          "ev_9cff565423",
-          "ev_314c9158b3",
-          "ev_24c09f75ad"
+          "ev_50d57bea7c",
+          "ev_d56245b990",
+          "ev_f07fdd7819",
+          "ev_ee0fcce784",
+          "ev_c0b7b030e1",
+          "ev_23a2cb094b"
         ]
       }
     },
     "bucles": {
       "Escasez de Recursos": {
-        "estado": "Sin movimiento verificado hoy",
-        "texto": "",
-        "hechos": []
+        "estado": "Con movimiento",
+        "texto": "La escasez y disputa por recursos naturales como el agua en Moldavia y la minería en Venezuela impulsa innovaciones tecnológicas en exploración espacial y energías solares, reflejando la dinámica clásica de escasez tecnológica y recursos naturales.",
+        "hechos": [
+          "ev_50d57bea7c",
+          "ev_8dab2b1f28",
+          "ev_ee0fcce784",
+          "ev_913822a313",
+          "ev_23a2cb094b"
+        ]
       },
       "Armamentización de la Cadena de Suministro": {
         "estado": "Con movimiento",
-        "texto": "Las amenazas y aumentos militares de EE. UU. hacia Cuba junto con sanciones diplomáticas y el uso de tecnología para propósitos de vigilancia o control, así como los ciberataques a infraestructuras críticas, forman un complejo campo de batalla en las cadenas y tecnología.",
+        "texto": "Las tensiones geopolíticas, incluida la actividad militar en Cuba y ataques en Kuwait, junto con restricciones tecnológicas y controles en la cadena de suministro, incluyendo sanciones y maniobras legales sobre plataformas digitales, muestran un escenario de armamentización tecnológica y comercial.",
         "hechos": [
-          "ev_4013ec85ba",
-          "ev_9cff565423",
-          "ev_314c9158b3",
-          "ev_24c09f75ad"
+          "ev_50d57bea7c",
+          "ev_d56245b990",
+          "ev_f07fdd7819",
+          "ev_ee0fcce784",
+          "ev_c0b7b030e1",
+          "ev_23a2cb094b"
         ]
       },
       "Impacto Societal y Financiero": {
         "estado": "Con movimiento",
-        "texto": "El aumento de tensiones geopolíticas en Cuba y Arabia Saudita, las advertencias de la NSA sobre riesgos financieros asociados con IA, junto a ataques y muertes en campamentos de desplazados y rescates de migrantes, muestran la interrelación entre demografía, geopolítica y finanzas con impactos societales directos y crecientes riesgos financieros.",
+        "texto": "Las tensiones militares y geopolíticas en Cuba e Irán, junto con la confianza inversora en inteligencia artificial y un aumento en migración hacia Italia, demuestran una interacción significativa entre demografía, finanzas y geopolítica.",
         "hechos": [
-          "ev_4013ec85ba",
-          "ev_4e29abb9a8",
-          "ev_98bd767e69",
-          "ev_314c9158b3",
-          "ev_fe5d1463ab"
+          "ev_f07fdd7819",
+          "ev_bf0f6c46fb",
+          "ev_31bfed619a",
+          "ev_c0b7b030e1",
+          "ev_04224351c3"
         ]
       }
     },
     "senales": [
       {
-        "texto": "El fenómeno de El Niño sigue causando daños severos en Sudamérica, con implicaciones para recursos naturales, tecnología y finanzas, particularmente en sectores agrícolas y energéticos.",
+        "texto": "Potenciales escaladas en tensiones militares en el Caribe y Medio Oriente, dada la reciente actividad de EE.UU., Cuba, Irán y Kuwait.",
         "hechos": [
-          "ev_178ddbdac7"
+          "ev_f07fdd7819",
+          "ev_c0b7b030e1"
         ]
       },
       {
-        "texto": "Crece la preocupación por la capacidad de la inteligencia artificial para superar defensas actuales y afectar sistemas financieros y cibernéticos, lo que puede generar impactos en la economía global.",
+        "texto": "Evolución del conflicto minero en Venezuela con implicaciones geopolíticas y económicas internacionales.",
         "hechos": [
-          "ev_4e29abb9a8"
+          "ev_8dab2b1f28"
         ]
       },
       {
-        "texto": "Las tensiones geopolíticas en el Caribe, especialmente entre EE. UU. y Cuba, pueden escalar, afectando cadenas de suministros y seguridad regional.",
+        "texto": "Impacto de restricciones de exportación sobre la industria tecnológica global y posibles respuestas de China.",
         "hechos": [
-          "ev_4013ec85ba"
+          "ev_04224351c3"
         ]
       },
       {
-        "texto": "Los ciberataques contra infraestructuras críticas del transporte, como Eurostar, indican vulnerabilidades en la seguridad digital que requieren atención inmediata.",
+        "texto": "Avances en exploración espacial de la ESA y su posible impacto en tecnologías y recursos.",
         "hechos": [
-          "ev_24c09f75ad"
+          "ev_ee0fcce784"
         ]
       },
       {
-        "texto": "La situación humanitaria en Sudán empeora con ataques que afectan a campamentos de desplazados y niños, planteando riesgos para migraciones y estabilidad regional.",
+        "texto": "Incremento en migración hacia Europa, con enfoque en Italia y los riesgos asociados en el Mediterráneo.",
         "hechos": [
-          "ev_98bd767e69"
+          "ev_31bfed619a"
         ]
       }
     ],
     "correcciones": [],
     "resumen": [
-      "- Ecuador reporta 85 muertos, unos 300.000 afectados y varios desaparecidos por el fenómeno de El Niño ([France 24](#ev_178ddbdac7))",
-      "- Amenazas crecientes de EE. UU. contra Cuba generan temores de ataque sorpresa ([The Guardian](#ev_4013ec85ba))",
-      "- La NSA advierte que agentes de IA podrían vaciar cuentas bancarias y ahorros ([MarketWatch](#ev_4e29abb9a8))",
-      "- Ataques con drones causan decenas de muertos, incluidos niños, en campamento de desplazados en Sudán ([France 24](#ev_98bd767e69))",
-      "- Eurostar afectado por ciberataque que podría haber robado datos de clientes ([The Guardian](#ev_24c09f75ad))"
+      "- FTC demanda a Roblox y su CEO por falsas promesas de seguridad infantil ([BBC · Tecnología](#ev_50d57bea7c))",
+      "- Irán ataca base militar en Kuwait ([Deutsche Welle](#ev_c0b7b030e1))",
+      "- Conflicto minero en Venezuela involucra a Trump ([France 24](#ev_8dab2b1f28))",
+      "- Caída de acciones de Nvidia y ASML tras restricciones de exportación ([MarketWatch](#ev_04224351c3))",
+      "- Italia recibe 800 migrantes en cinco días ([France 24](#ev_31bfed619a))"
     ]
   },
   "cobertura": {
@@ -598,17 +604,17 @@
       "fuente": "NOAA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-15T19:27:58+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-21T18:36:45+00:00",
+      "recientes": 1
     },
     "openai": {
       "ok": true,
-      "piezas": 1481,
+      "piezas": 1487,
       "fuente": "OpenAI",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-18T11:30:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-21T14:00:00+00:00",
+      "recientes": 1
     },
     "nasa": {
       "ok": true,
@@ -616,8 +622,8 @@
       "fuente": "NASA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-21T05:05:00+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-22T05:05:00+00:00",
+      "recientes": 10
     },
     "cisa": {
       "ok": true,
@@ -639,11 +645,11 @@
     },
     "fao": {
       "ok": true,
-      "piezas": 15,
+      "piezas": 16,
       "fuente": "FAO",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-15T12:00:00+00:00",
+      "ultima_publicacion": "2026-12-21T12:00:00+00:00",
       "recientes": 0
     },
     "wto": {
@@ -652,8 +658,8 @@
       "fuente": "OMC",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-17T00:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-22T00:00:00+00:00",
+      "recientes": 1
     },
     "un": {
       "ok": true,
@@ -661,7 +667,7 @@
       "fuente": "ONU",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-18T12:00:00+00:00",
+      "ultima_publicacion": "2026-12-21T12:00:00+00:00",
       "recientes": 0
     },
     "fed": {
@@ -670,8 +676,8 @@
       "fuente": "Reserva Federal",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-17T20:30:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-21T21:00:00+00:00",
+      "recientes": 1
     },
     "ecb": {
       "ok": true,
@@ -680,7 +686,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-21T11:00:00+00:00",
-      "recientes": 3
+      "recientes": 0
     },
     "imf": {
       "ok": false,
@@ -734,7 +740,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-21T12:00:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "consilium": {
       "ok": true,
@@ -751,8 +757,8 @@
       "fuente": "Google",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-18T16:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-21T17:00:00+00:00",
+      "recientes": 2
     },
     "microsoft": {
       "ok": true,
@@ -769,8 +775,8 @@
       "fuente": "Meta",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-18T20:00:47+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-21T20:20:58+00:00",
+      "recientes": 1
     },
     "apple": {
       "ok": true,
@@ -796,8 +802,8 @@
       "fuente": "Agencia Espacial Europea",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-19T23:15:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-22T09:59:14+00:00",
+      "recientes": 5
     },
     "noaa-ncei": {
       "ok": true,
@@ -814,7 +820,7 @@
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-21T12:23:22+00:00",
+      "ultima_publicacion": "2026-12-22T12:10:13+00:00",
       "recientes": 0
     },
     "nasa-releases": {
@@ -823,8 +829,8 @@
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-21T05:05:00+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-22T05:05:00+00:00",
+      "recientes": 10
     },
     "usda": {
       "ok": true,
@@ -841,7 +847,7 @@
       "fuente": "Comisión Europea · Comercio",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-17T23:00:00+00:00",
+      "ultima_publicacion": "2026-12-20T23:00:00+00:00",
       "recientes": 0
     },
     "bis": {
@@ -859,16 +865,16 @@
       "fuente": "Banco de Inglaterra",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-18T10:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-22T09:10:00+00:00",
+      "recientes": 2
     },
     "boj": {
       "ok": true,
-      "piezas": 44,
+      "piezas": 45,
       "fuente": "Banco de Japón",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-21T02:00:00+00:00",
+      "ultima_publicacion": "2026-12-22T08:00:00+00:00",
       "recientes": 0
     },
     "census": {
@@ -877,17 +883,17 @@
       "fuente": "Oficina del Censo de EE. UU.",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-17T15:17:59+00:00",
+      "ultima_publicacion": "2026-12-17T15:18:00+00:00",
       "recientes": 0
     },
     "bbc-world": {
       "ok": true,
-      "piezas": 29,
+      "piezas": 27,
       "fuente": "BBC News",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T12:15:31+00:00",
-      "recientes": 23
+      "ultima_publicacion": "2026-12-22T11:42:30+00:00",
+      "recientes": 20
     },
     "bbc-mundo": {
       "ok": true,
@@ -895,26 +901,26 @@
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T11:15:53+00:00",
-      "recientes": 4
+      "ultima_publicacion": "2026-12-22T11:44:45+00:00",
+      "recientes": 12
     },
     "cnn": {
       "ok": true,
-      "piezas": 91,
+      "piezas": 123,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T11:30:21.838000+00:00",
-      "recientes": 46
+      "ultima_publicacion": "2026-12-22T12:00:21.444000+00:00",
+      "recientes": 57
     },
     "dw-es": {
       "ok": true,
-      "piezas": 12,
+      "piezas": 14,
       "fuente": "Deutsche Welle",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T10:54:00+00:00",
-      "recientes": 11
+      "ultima_publicacion": "2026-12-22T10:18:00+00:00",
+      "recientes": 13
     },
     "france24": {
       "ok": true,
@@ -922,8 +928,8 @@
       "fuente": "France 24",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T02:49:44+00:00",
-      "recientes": 23
+      "ultima_publicacion": "2026-12-22T01:18:30+00:00",
+      "recientes": 24
     },
     "guardian": {
       "ok": true,
@@ -931,17 +937,17 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T12:11:49+00:00",
-      "recientes": 31
+      "ultima_publicacion": "2026-12-22T12:00:04+00:00",
+      "recientes": 28
     },
     "aljazeera": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 25,
       "fuente": "Al Jazeera",
       "tipo": "medio",
-      "error": "HTTP Error 403: Forbidden",
-      "ultima_publicacion": null,
-      "recientes": 0
+      "error": "",
+      "ultima_publicacion": "2026-12-22T11:45:55+00:00",
+      "recientes": 25
     },
     "elpais": {
       "ok": true,
@@ -949,8 +955,8 @@
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T11:49:30+00:00",
-      "recientes": 10
+      "ultima_publicacion": "2026-12-22T11:39:23+00:00",
+      "recientes": 11
     },
     "cnbc": {
       "ok": true,
@@ -958,8 +964,8 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T10:55:35+00:00",
-      "recientes": 21
+      "ultima_publicacion": "2026-12-22T12:00:01+00:00",
+      "recientes": 29
     },
     "reuters": {
       "ok": false,
@@ -985,8 +991,8 @@
       "fuente": "RTVE · Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T12:57:02+00:00",
-      "recientes": 2
+      "ultima_publicacion": "2026-12-21T22:06:25+00:00",
+      "recientes": 8
     },
     "efe": {
       "ok": false,
@@ -1003,7 +1009,7 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T12:15:00+00:00",
+      "ultima_publicacion": "2026-12-22T12:10:00+00:00",
       "recientes": 10
     },
     "guardian-environment": {
@@ -1012,8 +1018,8 @@
       "fuente": "The Guardian · Medio ambiente",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T12:00:35+00:00",
-      "recientes": 5
+      "ultima_publicacion": "2026-12-22T12:00:04+00:00",
+      "recientes": 8
     },
     "bbc-tech": {
       "ok": true,
@@ -1021,17 +1027,17 @@
       "fuente": "BBC · Tecnología",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T11:21:05+00:00",
-      "recientes": 2
+      "ultima_publicacion": "2026-12-22T11:56:42+00:00",
+      "recientes": 5
     },
     "bbc-business": {
       "ok": true,
-      "piezas": 49,
+      "piezas": 50,
       "fuente": "BBC · Economía",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-21T11:21:05+00:00",
-      "recientes": 8
+      "ultima_publicacion": "2026-12-22T11:56:42+00:00",
+      "recientes": 11
     }
   }
 }
