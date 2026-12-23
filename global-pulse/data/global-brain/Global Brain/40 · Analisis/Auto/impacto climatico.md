@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-22
-nodos: 29
+actualizado: 2026-12-23
+nodos: 30
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-22. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-23. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el fenómeno climático El Niño ha tenido un impacto creciente y devastador, especialmente en América Latina y partes de África, causando inundaciones, muertes, emergencias sanitarias y desplazamientos masivos. Paralelamente, el calentamiento global ha provocado olas de calor extremas y niveles peligrosos de contaminantes, afectando ecosistemas marinos y generando conflictos por recursos como el agua en regiones vulnerables. La respuesta social incluye demandas legales contra empresas y programas gubernamentales para mitigar estos impactos.
+Durante el periodo, el impacto climático muestra un agravamiento global con eventos extremos vinculados al fenómeno de El Niño, como inundaciones mortales en Sudamérica y sequías severas en Centroamérica y Moldavia. Además, continúan los eventos de calor extremo y contaminación química post-incendios, mientras regiones como California y Australia enfrentan olas de calor, mareas altas y riesgos de invasión biológica, reflejando una tendencia hacia eventos climáticos más intensos y frecuentes. La respuesta humana incluye declaraciones de emergencia y demandas legales, evidenciando mayor preocupación y acción ante la crisis climática.
 
 ## Trend summary (EN)
-During the period, the El Niño climate phenomenon has had an increasing and devastating impact, especially in Latin America and parts of Africa, causing floods, deaths, health emergencies, and mass displacements. Simultaneously, global warming has triggered extreme heatwaves and dangerous pollutant levels, affecting marine ecosystems and generating resource conflicts such as water access in vulnerable regions. Social responses include legal actions against companies and government programs to mitigate these impacts.
+Over the period, climate impact has intensified globally with extreme events linked to the El Niño phenomenon, such as deadly floods in South America and severe droughts in Central America and Moldova. Additionally, extreme heat waves and chemical pollution post-wildfires persist, while regions like California and Australia face heat waves, high tides, and biological invasion risks, reflecting a trend towards more intense and frequent climate events. Human responses include emergency declarations and legal actions, showing increased concern and action regarding the climate crisis.
 
 > [!note] Estado actual
-> El impacto más reciente destaca la lucha por el acceso al agua en Moldavia, evidenciando desigualdades y una infraestructura insuficiente frente a las sequías, con un programa en marcha hasta 2030.
+> California y la bahía de San Francisco se preparan para mareas extremadamente altas y posibles inundaciones costeras agravadas por olas de frío y lluvias récord.
 
-## Nodos recientes (29 en la ventana)
+## Nodos recientes (30 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-23 | 75 | K1 | California y la bahía de San Francisco enfrentan mareas 'reales' |
 | 2026-12-22 | 60 | K1 | Lucha por el acceso al agua en Moldavia |
 | 2026-12-20 | 90 | K1 | El Niño deja casi un centenar de muertos y miles de damnificados |
 | 2026-12-19 | 50 | K2 | RWE ante la Justicia: ¿quién paga por el deshielo de los Andes? |
@@ -35,6 +36,5 @@ During the period, the El Niño climate phenomenon has had an increasing and dev
 | 2026-12-13 | 75 | K1 | Olas de calor en Australia con advertencias de condiciones pelig |
 | 2026-12-12 | 80 | K1 | El Niño récord de 2026 provoca hambre en Centroamérica |
 | 2026-12-12 | 70 | K1 | Avisos de ola de calor en toda Australia a medida que se intensi |
-| 2026-12-11 | 75 | K1 | Ciclón azota Maldivas tras provocar inundaciones en Sri Lanka |
 
 [[Global Brain — Inicio|← Inicio]]
