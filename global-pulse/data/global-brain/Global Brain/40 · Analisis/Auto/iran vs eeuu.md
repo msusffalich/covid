@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-12-23
-nodos: 12
+actualizado: 2026-12-24
+nodos: 11
 origen: global-pulse
 ---
 # Tendencia automatica — Iran vs. EE.UU.
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-23. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-24. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, el conflicto entre Irán y Estados Unidos ha escalado marcadamente con ataques directos iraníes a infraestructuras militares y petroleras en regiones estratégicas como Kuwait y el Estrecho de Ormuz. La situación se agrava debido a las sanciones europeas dirigidas a Irán y el impacto económico interno que enfrenta el país, mientras que Estados Unidos experimenta costos económicos debido a la guerra. Aunque hubo esperanzas temporales de desescalada reflejadas en la caída del precio del petróleo, las acciones militares y ataques cibernéticos recientes apuntan a una intensificación del enfrentamiento.
+Durante el periodo observado, el conflicto entre Irán y Estados Unidos ha escalado con ataques directos de Irán contra instalaciones militares y petroleras estratégicas, incluyendo un incidente reciente en Kuwait y el Estrecho de Ormuz. Paralelamente, la economía iraní enfrenta severas dificultades, con una notable contracción y crisis energética que afecta la vida cotidiana, mientras que la comunidad internacional responde con sanciones. Aunque hubo indicios temporales de desescalada que impactaron el mercado del petróleo, la tensión se mantiene alta con incidentes militares y repercusiones en EE.UU., que incluye costos económicos para las familias estadounidenses.
 
 ## Trend summary (EN)
-In recent weeks, the conflict between Iran and the United States has notably escalated with direct Iranian attacks on military and oil infrastructure in strategic regions such as Kuwait and the Strait of Hormuz. The situation worsens due to European sanctions targeting Iran and the internal economic impact on the country, while the US experiences economic costs from the war. Although there were temporary hopes for de-escalation reflected in falling oil prices, recent military and cyber attacks suggest a intensification of the confrontation.
+During the observed period, the conflict between Iran and the United States escalated with Iran launching direct attacks on strategic military and oil facilities, including recent incidents in Kuwait and the Strait of Hormuz. Meanwhile, Iran's economy suffers severe difficulties, with significant contraction and an energy crisis impacting daily life, while the international community responds with sanctions. Although there were temporary signs of de-escalation affecting the oil market, tensions remain high with military incidents and repercussions in the U.S., including economic costs to American families.
 
 > [!note] Estado actual
-> Irán atacó una base militar en Kuwait, evidenciando una nueva escalada en el conflicto con Estados Unidos.
+> Recientemente, Irán atacó una base militar en Kuwait, evidenciando una continuidad en las acciones hostiles en la región.
 
-## Nodos recientes (12 en la ventana)
+## Nodos recientes (11 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-22 | 70 | K2 | Irán ataca base militar en Kuwait |
@@ -35,6 +35,5 @@ In recent weeks, the conflict between Iran and the United States has notably esc
 | 2026-12-11 | 65 | K1 | Caída del precio del petróleo ante esperanza de desescalada del  |
 | 2026-12-07 | 75 | K1 | Incidente de fuego amigo derriba un jet de combate en Hormuz |
 | 2026-12-03 | 80 | K2 | Chips de Nvidia usados para entrenar IA de satélite iraní que at |
-| 2026-12-01 | 75 | K1 | Fuerzas gubernamentales yemeníes atacan territorio controlado po |
 
 [[Global Brain — Inicio|← Inicio]]

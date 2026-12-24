@@ -2,28 +2,33 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-23
-nodos: 30
+actualizado: 2026-12-24
+nodos: 32
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-23. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-24. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el impacto climático muestra un agravamiento global con eventos extremos vinculados al fenómeno de El Niño, como inundaciones mortales en Sudamérica y sequías severas en Centroamérica y Moldavia. Además, continúan los eventos de calor extremo y contaminación química post-incendios, mientras regiones como California y Australia enfrentan olas de calor, mareas altas y riesgos de invasión biológica, reflejando una tendencia hacia eventos climáticos más intensos y frecuentes. La respuesta humana incluye declaraciones de emergencia y demandas legales, evidenciando mayor preocupación y acción ante la crisis climática.
+Durante el período, el fenómeno climático El Niño ha intensificado su impacto en América Latina, provocando graves inundaciones que han causado numerosas muertes y desplazamientos, especialmente en Ecuador, Paraguay, Bolivia y Perú. A nivel global, observamos también tensiones entre desarrollo energético y cambio climático, así como problemas crecientes de acceso al agua y riesgos de desastres relacionados con variaciones climáticas extremas en diferentes regiones, como California y Nepal. La atención se ha centrado en las medidas de emergencia y alivio que los gobiernos están implementando para mitigar estos efectos.
 
 ## Trend summary (EN)
-Over the period, climate impact has intensified globally with extreme events linked to the El Niño phenomenon, such as deadly floods in South America and severe droughts in Central America and Moldova. Additionally, extreme heat waves and chemical pollution post-wildfires persist, while regions like California and Australia face heat waves, high tides, and biological invasion risks, reflecting a trend towards more intense and frequent climate events. Human responses include emergency declarations and legal actions, showing increased concern and action regarding the climate crisis.
+Throughout the period, the El Niño climate phenomenon has intensified its impact in Latin America, causing severe floods leading to numerous deaths and displacements, particularly in Ecuador, Paraguay, Bolivia, and Peru. Globally, there are emerging tensions between energy development and climate change, alongside increasing issues of water access and disaster risks related to extreme climate variations in regions like California and Nepal. Attention has focused on emergency measures and relief efforts that governments are implementing to mitigate these effects.
 
 > [!note] Estado actual
-> California y la bahía de San Francisco se preparan para mareas extremadamente altas y posibles inundaciones costeras agravadas por olas de frío y lluvias récord.
+> El fenómeno El Niño continúa causando emergencias en América Latina, con Ecuador y Paraguay declarando estados de emergencia debido a graves inundaciones y impactos asociados.
 
-## Nodos recientes (30 en la ventana)
+## Nodos recientes (32 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-24 | 85 | K1 | El Niño golpea América Latina: graves inundaciones en Paraguay y |
+| 2026-12-24 | 70 | K1 | Paraguay declara 'catástrofe climática' por El Niño |
+| 2026-12-24 | 65 | K1 | Aumenta la cifra de muertos por inundaciones en Nepal a 4,568 |
+| 2026-12-24 | 60 | K1 | El polémico campo petrolero Rosebank en Gran Bretaña destaca la  |
+| 2026-12-24 | 60 | K1 | Millones en California se preparan para mareas altas y inundacio |
 | 2026-12-23 | 75 | K1 | California y la bahía de San Francisco enfrentan mareas 'reales' |
 | 2026-12-22 | 60 | K1 | Lucha por el acceso al agua en Moldavia |
 | 2026-12-20 | 90 | K1 | El Niño deja casi un centenar de muertos y miles de damnificados |
@@ -31,10 +36,5 @@ Over the period, climate impact has intensified globally with extreme events lin
 | 2026-12-17 | 60 | K1 | Altos niveles de ‘químicos para siempre’ encontrados tras incend |
 | 2026-12-16 | 85 | K1 | Ecuador declara emergencia por lluvias, dengue y daños por El Ni |
 | 2026-12-16 | 60 | K1 | Calamar gigante podría invadir aguas de California por calentami |
-| 2026-12-14 | 70 | K1 | El Niño amenaza a más de dos millones de niños en Burundi |
-| 2026-12-14 | 65 | K1 | Calor récord en aguas costeras de California |
-| 2026-12-13 | 75 | K1 | Olas de calor en Australia con advertencias de condiciones pelig |
-| 2026-12-12 | 80 | K1 | El Niño récord de 2026 provoca hambre en Centroamérica |
-| 2026-12-12 | 70 | K1 | Avisos de ola de calor en toda Australia a medida que se intensi |
 
 [[Global Brain — Inicio|← Inicio]]

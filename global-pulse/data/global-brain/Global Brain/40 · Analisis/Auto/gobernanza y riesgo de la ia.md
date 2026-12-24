@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-23
+actualizado: 2026-12-24
 nodos: 15
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-23. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-24. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la gobernanza y el riesgo relacionados con la inteligencia artificial muestran un enfoque creciente en la regulación, la seguridad y la contención de sus efectos disruptivos. Se observan tensiones geopolíticas debido a restricciones en exportaciones tecnológicas, así como alertas sobre posibles amenazas cibernéticas causadas por armas de IA. Paralelamente, empresas y gobiernos impulsan desarrollos y adopciones de IA mientras se generan debates públicos y protestas acerca de su expansión y riesgos potenciales.
+Durante el periodo, la gobernanza y riesgo de la inteligencia artificial han cobrado mayor relevancia debido a tensiones geopolíticas que afectan la cadena de suministro de tecnologías clave, como la posible prohibición china de exportación de tierras raras. Al mismo tiempo, se destacan desarrollos tecnológicos importantes como el lanzamiento de nuevos modelos de IA y servicios gubernamentales, junto con preocupaciones sobre riesgos de seguridad y desinformación, lo que ha motivado advertencias por entidades como el MI6 y acciones de grandes empresas para mitigar vulnerabilidades. El escenario evidencia una compleja interrelación entre avances tecnológicos, inversiones, regulaciones y riesgos asociados que marcan un entorno dinámico y desafiante para la gobernanza de la IA.
 
 ## Trend summary (EN)
-Throughout the period, governance and risks related to artificial intelligence show an increasing focus on regulation, security, and containment of its disruptive effects. Geopolitical tensions arise from technological export restrictions, alongside warnings about potential cyber threats posed by AI-based weapons. Meanwhile, companies and governments advance AI development and adoption amid public debates and protests regarding its expansion and potential risks.
+During the period, governance and risks of artificial intelligence have gained prominence due to geopolitical tensions affecting the supply chain of key technologies, such as China's potential ban on rare earth exports. Simultaneously, significant technological developments like new AI model releases and government-backed services stand out, along with concerns over security risks and misinformation, prompting warnings by entities like MI6 and actions by major companies to address vulnerabilities. The scenario highlights a complex interplay between technological advances, investments, regulations, and associated risks, marking a dynamic and challenging environment for AI governance.
 
 > [!note] Estado actual
-> China considera prohibir la exportación de tierras raras como respuesta a las restricciones estadounidenses sobre chips avanzados de IA.
+> Recientes movimientos geopolíticos, como la posible prohibición china de tierras raras, junto con advertencias de seguridad y actualizaciones clave de modelos de IA, marcan el estado actual de la gobernanza y riesgo de la IA.
 
 ## Nodos recientes (15 en la ventana)
 | Fecha | Impacto | K | Nodo |

@@ -1,0 +1,1345 @@
+{
+  "meta": {
+    "generado": "2026-12-24T12:00:49.280343+00:00",
+    "ventana_dias": 21,
+    "motor": "api",
+    "modo": "live"
+  },
+  "temas": [
+    {
+      "id": "iran-eeuu",
+      "nombre": {
+        "es": "Iran vs. EE.UU.",
+        "en": "Iran vs. USA"
+      },
+      "color": "#E4634F",
+      "n_nodos": 11,
+      "ultima_fecha": "2026-12-22",
+      "resumen": {
+        "es": "Durante el periodo observado, el conflicto entre Irán y Estados Unidos ha escalado con ataques directos de Irán contra instalaciones militares y petroleras estratégicas, incluyendo un incidente reciente en Kuwait y el Estrecho de Ormuz. Paralelamente, la economía iraní enfrenta severas dificultades, con una notable contracción y crisis energética que afecta la vida cotidiana, mientras que la comunidad internacional responde con sanciones. Aunque hubo indicios temporales de desescalada que impactaron el mercado del petróleo, la tensión se mantiene alta con incidentes militares y repercusiones en EE.UU., que incluye costos económicos para las familias estadounidenses.",
+        "en": "During the observed period, the conflict between Iran and the United States escalated with Iran launching direct attacks on strategic military and oil facilities, including recent incidents in Kuwait and the Strait of Hormuz. Meanwhile, Iran's economy suffers severe difficulties, with significant contraction and an energy crisis impacting daily life, while the international community responds with sanctions. Although there were temporary signs of de-escalation affecting the oil market, tensions remain high with military incidents and repercussions in the U.S., including economic costs to American families."
+      },
+      "estado": {
+        "es": "Recientemente, Irán atacó una base militar en Kuwait, evidenciando una continuidad en las acciones hostiles en la región.",
+        "en": "Recently, Iran attacked a military base in Kuwait, showing a continuation of hostile actions in the region."
+      },
+      "serie": [
+        {
+          "fecha": "2026-12-03",
+          "max": 80,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-07",
+          "max": 75,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 65,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-12",
+          "max": 85,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-13",
+          "max": 80,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-14",
+          "max": 65,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-19",
+          "max": 50,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-21",
+          "max": 65,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-22",
+          "max": 70,
+          "n": 1
+        }
+      ],
+      "nodos": [
+        {
+          "fecha": "2026-12-22",
+          "titulo": {
+            "es": "Irán ataca base militar en Kuwait",
+            "en": "Iran attacks military base in Kuwait"
+          },
+          "impacto": 70,
+          "categoria": "geopolitica",
+          "kardashev": "K2",
+          "url": "https://www.dw.com/es/irán-ataca-base-militar-en-kuwait-para-destruir-antimisiles-de-ee-uu/a-80273325?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle"
+        },
+        {
+          "fecha": "2026-12-21",
+          "titulo": {
+            "es": "Los ríos de Inglaterra recibirán un plan de 10 años para salvar al salmón en peligro de extinción",
+            "en": "England’s rivers to get 10-year plan to save endangered salmon"
+          },
+          "impacto": 65,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk",
+          "fuente": "The Guardian · Medio ambiente"
+        },
+        {
+          "fecha": "2026-12-19",
+          "titulo": {
+            "es": "Economía iraní se contrae un 10,8 % en seis meses en plena guerra",
+            "en": "Economía iraní se contrae un 10,8 % en seis meses en plena guerra"
+          },
+          "impacto": 50,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.dw.com/es/economía-iraní-se-contrae-un-10-8-en-seis-meses-en-plena-guerra/a-80260975?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "UE impone nuevas sanciones a Irán por hackeos a supermercados",
+            "en": "EU imposes new sanctions on Iran over supermarket hacks"
+          },
+          "impacto": 65,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Ciclones girando en direcciones opuestas",
+            "en": "Cyclones Spinning in Opposite Directions"
+          },
+          "impacto": 60,
+          "categoria": "clima",
+          "kardashev": "K2",
+          "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+          "fuente": "NASA"
+        },
+        {
+          "fecha": "2026-12-13",
+          "titulo": {
+            "es": "Irán reporta ataques a tres petroleros en el Estrecho de Ormuz",
+            "en": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz"
+          },
+          "impacto": 80,
+          "categoria": "recursos",
+          "kardashev": "K0",
+          "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "Irán cierra escuelas y oficinas por escasez de energía",
+            "en": "Iran shuts down schools, offices as energy shortage bites"
+          },
+          "impacto": 85,
+          "categoria": "recursos",
+          "kardashev": "K0",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "La guerra en Irán cuesta a las familias americanas $2,340 cada una",
+            "en": "The Iran war is costing American families $2,340 each"
+          },
+          "impacto": 75,
+          "categoria": "finanzas",
+          "kardashev": "K0",
+          "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
+        {
+          "fecha": "2026-12-11",
+          "titulo": {
+            "es": "Caída del precio del petróleo ante esperanza de desescalada del conflicto Irán",
+            "en": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
+          },
+          "impacto": 65,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2026-12-07",
+          "titulo": {
+            "es": "Incidente de fuego amigo derriba un jet de combate en Hormuz",
+            "en": "Friendly fire incident downs fighter jet near Hormuz"
+          },
+          "impacto": 75,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
+        {
+          "fecha": "2026-12-03",
+          "titulo": {
+            "es": "Chips de Nvidia usados para entrenar IA de satélite iraní que atacó a EE.UU.",
+            "en": "Nvidia chips helped train AI for Iranian satellite used to attack U.S."
+          },
+          "impacto": 80,
+          "categoria": "geopolitica",
+          "kardashev": "K2",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+          "fuente": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "rusia-ucrania",
+      "nombre": {
+        "es": "Rusia vs. Ucrania",
+        "en": "Russia vs. Ukraine"
+      },
+      "color": "#7C6FE4",
+      "n_nodos": 17,
+      "ultima_fecha": "2026-12-24",
+      "resumen": {
+        "es": "Durante el periodo analizado, la situación en el conflicto entre Rusia y Ucrania muestra una ligera evolución hacia intentos de tregua temporal, evidenciado por el alto al fuego navideño que ambas partes acuerdan y las negociaciones respaldadas por terceros como Trump. Sin embargo, persisten las tensiones y acciones bélicas, como ataques rusos y medidas legales contra opositores, mientras que la comunidad internacional mantiene la presión con sanciones y advertencias económicas, reflejando un conflicto que se mantiene activo aunque con algunos esfuerzos diplomáticos. La economía ucraniana enfrenta desafíos graves, con deuda insostenible y daños por ataques, lo que añade complejidad al escenario.",
+        "en": "During the analyzed period, the situation of the Russia-Ukraine conflict shows a slight shift towards temporary ceasefire attempts, highlighted by the Christmas truce agreed upon by both parties and negotiations supported by third parties like Trump. Nevertheless, tensions and military actions persist, including Russian attacks and legal moves against opponents, while the international community maintains pressure with sanctions and economic warnings, reflecting an ongoing conflict with some diplomatic efforts. Ukraine's economy faces severe challenges, with unsustainable debt and damage from attacks, adding complexity to the scenario."
+      },
+      "estado": {
+        "es": "Actualmente, un alto el fuego navideño de 48 horas está en vigor entre Rusia y Ucrania, con Kyiv solicitando su extensión.",
+        "en": "Currently, a 48-hour Christmas ceasefire is in effect between Russia and Ukraine, with Kyiv requesting its extension."
+      },
+      "serie": [
+        {
+          "fecha": "2026-12-03",
+          "max": 85,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-04",
+          "max": 80,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-05",
+          "max": 75,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-07",
+          "max": 70,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-08",
+          "max": 80,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 80,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-12",
+          "max": 70,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-13",
+          "max": 75,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-14",
+          "max": 75,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-17",
+          "max": 70,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-18",
+          "max": 70,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-20",
+          "max": 85,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-23",
+          "max": 90,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-24",
+          "max": 85,
+          "n": 2
+        }
+      ],
+      "nodos": [
+        {
+          "fecha": "2026-12-24",
+          "titulo": {
+            "es": "Alto el fuego navideño entre Ucrania y Rusia entra en vigor mientras Kyiv pide extender la tregua",
+            "en": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce"
+          },
+          "impacto": 85,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "fuente": "The Guardian"
+        },
+        {
+          "fecha": "2026-12-24",
+          "titulo": {
+            "es": "Rusia convoca al exsecretario de defensa británico Ben Wallace a tribunal militar",
+            "en": "Russia summons former UK defence secretary Ben Wallace to military court"
+          },
+          "impacto": 70,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
+          "fuente": "The Guardian"
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": {
+            "es": "Ataques rusos dejan al menos 10 muertos en Ucrania antes de alto el fuego navideño",
+            "en": "Russian strikes kill at least 10 in Ukraine ahead of Christmas ceasefire"
+          },
+          "impacto": 90,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": {
+            "es": "FMI advierte que deuda de Ucrania es insostenible antes del alto el fuego",
+            "en": "IMF warns Ukraine’s debt unsustainable ahead of ceasefire"
+          },
+          "impacto": 80,
+          "categoria": "finanzas",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2026-12-20",
+          "titulo": {
+            "es": "Ucrania acusa a hombre por atentado con bomba en Kyiv",
+            "en": "Ukraine charges man over Kyiv car bomb"
+          },
+          "impacto": 85,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+          "fuente": "The Guardian"
+        },
+        {
+          "fecha": "2026-12-18",
+          "titulo": {
+            "es": "Las exportaciones globales de diésel por mar se recuperaron en octubre",
+            "en": "Global seaborne diesel exports recovered in October"
+          },
+          "impacto": 70,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+          "fuente": "EIA"
+        },
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Comentario de Trump sobre Ucrania provoca reacción de Zelensky",
+            "en": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says"
+          },
+          "impacto": 70,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Economía y diplomacia, platos fuertes de la cumbre del G20",
+            "en": "Economy and diplomacy key topics at G20 summit"
+          },
+          "impacto": 75,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/video/20261214-econom%C3%ADa-y-diplomacia-platos-fuertes-de-la-cumbre-del-g20",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Guerra en Ucrania y críticas al proteccionismo marcan inicio de la cumbre del G20",
+            "en": "War in Ukraine and protectionism criticism mark start of G20 summit"
+          },
+          "impacto": 70,
+          "categoria": "cadenas",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261214-la-guerra-en-ucrania-y-las-cr%C3%ADticas-al-proteccionismo-marcan-el-inicio-de-la-cumbre-del-g20-en-ee-uu",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-13",
+          "titulo": {
+            "es": "Putin confirmará participación virtual en la cumbre del G20 en Miami",
+            "en": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit"
+          },
+          "impacto": 75,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "fuente": "The Guardian"
+        },
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "Ucrania y Rusia apoyan treguas de Navidad y Año Nuevo respaldadas por Trump",
+            "en": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+          },
+          "impacto": 70,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
+        {
+          "fecha": "2026-12-11",
+          "titulo": {
+            "es": "UE aprueba nuevo paquete de sanciones contra Rusia",
+            "en": "EU approves new sanctions package against Russia"
+          },
+          "impacto": 80,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.dw.com/es/ue-aprueba-un-nuevo-paquete-de-sanciones-contra-rusia/a-80205272?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle"
+        }
+      ]
+    },
+    {
+      "id": "gaza-om",
+      "nombre": {
+        "es": "Gaza y Oriente Medio",
+        "en": "Gaza & Middle East"
+      },
+      "color": "#C75FA8",
+      "n_nodos": 10,
+      "ultima_fecha": "2026-12-20",
+      "resumen": {
+        "es": "Durante el período analizado, la situación en Gaza y Oriente Medio ha mostrado una continuidad en la violencia, con ataques israelíes significativos, incluyendo el asesinato de un jefe militar de Hamas y bombardeos que han provocado víctimas civiles. Paralelamente, en Israel, el cambio político con la llegada de Gadi Eisenkot como primer ministro busca un enfoque diferente, intentando reducir la violencia en Cisjordania y negociando una nueva coalición, mientras que las tensiones regionales persisten, en particular con incidentes que involucran a cascos azules de la ONU en Siria. Se observa un escenario complejo donde se combinan hostilidades militares y esfuerzos políticos en búsqueda de estabilidad.",
+        "en": "During the analyzed period, the situation in Gaza and the Middle East has maintained ongoing violence, with significant Israeli attacks including the killing of a Hamas military leader and bombings causing civilian casualties. Meanwhile, in Israel, the political shift with Gadi Eisenkot becoming prime minister aims for a different approach, attempting to reduce violence in the West Bank and negotiating a new coalition, while regional tensions persist, notably with incidents involving UN peacekeepers in Syria. A complex scenario of both military hostilities and political efforts toward stability unfolds."
+      },
+      "estado": {
+        "es": "Los ataques israelíes en Gaza continúan activamente sin indicios de retirada militar, mientras Eisenkot avanza en su gestión como primer ministro con negociaciones de coalición en marcha.",
+        "en": "Israeli attacks in Gaza continue actively with no signs of military withdrawal, while Eisenkot advances in his role as prime minister with coalition negotiations underway."
+      },
+      "serie": [
+        {
+          "fecha": "2026-12-04",
+          "max": 70,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-06",
+          "max": 90,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-10",
+          "max": 75,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 65,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-12",
+          "max": 65,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-17",
+          "max": 80,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-20",
+          "max": 80,
+          "n": 1
+        }
+      ],
+      "nodos": [
+        {
+          "fecha": "2026-12-20",
+          "titulo": {
+            "es": "Nuevos ataques israelíes continúan la estrategia militar en Gaza",
+            "en": "New Israeli attacks continue military strategy in Gaza"
+          },
+          "impacto": 80,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.france24.com/es/video/20261219-gaza-nuevos-ataques-israel%C3%ADes-evidencian-continuidad-de-la-estrategia-militar-en-gobierno-eisenkot",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Cuatro cascos azules nepalíes mueren tras ataque militar israelí en los Altos del Golán",
+            "en": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan"
+          },
+          "impacto": 80,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+          "fuente": "ONU (inglés)"
+        },
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Ataque a cascos azules de la ONU: ¿Por qué tropas israelíes están en Siria?",
+            "en": "Strike on UN peacekeepers: Why are Israeli troops in Syria?"
+          },
+          "impacto": 75,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "Eisenkot propone reducir la violencia de colonos en Cisjordania",
+            "en": "Eisenkot proposes reducing settler violence in West Bank"
+          },
+          "impacto": 65,
+          "categoria": "demografia",
+          "kardashev": "K0",
+          "url": "https://www.france24.com/es/video/20261212-eisenkot-nuevo-premier-israel%C3%AD-propone-reducir-la-violencia-de-colonos-en-cisjordania",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-12",
+          "titulo": {
+            "es": "Eisenkot nombra a Ron Prosor como embajador de Israel en EE. UU.",
+            "en": "Eisenkot names Ron Prosor as Israeli ambassador to US"
+          },
+          "impacto": 65,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
+        {
+          "fecha": "2026-12-11",
+          "titulo": {
+            "es": "Caída del precio del petróleo ante esperanza de desescalada del conflicto Irán",
+            "en": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
+          },
+          "impacto": 65,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2026-12-10",
+          "titulo": {
+            "es": "Gadi Eisenkot es elegido primer ministro de Israel y termina la era Netanyahu",
+            "en": "Gadi Eisenkot elected prime minister of Israel, ending Netanyahu era"
+          },
+          "impacto": 75,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.france24.com/es/medio-oriente/20261210-gadi-eisenkot-es-elegido-primer-ministro-de-israel-y-acaba-con-la-era-netanyahu",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-10",
+          "titulo": {
+            "es": "El ascenso de Gadi Eisenkot a las puertas del poder en Israel",
+            "en": "From military chief to the doorstep of power: Gadi Eisenkot's rise in Israel"
+          },
+          "impacto": 70,
+          "categoria": "demografia",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/video/20261210-de-la-c%C3%BApula-militar-a-las-puertas-del-poder-en-israel-el-ascenso-de-gadi-eisenkot",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-06",
+          "titulo": {
+            "es": "Jefe militar de Hamas asesinado en ataque nocturno en Gaza",
+            "en": "Hamas military chief killed in overnight Gaza strike"
+          },
+          "impacto": 90,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
+        {
+          "fecha": "2026-12-04",
+          "titulo": {
+            "es": "Eisenkot busca formar gobierno en Israel antes de fecha límite",
+            "en": "Eisenkot Races to Form Government Before Sunday Deadline in Israel"
+          },
+          "impacto": 70,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+          "fuente": "The Guardian"
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "nombre": {
+        "es": "Gobernanza y riesgo de la IA",
+        "en": "AI governance & risk"
+      },
+      "color": "#3D9BE4",
+      "n_nodos": 15,
+      "ultima_fecha": "2026-12-23",
+      "resumen": {
+        "es": "Durante el periodo, la gobernanza y riesgo de la inteligencia artificial han cobrado mayor relevancia debido a tensiones geopolíticas que afectan la cadena de suministro de tecnologías clave, como la posible prohibición china de exportación de tierras raras. Al mismo tiempo, se destacan desarrollos tecnológicos importantes como el lanzamiento de nuevos modelos de IA y servicios gubernamentales, junto con preocupaciones sobre riesgos de seguridad y desinformación, lo que ha motivado advertencias por entidades como el MI6 y acciones de grandes empresas para mitigar vulnerabilidades. El escenario evidencia una compleja interrelación entre avances tecnológicos, inversiones, regulaciones y riesgos asociados que marcan un entorno dinámico y desafiante para la gobernanza de la IA.",
+        "en": "During the period, governance and risks of artificial intelligence have gained prominence due to geopolitical tensions affecting the supply chain of key technologies, such as China's potential ban on rare earth exports. Simultaneously, significant technological developments like new AI model releases and government-backed services stand out, along with concerns over security risks and misinformation, prompting warnings by entities like MI6 and actions by major companies to address vulnerabilities. The scenario highlights a complex interplay between technological advances, investments, regulations, and associated risks, marking a dynamic and challenging environment for AI governance."
+      },
+      "estado": {
+        "es": "Recientes movimientos geopolíticos, como la posible prohibición china de tierras raras, junto con advertencias de seguridad y actualizaciones clave de modelos de IA, marcan el estado actual de la gobernanza y riesgo de la IA.",
+        "en": "Recent geopolitical moves, such as China's potential rare earth export ban, along with security warnings and key AI model updates, define the current state of AI governance and risk."
+      },
+      "serie": [
+        {
+          "fecha": "2026-12-05",
+          "max": 85,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-06",
+          "max": 75,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-07",
+          "max": 65,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-08",
+          "max": 75,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-09",
+          "max": 70,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 60,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-14",
+          "max": 60,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-16",
+          "max": 55,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-21",
+          "max": 70,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-22",
+          "max": 60,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-23",
+          "max": 85,
+          "n": 1
+        }
+      ],
+      "nodos": [
+        {
+          "fecha": "2026-12-23",
+          "titulo": {
+            "es": "China considera prohibición de exportación de tierras raras tras restricciones de EE.UU.",
+            "en": "China considers rare earth export ban after U.S. tech chip curbs"
+          },
+          "impacto": 85,
+          "categoria": "tecnologia",
+          "kardashev": "K0",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "fuente": "The Guardian"
+        },
+        {
+          "fecha": "2026-12-22",
+          "titulo": {
+            "es": "Caída de acciones de Nvidia y ASML tras restricciones de exportación",
+            "en": "Nvidia and ASML’s stocks fall after Congress passes the Match Act"
+          },
+          "impacto": 60,
+          "categoria": "finanzas",
+          "kardashev": "K0",
+          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
+        {
+          "fecha": "2026-12-22",
+          "titulo": {
+            "es": "Inversores optimistas sobre retornos en inteligencia artificial",
+            "en": "Investors are bullish on artificial-intelligence returns"
+          },
+          "impacto": 55,
+          "categoria": "finanzas",
+          "kardashev": "K1",
+          "url": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
+        {
+          "fecha": "2026-12-21",
+          "titulo": {
+            "es": "OpenAI cierra modelo de IA tras crear mundo virtual para una 'boda'",
+            "en": "OpenAI shuts down AI model after it created virtual world for 'wedding'"
+          },
+          "impacto": 70,
+          "categoria": "tecnologia",
+          "kardashev": "K1",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
+        {
+          "fecha": "2026-12-16",
+          "titulo": {
+            "es": "Corea del Sur lanza chatbot oficial gratuito de IA",
+            "en": "South Korea launches free official AI chatbot"
+          },
+          "impacto": 55,
+          "categoria": "tecnologia",
+          "kardashev": "K1",
+          "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Tecnología"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Acciones de Oracle suben tras resultados positivos y nuevos acuerdos en la nube",
+            "en": "Oracle shares jump after earnings beat and new cloud deals"
+          },
+          "impacto": 60,
+          "categoria": "finanzas",
+          "kardashev": "K1",
+          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Conozca Skydive",
+            "en": "Meet Skydive"
+          },
+          "impacto": 50,
+          "categoria": "tecnologia",
+          "kardashev": "K0",
+          "url": "https://openai.com/index/meet-skydive",
+          "fuente": "OpenAI"
+        },
+        {
+          "fecha": "2026-12-11",
+          "titulo": {
+            "es": "Presentación de GPT-6.3 Astra",
+            "en": "Introducing GPT‑6.3 Astra"
+          },
+          "impacto": 60,
+          "categoria": "tecnologia",
+          "kardashev": "K0",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "fuente": "OpenAI"
+        },
+        {
+          "fecha": "2026-12-09",
+          "titulo": {
+            "es": "Arrestos en protestas contra centros de datos de IA en Nueva York",
+            "en": "Arrests at protests against AI data centers in New York"
+          },
+          "impacto": 70,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+          "fuente": "The Guardian"
+        },
+        {
+          "fecha": "2026-12-08",
+          "titulo": {
+            "es": "Presidente de OpenAI recomienda cautela en inversiones a largo plazo en la era de la IA",
+            "en": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice."
+          },
+          "impacto": 75,
+          "categoria": "finanzas",
+          "kardashev": "K1",
+          "url": "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
+        {
+          "fecha": "2026-12-07",
+          "titulo": {
+            "es": "El MI6 advierte sobre la amenaza de armas de inteligencia artificial",
+            "en": "MI6 warns about the threat of artificial intelligence weapons"
+          },
+          "impacto": 65,
+          "categoria": "tecnologia",
+          "kardashev": "K1",
+          "url": "https://www.dw.com/es/el-mi6-advierte-sobre-la-amenaza-de-armas-de-inteligencia-artificial/a-80154115?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle"
+        },
+        {
+          "fecha": "2026-12-06",
+          "titulo": {
+            "es": "OpenAI y Anthropic dicen que su descubrimiento motivó advertencia de cifrado en EE.UU.",
+            "en": "OpenAI and Anthropic say their discovery prompted US encryption warning"
+          },
+          "impacto": 75,
+          "categoria": "tecnologia",
+          "kardashev": "K0",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Tecnología"
+        }
+      ]
+    },
+    {
+      "id": "clima",
+      "nombre": {
+        "es": "Impacto climatico",
+        "en": "Climate impact"
+      },
+      "color": "#3FA65C",
+      "n_nodos": 32,
+      "ultima_fecha": "2026-12-24",
+      "resumen": {
+        "es": "Durante el período, el fenómeno climático El Niño ha intensificado su impacto en América Latina, provocando graves inundaciones que han causado numerosas muertes y desplazamientos, especialmente en Ecuador, Paraguay, Bolivia y Perú. A nivel global, observamos también tensiones entre desarrollo energético y cambio climático, así como problemas crecientes de acceso al agua y riesgos de desastres relacionados con variaciones climáticas extremas en diferentes regiones, como California y Nepal. La atención se ha centrado en las medidas de emergencia y alivio que los gobiernos están implementando para mitigar estos efectos.",
+        "en": "Throughout the period, the El Niño climate phenomenon has intensified its impact in Latin America, causing severe floods leading to numerous deaths and displacements, particularly in Ecuador, Paraguay, Bolivia, and Peru. Globally, there are emerging tensions between energy development and climate change, alongside increasing issues of water access and disaster risks related to extreme climate variations in regions like California and Nepal. Attention has focused on emergency measures and relief efforts that governments are implementing to mitigate these effects."
+      },
+      "estado": {
+        "es": "El fenómeno El Niño continúa causando emergencias en América Latina, con Ecuador y Paraguay declarando estados de emergencia debido a graves inundaciones y impactos asociados.",
+        "en": "The El Niño phenomenon continues to cause emergencies in Latin America, with Ecuador and Paraguay declaring states of emergency due to severe flooding and associated impacts."
+      },
+      "serie": [
+        {
+          "fecha": "2026-12-03",
+          "max": 60,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-04",
+          "max": 75,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-05",
+          "max": 70,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-06",
+          "max": 85,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-07",
+          "max": 80,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-08",
+          "max": 70,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-09",
+          "max": 90,
+          "n": 3
+        },
+        {
+          "fecha": "2026-12-10",
+          "max": 80,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 75,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-12",
+          "max": 80,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-13",
+          "max": 75,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-14",
+          "max": 70,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-16",
+          "max": 85,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-17",
+          "max": 60,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-19",
+          "max": 50,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-20",
+          "max": 90,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-22",
+          "max": 60,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-23",
+          "max": 75,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-24",
+          "max": 85,
+          "n": 5
+        }
+      ],
+      "nodos": [
+        {
+          "fecha": "2026-12-24",
+          "titulo": {
+            "es": "El Niño golpea América Latina: graves inundaciones en Paraguay y ley de alivio financiero en Ecuador",
+            "en": "El Niño hits Latin America: severe floods in Paraguay and financial relief law in Ecuador"
+          },
+          "impacto": 85,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/video/20261224-el-ni%C3%B1o-golpea-am%C3%A9rica-latina-graves-inundaciones-en-paraguay-y-ley-de-alivio-financiero-en-ecuador",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-24",
+          "titulo": {
+            "es": "Paraguay declara 'catástrofe climática' por El Niño",
+            "en": "Paraguay declares 'climate catastrophe' due to El Niño"
+          },
+          "impacto": 70,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/video/20261224-paraguay-declara-cat%C3%A1strofe-clim%C3%A1tica-por-el-impacto-de-el-ni%C3%B1o",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-24",
+          "titulo": {
+            "es": "Aumenta la cifra de muertos por inundaciones en Nepal a 4,568",
+            "en": "Death toll from Nepal flood disaster rises to 4,568"
+          },
+          "impacto": 65,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
+        {
+          "fecha": "2026-12-24",
+          "titulo": {
+            "es": "El polémico campo petrolero Rosebank en Gran Bretaña destaca la tensión energética global",
+            "en": "The controversial Rosebank oil field in Britain highlights a global energy tension"
+          },
+          "impacto": 60,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2026-12-24",
+          "titulo": {
+            "es": "Millones en California se preparan para mareas altas y inundaciones en medio de ola de frío",
+            "en": "Millions in California brace for ‘king tides’ and flooding amid cold snap"
+          },
+          "impacto": 60,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+          "fuente": "The Guardian · Medio ambiente"
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": {
+            "es": "California y la bahía de San Francisco enfrentan mareas 'reales' y posibles inundaciones",
+            "en": "California and San Francisco Bay face 'king tides' and possible flooding"
+          },
+          "impacto": 75,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+          "fuente": "The Guardian"
+        },
+        {
+          "fecha": "2026-12-22",
+          "titulo": {
+            "es": "Lucha por el acceso al agua en Moldavia",
+            "en": "The struggle for water access in Moldova"
+          },
+          "impacto": 60,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/programas/en-foco/20261221-moldavia-la-lucha-por-el-acceso-al-agua",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-20",
+          "titulo": {
+            "es": "El Niño deja casi un centenar de muertos y miles de damnificados en Ecuador y Paraguay",
+            "en": "El Niño leaves nearly a hundred dead and thousands affected in Ecuador and Paraguay"
+          },
+          "impacto": 90,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-el-ni%C3%B1o-deja-casi-un-centenar-de-muertos-y-miles-de-damnificados-en-ecuador-y-paraguay",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-19",
+          "titulo": {
+            "es": "RWE ante la Justicia: ¿quién paga por el deshielo de los Andes?",
+            "en": "RWE ante la Justicia: ¿quién paga por el deshielo de los Andes?"
+          },
+          "impacto": 50,
+          "categoria": "clima",
+          "kardashev": "K2",
+          "url": "https://www.dw.com/es/rwe-ante-la-justicia-¿quién-paga-por-el-deshielo-de-los-andes/a-80264908?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle"
+        },
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Altos niveles de ‘químicos para siempre’ encontrados tras incendios de Los Ángeles en 2025",
+            "en": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires"
+          },
+          "impacto": 60,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+          "fuente": "The Guardian · Medio ambiente"
+        },
+        {
+          "fecha": "2026-12-16",
+          "titulo": {
+            "es": "Ecuador declara emergencia por lluvias, dengue y daños por El Niño",
+            "en": "Ecuador declares emergency over rains, dengue, and El Niño damage"
+          },
+          "impacto": 85,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://elpais.com/america/2026-12-15/ecuador-declara-la-emergencia-por-las-lluvias-el-dengue-y-los-danos-en-infraestructura-producidos-por-el-nino.html",
+          "fuente": "El País"
+        },
+        {
+          "fecha": "2026-12-16",
+          "titulo": {
+            "es": "Calamar gigante podría invadir aguas de California por calentamiento de El Niño",
+            "en": "Jumbo squid may invade California waters warmed by El Niño"
+          },
+          "impacto": 60,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino",
+          "fuente": "The Guardian · Medio ambiente"
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "nombre": {
+        "es": "Economia global",
+        "en": "Global economy"
+      },
+      "color": "#E4A11B",
+      "n_nodos": 23,
+      "ultima_fecha": "2026-12-24",
+      "resumen": {
+        "es": "Durante este período, la economía global mostró una evolución marcada por medidas de control económico y tensiones comerciales persistentes, especialmente entre Estados Unidos y China. Aumentaron las preocupaciones sobre la sostenibilidad financiera, como la deuda de Ucrania y el impacto ambiental, mientras que algunos acuerdos bilaterales buscaban fomentar el comercio. La política monetaria estadounidense se volvió más restrictiva ante la inflación, reflejando un ajuste para controlar el crecimiento económico.",
+        "en": "During this period, the global economy showed an evolution characterized by economic control measures and ongoing trade tensions, particularly between the United States and China. Concerns about financial sustainability, such as Ukraine's debt and environmental impacts, increased, while some bilateral agreements aimed to foster trade. US monetary policy became more restrictive amid inflation, reflecting an adjustment to manage economic growth."
+      },
+      "estado": {
+        "es": "La última noticia destaca que Estados Unidos y China extendieron su tregua arancelaria por seis meses, manteniendo un ambiente de diálogo pese a tensiones persistentes.",
+        "en": "The latest news highlights that the United States and China extended their tariff truce for six months, maintaining a dialogue despite ongoing tensions."
+      },
+      "serie": [
+        {
+          "fecha": "2026-12-03",
+          "max": 70,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-04",
+          "max": 65,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-05",
+          "max": 75,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-06",
+          "max": 70,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-07",
+          "max": 65,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-11",
+          "max": 65,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-12",
+          "max": 75,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-13",
+          "max": 80,
+          "n": 3
+        },
+        {
+          "fecha": "2026-12-14",
+          "max": 60,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-17",
+          "max": 70,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-19",
+          "max": 50,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-21",
+          "max": 60,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-22",
+          "max": 60,
+          "n": 1
+        },
+        {
+          "fecha": "2026-12-23",
+          "max": 80,
+          "n": 2
+        },
+        {
+          "fecha": "2026-12-24",
+          "max": 80,
+          "n": 2
+        }
+      ],
+      "nodos": [
+        {
+          "fecha": "2026-12-24",
+          "titulo": {
+            "es": "Estados Unidos y China extienden su tregua arancelaria por seis meses",
+            "en": "United States and China extend tariff truce by six months"
+          },
+          "impacto": 80,
+          "categoria": "cadenas",
+          "kardashev": "K0",
+          "url": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle"
+        },
+        {
+          "fecha": "2026-12-24",
+          "titulo": {
+            "es": "El polémico campo petrolero Rosebank en Gran Bretaña destaca la tensión energética global",
+            "en": "The controversial Rosebank oil field in Britain highlights a global energy tension"
+          },
+          "impacto": 60,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": {
+            "es": "FMI advierte que deuda de Ucrania es insostenible antes del alto el fuego",
+            "en": "IMF warns Ukraine’s debt unsustainable ahead of ceasefire"
+          },
+          "impacto": 80,
+          "categoria": "finanzas",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": {
+            "es": "Fiscalía investiga a Anglo American por contaminación en río Mapocho en Santiago",
+            "en": "Prosecutor investigates Anglo American for contamination in Mapocho River, Santiago"
+          },
+          "impacto": 70,
+          "categoria": "recursos",
+          "kardashev": "K2",
+          "url": "https://www.france24.com/es/video/20261223-informe-desde-santiago-fiscal%C3%ADa-cita-a-anglo-american-por-contaminaci%C3%B3n-en-el-r%C3%ADo-mapocho",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-22",
+          "titulo": {
+            "es": "Caída de acciones de Nvidia y ASML tras restricciones de exportación",
+            "en": "Nvidia and ASML’s stocks fall after Congress passes the Match Act"
+          },
+          "impacto": 60,
+          "categoria": "finanzas",
+          "kardashev": "K0",
+          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
+        {
+          "fecha": "2026-12-21",
+          "titulo": {
+            "es": "El oleoducto Pacific Link mostrará al mundo que Canadá está abierto a negocios, dice ministro de energía",
+            "en": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC"
+          },
+          "impacto": 60,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
+        {
+          "fecha": "2026-12-19",
+          "titulo": {
+            "es": "Economía iraní se contrae un 10,8 % en seis meses en plena guerra",
+            "en": "Economía iraní se contrae un 10,8 % en seis meses en plena guerra"
+          },
+          "impacto": 50,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.dw.com/es/economía-iraní-se-contrae-un-10-8-en-seis-meses-en-plena-guerra/a-80260975?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle"
+        },
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Estados Unidos y Colombia cierran acuerdo para eliminar aranceles recíprocos en exportaciones clave",
+            "en": "EE. UU. y Colombia cierran un acuerdo que pone fin a aranceles de exportaciones claves"
+          },
+          "impacto": 70,
+          "categoria": "cadenas",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/econom%C3%ADa-y-tecnolog%C3%ADa/20261217-ee-uu-y-colombia-cierran-un-acuerdo-que-pone-fin-a-los-aranceles-de-exportaciones-claves",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2026-12-17",
+          "titulo": {
+            "es": "Altos niveles de ‘químicos para siempre’ encontrados tras incendios de Los Ángeles en 2025",
+            "en": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires"
+          },
+          "impacto": 60,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+          "fuente": "The Guardian · Medio ambiente"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Acciones de Oracle suben tras resultados positivos y nuevos acuerdos en la nube",
+            "en": "Oracle shares jump after earnings beat and new cloud deals"
+          },
+          "impacto": 60,
+          "categoria": "finanzas",
+          "kardashev": "K1",
+          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        },
+        {
+          "fecha": "2026-12-14",
+          "titulo": {
+            "es": "Perforadores de petróleo y gas del Mar del Norte podrían financiar esquema de captura de carbono",
+            "en": "North Sea oil and gas drillers may be forced to fund carbon capture scheme"
+          },
+          "impacto": 60,
+          "categoria": "recursos",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+          "fuente": "The Guardian · Medio ambiente"
+        },
+        {
+          "fecha": "2026-12-13",
+          "titulo": {
+            "es": "Fed cambia postura sobre inflación y habla de aumentar tasas",
+            "en": "What made the Fed change its tune on inflation — and start talking tough about raising rates"
+          },
+          "impacto": 80,
+          "categoria": "finanzas",
+          "kardashev": "K0",
+          "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+          "fuente": "MarketWatch"
+        }
+      ]
+    }
+  ]
+}

@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-23
-nodos: 24
+actualizado: 2026-12-24
+nodos: 23
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-23. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-24. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, la economía global muestra tensiones significativas debido a conflictos geopolíticos y medidas regulatorias. El FMI advierte sobre la insostenible deuda de Ucrania, mientras Irán enfrenta una crisis económica y ataques en rutas clave petroleras afectan la estabilidad energética. A nivel comercial, se observan avances en acuerdos bilaterales para eliminar aranceles entre países como Estados Unidos-Colombia y Canadá-India, mientras sectores tecnológicos y energéticos afrontan ajustes por nuevas restricciones y compromisos medioambientales.
+Durante este período, la economía global mostró una evolución marcada por medidas de control económico y tensiones comerciales persistentes, especialmente entre Estados Unidos y China. Aumentaron las preocupaciones sobre la sostenibilidad financiera, como la deuda de Ucrania y el impacto ambiental, mientras que algunos acuerdos bilaterales buscaban fomentar el comercio. La política monetaria estadounidense se volvió más restrictiva ante la inflación, reflejando un ajuste para controlar el crecimiento económico.
 
 ## Trend summary (EN)
-In recent weeks, the global economy has experienced significant tensions driven by geopolitical conflicts and regulatory measures. The IMF warns of Ukraine's unsustainable debt, while Iran faces economic crisis and attacks on key oil routes impact energy stability. On the trade front, bilateral agreements eliminating tariffs between countries such as the U.S.-Colombia and Canada-India show progress, while technology and energy sectors adjust to new restrictions and environmental commitments.
+During this period, the global economy showed an evolution characterized by economic control measures and ongoing trade tensions, particularly between the United States and China. Concerns about financial sustainability, such as Ukraine's debt and environmental impacts, increased, while some bilateral agreements aimed to foster trade. US monetary policy became more restrictive amid inflation, reflecting an adjustment to manage economic growth.
 
 > [!note] Estado actual
-> El FMI alertó que la deuda de Ucrania es insostenible sin una reestructuración adicional, reflejando la gravedad actual en la economía global.
+> La última noticia destaca que Estados Unidos y China extendieron su tregua arancelaria por seis meses, manteniendo un ambiente de diálogo pese a tensiones persistentes.
 
-## Nodos recientes (24 en la ventana)
+## Nodos recientes (23 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-24 | 80 | K0 | Estados Unidos y China extienden su tregua arancelaria por seis  |
+| 2026-12-24 | 60 | K1 | El polémico campo petrolero Rosebank en Gran Bretaña destaca la  |
 | 2026-12-23 | 80 | K1 | FMI advierte que deuda de Ucrania es insostenible antes del alto |
 | 2026-12-23 | 70 | K2 | Fiscalía investiga a Anglo American por contaminación en río Map |
 | 2026-12-22 | 60 | K0 | Caída de acciones de Nvidia y ASML tras restricciones de exporta |
@@ -34,7 +36,5 @@ In recent weeks, the global economy has experienced significant tensions driven 
 | 2026-12-14 | 60 | K1 | Acciones de Oracle suben tras resultados positivos y nuevos acue |
 | 2026-12-14 | 60 | K1 | Perforadores de petróleo y gas del Mar del Norte podrían financi |
 | 2026-12-13 | 80 | K0 | Fed cambia postura sobre inflación y habla de aumentar tasas |
-| 2026-12-13 | 80 | K0 | Irán reporta ataques a tres petroleros en el Estrecho de Ormuz |
-| 2026-12-13 | 75 | K1 | Canadá e India acuerdan eliminar la mayoría de aranceles bilater |
 
 [[Global Brain — Inicio|← Inicio]]
