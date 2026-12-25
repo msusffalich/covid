@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-24
-nodos: 23
+actualizado: 2026-12-25
+nodos: 22
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-24. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-25. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante este período, la economía global mostró una evolución marcada por medidas de control económico y tensiones comerciales persistentes, especialmente entre Estados Unidos y China. Aumentaron las preocupaciones sobre la sostenibilidad financiera, como la deuda de Ucrania y el impacto ambiental, mientras que algunos acuerdos bilaterales buscaban fomentar el comercio. La política monetaria estadounidense se volvió más restrictiva ante la inflación, reflejando un ajuste para controlar el crecimiento económico.
+Durante el período analizado, la economía global muestra una dinámica de tensiones y acuerdos comerciales, destacando la extensión por seis meses de la tregua arancelaria entre Estados Unidos y China, mientras persisten desafíos en sectores clave como el energético y tecnológico. Además, emergen preocupaciones ambientales y financieras, con advertencias del FMI sobre la deuda insostenible de Ucrania, problemas de contaminación en Chile, y fluctuaciones en los mercados de semiconductores por restricciones comerciales. La coyuntura también incluye movimientos hacia la cooperación en energía limpia y acuerdos bilaterales que buscan fortalecer el comercio.
 
 ## Trend summary (EN)
-During this period, the global economy showed an evolution characterized by economic control measures and ongoing trade tensions, particularly between the United States and China. Concerns about financial sustainability, such as Ukraine's debt and environmental impacts, increased, while some bilateral agreements aimed to foster trade. US monetary policy became more restrictive amid inflation, reflecting an adjustment to manage economic growth.
+During the analyzed period, the global economy displays a dynamic of tensions and trade agreements, notably the six-month extension of the US-China tariff truce, amid ongoing challenges in key sectors such as energy and technology. Environmental and financial concerns have also arisen, including the IMF's warnings about unsustainable Ukrainian debt, contamination issues in Chile, and semiconductor market fluctuations due to trade restrictions. The situation also features moves towards cooperation in clean energy and bilateral agreements aimed at strengthening trade.
 
 > [!note] Estado actual
-> La última noticia destaca que Estados Unidos y China extendieron su tregua arancelaria por seis meses, manteniendo un ambiente de diálogo pese a tensiones persistentes.
+> La tregua arancelaria entre Estados Unidos y China ha sido extendida hasta julio de 2027, representando el desarrollo más reciente en las relaciones económicas globales.
 
-## Nodos recientes (23 en la ventana)
+## Nodos recientes (22 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-25 | 70 | K0 | Estados Unidos y China prorrogan tregua arancelaria hasta julio  |
 | 2026-12-24 | 80 | K0 | Estados Unidos y China extienden su tregua arancelaria por seis  |
 | 2026-12-24 | 60 | K1 | El polémico campo petrolero Rosebank en Gran Bretaña destaca la  |
 | 2026-12-23 | 80 | K1 | FMI advierte que deuda de Ucrania es insostenible antes del alto |
@@ -35,6 +36,5 @@ During this period, the global economy showed an evolution characterized by econ
 | 2026-12-17 | 60 | K1 | Altos niveles de ‘químicos para siempre’ encontrados tras incend |
 | 2026-12-14 | 60 | K1 | Acciones de Oracle suben tras resultados positivos y nuevos acue |
 | 2026-12-14 | 60 | K1 | Perforadores de petróleo y gas del Mar del Norte podrían financi |
-| 2026-12-13 | 80 | K0 | Fed cambia postura sobre inflación y habla de aumentar tasas |
 
 [[Global Brain — Inicio|← Inicio]]

@@ -2,28 +2,31 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-24
-nodos: 17
+actualizado: 2026-12-25
+nodos: 19
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-24. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-25. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, la situación en el conflicto entre Rusia y Ucrania muestra una ligera evolución hacia intentos de tregua temporal, evidenciado por el alto al fuego navideño que ambas partes acuerdan y las negociaciones respaldadas por terceros como Trump. Sin embargo, persisten las tensiones y acciones bélicas, como ataques rusos y medidas legales contra opositores, mientras que la comunidad internacional mantiene la presión con sanciones y advertencias económicas, reflejando un conflicto que se mantiene activo aunque con algunos esfuerzos diplomáticos. La economía ucraniana enfrenta desafíos graves, con deuda insostenible y daños por ataques, lo que añade complejidad al escenario.
+Durante el periodo, la guerra entre Rusia y Ucrania experimentó una escalada significativa con ataques rusos masivos justo antes del alto al fuego navideño, aunque ambos lados denunciaron violaciones a la tregua. Paralelamente, actores internacionales, incluyendo líderes europeos y Ucrania, buscaron extender la pausa en el conflicto pese a la persistencia de enfrentamientos y tensiones diplomáticas, mientras se afrontan también desafíos económicos y tecnológicos asociados con la guerra. El conflicto sigue sin solución, con movimientos políticos y militares activos y preocupaciones financieras crecientes para Ucrania.
 
 ## Trend summary (EN)
-During the analyzed period, the situation of the Russia-Ukraine conflict shows a slight shift towards temporary ceasefire attempts, highlighted by the Christmas truce agreed upon by both parties and negotiations supported by third parties like Trump. Nevertheless, tensions and military actions persist, including Russian attacks and legal moves against opponents, while the international community maintains pressure with sanctions and economic warnings, reflecting an ongoing conflict with some diplomatic efforts. Ukraine's economy faces severe challenges, with unsustainable debt and damage from attacks, adding complexity to the scenario.
+During the period, the war between Russia and Ukraine saw a significant escalation with massive Russian attacks just before the Christmas ceasefire, although both sides reported violations of the truce. Meanwhile, international actors, including European leaders and Ukraine, sought to extend the pause in fighting despite ongoing clashes and diplomatic tensions, while economic and technological challenges linked to the war persist. The conflict remains unresolved, with active political and military maneuvers and growing financial concerns for Ukraine.
 
 > [!note] Estado actual
-> Actualmente, un alto el fuego navideño de 48 horas está en vigor entre Rusia y Ucrania, con Kyiv solicitando su extensión.
+> El alto al fuego navideño entre Rusia y Ucrania está vigente, con solicitudes de Kiev y Europa para extender la tregua a dos semanas en medio de denuncias de incumplimientos.
 
-## Nodos recientes (17 en la ventana)
+## Nodos recientes (19 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-25 | 90 | K1 | Rusia lanza ataques aéreos masivos antes de alto al fuego en Ucr |
+| 2026-12-25 | 75 | K0 | Zelenskyy y líderes europeos piden extender alto al fuego en con |
+| 2026-12-25 | 60 | K2 | SpaceX restringe velocidades de satélites en Ucrania debido a gu |
 | 2026-12-24 | 85 | K1 | Alto el fuego navideño entre Ucrania y Rusia entra en vigor mien |
 | 2026-12-24 | 70 | K1 | Rusia convoca al exsecretario de defensa británico Ben Wallace a |
 | 2026-12-23 | 90 | K1 | Ataques rusos dejan al menos 10 muertos en Ucrania antes de alto |
@@ -33,8 +36,5 @@ During the analyzed period, the situation of the Russia-Ukraine conflict shows a
 | 2026-12-17 | 70 | K0 | Comentario de Trump sobre Ucrania provoca reacción de Zelensky |
 | 2026-12-14 | 75 | K1 | Economía y diplomacia, platos fuertes de la cumbre del G20 |
 | 2026-12-14 | 70 | K1 | Guerra en Ucrania y críticas al proteccionismo marcan inicio de  |
-| 2026-12-13 | 75 | K1 | Putin confirmará participación virtual en la cumbre del G20 en M |
-| 2026-12-12 | 70 | K0 | Ucrania y Rusia apoyan treguas de Navidad y Año Nuevo respaldada |
-| 2026-12-11 | 80 | K0 | UE aprueba nuevo paquete de sanciones contra Rusia |
 
 [[Global Brain — Inicio|← Inicio]]

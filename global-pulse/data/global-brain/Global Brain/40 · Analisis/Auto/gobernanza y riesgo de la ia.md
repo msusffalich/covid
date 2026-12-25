@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-24
-nodos: 15
+actualizado: 2026-12-25
+nodos: 16
 origen: global-pulse
 ---
 # Tendencia automatica — Gobernanza y riesgo de la IA
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-24. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-25. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la gobernanza y riesgo de la inteligencia artificial han cobrado mayor relevancia debido a tensiones geopolíticas que afectan la cadena de suministro de tecnologías clave, como la posible prohibición china de exportación de tierras raras. Al mismo tiempo, se destacan desarrollos tecnológicos importantes como el lanzamiento de nuevos modelos de IA y servicios gubernamentales, junto con preocupaciones sobre riesgos de seguridad y desinformación, lo que ha motivado advertencias por entidades como el MI6 y acciones de grandes empresas para mitigar vulnerabilidades. El escenario evidencia una compleja interrelación entre avances tecnológicos, inversiones, regulaciones y riesgos asociados que marcan un entorno dinámico y desafiante para la gobernanza de la IA.
+Durante este período, la gobernanza y los riesgos asociados a la inteligencia artificial han escalado significativamente, evidenciado por nuevas restricciones de exportación de chips hacia China y posibles represalias como la prohibición de tierras raras. Paralelamente, la preocupación por el impacto sociopolítico y de seguridad se refleja en arrestos por protestas y alertas sobre armas de IA, mientras grandes actores y gobiernos continúan desarrollando y regulando tecnologías avanzadas de IA con cautela. La evolución apunta a una creciente tensión geopolítica y a un escrutinio más riguroso sobre el desarrollo y control de la IA a nivel global.
 
 ## Trend summary (EN)
-During the period, governance and risks of artificial intelligence have gained prominence due to geopolitical tensions affecting the supply chain of key technologies, such as China's potential ban on rare earth exports. Simultaneously, significant technological developments like new AI model releases and government-backed services stand out, along with concerns over security risks and misinformation, prompting warnings by entities like MI6 and actions by major companies to address vulnerabilities. The scenario highlights a complex interplay between technological advances, investments, regulations, and associated risks, marking a dynamic and challenging environment for AI governance.
+During this period, governance and risks related to artificial intelligence have notably escalated, highlighted by new US export restrictions on AI chips to China and potential retaliations such as bans on rare earth exports. Concurrently, concerns over socio-political and security impacts are manifested in arrests at protests and warnings about AI weapons, while major players and governments continue cautiously advancing and regulating advanced AI technologies. The trend indicates rising geopolitical tensions and heightened scrutiny over AI development and control worldwide.
 
 > [!note] Estado actual
-> Recientes movimientos geopolíticos, como la posible prohibición china de tierras raras, junto con advertencias de seguridad y actualizaciones clave de modelos de IA, marcan el estado actual de la gobernanza y riesgo de la IA.
+> El estado más reciente muestra una postura firme de EE.UU. con la aprobación de restricciones a la exportación de chips de IA a China y la consideración de represalias por parte de China, marcando una etapa de tensión y control rigoroso en la gobernanza de IA.
 
-## Nodos recientes (15 en la ventana)
+## Nodos recientes (16 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-25 | 85 | K1 | Trump anuncia aprobación de restricciones a chips de inteligenci |
 | 2026-12-23 | 85 | K0 | China considera prohibición de exportación de tierras raras tras |
 | 2026-12-22 | 60 | K0 | Caída de acciones de Nvidia y ASML tras restricciones de exporta |
 | 2026-12-22 | 55 | K1 | Inversores optimistas sobre retornos en inteligencia artificial |
@@ -35,6 +36,5 @@ During the period, governance and risks of artificial intelligence have gained p
 | 2026-12-09 | 70 | K1 | Arrestos en protestas contra centros de datos de IA en Nueva Yor |
 | 2026-12-08 | 75 | K1 | Presidente de OpenAI recomienda cautela en inversiones a largo p |
 | 2026-12-07 | 65 | K1 | El MI6 advierte sobre la amenaza de armas de inteligencia artifi |
-| 2026-12-06 | 75 | K0 | OpenAI y Anthropic dicen que su descubrimiento motivó advertenci |
 
 [[Global Brain — Inicio|← Inicio]]
