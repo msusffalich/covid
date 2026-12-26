@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-25
-nodos: 10
+actualizado: 2026-12-26
+nodos: 9
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-25. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-26. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, la situación en Gaza y Oriente Medio ha mostrado una escalada en la violencia militar israelí, marcada por ataques contra Hamas y fuerzas de paz de la ONU, lo que ha incrementado las tensiones internacionales. Paralelamente, la política interna israelí presenta un cambio significativo con la elección de Gadi Eisenkot como primer ministro, quien intenta formar una coalición de gobierno y propone medidas para reducir la violencia de los colonos en Cisjordania. Estas dinámicas indican un contexto complejo donde la seguridad y la política siguen siendo frágiles y en evolución.
+Durante el período, la situación en Gaza y Oriente Medio ha estado marcada por un aumento en las operaciones militares israelíes, que incluyen ataques letales contra líderes de Hamas y bombardeos con víctimas civiles. Paralelamente, la política interna israelí mostró un cambio significativo con la elección de Gadi Eisenkot como primer ministro, quien busca reducir la violencia de colonos aunque mantiene una postura firme en seguridad. Además, la ocupación israelí de zonas en Siria ha generado conflictos diplomáticos, incluyendo ataques mortales a cascos azules de la ONU, manteniendo alta la tensión regional.
 
 ## Trend summary (EN)
-During the period, the situation in Gaza and the Middle East has seen an escalation in Israeli military actions, highlighted by attacks against Hamas and UN peacekeepers, which has heightened international tensions. Meanwhile, Israeli internal politics show a significant shift with Gadi Eisenkot elected as prime minister, attempting to form a governing coalition and proposing measures to reduce settler violence in the West Bank. These dynamics indicate a complex context where security and politics remain fragile and evolving.
+During the period, the situation in Gaza and the Middle East has been characterized by escalating Israeli military operations, including lethal strikes against Hamas leaders and bombings causing civilian casualties. Meanwhile, internal Israeli politics saw a significant shift with Gadi Eisenkot's election as prime minister, aiming to reduce settler violence while maintaining firm security policies. Additionally, Israel's occupation of areas in Syria has sparked diplomatic conflicts, including deadly attacks on UN peacekeepers, keeping regional tensions high.
 
 > [!note] Estado actual
-> Los ataques israelíes en Gaza continúan activos, sin señales de reducción, mientras Eisenkot sigue avanzando en su gobierno interno.
+> Los recientes ataques israelíes continúan en Gaza sin indicios de retirada militar, mientras las tensiones con fuerzas internacionales en Siria permanecen elevadas.
 
-## Nodos recientes (10 en la ventana)
+## Nodos recientes (9 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-20 | 80 | K0 | Nuevos ataques israelíes continúan la estrategia militar en Gaza |
@@ -33,6 +33,5 @@ During the period, the situation in Gaza and the Middle East has seen an escalat
 | 2026-12-10 | 75 | K0 | Gadi Eisenkot es elegido primer ministro de Israel y termina la  |
 | 2026-12-10 | 70 | K1 | El ascenso de Gadi Eisenkot a las puertas del poder en Israel |
 | 2026-12-06 | 90 | K0 | Jefe militar de Hamas asesinado en ataque nocturno en Gaza |
-| 2026-12-04 | 70 | K0 | Eisenkot busca formar gobierno en Israel antes de fecha límite |
 
 [[Global Brain — Inicio|← Inicio]]
