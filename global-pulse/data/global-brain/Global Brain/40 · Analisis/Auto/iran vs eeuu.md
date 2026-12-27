@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2026-12-26
+actualizado: 2026-12-27
 nodos: 11
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-26. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-27. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, el conflicto entre Irán y EE.UU. escaló con ataques provocativos de Irán y represalias internacionales, mientras la economía iraní se deteriora notablemente debido a la guerra, la inflación y la crisis energética. A pesar de episodios violentos recientes, surgen señales de esperanza con una posible desescalada reflejada en la caída del precio del petróleo. Paralelamente, las sanciones y cierres en Irán afectan tanto a su población como al escenario internacional.
+Durante el período, el conflicto entre Irán y EE.UU. ha escalado con ataques militares directos y sabotajes en la estratégica región del Golfo Pérsico, impactando la economía iraní marcada por una fuerte contracción y crisis energética. A pesar de algunos indicios de posibles desescaladas reflejados en la caída del precio del petróleo, la situación en el terreno permanece tensa con sanciones de la UE y cierres administrativos en Irán, mientras las repercusiones económicas también afectan a familias estadounidenses. La evolución muestra una profunda crisis multidimensional que combina aspectos militares, económicos y sociales con un horizonte incierto.
 
 ## Trend summary (EN)
-During the analyzed period, the conflict between Iran and the U.S. intensified with provocative Iranian attacks and international repercussions, while Iran's economy significantly worsened due to war, inflation, and an energy crisis. Despite recent violent incidents, there are signs of hope with a possible de-escalation reflected in falling oil prices. Meanwhile, sanctions and shutdowns in Iran impact both its population and the international landscape.
+During the period, the conflict between Iran and the U.S. escalated with direct military attacks and sabotage in the strategic Gulf region, impacting Iran's economy marked by sharp contraction and energy crisis. Despite some signs of possible de-escalation reflected in the drop in oil prices, the situation on the ground remains tense with EU sanctions and administrative shutdowns in Iran, while economic repercussions also affect American families. The evolution shows a deep multidimensional crisis combining military, economic, and social aspects with an uncertain outlook.
 
 > [!note] Estado actual
-> Las tensiones permanecen altas con ataques recientes en la región, pero se observa una posible desescalada política que influye en el mercado petrolero.
+> El último reporte indica un ataque de Irán a una base militar en Kuwait, manteniendo alta la tensión en la región.
 
 ## Nodos recientes (11 en la ventana)
 | Fecha | Impacto | K | Nodo |

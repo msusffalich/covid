@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-26
-nodos: 23
+actualizado: 2026-12-27
+nodos: 21
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-26. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-27. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la economía global ha mostrado una creciente incertidumbre provocada por factores como la guerra en Irán, elevados niveles de inflación y tensiones comerciales entre potencias como Estados Unidos y China, aunque estas últimas han acordado prorrogar una tregua arancelaria. Simultáneamente, emergen preocupaciones sobre ciberataques y desafíos ambientales, mientras que acuerdos bilaterales buscan fomentar el comercio y la estabilidad energética se mantiene como un dilema entre desarrollo y sostenibilidad.
+Durante el periodo, la economía global mostró tensiones crecientes derivadas de conflictos geopolíticos, como la guerra en Irán y la crisis ucraniana, junto con desafíos de seguridad cibernética y restricciones comerciales entre EEUU y China que han retrasado represalias pero mantienen la incertidumbre. Mientras tanto, iniciativas energéticas y acuerdos comerciales regionales buscan estabilizar mercados, aunque persisten dilemas ambientales y económicos, especialmente en sectores como el petróleo y la minería. El enfoque parece estar en mitigar riesgos inmediatos mientras se negocian treguas y acuerdos para sostener el crecimiento económico en un contexto volátil.
 
 ## Trend summary (EN)
-Over the period, the global economy has experienced increasing uncertainty driven by factors such as war in Iran, high inflation levels, and trade tensions between powers like the United States and China, although the latter have agreed to extend a tariff truce. Meanwhile, concerns about cyberattacks and environmental challenges have surfaced, while bilateral agreements aim to boost trade and energy stability remains a dilemma between development and sustainability.
+During the period, the global economy exhibited increasing tensions stemming from geopolitical conflicts such as the war in Iran and the Ukrainian crisis, alongside cybersecurity challenges and trade restrictions between the US and China, which have delayed retaliations but maintain uncertainty. Meanwhile, energy initiatives and regional trade agreements aim to stabilize markets, although environmental and economic dilemmas persist, especially in sectors like oil and mining. The focus appears to be on mitigating immediate risks while negotiating truces and agreements to sustain economic growth in a volatile context.
 
 > [!note] Estado actual
-> La situación más reciente muestra que Estados Unidos y China han extendido su tregua arancelaria por seis meses hasta julio de 2027 amid persistentes tensiones.
+> Estados Unidos y China extendieron su tregua arancelaria hasta julio de 2027, manteniendo la cautela en la relación comercial bilateral.
 
-## Nodos recientes (23 en la ventana)
+## Nodos recientes (21 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-26 | 70 | K0 | Predicciones de mercado 2027 incluyen ciberataque a banco centra |
