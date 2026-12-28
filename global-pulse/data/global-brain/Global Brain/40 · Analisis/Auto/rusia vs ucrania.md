@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-27
+actualizado: 2026-12-28
 nodos: 18
 origen: global-pulse
 ---
@@ -10,16 +10,16 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-27. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-28. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el conflicto entre Rusia y Ucrania mostró una escalada significativa alrededor de la tregua navideña, con ataques aéreos y de misiles por parte de Rusia causando bajas civiles y daños en Kyiv. Paralelamente, hubo esfuerzos diplomáticos por extender el alto al fuego y preocupaciones económicas sobre la sostenibilidad de la deuda ucraniana. Por otro lado, se manifestaron acciones legales y restricciones tecnológicas vinculadas al conflicto, mientras que la guerra sigue siendo foco de atención internacional en foros como el G20.
+Durante el período, el conflicto entre Rusia y Ucrania mantuvo una dinámica tensa marcada por un alto al fuego navideño de corta duración que fue solicitado para extenderse, pero que terminó con ataques rusos contra Kyiv causando heridos y daños. Simultáneamente, la situación económica y diplomática se vio afectada, con advertencias sobre la deuda insostenible de Ucrania y movimientos políticos como la citación de un exsecretario de defensa británico por Rusia y reacciones internacionales en foros como el G20. La guerra tecnológica también se intensificó, evidenciada por las restricciones de SpaceX ante actividades no autorizadas con drones en Ucrania.
 
 ## Trend summary (EN)
-During the period, the Russia-Ukraine conflict saw a notable escalation around the Christmas truce with Russian airstrikes and missile attacks causing civilian casualties and damage in Kyiv. Concurrently, diplomatic efforts aimed to extend the ceasefire and concerns about Ukraine's debt sustainability emerged. Additionally, legal actions and technological restrictions related to the conflict surfaced, while the war remained a key topic in international forums such as the G20.
+During the period, the Russia-Ukraine conflict remained tense, with a short-lived Christmas ceasefire that was requested to be extended but ended with Russian attacks on Kyiv causing casualties and damage. Meanwhile, the economic and diplomatic situation was impacted, including warnings about Ukraine's unsustainable debt and political moves such as Russia summoning a former British defense secretary and international reactions at forums like the G20. The technological warfare also escalated, highlighted by SpaceX restrictions due to unauthorized drone activity in Ukraine.
 
 > [!note] Estado actual
-> Al concluir la tregua navideña, Rusia reanudó ataques con misiles contra Kyiv, resultando en heridos y daños en infraestructura.
+> El estado más reciente muestra la ruptura del alto al fuego navideño con misiles rusos impactando Kyiv, causando al menos 11 heridos y cortes de agua.
 
 ## Nodos recientes (18 en la ventana)
 | Fecha | Impacto | K | Nodo |
