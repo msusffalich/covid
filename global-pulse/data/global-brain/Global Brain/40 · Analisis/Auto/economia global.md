@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Economia global"
 tipo: tendencia-auto
 tema: economia
-actualizado: 2026-12-28
-nodos: 22
+actualizado: 2026-12-29
+nodos: 21
 origen: global-pulse
 ---
 # Tendencia automatica — Economia global
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-28. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-29. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período analizado, la economía global enfrenta crecientes incertidumbres y tensiones geopolíticas que impactan los mercados y la estabilidad económica mundial. Destacan factores como la prolongación de la tregua arancelaria entre Estados Unidos y China, nuevas restricciones en la tecnología de chips para IA, y la incertidumbre derivada de conflictos en regiones como Cuba, Irán y Ucrania. Además, se observan tensiones comerciales entre EE.UU. y Canadá, así como preocupaciones ambientales y energéticas a nivel global que afectan decisiones y movimientos económicos.
+Durante finales de diciembre de 2026, la economía global mostró signos crecientes de incertidumbre y tensión. Se registraron impactos significativos en los mercados tecnológicos debido a restricciones en chips para IA y conflictos geopolíticos como el ataque a Cuba. Además, surgieron medidas proteccionistas, como el aumento de aranceles de EE.UU. a vehículos canadienses, mientras que las tensiones comerciales entre EE.UU. y China se mantuvieron con una tregua extendida. Al mismo tiempo, problemáticas locales como la crisis económica en Irán y cuestiones ambientales en Chile agregan complejidad al escenario global.
 
 ## Trend summary (EN)
-Throughout the analyzed period, the global economy experiences increasing uncertainties and geopolitical tensions impacting markets and overall economic stability. Key factors include the extension of the U.S.-China tariff truce, new AI chip export restrictions, and uncertainty stemming from conflicts in regions such as Cuba, Iran, and Ukraine. Additionally, trade tensions between the U.S. and Canada, along with global environmental and energy concerns, influence economic decisions and developments.
+In late December 2026, the global economy exhibited growing uncertainty and tension. Significant impacts were seen in tech markets due to AI chip restrictions and geopolitical conflicts such as the attack on Cuba. Protectionist measures emerged, including the US raising tariffs on Canadian vehicles, while US-China trade tensions persisted with an extended truce. Simultaneously, local issues like Iran's economic crisis and environmental challenges in Chile added complexity to the global landscape.
 
 > [!note] Estado actual
-> A finales de diciembre de 2026, la economía global está marcada por la continuación de restricciones tecnológicas, tensiones comerciales y conflictos regionales que generan volatilidad e incertidumbre en los mercados internacionales.
+> El estado más reciente muestra una escalada en las restricciones comerciales y sanciones, con fuertes impactos en la tecnología y la estabilidad regional, acompañado de una prolongación temporal de la tregua arancelaria entre EE.UU. y China.
 
-## Nodos recientes (22 en la ventana)
+## Nodos recientes (21 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-28 | 75 | K0 | Impacto en bolsa y tecnología tras ataque a Cuba y controles en  |

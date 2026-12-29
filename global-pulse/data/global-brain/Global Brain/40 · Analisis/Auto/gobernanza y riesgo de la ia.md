@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-28
-nodos: 16
+actualizado: 2026-12-29
+nodos: 15
 origen: global-pulse
 ---
 # Tendencia automatica — Gobernanza y riesgo de la IA
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-28. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-29. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la gobernanza y riesgos de la inteligencia artificial han escalado en tensión geopolítica debido a las restricciones de EE. UU. a la exportación de chips para IA hacia China y la amenaza China de tomar contramedidas, incluyendo limitar exportaciones de tierras raras. Paralelamente, aumenta la preocupación pública en Occidente, reflejada en encuestas que muestran escepticismo y demanda urgente de regulación, mientras que sectores como los actores de doblaje temen ser reemplazados. En el ámbito tecnológico, los mercados reaccionan con caídas en acciones tecnológicas y semiconductores, aunque hay también desarrollos positivos como lanzamientos gubernamentales de chatbots y avances en IA aplicada.
+Durante el período, la gobernanza y los riesgos asociados a la inteligencia artificial se han intensificado con un aumento en las tensiones geopolíticas, especialmente entre EE. UU. y China, enfocadas en restricciones a la exportación de chips para IA y posibles represalias comerciales. Al mismo tiempo, se observa un creciente escepticismo público y temores laborales relacionados con la IA en Occidente, mientras que algunas regiones avanzan en la promoción de acceso gratuito a la IA. El mercado tecnológico refleja incertidumbre por estos movimientos, aunque hay optimismo sobre el potencial de inversión en IA a mediano plazo.
 
 ## Trend summary (EN)
-During the period, governance and risks of artificial intelligence have escalated in geopolitical tension due to U.S. export restrictions on AI chips to China and China's threat of countermeasures, including limiting rare earth exports. Meanwhile, public concern in the West is rising, reflected in surveys showing skepticism and urgent demand for regulation as sectors like voice actors fear replacement. In technology markets, tech and semiconductor stocks have fallen, though there are positive developments such as government-launched chatbots and applied AI advances.
+During the period, governance and risks related to artificial intelligence have intensified with increasing geopolitical tensions, particularly between the U.S. and China, focusing on export restrictions on AI chips and potential retaliatory trade measures. Simultaneously, growing public skepticism and labor concerns about AI have emerged in the West, while some regions advance in promoting free access to AI. The tech market shows uncertainty due to these developments, yet there is optimism about mid-term investment potential in AI.
 
 > [!note] Estado actual
-> La situación más reciente refleja una creciente confrontación entre EE. UU. y China por el control de tecnologías de IA, con impactos visibles en mercados y una presión pública para más regulación.
+> China amenaza con contramedidas ante las recientes restricciones de EE. UU. a la exportación de chips para IA, marcando un punto crítico en la confrontación tecnológica.
 
-## Nodos recientes (16 en la ventana)
+## Nodos recientes (15 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-28 | 80 | K0 | China advierte sobre contramedidas ante restricciones de EE. UU. |

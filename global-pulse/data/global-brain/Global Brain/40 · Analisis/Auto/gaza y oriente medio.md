@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-28
-nodos: 9
+actualizado: 2026-12-29
+nodos: 10
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-28. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-29. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la situación en Gaza y Oriente Medio ha escalado con intensos ataques israelíes en Líbano, Gaza y Siria, incluyendo la muerte de cascos azules de la ONU y enfrentamientos en zonas desmilitarizadas. Paralelamente, la llegada de Gadi Eisenkot como primer ministro de Israel marca un cambio político importante, quien ha planteado reducir la violencia de colonos en Cisjordania y busca mantener un fuerte control militar sin reconocer soberanía palestina, mientras las relaciones internacionales, especialmente con Estados Unidos, se fortalecen con nuevos nombramientos diplomáticos. Los acontecimientos generan creciente tensión regional y expectativas contradictorias entre escalada militar y propuestas de control y desescalada.
+Durante el mes, la región de Gaza y Oriente Medio ha vivido una escalada militar significativa, con Israel intensificando ataques en Líbano y Gaza tras eliminar al líder militar de Hizbulá, lo que ha incrementado las tensiones y provocado víctimas, incluidos cascos azules de la ONU. Paralelamente, la política interna israelí ha experimentado un cambio con la elección de Gadi Eisenkot como primer ministro, quien ha propuesto moderar la violencia en Cisjordania sin ceder soberanía palestina, mientras se reportan también condiciones humanitarias adversas en Gaza debido a tormentas e inundaciones. Se percibe un intento de estabilización política y militar que aún enfrenta altos riesgos y desafíos.
 
 ## Trend summary (EN)
-During the period, the situation in Gaza and the Middle East has escalated with intense Israeli attacks in Lebanon, Gaza, and Syria, including the death of UN peacekeepers and clashes in demilitarized zones. Concurrently, Gadi Eisenkot's arrival as Israel's prime minister marks a significant political shift; he has proposed reducing settler violence in the West Bank while maintaining strong military control without recognizing Palestinian sovereignty, and is strengthening international relations, especially with the United States, through new diplomatic appointments. These events generate increasing regional tension and mixed expectations between military escalation and proposals for control and de-escalation.
+Throughout the month, the Gaza and Middle East region has experienced a significant military escalation, with Israel intensifying attacks in Lebanon and Gaza following the elimination of Hizbullah's military leader, heightening tensions and causing casualties, including UN peacekeepers. Concurrently, Israeli domestic politics saw a turnover with Gadi Eisenkot becoming prime minister, proposing to reduce settler violence in the West Bank without recognizing Palestinian sovereignty, while humanitarian conditions worsen in Gaza due to storms and flooding. There appears to be an effort toward political and military stabilization amid ongoing high risks and challenges.
 
 > [!note] Estado actual
-> Israel continúa con ofensivas militares en Líbano tras la eliminación del jefe militar de Hizbulá, en un contexto de alta tensión en Oriente Medio.
+> A finales de diciembre, Israel continúa sus ataques en Líbano y Gaza tras la eliminación del jefe militar de Hizbulá, mientras Gaza enfrenta riesgos humanitarios por una tormenta peligrosa y Gadi Eisenkot ejerce como primer ministro intentando controlar la violencia en Cisjordania.
 
-## Nodos recientes (9 en la ventana)
+## Nodos recientes (10 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-29 | 60 | K1 | Inundaciones en tiendas de campaña en Gaza ante advertencia de t |
 | 2026-12-28 | 80 | K0 | Israel continúa ataques en Líbano tras muerte del jefe militar d |
 | 2026-12-20 | 80 | K0 | Nuevos ataques israelíes continúan la estrategia militar en Gaza |
 | 2026-12-17 | 80 | K1 | Cuatro cascos azules nepalíes mueren tras ataque militar israelí |
