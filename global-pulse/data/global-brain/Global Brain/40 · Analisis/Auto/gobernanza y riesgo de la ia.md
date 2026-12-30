@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-29
+actualizado: 2026-12-30
 nodos: 15
 origen: global-pulse
 ---
@@ -10,20 +10,21 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-29. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-30. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el período, la gobernanza y los riesgos asociados a la inteligencia artificial se han intensificado con un aumento en las tensiones geopolíticas, especialmente entre EE. UU. y China, enfocadas en restricciones a la exportación de chips para IA y posibles represalias comerciales. Al mismo tiempo, se observa un creciente escepticismo público y temores laborales relacionados con la IA en Occidente, mientras que algunas regiones avanzan en la promoción de acceso gratuito a la IA. El mercado tecnológico refleja incertidumbre por estos movimientos, aunque hay optimismo sobre el potencial de inversión en IA a mediano plazo.
+Durante el último mes de 2026, la gobernanza y los riesgos asociados a la inteligencia artificial han escalado significativamente en la agenda global debido a incidentes de ciberseguridad, tensiones geopolíticas y un aumento en la regulación. Se observa una creciente desconfianza pública en Occidente, debates sobre la competencia tecnológica entre EE. UU. y China y respuestas políticas como restricciones a la exportación de chips y amenazas de represalias. Al mismo tiempo, la inversión y desarrollo en IA continúan avanzando, aunque con precaución y ajustes a la realidad de riesgos emergentes y preocupaciones éticas.
 
 ## Trend summary (EN)
-During the period, governance and risks related to artificial intelligence have intensified with increasing geopolitical tensions, particularly between the U.S. and China, focusing on export restrictions on AI chips and potential retaliatory trade measures. Simultaneously, growing public skepticism and labor concerns about AI have emerged in the West, while some regions advance in promoting free access to AI. The tech market shows uncertainty due to these developments, yet there is optimism about mid-term investment potential in AI.
+Throughout the final month of 2026, governance and risks related to artificial intelligence have sharply risen on the global agenda due to cybersecurity incidents, geopolitical tensions, and increased regulation. There is growing public distrust in the West, debates about technological competition between the U.S. and China, and political responses such as chip export restrictions and threats of retaliation. Meanwhile, investment and development in AI continue, albeit with caution and adjustments to emerging risks and ethical concerns.
 
 > [!note] Estado actual
-> China amenaza con contramedidas ante las recientes restricciones de EE. UU. a la exportación de chips para IA, marcando un punto crítico en la confrontación tecnológica.
+> El 30 de diciembre de 2026, Google confirmó el robo de dos modelos de inteligencia artificial, subrayando importantes riesgos de seguridad en el sector.
 
 ## Nodos recientes (15 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-30 | 50 | K1 | Google confirma el robo de dos modelos de inteligencia artificia |
 | 2026-12-28 | 80 | K0 | China advierte sobre contramedidas ante restricciones de EE. UU. |
 | 2026-12-28 | 75 | K0 | Impacto en bolsa y tecnología tras ataque a Cuba y controles en  |
 | 2026-12-26 | 70 | K1 | Opinión pública occidental impulsada por desconfianza hacia la I |
@@ -35,6 +36,5 @@ During the period, governance and risks related to artificial intelligence have 
 | 2026-12-21 | 70 | K1 | OpenAI cierra modelo de IA tras crear mundo virtual para una 'bo |
 | 2026-12-16 | 55 | K1 | Corea del Sur lanza chatbot oficial gratuito de IA |
 | 2026-12-14 | 60 | K1 | Acciones de Oracle suben tras resultados positivos y nuevos acue |
-| 2026-12-14 | 50 | K0 | Conozca Skydive |
 
 [[Global Brain — Inicio|← Inicio]]

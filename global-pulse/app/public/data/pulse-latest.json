@@ -1,78 +1,301 @@
 {
   "meta": {
     "schema": "2.0",
-    "fecha": "2026-12-29",
-    "generado": "2026-12-29T13:11:44.941341+00:00",
+    "fecha": "2026-12-30",
+    "generado": "2026-12-30T12:23:13.976810+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
       "nodos": 11,
       "verificados": 11,
-      "piezas_ingeridas": 193,
+      "piezas_ingeridas": 194,
       "canales_consultados": 49,
       "canales_disponibles": 42,
       "canales_con_documentos_recientes": 20,
-      "documentos_recientes": 249
+      "documentos_recientes": 259
     },
     "descargo": "",
-    "corte": "2026-12-29T13:10:22.690732+00:00",
-    "reporte_sha256": "e65e57489fd0a931c572da05c9c28f85382620449229a150d9ec1b449e0e0aa8",
+    "corte": "2026-12-30T12:22:38.301158+00:00",
+    "reporte_sha256": "1a04fc5c61e0f9f7c7793a3b9bc4826c97f37014e2a063b8094922e06abc4ef2",
     "estado": "completo",
     "politica_fuentes": "mixta-v1",
-    "reporte_archivo": "2026-12-29 — Pulso.md"
+    "reporte_archivo": "2026-12-30 — Pulso.md"
   },
   "nodos": [
     {
       "titulo": {
-        "es": "Perspectiva meteorológica tropical del Atlántico",
-        "en": "Atlantic Tropical Weather Outlook"
+        "es": "Perú elevará a 195 los municipios en emergencia por El Niño ante el avance de las lluvias",
+        "en": "Perú elevará a 195 los municipios en emergencia por El Niño ante el avance de las lluvias"
       },
       "sintesis": {
-        "es": "El Centro Nacional de Huracanes de NOAA informa que no se espera desarrollo adicional de un sistema de baja presión no tropical en el Atlántico subtropical central durante los próximos días.",
-        "en": "NOAA's National Hurricane Center reports no further development expected for a non-tropical low pressure system in the central subtropical Atlantic over the next days."
+        "es": "Extracto de la fuente: Las precipitaciones han provocado deslizamientos, el colapso de puentes y cortes en varios tramos de la carretera Panamericana Oxfam Intermón alerta de una \"grave falta de fondos\" para",
+        "en": "Source excerpt (Spanish): Las precipitaciones han provocado deslizamientos, el colapso de puentes y cortes en varios tramos de la carretera Panamericana Oxfam Intermón alerta de una \"grave falta de fondos\" para"
       },
       "categoria": "clima",
       "actores": [
-        "NOAA",
-        "Centro Nacional de Huracanes"
+        "RTVE · Mundo"
       ],
       "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
+        "lat": -9.2,
+        "lon": -75.0,
+        "region": "Sudamerica"
       },
-      "impacto": 30,
+      "impacto": 50,
       "fuentes": [
-        "ev_1922f3f40d"
+        "ev_58085f5cb1"
+      ],
+      "imagenes": [
+        "https://img.rtve.es/imagenes/peru-amplio-municipios-emergencia-nino-lluvias/01798603457243.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_58085f5cb1",
+          "titulo": "Perú elevará a 195 los municipios en emergencia por El Niño ante el avance de las lluvias",
+          "url": "https://www.rtve.es/noticias/20261230/peru-amplio-municipios-emergencia-nino-lluvias/17378342.shtml",
+          "fuente": "RTVE · Mundo",
+          "fecha": "Wed, 30 Dec 2026 05:17:12 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-30_0000",
+      "fecha": "2026-12-30",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2026-12-30_0003"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
+        "en": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China"
+      },
+      "sintesis": {
+        "es": "Extracto de la fuente: En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd.",
+        "en": "Source excerpt (Spanish): En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd."
+      },
+      "categoria": "clima",
+      "actores": [
+        "BBC Mundo"
+      ],
+      "geo": {
+        "lat": 35.9,
+        "lon": 104.2,
+        "region": "Asia Oriental"
+      },
+      "impacto": 50,
+      "fuentes": [
+        "ev_fe0d000937"
+      ],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_fe0d000937",
+          "titulo": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
+          "url": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC Mundo",
+          "fecha": "Tue, 29 Dec 2026 21:44:30 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-30_0001",
+      "fecha": "2026-12-30",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2026-12-30_0004",
+        "nd_2026-12-30_0008",
+        "nd_2026-12-30_0009"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo",
+        "en": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo"
+      },
+      "sintesis": {
+        "es": "Extracto de la fuente: Rusia ha intensificado sus ataques contra Ucrania en los últimos días; hizo una pausa en Navidad por la primera tregua.",
+        "en": "Source excerpt (Spanish): Rusia ha intensificado sus ataques contra Ucrania en los últimos días; hizo una pausa en Navidad por la primera tregua."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "Deutsche Welle"
+      ],
+      "geo": {
+        "lat": 48.4,
+        "lon": 31.2,
+        "region": "Europa del Este"
+      },
+      "impacto": 50,
+      "fuentes": [
+        "ev_9c05a21676"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_1922f3f40d",
-          "titulo": "Atlantic Tropical Weather Outlook",
-          "url": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc",
-          "fuente": "NOAA · Centro Nacional de Huracanes",
-          "fecha": "Mon, 28 Dec 2026 15:04:02 GMT",
-          "idioma": "en"
+          "id": "ev_9c05a21676",
+          "titulo": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo",
+          "url": "https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-año-nuevo/a-80317754?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle",
+          "fecha": "2026-12-30T00:12:00Z",
+          "idioma": "es"
         }
       ],
-      "id": "nd_2026-12-29_0000",
-      "fecha": "2026-12-29",
-      "kardashev": "K1",
-      "relaciones": []
+      "id": "nd_2026-12-30_0002",
+      "fecha": "2026-12-30",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-30_0006",
+        "nd_2026-12-30_0010"
+      ]
     },
     {
       "titulo": {
-        "es": "Gafas de realidad virtual, nueva Xbox y televisores de 116 pulgadas: gadgets destacados para 2027",
-        "en": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027"
+        "es": "El colapso de la economía de Cuba: sin el petróleo de Venezuela, sin industria y sin turistas",
+        "en": "El colapso de la economía de Cuba: sin el petróleo de Venezuela, sin industria y sin turistas"
       },
       "sintesis": {
-        "es": "Guía de cinco gadgets que se lanzarán en 2027, con anuncios importantes y su potencial impacto tecnológico.",
-        "en": "Guide to five gadgets set to launch in 2027, with major expected announcements and their potential technological impact."
+        "es": "Extracto de la fuente: Las previsiones apuntan a que el PIB podría caer este año un 10,5% Los expertos señalan que es el peor momento que vive la isla desde la llegada",
+        "en": "Source excerpt (Spanish): Las previsiones apuntan a que el PIB podría caer este año un 10,5% Los expertos señalan que es el peor momento que vive la isla desde la llegada"
       },
-      "categoria": "tecnologia",
-      "actores": [],
+      "categoria": "recursos",
+      "actores": [
+        "RTVE · Mundo"
+      ],
+      "geo": {
+        "lat": 6.4,
+        "lon": -66.6,
+        "region": "Sudamerica"
+      },
+      "impacto": 50,
+      "fuentes": [
+        "ev_b91154106f"
+      ],
+      "imagenes": [
+        "https://img.rtve.es/imagenes/colapso-economia-cuba-petroleo-venezuela-industria-sin-turistas/01798559586079.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_b91154106f",
+          "titulo": "El colapso de la economía de Cuba: sin el petróleo de Venezuela, sin industria y sin turistas",
+          "url": "https://www.rtve.es/noticias/20261230/colapso-economia-cuba-petroleo-venezuela-industria-sin-turistas/17377863.shtml",
+          "fuente": "RTVE · Mundo",
+          "fecha": "Wed, 30 Dec 2026 07:06:41 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-30_0003",
+      "fecha": "2026-12-30",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2026-12-30_0000"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "¿Cuáles son los verdaderos intereses de Estados Unidos en Cuba?",
+        "en": "¿Cuáles son los verdaderos intereses de Estados Unidos en Cuba?"
+      },
+      "sintesis": {
+        "es": "Extracto de la fuente: Cuba cuenta con importantes reservas de níquel y cobalto, minerales estratégicos para la industria tecnológica y militar. En medio de las crecientes tensiones con Estados Unidos, surge el",
+        "en": "Source excerpt (Spanish): Cuba cuenta con importantes reservas de níquel y cobalto, minerales estratégicos para la industria tecnológica y militar. En medio de las crecientes tensiones con Estados Unidos, surge el"
+      },
+      "categoria": "recursos",
+      "actores": [
+        "France 24"
+      ],
+      "geo": {
+        "lat": 35.9,
+        "lon": 104.2,
+        "region": "Asia Oriental"
+      },
+      "impacto": 50,
+      "fuentes": [
+        "ev_d96dfd3abe"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/943c9bea-03cf-11f2-9d8d-c96e65c7c051/w:1024/p:16x9/ES-20261229-150349-150937-CS.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_d96dfd3abe",
+          "titulo": "¿Cuáles son los verdaderos intereses de Estados Unidos en Cuba?",
+          "url": "https://www.france24.com/es/video/20261229-cu%C3%A1les-son-los-verdaderos-intereses-de-estados-unidos-en-cuba",
+          "fuente": "France 24",
+          "fecha": "Tue, 29 Dec 2026 21:39:49 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-30_0004",
+      "fecha": "2026-12-30",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-30_0001",
+        "nd_2026-12-30_0005"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "El interés histórico de Estados Unidos sobre Cuba",
+        "en": "El interés histórico de Estados Unidos sobre Cuba"
+      },
+      "sintesis": {
+        "es": "Extracto de la fuente: Una isla con una ubicación privilegiada en el corazón del Caribe, rica en cobalto y níquel, minerales clave para las baterías y la industria militar. Esa es Cuba,",
+        "en": "Source excerpt (Spanish): Una isla con una ubicación privilegiada en el corazón del Caribe, rica en cobalto y níquel, minerales clave para las baterías y la industria militar. Esa es Cuba,"
+      },
+      "categoria": "recursos",
+      "actores": [
+        "France 24"
+      ],
+      "geo": {
+        "lat": 39.8,
+        "lon": -98.6,
+        "region": "Norteamerica"
+      },
+      "impacto": 50,
+      "fuentes": [
+        "ev_7934425a81"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/86de9c38-03bf-11f2-9e94-b345180e84f4/w:1024/p:16x9/ES-20261229-110441-110852-CS.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_7934425a81",
+          "titulo": "El interés histórico de Estados Unidos sobre Cuba",
+          "url": "https://www.france24.com/es/video/20261229-el-inter%C3%A9s-hist%C3%B3rico-de-estados-unidos-sobre-cuba",
+          "fuente": "France 24",
+          "fecha": "Tue, 29 Dec 2026 19:47:10 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-30_0005",
+      "fecha": "2026-12-30",
+      "kardashev": "K2",
+      "relaciones": [
+        "nd_2026-12-30_0004",
+        "nd_2026-12-30_0007"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Google confirma el robo de dos modelos de inteligencia artificial",
+        "en": "Google confirma el robo de dos modelos de inteligencia artificial"
+      },
+      "sintesis": {
+        "es": "Extracto de la fuente: El gigante tecnológico confirma que un pirata informático accedió a dos de sus modelos de inteligencia artificial. Los expertos advierten de posibles riesgos para la seguridad.",
+        "en": "Source excerpt (Spanish): El gigante tecnológico confirma que un pirata informático accedió a dos de sus modelos de inteligencia artificial. Los expertos advierten de posibles riesgos para la seguridad."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "Deutsche Welle"
+      ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
@@ -80,387 +303,205 @@
       },
       "impacto": 50,
       "fuentes": [
-        "ev_cad15c1b53"
-      ],
-      "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_cad15c1b53",
-          "titulo": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC · Tecnología",
-          "fecha": "Tue, 29 Dec 2026 01:44:59 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-29_0001",
-      "fecha": "2026-12-29",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Manifestaciones pro-Cuba en Australia contra ataques militares de EE.UU.",
-        "en": "Pro-Cuba rallies held across Australia to denounce US military strikes"
-      },
-      "sintesis": {
-        "es": "Centenares de personas en Sydney protestan contra ataques militares de EE.UU. y bloqueos económicos a Cuba.",
-        "en": "Hundreds gather in Sydney protesting against US military strikes and economic blockades on Cuba."
-      },
-      "categoria": "geopolitica",
-      "actores": [],
-      "geo": {
-        "lat": -25.3,
-        "lon": 133.8,
-        "region": "Oceania"
-      },
-      "impacto": 55,
-      "fuentes": [
-        "ev_f3499a447a"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/3465267da8e4a265c490c9a2c9c095329b10bdb4/126_0_3779_3024/master/3779.jpg?width=140&quality=85&auto=format&fit=max&s=a2c6a987453ebb3a9d7dcdd8a32351c5"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_f3499a447a",
-          "titulo": "Pro-Cuba rallies held across Australia to denounce US military strikes",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
-          "fuente": "The Guardian",
-          "fecha": "Tue, 29 Dec 2026 08:19:45 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-29_0002",
-      "fecha": "2026-12-29",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Suspensión de reagrupación familiar de refugiados costó la vida a niña, dice padre en Reino Unido",
-        "en": "Suspension of refugee family reunions cost my girl her life, says UK-based father"
-      },
-      "sintesis": {
-        "es": "Un padre en Reino Unido afirma que la suspensión de la reunificación familiar de refugiados resultó en la muerte de su hija al cruzar el Canal en bote.",
-        "en": "A UK father says suspension of refugee family reunions led to his daughter's death crossing the Channel by boat."
-      },
-      "categoria": "demografia",
-      "actores": [],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 65,
-      "fuentes": [
-        "ev_32372bc0f0"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/9cf518498e1a83e5afde1061d1c7b809542a1ced/0_256_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=6137af0c31eb0b9bbc7d1ffb61264d16"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_32372bc0f0",
-          "titulo": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
-          "fuente": "The Guardian",
-          "fecha": "Tue, 29 Dec 2026 13:00:54 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-29_0003",
-      "fecha": "2026-12-29",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Inundaciones en tiendas de campaña en Gaza ante advertencia de tormenta peligrosa",
-        "en": "Gaza tents flood as officials warn storm poses ‘extreme danger’"
-      },
-      "sintesis": {
-        "es": "El Comité de Emergencia de Invierno de Gaza advierte que 230,000 familias están en riesgo de inundación debido a una tormenta que trae más lluvia.",
-        "en": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain."
-      },
-      "categoria": "clima",
-      "actores": [
-        "Comité de Emergencia de Invierno de Gaza"
-      ],
-      "geo": {
-        "lat": 31.4,
-        "lon": 34.4,
-        "region": "Oriente Medio"
-      },
-      "impacto": 60,
-      "fuentes": [
-        "ev_058534f96d"
+        "ev_3f98039901"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_058534f96d",
-          "titulo": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
-          "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "fecha": "Tue, 29 Dec 2026 10:59:24 +0000",
-          "idioma": "en"
+          "id": "ev_3f98039901",
+          "titulo": "Google confirma el robo de dos modelos de inteligencia artificial",
+          "url": "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880?maca=spa-rss-sp-all-1122-rdf",
+          "fuente": "Deutsche Welle",
+          "fecha": "2026-12-30T11:16:00Z",
+          "idioma": "es"
         }
       ],
-      "id": "nd_2026-12-29_0004",
-      "fecha": "2026-12-29",
+      "id": "nd_2026-12-30_0006",
+      "fecha": "2026-12-30",
       "kardashev": "K1",
-      "relaciones": []
+      "relaciones": [
+        "nd_2026-12-30_0002"
+      ]
     },
     {
       "titulo": {
-        "es": "NASA y socios de Artemis avanzan en la exploración lunar",
-        "en": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
+        "es": "El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada",
+        "en": "El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada"
       },
       "sintesis": {
-        "es": "Para 2027, el 40% de las naciones mundiales colaboran con NASA a través de los Artemis Accords para promover la exploración lunar pacífica y transparente.",
-        "en": "By 2027, 40% of the world's nations work with NASA via Artemis Accords to promote peaceful, transparent lunar exploration."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "NASA",
-        "Artemis Accords"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 65,
-      "fuentes": [
-        "ev_9a63202b73"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_9a63202b73",
-          "titulo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-          "fuente": "NASA",
-          "fecha": "Mon, 28 Dec 2026 20:58:44 +0000",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-29_0005",
-      "fecha": "2026-12-29",
-      "kardashev": "K2",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Ucrania lidera conexión de energías renovables en años recientes",
-        "en": "Ukraine on track to connect most renewable energy in almost five years"
-      },
-      "sintesis": {
-        "es": "Ucrania está en camino de conectar más capacidad de energía renovable en 2026 que en casi cinco años, con nuevos proyectos eólicos y solares.",
-        "en": "Ukraine is on track to connect more renewable energy capacity in 2026 than in almost five years, with new wind and solar projects."
-      },
-      "categoria": "recursos",
-      "actores": [],
-      "geo": {
-        "lat": 48.4,
-        "lon": 31.2,
-        "region": "Europa del Este"
-      },
-      "impacto": 65,
-      "fuentes": [
-        "ev_98e536c032"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/579cfd43e1451f955bcf0f6d4753433180f76fc8/161_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=a5f9785f8ccdc402e028ad6478e5ca6b"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_98e536c032",
-          "titulo": "Ukraine on track to connect most renewable energy in almost five years",
-          "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-          "fuente": "The Guardian",
-          "fecha": "Tue, 29 Dec 2026 06:00:42 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-29_0006",
-      "fecha": "2026-12-29",
-      "kardashev": "K2",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Cambios en las relaciones diplomáticas entre EE.UU. y Cuba tras ataque militar",
-        "en": "How diplomatic relations between the U.S. and Cuba changed after military attack"
-      },
-      "sintesis": {
-        "es": "El presidente Trump anunció un ataque estadounidense contra Cuba con objetivos militares, generando tensiones diplomáticas.",
-        "en": "President Trump announced a U.S. military strike on Cuba with military objectives, creating diplomatic tensions."
+        "es": "Extracto de la fuente: El pontífice advierte del riesgo de agravar el sufrimiento de una población que ya atraviesa una profunda crisis económica y humanitaria",
+        "en": "Source excerpt (Spanish): El pontífice advierte del riesgo de agravar el sufrimiento de una población que ya atraviesa una profunda crisis económica y humanitaria"
       },
       "categoria": "geopolitica",
       "actores": [
-        "Gobierno de EE.UU."
+        "El País"
       ],
       "geo": {
         "lat": 39.8,
         "lon": -98.6,
         "region": "Norteamerica"
       },
-      "impacto": 75,
+      "impacto": 50,
       "fuentes": [
-        "ev_23dcaf3f6b"
+        "ev_872f481361"
       ],
       "imagenes": [
-        "https://s.france24.com/media/display/0aa14f7c-0319-11f2-9434-216aed18483f/w:1024/p:16x9/ES-20261228-143835-144331-CS.jpg"
+        "https://imagenes.elpais.com/resizer/v2/BSCNZMWWTFLQ7IZGAGGB2BCQJE.jpg?auth=6698491dc2b7bc048515376d5e8c8e6431eb926013af7c91fffdfedd56335568"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_23dcaf3f6b",
-          "titulo": "¿Cómo han cambiado las relaciones diplomáticas entre Estados Unidos y Cuba?",
-          "url": "https://www.france24.com/es/video/20261229-c%C3%B3mo-han-cambiado-las-relaciones-diplom%C3%A1ticas-entre-estados-unidos-y-cuba",
-          "fuente": "France 24",
-          "fecha": "Tue, 29 Dec 2026 00:01:43 GMT",
+          "id": "ev_872f481361",
+          "titulo": "El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada",
+          "url": "https://elpais.com/internacional/2026-12-30/el-papa-leon-xiv-pide-a-estados-unidos-y-cuba-que-inicien-un-dialogo-constructivo-para-evitar-una-escalada.html",
+          "fuente": "El País",
+          "fecha": "Wed, 30 Dec 2026 10:46:26 GMT",
           "idioma": "es"
         }
       ],
-      "id": "nd_2026-12-29_0007",
-      "fecha": "2026-12-29",
-      "kardashev": "K1",
-      "relaciones": []
+      "id": "nd_2026-12-30_0007",
+      "fecha": "2026-12-30",
+      "kardashev": "K2",
+      "relaciones": [
+        "nd_2026-12-30_0005",
+        "nd_2026-12-30_0010"
+      ]
     },
     {
       "titulo": {
-        "es": "Pensionistas superarían en número a niños en Reino Unido por primera vez el próximo año",
-        "en": "Pensioners projected to outnumber children in UK next year for first time"
+        "es": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
+        "en": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026"
       },
       "sintesis": {
-        "es": "Proyecciones indican que en 2027 habrá más personas mayores de 65 años que menores de 18 en Reino Unido.",
-        "en": "Projections indicate that in 2027, there will be more people over 65 than under 18 in the UK."
+        "es": "Extracto de la fuente: Los editores de la BBC seleccionaron las fotografías más llamativas de este año que además revelan escenas únicas y emotivas.",
+        "en": "Source excerpt (Spanish): Los editores de la BBC seleccionaron las fotografías más llamativas de este año que además revelan escenas únicas y emotivas."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "BBC Mundo"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 50,
+      "fuentes": [
+        "ev_33b69677e6"
+      ],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1e36/live/1ec46410-043d-11f2-867a-3f6d23f2a099.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_33b69677e6",
+          "titulo": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
+          "url": "https://www.bbc.com/mundo/articles/cm1wwnz25wv9o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC Mundo",
+          "fecha": "Wed, 30 Dec 2026 10:38:40 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2026-12-30_0008",
+      "fecha": "2026-12-30",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2026-12-30_0001",
+        "nd_2026-12-30_0009"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
+        "en": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina"
+      },
+      "sintesis": {
+        "es": "Extracto de la fuente: Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba.",
+        "en": "Source excerpt (Spanish): Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba."
       },
       "categoria": "demografia",
       "actores": [
-        "PwC"
+        "BBC Mundo"
       ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 70,
+      "impacto": 50,
       "fuentes": [
-        "ev_6a34d42e76"
+        "ev_18dcc49ba9"
       ],
       "imagenes": [
-        "https://i.guim.co.uk/img/media/d2843b06cba545e58ba438414969502856a44ed9/1192_84_6648_5319/master/6648.jpg?width=140&quality=85&auto=format&fit=max&s=aff24c2eb7f1e1b42d9dadf6680aa487"
+        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2a2/live/e06c2d60-03b0-11f2-83aa-1be806eb3ef7.png"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_6a34d42e76",
-          "titulo": "Pensioners projected to outnumber children in UK next year for first time",
-          "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-          "fuente": "The Guardian",
-          "fecha": "Tue, 29 Dec 2026 13:01:56 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-29_0008",
-      "fecha": "2026-12-29",
-      "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Tormenta invernal en la costa este de EE.UU. causa muertos y apagones",
-        "en": "Winter storm in U.S. East Coast causes deaths and power outages"
-      },
-      "sintesis": {
-        "es": "Una tormenta invernal en la costa este de Estados Unidos deja al menos tres muertos, millones enfrentan inundaciones y más de 600,000 personas sufren cortes de energía eléctrica.",
-        "en": "A winter storm on the U.S. East Coast results in at least three deaths, millions face flooding, and over 600,000 experience power outages."
-      },
-      "categoria": "clima",
-      "actores": [
-        "Servicios de emergencia"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_aaea84f297"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_aaea84f297",
-          "titulo": "Al menos tres muertos por tormenta invernal en la costa este de EE.UU.",
-          "url": "https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445?maca=spa-rss-sp-all-1122-rdf",
-          "fuente": "Deutsche Welle",
-          "fecha": "2026-12-29T06:02:00Z",
+          "id": "ev_18dcc49ba9",
+          "titulo": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
+          "url": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC Mundo",
+          "fecha": "Wed, 30 Dec 2026 04:58:22 GMT",
           "idioma": "es"
         }
       ],
-      "id": "nd_2026-12-29_0009",
-      "fecha": "2026-12-29",
-      "kardashev": "K1",
-      "relaciones": []
+      "id": "nd_2026-12-30_0009",
+      "fecha": "2026-12-30",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2026-12-30_0001",
+        "nd_2026-12-30_0008"
+      ]
     },
     {
       "titulo": {
-        "es": "El Reino Unido debe romper su dependencia de combustibles fósiles, dice el ministro de energía",
-        "en": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision"
+        "es": "El país de la UE que más refugiados ucranios acoge por habitante afronta las tensiones de la integración",
+        "en": "El país de la UE que más refugiados ucranios acoge por habitante afronta las tensiones de la integración"
       },
       "sintesis": {
-        "es": "Ministro de energía del Reino Unido señala la necesidad de finalizar la dependencia de combustibles fósiles para evitar la volatilidad energética.",
-        "en": "UK energy minister highlights need to end reliance on fossil fuels to avoid energy market volatility."
+        "es": "Extracto de la fuente: Más de 390.000 personas que han huido de Ucrania desde 2022 han sido recibidas en República Checa con una solidaridad que, con el paso de los años, se",
+        "en": "Source excerpt (Spanish): Más de 390.000 personas que han huido de Ucrania desde 2022 han sido recibidas en República Checa con una solidaridad que, con el paso de los años, se"
       },
-      "categoria": "recursos",
+      "categoria": "demografia",
       "actores": [
-        "Gobierno del Reino Unido"
+        "El País"
       ],
       "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
+        "lat": 48.4,
+        "lon": 31.2,
+        "region": "Europa del Este"
       },
-      "impacto": 70,
+      "impacto": 50,
       "fuentes": [
-        "ev_f5aabc1a88"
+        "ev_f2a28d0164"
       ],
       "imagenes": [
-        "https://i.guim.co.uk/img/media/b64c3fe1aefbebe79aeb4eb915b234fbdc01f2ad/628_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=e33d7a13dea2af8489b892b6113e2386"
+        "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261227/1253436_153339_video_1800.mp4"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_f5aabc1a88",
-          "titulo": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
-          "fuente": "The Guardian",
-          "fecha": "Tue, 29 Dec 2026 10:45:23 GMT",
-          "idioma": "en"
+          "id": "ev_f2a28d0164",
+          "titulo": "El país de la UE que más refugiados ucranios acoge por habitante afronta las tensiones de la integración",
+          "url": "https://elpais.com/internacional/europa/informada/2026-12-30/el-pais-de-la-ue-que-mas-refugiados-ucranios-acoge-por-habitante-afronta-las-tensiones-de-la-integracion.html",
+          "fuente": "El País",
+          "fecha": "Wed, 30 Dec 2026 04:30:01 GMT",
+          "idioma": "es"
         }
       ],
-      "id": "nd_2026-12-29_0010",
-      "fecha": "2026-12-29",
+      "id": "nd_2026-12-30_0010",
+      "fecha": "2026-12-30",
       "kardashev": "K0",
-      "relaciones": []
+      "relaciones": [
+        "nd_2026-12-30_0002",
+        "nd_2026-12-30_0007"
+      ]
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-29\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"geopolitica\", \"demografia\"]\nlugares: [\"Atlántico subtropical central\", \"Costa este de Estados Unidos\", \"Estados Unidos\", \"Gaza\", \"La Habana\", \"Reino Unido\", \"Sydney\", \"Ucrania\"]\npaises: [\"Australia\", \"Cuba\", \"Estados Unidos\", \"Palestina\", \"Reino Unido\", \"Ucrania\"]\nentidades: [\"Artemis Accords\", \"Centro Nacional de Huracanes\", \"Comité de Emergencia de Invierno de Gaza\", \"Gobierno de EE.UU.\", \"Gobierno del Reino Unido\", \"NASA\", \"NOAA\", \"PwC\", \"Servicios de emergencia\"]\ntemas: [\"Cuba\", \"ataque militar\", \"ataques militares\", \"clima atlántico\", \"combustibles fósiles\", \"cortes de energía\", \"demografía\", \"diplomacia\", \"energía eólica\", \"energía solar\", \"energías renovables\", \"envejecimiento poblacional\", \"exploración espacial\", \"gadgets\", \"inundaciones\", \"meteorología tropical\", \"migración\", \"muertes por clima\", \"política energética\", \"protestas\", \"proyecciones\", \"reagrupación familiar\", \"realidad virtual\", \"refugiados\", \"tecnología de consumo\", \"tormentas\", \"tormentas invernales\", \"tratados espaciales\"]\nbucles_activos: [\"Impacto Societal y Financiero\"]\ncorte: \"2026-12-29T13:10:22.690732+00:00\"\ninicio_ventana: \"2026-12-28T13:10:22.690732+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-29\n\n## Resumen del día\n\n- Cambios en las relaciones diplomáticas entre EE.UU. y Cuba tras ataque militar ([France 24](#ev_23dcaf3f6b))\n- Tormenta invernal en la costa este de EE.UU. causa muertos y apagones ([Deutsche Welle](#ev_aaea84f297))\n- Pensionistas superarían en número a niños en Reino Unido por primera vez el próximo año ([The Guardian](#ev_6a34d42e76))\n- El Reino Unido debe romper su dependencia de combustibles fósiles, dice el ministro de energía ([The Guardian](#ev_f5aabc1a88))\n- NASA y socios de Artemis avanzan en la exploración lunar ([NASA](#ev_9a63202b73))\n\nVentana de 24 horas hasta 2026-12-29T13:10:22.690732+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar eia, imf, iom, unhcr, un-en, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_1922f3f40d\"></a>\n1. Perspectiva meteorológica tropical del Atlántico — El Centro Nacional de Huracanes de NOAA informa que no se espera desarrollo adicional de un sistema de baja presión no tropical en el Atlántico subtropical central durante los próximos días. — [NOAA · Centro Nacional de Huracanes, Mon, 28 Dec 2026 15:04:02 GMT](https://www.nhc.noaa.gov/gtwo.php?basin=atlc) · oficial.\n\n<a id=\"ev_058534f96d\"></a>\n2. Inundaciones en tiendas de campaña en Gaza ante advertencia de tormenta peligrosa — El Comité de Emergencia de Invierno de Gaza advierte que 230,000 familias están en riesgo de inundación debido a una tormenta que trae más lluvia. — [Al Jazeera, Tue, 29 Dec 2026 10:59:24 +0000](https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss) · medio.\n\n<a id=\"ev_aaea84f297\"></a>\n3. Tormenta invernal en la costa este de EE.UU. causa muertos y apagones — Una tormenta invernal en la costa este de Estados Unidos deja al menos tres muertos, millones enfrentan inundaciones y más de 600,000 personas sufren cortes de energía eléctrica. — [Deutsche Welle, 2026-12-29T06:02:00Z](https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445?maca=spa-rss-sp-all-1122-rdf) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_cad15c1b53\"></a>\n1. Gafas de realidad virtual, nueva Xbox y televisores de 116 pulgadas: gadgets destacados para 2027 — Guía de cinco gadgets que se lanzarán en 2027, con anuncios importantes y su potencial impacto tecnológico. — [BBC · Tecnología, Tue, 29 Dec 2026 01:44:59 GMT](https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_9a63202b73\"></a>\n2. NASA y socios de Artemis avanzan en la exploración lunar — Para 2027, el 40% de las naciones mundiales colaboran con NASA a través de los Artemis Accords para promover la exploración lunar pacífica y transparente. — [NASA, Mon, 28 Dec 2026 20:58:44 +0000](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/) · oficial.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_98e536c032\"></a>\n1. Ucrania lidera conexión de energías renovables en años recientes — Ucrania está en camino de conectar más capacidad de energía renovable en 2026 que en casi cinco años, con nuevos proyectos eólicos y solares. — [The Guardian, Tue, 29 Dec 2026 06:00:42 GMT](https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power) · medio.\n\n<a id=\"ev_f5aabc1a88\"></a>\n2. El Reino Unido debe romper su dependencia de combustibles fósiles, dice el ministro de energía — Ministro de energía del Reino Unido señala la necesidad de finalizar la dependencia de combustibles fósiles para evitar la volatilidad energética. — [The Guardian, Tue, 29 Dec 2026 10:45:23 GMT](https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister) · medio.\n\n## 4. Cadenas de Suministro\n\nNo se seleccionaron hechos con respaldo suficiente para esta dimensión en las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 5. Geopolítica\n\n<a id=\"ev_f3499a447a\"></a>\n1. Manifestaciones pro-Cuba en Australia contra ataques militares de EE.UU. — Centenares de personas en Sydney protestan contra ataques militares de EE.UU. y bloqueos económicos a Cuba. — [The Guardian, Tue, 29 Dec 2026 08:19:45 GMT](https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes) · medio.\n\n<a id=\"ev_23dcaf3f6b\"></a>\n2. Cambios en las relaciones diplomáticas entre EE.UU. y Cuba tras ataque militar — El presidente Trump anunció un ataque estadounidense contra Cuba con objetivos militares, generando tensiones diplomáticas. — [France 24, Tue, 29 Dec 2026 00:01:43 GMT](https://www.france24.com/es/video/20261229-c%C3%B3mo-han-cambiado-las-relaciones-diplom%C3%A1ticas-entre-estados-unidos-y-cuba) · medio.\n\n## 6. Finanzas y Seguros\n\nNo se seleccionaron hechos con respaldo suficiente para esta dimensión en las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_32372bc0f0\"></a>\n1. Suspensión de reagrupación familiar de refugiados costó la vida a niña, dice padre en Reino Unido — Un padre en Reino Unido afirma que la suspensión de la reunificación familiar de refugiados resultó en la muerte de su hija al cruzar el Canal en bote. — [The Guardian, Tue, 29 Dec 2026 13:00:54 GMT](https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father) · medio.\n\n<a id=\"ev_6a34d42e76\"></a>\n2. Pensionistas superarían en número a niños en Reino Unido por primera vez el próximo año — Proyecciones indican que en 2027 habrá más personas mayores de 65 años que menores de 18 en Reino Unido. — [The Guardian, Tue, 29 Dec 2026 13:01:56 GMT](https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Sin movimiento verificado hoy\n- Flujos de Recursos: Con movimiento — Hay movimientos claros en el despliegue de energías renovables en Ucrania, y demandas de renovación energética en Reino Unido, así como problemas en la cadena de suministro por tensiones geopolíticas y energéticas, reflejando la transmisión física de recursos a través de tecnología y políticas. [ev_cad15c1b53](#ev_cad15c1b53) [ev_9a63202b73](#ev_9a63202b73) [ev_98e536c032](#ev_98e536c032) [ev_f5aabc1a88](#ev_f5aabc1a88)\n- Flujos Cibernéticos y de Datos: Sin movimiento verificado hoy\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Sin movimiento verificado hoy\n- Impacto Societal y Financiero: Con movimiento — Las consecuencias de los conflictos geopolíticos entre EE.UU. y Cuba junto con la crisis migratoria y la dinámica demográfica en Reino Unido muestran un bucle donde la población y finanzas se ven afectados por la inseguridad y movilidad humana, generando impactos sociales y financieros significativos. [ev_f3499a447a](#ev_f3499a447a) [ev_32372bc0f0](#ev_32372bc0f0) [ev_23dcaf3f6b](#ev_23dcaf3f6b) [ev_6a34d42e76](#ev_6a34d42e76)\n\n## Señales a vigilar\n\n- Atención a posibles nuevas decisiones militares de EE.UU. sobre Cuba en las próximas semanas, que podrían aumentar la tensión internacional. [ev_23dcaf3f6b](#ev_23dcaf3f6b)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T18:36:45+00:00 |\n| OpenAI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T00:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 5 | 2026-12-29T05:05:00+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-28T12:00:00+00:00 |\n| EIA | oficial | No disponible | 0 | Sin fecha verificable |\n| FAO | oficial | Con publicaciones admitidas | 1 | 2026-12-29T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-22T00:00:00+00:00 |\n| ONU | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-28T12:00:00+00:00 |\n| Reserva Federal | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T21:00:00+00:00 |\n| BCE | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-24T07:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T15:22:31+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T12:01:51+00:00 |\n| ONU (inglés) | oficial | No disponible | 0 | Sin fecha verificable |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Con publicaciones admitidas | 1 | 2026-12-28T16:00:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T12:00:02+00:00 |\n| Meta | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T20:20:58+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-28T12:30:00+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Con publicaciones admitidas | 1 | 2026-12-30T03:04:02+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 5 | 2026-12-29T05:05:00+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-20T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Con publicaciones admitidas | 1 | 2026-12-29T09:52:26+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-28T23:50:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T17:44:16+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 13 | 2026-12-29T11:22:35+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 10 | 2026-12-29T11:57:50+00:00 |\n| CNN | medio | Con publicaciones admitidas | 55 | 2026-12-29T12:29:55.655000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 14 | 2026-12-29T11:35:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-29T02:36:39+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 23 | 2026-12-29T13:01:56+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-29T12:46:45+00:00 |\n| El País | medio | Con publicaciones admitidas | 19 | 2026-12-29T12:39:39+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 18 | 2026-12-29T13:09:44+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 15 | 2026-12-29T12:09:02+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-29T12:36:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 5 | 2026-12-29T12:41:20+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 1 | 2026-12-29T01:44:59+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 3 | 2026-12-29T11:59:19+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-29\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"geopolitica\", \"demografia\"]\nlugares: [\"Atlántico subtropical central\", \"Costa este de Estados Unidos\", \"Estados Unidos\", \"Gaza\", \"La Habana\", \"Reino Unido\", \"Sydney\", \"Ucrania\"]\npaises: [\"Australia\", \"Cuba\", \"Estados Unidos\", \"Palestina\", \"Reino Unido\", \"Ucrania\"]\nentidades: [\"Artemis Accords\", \"Centro Nacional de Huracanes\", \"Comité de Emergencia de Invierno de Gaza\", \"Gobierno de EE.UU.\", \"Gobierno del Reino Unido\", \"NASA\", \"NOAA\", \"PwC\", \"Servicios de emergencia\"]\ntemas: [\"Cuba\", \"ataque militar\", \"ataques militares\", \"clima atlántico\", \"combustibles fósiles\", \"cortes de energía\", \"demografía\", \"diplomacia\", \"energía eólica\", \"energía solar\", \"energías renovables\", \"envejecimiento poblacional\", \"exploración espacial\", \"gadgets\", \"inundaciones\", \"meteorología tropical\", \"migración\", \"muertes por clima\", \"política energética\", \"protestas\", \"proyecciones\", \"reagrupación familiar\", \"realidad virtual\", \"refugiados\", \"tecnología de consumo\", \"tormentas\", \"tormentas invernales\", \"tratados espaciales\"]\nbucles_activos: [\"Impacto Societal y Financiero\"]\ncorte: \"2026-12-29T13:10:22.690732+00:00\"\ninicio_ventana: \"2026-12-28T13:10:22.690732+00:00\"\nestado: \"completo\"\n```\n",
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-30\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"geopolitica\", \"demografia\"]\nlugares: []\npaises: []\nentidades: [\"BBC Mundo\", \"Deutsche Welle\", \"El País\", \"France 24\", \"RTVE · Mundo\"]\ntemas: [\"Cambio Climático\", \"Demografía y Migraciones\", \"Geopolítica\", \"Recursos Naturales\", \"Tecnología\"]\nbucles_activos: []\ncorte: \"2026-12-30T12:22:38.301158+00:00\"\ninicio_ventana: \"2026-12-29T12:22:38.301158+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-30\n\n## Resumen del día\n\n- Perú elevará a 195 los municipios en emergencia por El Niño ante el avance de las lluvias ([RTVE · Mundo](#ev_58085f5cb1))\n- Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo ([Deutsche Welle](#ev_9c05a21676))\n- El colapso de la economía de Cuba: sin el petróleo de Venezuela, sin industria y sin turistas ([RTVE · Mundo](#ev_b91154106f))\n- Google confirma el robo de dos modelos de inteligencia artificial ([Deutsche Welle](#ev_3f98039901))\n- Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina ([BBC Mundo](#ev_18dcc49ba9))\n\nVentana de 24 horas hasta 2026-12-30T12:22:38.301158+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar eia, un, imf, iom, unhcr, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_58085f5cb1\"></a>\n1. Perú elevará a 195 los municipios en emergencia por El Niño ante el avance de las lluvias — Extracto de la fuente: Las precipitaciones han provocado deslizamientos, el colapso de puentes y cortes en varios tramos de la carretera Panamericana Oxfam Intermón alerta de una \"grave falta de fondos\" para — [RTVE · Mundo, Wed, 30 Dec 2026 05:17:12 GMT](https://www.rtve.es/noticias/20261230/peru-amplio-municipios-emergencia-nino-lluvias/17378342.shtml) · medio.\n\n<a id=\"ev_fe0d000937\"></a>\n2. El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China — Extracto de la fuente: En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd. — [BBC Mundo, Tue, 29 Dec 2026 21:44:30 GMT](https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_9c05a21676\"></a>\n1. Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo — Extracto de la fuente: Rusia ha intensificado sus ataques contra Ucrania en los últimos días; hizo una pausa en Navidad por la primera tregua. — [Deutsche Welle, 2026-12-30T00:12:00Z](https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-año-nuevo/a-80317754?maca=spa-rss-sp-all-1122-rdf) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_b91154106f\"></a>\n1. El colapso de la economía de Cuba: sin el petróleo de Venezuela, sin industria y sin turistas — Extracto de la fuente: Las previsiones apuntan a que el PIB podría caer este año un 10,5% Los expertos señalan que es el peor momento que vive la isla desde la llegada — [RTVE · Mundo, Wed, 30 Dec 2026 07:06:41 GMT](https://www.rtve.es/noticias/20261230/colapso-economia-cuba-petroleo-venezuela-industria-sin-turistas/17377863.shtml) · medio.\n\n<a id=\"ev_d96dfd3abe\"></a>\n2. ¿Cuáles son los verdaderos intereses de Estados Unidos en Cuba? — Extracto de la fuente: Cuba cuenta con importantes reservas de níquel y cobalto, minerales estratégicos para la industria tecnológica y militar. En medio de las crecientes tensiones con Estados Unidos, surge el — [France 24, Tue, 29 Dec 2026 21:39:49 GMT](https://www.france24.com/es/video/20261229-cu%C3%A1les-son-los-verdaderos-intereses-de-estados-unidos-en-cuba) · medio.\n\n<a id=\"ev_7934425a81\"></a>\n3. El interés histórico de Estados Unidos sobre Cuba — Extracto de la fuente: Una isla con una ubicación privilegiada en el corazón del Caribe, rica en cobalto y níquel, minerales clave para las baterías y la industria militar. Esa es Cuba, — [France 24, Tue, 29 Dec 2026 19:47:10 GMT](https://www.france24.com/es/video/20261229-el-inter%C3%A9s-hist%C3%B3rico-de-estados-unidos-sobre-cuba) · medio.\n\n## 4. Cadenas de Suministro\n\nNo se seleccionaron hechos con respaldo suficiente para esta dimensión en las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 5. Geopolítica\n\n<a id=\"ev_3f98039901\"></a>\n1. Google confirma el robo de dos modelos de inteligencia artificial — Extracto de la fuente: El gigante tecnológico confirma que un pirata informático accedió a dos de sus modelos de inteligencia artificial. Los expertos advierten de posibles riesgos para la seguridad. — [Deutsche Welle, 2026-12-30T11:16:00Z](https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880?maca=spa-rss-sp-all-1122-rdf) · medio.\n\n<a id=\"ev_872f481361\"></a>\n2. El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada — Extracto de la fuente: El pontífice advierte del riesgo de agravar el sufrimiento de una población que ya atraviesa una profunda crisis económica y humanitaria — [El País, Wed, 30 Dec 2026 10:46:26 GMT](https://elpais.com/internacional/2026-12-30/el-papa-leon-xiv-pide-a-estados-unidos-y-cuba-que-inicien-un-dialogo-constructivo-para-evitar-una-escalada.html) · medio.\n\n<a id=\"ev_33b69677e6\"></a>\n3. Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026 — Extracto de la fuente: Los editores de la BBC seleccionaron las fotografías más llamativas de este año que además revelan escenas únicas y emotivas. — [BBC Mundo, Wed, 30 Dec 2026 10:38:40 GMT](https://www.bbc.com/mundo/articles/cm1wwnz25wv9o?at_medium=RSS&at_campaign=rss) · medio.\n\n## 6. Finanzas y Seguros\n\nNo se seleccionaron hechos con respaldo suficiente para esta dimensión en las últimas 24 horas. Esto no demuestra ausencia de novedades.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_18dcc49ba9\"></a>\n1. Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina — Extracto de la fuente: Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba. — [BBC Mundo, Wed, 30 Dec 2026 04:58:22 GMT](https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_f2a28d0164\"></a>\n2. El país de la UE que más refugiados ucranios acoge por habitante afronta las tensiones de la integración — Extracto de la fuente: Más de 390.000 personas que han huido de Ucrania desde 2022 han sido recibidas en República Checa con una solidaridad que, con el paso de los años, se — [El País, Wed, 30 Dec 2026 04:30:01 GMT](https://elpais.com/internacional/europa/informada/2026-12-30/el-pais-de-la-ue-que-mas-refugiados-ucranios-acoge-por-habitante-afronta-las-tensiones-de-la-integracion.html) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Sin movimiento verificado hoy\n- Flujos de Recursos: Sin movimiento verificado hoy\n- Flujos Cibernéticos y de Datos: Sin movimiento verificado hoy\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Sin movimiento verificado hoy\n- Impacto Societal y Financiero: Sin movimiento verificado hoy\n\n## Señales a vigilar\n\n- Evolución de las condiciones y daños provocados por El Niño en Sudamérica, con especial atención a los impactos humanitarios y económicos en Paraguay, Ecuador y Perú. [ev_58085f5cb1](#ev_58085f5cb1)\n- Impacto social de la migración y políticas de refugio en Europa, especialmente en países con alta acogida de refugiados ucranios. [ev_f2a28d0164](#ev_f2a28d0164)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Con publicaciones admitidas | 1 | 2026-12-29T16:26:57+00:00 |\n| OpenAI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T00:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 4 | 2026-12-30T05:05:00+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-29T12:00:00+00:00 |\n| EIA | oficial | No disponible | 0 | Sin fecha verificable |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-29T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-22T00:00:00+00:00 |\n| ONU | oficial | No disponible | 0 | Sin fecha verificable |\n| Reserva Federal | oficial | Con publicaciones admitidas | 1 | 2026-12-29T19:00:00+00:00 |\n| BCE | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-24T07:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T15:22:31+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T12:01:51+00:00 |\n| ONU (inglés) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-29T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Con publicaciones admitidas | 3 | 2026-12-29T15:00:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T12:00:02+00:00 |\n| Meta | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T20:20:58+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-28T12:30:00+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-30T12:21:04+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 4 | 2026-12-30T05:05:00+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-20T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-29T09:52:26+00:00 |\n| Banco de Japón | oficial | Con publicaciones admitidas | 1 | 2026-12-30T02:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T17:44:17+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 25 | 2026-12-30T12:01:59+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 10 | 2026-12-30T12:14:47+00:00 |\n| CNN | medio | Con publicaciones admitidas | 57 | 2026-12-30T12:00:21.021000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 11 | 2026-12-30T11:16:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-30T01:46:09+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 24 | 2026-12-30T11:56:43+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-30T11:59:18+00:00 |\n| El País | medio | Con publicaciones admitidas | 13 | 2026-12-30T10:46:26+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 20 | 2026-12-30T12:00:01+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 12 | 2026-12-30T12:56:52+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-30T12:15:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 7 | 2026-12-30T08:00:15+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 2 | 2026-12-30T10:47:35+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 5 | 2026-12-30T10:47:35+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-30\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"geopolitica\", \"demografia\"]\nlugares: []\npaises: []\nentidades: [\"BBC Mundo\", \"Deutsche Welle\", \"El País\", \"France 24\", \"RTVE · Mundo\"]\ntemas: [\"Cambio Climático\", \"Demografía y Migraciones\", \"Geopolítica\", \"Recursos Naturales\", \"Tecnología\"]\nbucles_activos: []\ncorte: \"2026-12-30T12:22:38.301158+00:00\"\ninicio_ventana: \"2026-12-29T12:22:38.301158+00:00\"\nestado: \"completo\"\n```\n",
   "nexo": {
     "flujos": {
       "Presión Climática": {
@@ -474,14 +515,9 @@
         "hechos": []
       },
       "Flujos de Recursos": {
-        "estado": "Con movimiento",
-        "texto": "Hay movimientos claros en el despliegue de energías renovables en Ucrania, y demandas de renovación energética en Reino Unido, así como problemas en la cadena de suministro por tensiones geopolíticas y energéticas, reflejando la transmisión física de recursos a través de tecnología y políticas.",
-        "hechos": [
-          "ev_cad15c1b53",
-          "ev_9a63202b73",
-          "ev_98e536c032",
-          "ev_f5aabc1a88"
-        ]
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
       },
       "Flujos Cibernéticos y de Datos": {
         "estado": "Sin movimiento verificado hoy",
@@ -501,31 +537,32 @@
         "hechos": []
       },
       "Impacto Societal y Financiero": {
-        "estado": "Con movimiento",
-        "texto": "Las consecuencias de los conflictos geopolíticos entre EE.UU. y Cuba junto con la crisis migratoria y la dinámica demográfica en Reino Unido muestran un bucle donde la población y finanzas se ven afectados por la inseguridad y movilidad humana, generando impactos sociales y financieros significativos.",
-        "hechos": [
-          "ev_f3499a447a",
-          "ev_32372bc0f0",
-          "ev_23dcaf3f6b",
-          "ev_6a34d42e76"
-        ]
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
       }
     },
     "senales": [
       {
-        "texto": "Atención a posibles nuevas decisiones militares de EE.UU. sobre Cuba en las próximas semanas, que podrían aumentar la tensión internacional.",
+        "texto": "Evolución de las condiciones y daños provocados por El Niño en Sudamérica, con especial atención a los impactos humanitarios y económicos en Paraguay, Ecuador y Perú.",
         "hechos": [
-          "ev_23dcaf3f6b"
+          "ev_58085f5cb1"
+        ]
+      },
+      {
+        "texto": "Impacto social de la migración y políticas de refugio en Europa, especialmente en países con alta acogida de refugiados ucranios.",
+        "hechos": [
+          "ev_f2a28d0164"
         ]
       }
     ],
     "correcciones": [],
     "resumen": [
-      "- Cambios en las relaciones diplomáticas entre EE.UU. y Cuba tras ataque militar ([France 24](#ev_23dcaf3f6b))",
-      "- Tormenta invernal en la costa este de EE.UU. causa muertos y apagones ([Deutsche Welle](#ev_aaea84f297))",
-      "- Pensionistas superarían en número a niños en Reino Unido por primera vez el próximo año ([The Guardian](#ev_6a34d42e76))",
-      "- El Reino Unido debe romper su dependencia de combustibles fósiles, dice el ministro de energía ([The Guardian](#ev_f5aabc1a88))",
-      "- NASA y socios de Artemis avanzan en la exploración lunar ([NASA](#ev_9a63202b73))"
+      "- Perú elevará a 195 los municipios en emergencia por El Niño ante el avance de las lluvias ([RTVE · Mundo](#ev_58085f5cb1))",
+      "- Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo ([Deutsche Welle](#ev_9c05a21676))",
+      "- El colapso de la economía de Cuba: sin el petróleo de Venezuela, sin industria y sin turistas ([RTVE · Mundo](#ev_b91154106f))",
+      "- Google confirma el robo de dos modelos de inteligencia artificial ([Deutsche Welle](#ev_3f98039901))",
+      "- Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina ([BBC Mundo](#ev_18dcc49ba9))"
     ]
   },
   "cobertura": {
@@ -535,8 +572,8 @@
       "fuente": "NOAA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-21T18:36:45+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-29T16:26:57+00:00",
+      "recientes": 1
     },
     "openai": {
       "ok": true,
@@ -553,8 +590,8 @@
       "fuente": "NASA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-29T05:05:00+00:00",
-      "recientes": 5
+      "ultima_publicacion": "2026-12-30T05:05:00+00:00",
+      "recientes": 4
     },
     "cisa": {
       "ok": true,
@@ -562,7 +599,7 @@
       "fuente": "CISA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-28T12:00:00+00:00",
+      "ultima_publicacion": "2026-12-29T12:00:00+00:00",
       "recientes": 0
     },
     "eia": {
@@ -581,7 +618,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-29T12:00:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "wto": {
       "ok": true,
@@ -593,12 +630,12 @@
       "recientes": 0
     },
     "un": {
-      "ok": true,
-      "piezas": 30,
+      "ok": false,
+      "piezas": 0,
       "fuente": "ONU",
       "tipo": "oficial",
-      "error": "",
-      "ultima_publicacion": "2026-12-28T12:00:00+00:00",
+      "error": "not well-formed (invalid token): line 1, column 0",
+      "ultima_publicacion": null,
       "recientes": 0
     },
     "fed": {
@@ -607,8 +644,8 @@
       "fuente": "Reserva Federal",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-21T21:00:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-29T19:00:00+00:00",
+      "recientes": 1
     },
     "ecb": {
       "ok": true,
@@ -665,12 +702,12 @@
       "recientes": 0
     },
     "un-en": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 30,
       "fuente": "ONU (inglés)",
       "tipo": "oficial",
-      "error": "not well-formed (invalid token): line 1, column 0",
-      "ultima_publicacion": null,
+      "error": "",
+      "ultima_publicacion": "2026-12-29T12:00:00+00:00",
       "recientes": 0
     },
     "consilium": {
@@ -688,8 +725,8 @@
       "fuente": "Google",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-28T16:00:00+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-29T15:00:00+00:00",
+      "recientes": 3
     },
     "microsoft": {
       "ok": true,
@@ -747,12 +784,12 @@
     },
     "noaa-nhc": {
       "ok": true,
-      "piezas": 2,
+      "piezas": 1,
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-30T03:04:02+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-30T12:21:04+00:00",
+      "recientes": 0
     },
     "nasa-releases": {
       "ok": true,
@@ -760,8 +797,8 @@
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-29T05:05:00+00:00",
-      "recientes": 5
+      "ultima_publicacion": "2026-12-30T05:05:00+00:00",
+      "recientes": 4
     },
     "usda": {
       "ok": true,
@@ -797,7 +834,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-29T09:52:26+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "boj": {
       "ok": true,
@@ -805,8 +842,8 @@
       "fuente": "Banco de Japón",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-28T23:50:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-30T02:00:00+00:00",
+      "recientes": 1
     },
     "census": {
       "ok": true,
@@ -814,17 +851,17 @@
       "fuente": "Oficina del Censo de EE. UU.",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-23T17:44:16+00:00",
+      "ultima_publicacion": "2026-12-23T17:44:17+00:00",
       "recientes": 0
     },
     "bbc-world": {
       "ok": true,
-      "piezas": 25,
+      "piezas": 34,
       "fuente": "BBC News",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T11:22:35+00:00",
-      "recientes": 13
+      "ultima_publicacion": "2026-12-30T12:01:59+00:00",
+      "recientes": 25
     },
     "bbc-mundo": {
       "ok": true,
@@ -832,26 +869,26 @@
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T11:57:50+00:00",
+      "ultima_publicacion": "2026-12-30T12:14:47+00:00",
       "recientes": 10
     },
     "cnn": {
       "ok": true,
-      "piezas": 111,
+      "piezas": 127,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T12:29:55.655000+00:00",
-      "recientes": 55
+      "ultima_publicacion": "2026-12-30T12:00:21.021000+00:00",
+      "recientes": 57
     },
     "dw-es": {
       "ok": true,
-      "piezas": 15,
+      "piezas": 16,
       "fuente": "Deutsche Welle",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T11:35:00+00:00",
-      "recientes": 14
+      "ultima_publicacion": "2026-12-30T11:16:00+00:00",
+      "recientes": 11
     },
     "france24": {
       "ok": true,
@@ -859,7 +896,7 @@
       "fuente": "France 24",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T02:36:39+00:00",
+      "ultima_publicacion": "2026-12-30T01:46:09+00:00",
       "recientes": 24
     },
     "guardian": {
@@ -868,8 +905,8 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T13:01:56+00:00",
-      "recientes": 23
+      "ultima_publicacion": "2026-12-30T11:56:43+00:00",
+      "recientes": 24
     },
     "aljazeera": {
       "ok": true,
@@ -877,17 +914,17 @@
       "fuente": "Al Jazeera",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T12:46:45+00:00",
+      "ultima_publicacion": "2026-12-30T11:59:18+00:00",
       "recientes": 25
     },
     "elpais": {
       "ok": true,
-      "piezas": 23,
+      "piezas": 21,
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T12:39:39+00:00",
-      "recientes": 19
+      "ultima_publicacion": "2026-12-30T10:46:26+00:00",
+      "recientes": 13
     },
     "cnbc": {
       "ok": true,
@@ -895,8 +932,8 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T13:09:44+00:00",
-      "recientes": 18
+      "ultima_publicacion": "2026-12-30T12:00:01+00:00",
+      "recientes": 20
     },
     "reuters": {
       "ok": false,
@@ -922,8 +959,8 @@
       "fuente": "RTVE · Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T12:09:02+00:00",
-      "recientes": 15
+      "ultima_publicacion": "2026-12-30T12:56:52+00:00",
+      "recientes": 12
     },
     "efe": {
       "ok": false,
@@ -940,7 +977,7 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T12:36:00+00:00",
+      "ultima_publicacion": "2026-12-30T12:15:00+00:00",
       "recientes": 10
     },
     "guardian-environment": {
@@ -949,8 +986,8 @@
       "fuente": "The Guardian · Medio ambiente",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T12:41:20+00:00",
-      "recientes": 5
+      "ultima_publicacion": "2026-12-30T08:00:15+00:00",
+      "recientes": 7
     },
     "bbc-tech": {
       "ok": true,
@@ -958,17 +995,17 @@
       "fuente": "BBC · Tecnología",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T01:44:59+00:00",
-      "recientes": 1
+      "ultima_publicacion": "2026-12-30T10:47:35+00:00",
+      "recientes": 2
     },
     "bbc-business": {
       "ok": true,
-      "piezas": 50,
+      "piezas": 49,
       "fuente": "BBC · Economía",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-29T11:59:19+00:00",
-      "recientes": 3
+      "ultima_publicacion": "2026-12-30T10:47:35+00:00",
+      "recientes": 5
     }
   }
 }

@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2026-12-29
-nodos: 39
+actualizado: 2026-12-30
+nodos: 38
 origen: global-pulse
 ---
 # Tendencia automatica — Impacto climatico
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-29. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-30. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo se intensificaron los impactos climáticos extremos vinculados al fenómeno de El Niño, que provocó olas de calor, fuertes lluvias e inundaciones especialmente en Sudamérica, afectando fuertemente a Paraguay, Ecuador y Bolivia. Además, tormentas invernales severas en Estados Unidos y alertas por lluvias en Gaza y Reino Unido indicaron una expansión de condiciones climáticas extremas en distintas regiones. La situación muestra una tendencia hacia eventos climáticos cada vez más disruptivos y con graves consecuencias humanitarias y materiales.
+Durante este período, el impacto climático asociado al fenómeno El Niño 'Godzilla' ha provocado graves inundaciones, olas de calor y desastres naturales en América del Sur, destacando Paraguay, Ecuador y Bolivia con múltiples muertes y daños a infraestructuras. Mientras tanto, en Estados Unidos y el Reino Unido, las tormentas invernales e intensas lluvias causan apagones e inundaciones, generando preocupación continua, aunque en el Atlántico subtropical no se espera desarrollo de ciclones. En general, los eventos extremos parecen intensificarse y amplificarse en distintas regiones del mundo.
 
 ## Trend summary (EN)
-Throughout the period, extreme climate impacts related to the El Niño phenomenon intensified, causing heat waves, heavy rains, and floods particularly in South America, severely affecting Paraguay, Ecuador, and Bolivia. Additionally, severe winter storms in the United States and rain warnings in Gaza and the United Kingdom indicated a spread of extreme weather conditions across different regions. The situation shows a trend toward increasingly disruptive climatic events with serious humanitarian and material consequences.
+During this period, the climatic impact linked to the 'Godzilla' El Niño phenomenon has caused severe floods, heatwaves, and natural disasters in South America, notably in Paraguay, Ecuador, and Bolivia with multiple deaths and infrastructure damage. Meanwhile, in the United States and the United Kingdom, winter storms and heavy rains are causing power outages and flooding, maintaining ongoing concern, though no cyclone development is expected in the subtropical Atlantic. Overall, extreme events appear to be intensifying and expanding across various regions globally.
 
 > [!note] Estado actual
-> La tormenta invernal en la costa este de EE.UU. dejó al menos tres muertos, inundaciones y más de 600,000 cortes de energía, siendo el evento más reciente y de alto impacto.
+> La situación más reciente destaca una tormenta invernal en la costa este de Estados Unidos que ha causado muertos, millones de afectados por inundaciones y cortes masivos de energía.
 
-## Nodos recientes (39 en la ventana)
+## Nodos recientes (38 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2026-12-29 | 75 | K1 | Tormenta invernal en la costa este de EE.UU. causa muertos y apa |
