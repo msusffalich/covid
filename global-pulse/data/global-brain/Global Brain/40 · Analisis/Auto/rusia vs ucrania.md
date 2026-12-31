@@ -2,28 +2,30 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2026-12-30
-nodos: 19
+actualizado: 2026-12-31
+nodos: 21
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-30. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-31. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el conflicto entre Rusia y Ucrania mostró una dinámica de altos y bajos en la violencia con una tregua navideña inicialmente respetada, pero rota abruptamente por ataques rusos contra Kiev justo antes del Año Nuevo. Mientras tanto, Ucrania está avanzando significativamente en energías renovables y enfrentando presiones económicas severas, con apoyo internacional y tensiones sociales en países que acogen refugiados ucranianos.
+Durante el periodo se observa una evolución hacia un alto al fuego temporal entre Rusia y Ucrania, marcado por intercambios de prisioneros y treguas navideñas que si bien se mantienen, son frágiles y acompañadas de ataques intermitentes. Paralelamente, Ucrania avanza en el desarrollo de energías renovables, mientras que tensiones políticas y sanciones internacionales influyen en el contexto general del conflicto. La situación sigue siendo inestable, pero existe un intento de mantener pausas humanitarias en medio de la violencia persistente.
 
 ## Trend summary (EN)
-During this period, the conflict between Russia and Ukraine experienced fluctuations in violence with an initially observed Christmas truce that was abruptly broken by Russian missile attacks on Kyiv just before the New Year. Meanwhile, Ukraine is making notable progress in renewable energy while facing severe economic pressures, supported internationally and dealing with social tensions in countries hosting Ukrainian refugees.
+The period shows a progression towards temporary ceasefires between Russia and Ukraine, characterized by prisoner exchanges and Christmas truces that, although held, remain fragile and are accompanied by intermittent attacks. Concurrently, Ukraine is making progress in renewable energy development, while political tensions and international sanctions affect the broader conflict context. The situation remains unstable, yet there are efforts to maintain humanitarian pauses amid ongoing violence.
 
 > [!note] Estado actual
-> El estado más reciente es un aumento en los ataques rusos contra Kiev justo antes de la tregua de Año Nuevo.
+> La tregua de Año Nuevo entre Rusia y Ucrania se mantiene tras intercambios de prisioneros, aunque con acusaciones cruzadas y ataques previos.
 
-## Nodos recientes (19 en la ventana)
+## Nodos recientes (21 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-31 | 85 | K0 | Rusia y Ucrania intercambian cientos de prisioneros mientras par |
+| 2026-12-31 | 80 | K0 | Trump firma ley que prohíbe ventas de autos chinos en EE.UU. has |
 | 2026-12-30 | 50 | K0 | Rusia lanza misiles contra Kiev horas antes de tregua de Año Nue |
 | 2026-12-30 | 50 | K0 | El país de la UE que más refugiados ucranios acoge por habitante |
 | 2026-12-29 | 65 | K2 | Ucrania lidera conexión de energías renovables en años recientes |
@@ -34,7 +36,5 @@ During this period, the conflict between Russia and Ukraine experienced fluctuat
 | 2026-12-24 | 85 | K1 | Alto el fuego navideño entre Ucrania y Rusia entra en vigor mien |
 | 2026-12-24 | 70 | K1 | Rusia convoca al exsecretario de defensa británico Ben Wallace a |
 | 2026-12-23 | 90 | K1 | Ataques rusos dejan al menos 10 muertos en Ucrania antes de alto |
-| 2026-12-23 | 80 | K1 | FMI advierte que deuda de Ucrania es insostenible antes del alto |
-| 2026-12-20 | 85 | K1 | Ucrania acusa a hombre por atentado con bomba en Kyiv |
 
 [[Global Brain — Inicio|← Inicio]]

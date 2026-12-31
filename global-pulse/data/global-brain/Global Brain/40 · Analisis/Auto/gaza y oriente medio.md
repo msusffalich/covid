@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-30
-nodos: 10
+actualizado: 2026-12-31
+nodos: 11
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-30. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2026-12-31. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante diciembre de 2026, la situación en Gaza y Oriente Medio se ha caracterizado por una escalada militar con continuos ataques israelíes en Gaza y Líbano, incluyendo incidentes en zonas desmilitarizadas que afectaron incluso a cascos azules de la ONU. Paralelamente, hubo un cambio político en Israel con la elección de Gadi Eisenkot como primer ministro, quien propone reducir la violencia de colonos en Cisjordania sin reconocer la soberanía palestina, mientras se mantiene el control militar. Además, la región enfrenta desafíos humanitarios debido a inundaciones en Gaza, y se observan indicios económicos positivos con la caída del precio del petróleo ante esperanzas de desescalada en el conflicto con Irán.
+Durante diciembre de 2026, el conflicto en Gaza y la región de Oriente Medio muestra una dinámica compleja con intensos ataques militares israelíes en Gaza y Líbano, incluyendo la trágica muerte de cascos azules de la ONU. Simultáneamente, se observa un cambio político en Israel con la elección de Gadi Eisenkot como primer ministro, quien propone reducir la violencia de colonos y mantener la seguridad sin reconocer la soberanía palestina. En el terreno humanitario, agricultores en Gaza comienzan a restaurar tierras agrícolas tras extensos daños, mientras las autoridades advierten sobre graves riesgos de inundaciones debido a tormentas invernales.
 
 ## Trend summary (EN)
-During December 2026, the situation in Gaza and the Middle East has been marked by escalating military actions with continued Israeli attacks in Gaza and Lebanon, including incidents in demilitarized zones impacting UN peacekeepers. Concurrently, political change occurred in Israel with Gadi Eisenkot elected as prime minister, proposing to reduce settler violence in the West Bank without recognizing Palestinian sovereignty while maintaining military control. Additionally, the region faces humanitarian challenges due to flooding in Gaza, alongside economic signals such as a drop in oil prices amid hopes for de-escalation in the Iran conflict.
+During December 2026, the conflict in Gaza and the Middle East exhibits a complex dynamic with intense Israeli military attacks in Gaza and Lebanon, including the tragic death of UN peacekeepers. Simultaneously, a political shift occurs in Israel with Gadi Eisenkot elected prime minister, proposing to reduce settler violence and maintain security without recognizing Palestinian sovereignty. On the humanitarian front, Gaza farmers begin restoring damaged agricultural lands while authorities warn of serious flood risks due to winter storms.
 
 > [!note] Estado actual
-> A fines de diciembre de 2026, la situación en Gaza continúa con riesgos humanitarios por inundaciones graves, mientras Israel mantiene su estrategia militar activa en los territorios y en Líbano bajo el liderazgo de Eisenkot.
+> Al cierre del mes, el conflicto continúa con tensiones militares activas y esfuerzos de reconstrucción en Gaza, bajo el nuevo gobierno de Gadi Eisenkot en Israel.
 
-## Nodos recientes (10 en la ventana)
+## Nodos recientes (11 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2026-12-31 | 65 | K1 | La Franja de Gaza: agricultores inician restauración de tierras  |
 | 2026-12-29 | 60 | K1 | Inundaciones en tiendas de campaña en Gaza ante advertencia de t |
 | 2026-12-28 | 80 | K0 | Israel continúa ataques en Líbano tras muerte del jefe militar d |
 | 2026-12-20 | 80 | K0 | Nuevos ataques israelíes continúan la estrategia militar en Gaza |
