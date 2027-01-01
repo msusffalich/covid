@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generado": "2026-12-31T12:47:28.663253+00:00",
+    "generado": "2027-01-01T13:18:04.075826+00:00",
     "ventana_dias": 21,
     "motor": "api",
     "modo": "live"
@@ -13,15 +13,15 @@
         "en": "Iran vs. USA"
       },
       "color": "#E4634F",
-      "n_nodos": 12,
-      "ultima_fecha": "2026-12-31",
+      "n_nodos": 16,
+      "ultima_fecha": "2027-01-01",
       "resumen": {
-        "es": "Durante el periodo se intensifican las tensiones entre Irán y Estados Unidos, evidenciadas por ataques iraníes en la región y medidas restrictivas adoptadas por EE.UU. y la UE. La situación ha provocado impactos económicos significativos, como la contracción de la economía iraní, aumento en los precios del petróleo y sanciones adicionales. A pesar de ciertos indicios de posible desescalada política, los enfrentamientos y consecuencias económicas continúan afectando a ambos países y a la región.",
-        "en": "Throughout the period, tensions between Iran and the United States have escalated, demonstrated by Iranian attacks in the region and restrictive measures implemented by the U.S. and the EU. The situation has led to significant economic impacts, including Iran's economic contraction, rising oil prices, and additional sanctions. Despite some signs of potential political de-escalation, the conflicts and economic consequences continue to affect both countries and the region."
+        "es": "Durante el periodo analizado, el conflicto entre Irán y EE.UU. ha escalado con amenazas y ataques que afectan significativamente los mercados energéticos y la economía global, evidenciado por alzas en los precios del petróleo y tensiones militares. Las sanciones se han intensificado y las perspectivas de un alto al fuego permanecen inciertas, mientras la guerra también deteriora la estabilidad económica interna de Irán. En paralelo, acciones regionales como despliegues militares en el Mar Rojo y ataques a bases en Kuwait mantienen la inestabilidad en la región.",
+        "en": "Over the analyzed period, the conflict between Iran and the U.S. has escalated with threats and attacks significantly impacting energy markets and the global economy, reflected by rising oil prices and military tensions. Sanctions have intensified and ceasefire prospects remain uncertain, while the war is also deteriorating Iran's internal economic stability. Concurrently, regional actions such as military deployments in the Red Sea and attacks on bases in Kuwait sustain instability in the region."
       },
       "estado": {
-        "es": "Actualmente, las tensiones permanecen elevadas con recientes ataques iraníes y sanciones, mientras EE.UU. mantiene prohibiciones amplias y se reportan consecuencias económicas severas en Irán.",
-        "en": "Currently, tensions remain high with recent Iranian attacks and sanctions, while the U.S. holds broad prohibitions and severe economic consequences are reported in Iran."
+        "es": "Al inicio de 2027, la situación persiste con altos precios del petróleo y sin acuerdo claro para un alto al fuego entre Irán y EE.UU.",
+        "en": "At the beginning of 2027, the situation persists with high oil prices and no clear ceasefire agreement between Iran and the U.S."
       },
       "serie": [
         {
@@ -68,9 +68,62 @@
           "fecha": "2026-12-31",
           "max": 80,
           "n": 2
+        },
+        {
+          "fecha": "2027-01-01",
+          "max": 80,
+          "n": 4
         }
       ],
       "nodos": [
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Precios del petróleo registran mayor ganancia anual en 5 años ante posibles ataques a Irán",
+            "en": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
+          },
+          "impacto": 80,
+          "categoria": "recursos",
+          "kardashev": "K0",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Los recibos de energía suben para millones mientras el tope de precios aumenta un 26%",
+            "en": "Energy bills rise for millions as price cap jumps by 26%"
+          },
+          "impacto": 75,
+          "categoria": "finanzas",
+          "kardashev": "K1",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Economía"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Houthis despliegan minas en punto crítico petrolero en el mar Rojo, dice ejército saudí",
+            "en": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+          },
+          "impacto": 75,
+          "categoria": "recursos",
+          "kardashev": "K0",
+          "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "¿Terminará la guerra en Irán en 2027? Expertos prevén estancamiento prolongado",
+            "en": "Will the Iran war end in 2027? Experts see prolonged standoff"
+          },
+          "impacto": 70,
+          "categoria": "geopolitica",
+          "kardashev": "K1",
+          "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+          "fuente": "CNBC"
+        },
         {
           "fecha": "2026-12-31",
           "titulo": {
@@ -166,54 +219,6 @@
           "kardashev": "K2",
           "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
           "fuente": "NASA"
-        },
-        {
-          "fecha": "2026-12-13",
-          "titulo": {
-            "es": "Irán reporta ataques a tres petroleros en el Estrecho de Ormuz",
-            "en": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz"
-          },
-          "impacto": 80,
-          "categoria": "recursos",
-          "kardashev": "K0",
-          "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-          "fuente": "CNBC"
-        },
-        {
-          "fecha": "2026-12-12",
-          "titulo": {
-            "es": "Irán cierra escuelas y oficinas por escasez de energía",
-            "en": "Iran shuts down schools, offices as energy shortage bites"
-          },
-          "impacto": 85,
-          "categoria": "recursos",
-          "kardashev": "K0",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
-          "fuente": "Al Jazeera"
-        },
-        {
-          "fecha": "2026-12-12",
-          "titulo": {
-            "es": "La guerra en Irán cuesta a las familias americanas $2,340 cada una",
-            "en": "The Iran war is costing American families $2,340 each"
-          },
-          "impacto": 75,
-          "categoria": "finanzas",
-          "kardashev": "K0",
-          "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-          "fuente": "MarketWatch"
-        },
-        {
-          "fecha": "2026-12-11",
-          "titulo": {
-            "es": "Caída del precio del petróleo ante esperanza de desescalada del conflicto Irán",
-            "en": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
-          },
-          "impacto": 65,
-          "categoria": "recursos",
-          "kardashev": "K1",
-          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-          "fuente": "CNBC"
         }
       ]
     },
@@ -224,15 +229,15 @@
         "en": "Russia vs. Ukraine"
       },
       "color": "#7C6FE4",
-      "n_nodos": 21,
-      "ultima_fecha": "2026-12-31",
+      "n_nodos": 22,
+      "ultima_fecha": "2027-01-01",
       "resumen": {
-        "es": "Durante el periodo se observa una evolución hacia un alto al fuego temporal entre Rusia y Ucrania, marcado por intercambios de prisioneros y treguas navideñas que si bien se mantienen, son frágiles y acompañadas de ataques intermitentes. Paralelamente, Ucrania avanza en el desarrollo de energías renovables, mientras que tensiones políticas y sanciones internacionales influyen en el contexto general del conflicto. La situación sigue siendo inestable, pero existe un intento de mantener pausas humanitarias en medio de la violencia persistente.",
-        "en": "The period shows a progression towards temporary ceasefires between Russia and Ukraine, characterized by prisoner exchanges and Christmas truces that, although held, remain fragile and are accompanied by intermittent attacks. Concurrently, Ukraine is making progress in renewable energy development, while political tensions and international sanctions affect the broader conflict context. The situation remains unstable, yet there are efforts to maintain humanitarian pauses amid ongoing violence."
+        "es": "Durante el periodo, el conflicto entre Rusia y Ucrania mostró un patrón de alto el fuego temporalmente sostenido durante las festividades navideñas y de Año Nuevo, seguido de intensos ataques y acusaciones mutuas de violaciones. A pesar de estos enfrentamientos, hubo intentos diplomáticos, como el intercambio de prisioneros y solicitudes para extender las treguas, mientras Ucrania también avanzó en temas de energía renovable y enfrentó desafíos relacionados con la guerra tecnológica y la recepción de refugiados.",
+        "en": "During this period, the conflict between Russia and Ukraine exhibited a pattern of ceasefires temporarily maintained during the Christmas and New Year holidays, followed by intense attacks and mutual accusations of violations. Despite these confrontations, diplomatic efforts were made, including prisoner exchanges and requests to extend ceasefires, while Ukraine also progressed in renewable energy and faced challenges related to technological warfare and refugee reception."
       },
       "estado": {
-        "es": "La tregua de Año Nuevo entre Rusia y Ucrania se mantiene tras intercambios de prisioneros, aunque con acusaciones cruzadas y ataques previos.",
-        "en": "The New Year's truce between Russia and Ukraine holds following prisoner exchanges, despite mutual accusations and prior attacks."
+        "es": "A inicios de 2027, el alto el fuego de Año Nuevo se sostiene de forma precaria pero sigue siendo objeto de denuncias cruzadas sobre violaciones y ataques.",
+        "en": "At the beginning of 2027, the New Year ceasefire is holding precariously but continues to be subject to mutual accusations of violations and attacks."
       },
       "serie": [
         {
@@ -304,9 +309,26 @@
           "fecha": "2026-12-31",
           "max": 85,
           "n": 2
+        },
+        {
+          "fecha": "2027-01-01",
+          "max": 90,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Rusia y Ucrania se acusan mutuamente de violar alto el fuego en tregua de Año Nuevo",
+            "en": "Russia and Ukraine accuse each other of violating New Year ceasefire"
+          },
+          "impacto": 90,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.rtve.es/noticias/20270101/rusia-ucrania-acusan-mutuamente-violar-alto-fuego-segundo-dia-tregua-ano-nuevo/17380938.shtml",
+          "fuente": "RTVE · Mundo"
+        },
         {
           "fecha": "2026-12-31",
           "titulo": {
@@ -438,18 +460,6 @@
           "kardashev": "K1",
           "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
           "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-12-23",
-          "titulo": {
-            "es": "Ataques rusos dejan al menos 10 muertos en Ucrania antes de alto el fuego navideño",
-            "en": "Russian strikes kill at least 10 in Ukraine ahead of Christmas ceasefire"
-          },
-          "impacto": 90,
-          "categoria": "geopolitica",
-          "kardashev": "K1",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News"
         }
       ]
     },
@@ -460,22 +470,17 @@
         "en": "Gaza & Middle East"
       },
       "color": "#C75FA8",
-      "n_nodos": 11,
-      "ultima_fecha": "2026-12-31",
+      "n_nodos": 10,
+      "ultima_fecha": "2027-01-01",
       "resumen": {
-        "es": "Durante diciembre de 2026, el conflicto en Gaza y la región de Oriente Medio muestra una dinámica compleja con intensos ataques militares israelíes en Gaza y Líbano, incluyendo la trágica muerte de cascos azules de la ONU. Simultáneamente, se observa un cambio político en Israel con la elección de Gadi Eisenkot como primer ministro, quien propone reducir la violencia de colonos y mantener la seguridad sin reconocer la soberanía palestina. En el terreno humanitario, agricultores en Gaza comienzan a restaurar tierras agrícolas tras extensos daños, mientras las autoridades advierten sobre graves riesgos de inundaciones debido a tormentas invernales.",
-        "en": "During December 2026, the conflict in Gaza and the Middle East exhibits a complex dynamic with intense Israeli military attacks in Gaza and Lebanon, including the tragic death of UN peacekeepers. Simultaneously, a political shift occurs in Israel with Gadi Eisenkot elected prime minister, proposing to reduce settler violence and maintain security without recognizing Palestinian sovereignty. On the humanitarian front, Gaza farmers begin restoring damaged agricultural lands while authorities warn of serious flood risks due to winter storms."
+        "es": "Durante el período, la situación en Gaza y Oriente Medio ha mostrado una compleja evolución marcada por intensos ataques militares de Israel en Gaza y Líbano, junto con tensiones crecientes que incluyen ataques a cascos azules de la ONU en la región. Paralelamente, se observan esfuerzos iniciales de recuperación en Gaza tras daños agrícolas y advertencias por condiciones climáticas adversas, mientras que movimientos estratégicos en Cisjordania y cambios diplomáticos israelíes apuntan a intentos de manejar la escalada regional. Asimismo, incidentes en el Mar Rojo vinculados a minas navales de los Houthis y fluctuaciones en el mercado petrolero reflejan la interconexión de conflictos que afectan la estabilidad regional.",
+        "en": "During the period, the situation in Gaza and the Middle East has exhibited a complex evolution marked by intense Israeli military strikes in Gaza and Lebanon, alongside rising tensions including attacks on UN peacekeepers in the area. Concurrently, initial recovery efforts in Gaza follow agricultural damages and severe weather warnings, while strategic moves in the West Bank and Israeli diplomatic changes suggest attempts to manage regional escalation. Additionally, incidents in the Red Sea involving Houthi-laid naval mines and fluctuations in the oil market reflect interconnected conflicts impacting regional stability."
       },
       "estado": {
-        "es": "Al cierre del mes, el conflicto continúa con tensiones militares activas y esfuerzos de reconstrucción en Gaza, bajo el nuevo gobierno de Gadi Eisenkot en Israel.",
-        "en": "At the end of the month, the conflict continues with active military tensions and reconstruction efforts in Gaza under Israel's new government led by Gadi Eisenkot."
+        "es": "Actualmente, persisten los ataques militares en Gaza y Líbano, junto con alertas humanitarias en Gaza y operaciones estratégicas israelíes en la región.",
+        "en": "Currently, military attacks continue in Gaza and Lebanon, alongside humanitarian alerts in Gaza and ongoing Israeli strategic operations in the region."
       },
       "serie": [
-        {
-          "fecha": "2026-12-10",
-          "max": 75,
-          "n": 2
-        },
         {
           "fecha": "2026-12-11",
           "max": 65,
@@ -510,9 +515,26 @@
           "fecha": "2026-12-31",
           "max": 65,
           "n": 1
+        },
+        {
+          "fecha": "2027-01-01",
+          "max": 75,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Houthis despliegan minas en punto crítico petrolero en el mar Rojo, dice ejército saudí",
+            "en": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+          },
+          "impacto": 75,
+          "categoria": "recursos",
+          "kardashev": "K0",
+          "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+          "fuente": "CNBC"
+        },
         {
           "fecha": "2026-12-31",
           "titulo": {
@@ -620,30 +642,6 @@
           "kardashev": "K1",
           "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
           "fuente": "CNBC"
-        },
-        {
-          "fecha": "2026-12-10",
-          "titulo": {
-            "es": "Gadi Eisenkot es elegido primer ministro de Israel y termina la era Netanyahu",
-            "en": "Gadi Eisenkot elected prime minister of Israel, ending Netanyahu era"
-          },
-          "impacto": 75,
-          "categoria": "geopolitica",
-          "kardashev": "K0",
-          "url": "https://www.france24.com/es/medio-oriente/20261210-gadi-eisenkot-es-elegido-primer-ministro-de-israel-y-acaba-con-la-era-netanyahu",
-          "fuente": "France 24"
-        },
-        {
-          "fecha": "2026-12-10",
-          "titulo": {
-            "es": "El ascenso de Gadi Eisenkot a las puertas del poder en Israel",
-            "en": "From military chief to the doorstep of power: Gadi Eisenkot's rise in Israel"
-          },
-          "impacto": 70,
-          "categoria": "demografia",
-          "kardashev": "K1",
-          "url": "https://www.france24.com/es/video/20261210-de-la-c%C3%BApula-militar-a-las-puertas-del-poder-en-israel-el-ascenso-de-gadi-eisenkot",
-          "fuente": "France 24"
         }
       ]
     },
@@ -654,15 +652,15 @@
         "en": "AI governance & risk"
       },
       "color": "#3D9BE4",
-      "n_nodos": 15,
-      "ultima_fecha": "2026-12-31",
+      "n_nodos": 16,
+      "ultima_fecha": "2027-01-01",
       "resumen": {
-        "es": "Durante las últimas semanas, la gobernanza y el riesgo relacionados con la inteligencia artificial han evolucionado hacia un escenario de creciente tensión geopolítica y preocupación técnica. Las medidas restrictivas de EE. UU. sobre la exportación de chips para IA a China han provocado amenazas de represalias económicas y políticas por parte de China, mientras que incidentes de seguridad como el robo de modelos de IA y debates sobre la seguridad criptográfica resaltan vulnerabilidades emergentes. Paralelamente, la opinión pública occidental muestra un aumento en la desconfianza y la demanda de regulación, reflejando un clima de cautela frente a la rápida expansión de esta tecnología.",
-        "en": "In recent weeks, governance and risks related to artificial intelligence have developed into a context of escalating geopolitical tension and technical concerns. U.S. export restrictions on AI chips to China have triggered threats of economic and political retaliation from China, while security incidents such as the theft of AI models and discussions on cryptographic vulnerabilities highlight emerging risks. At the same time, Western public opinion exhibits growing mistrust and calls for regulation, reflecting a cautious atmosphere amid the rapid expansion of AI technology."
+        "es": "Durante el periodo, la gobernanza de la inteligencia artificial se ha vuelto más estricta, con la implementación de regulaciones como la Ley RAISE en Nueva York que exigen reportes obligatorios de seguridad. Al mismo tiempo, aumentan las preocupaciones globales sobre riesgos de seguridad, incluyendo el robo de modelos de IA, potencial debilitamiento del cifrado en internet y tensiones geopolíticas relacionadas con restricciones a la exportación de chips de IA entre EE.UU. y China. A nivel social, prevalece un clima de desconfianza hacia la IA en Occidente y temores laborales, mientras los mercados muestran volatilidad debido a estos factores de gobernanza y riesgo.",
+        "en": "Throughout the period, AI governance has tightened with the enactment of regulations like New York's RAISE Act mandating security incident reporting. Concurrently, global concerns escalate regarding security risks such as the theft of AI models, potential weakening of internet encryption, and geopolitical tensions tied to US-China export restrictions on AI chips. Socially, skepticism and job displacement fears persist in the West, while markets reflect volatility driven by these governance and risk issues."
       },
       "estado": {
-        "es": "Actualmente, las restricciones estadounidenses a la exportación de chips para IA a China están vigentes y generan tensiones, mientras persisten preocupaciones significativas sobre la seguridad de los modelos de inteligencia artificial y la confianza pública en la tecnología.",
-        "en": "Currently, U.S. export restrictions on AI chips to China are in effect and causing tensions, while significant concerns about AI model security and public trust in the technology persist."
+        "es": "La regulación de IA en Nueva York ha entrado en vigor, imponiendo requisitos estrictos a laboratorios importantes, en un contexto marcado por tensiones internacionales y preocupaciones sobre seguridad y confianza social.",
+        "en": "AI regulation in New York has come into effect, imposing strict requirements on major labs amid ongoing international tensions and concerns over security and social trust."
       },
       "serie": [
         {
@@ -719,9 +717,26 @@
           "fecha": "2026-12-31",
           "max": 70,
           "n": 1
+        },
+        {
+          "fecha": "2027-01-01",
+          "max": 70,
+          "n": 1
         }
       ],
       "nodos": [
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Nueva regulación de IA entra en vigor en Nueva York bajo la Ley RAISE",
+            "en": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+          },
+          "impacto": 70,
+          "categoria": "tecnologia",
+          "kardashev": "K0",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "fuente": "CNBC"
+        },
         {
           "fecha": "2026-12-31",
           "titulo": {
@@ -853,18 +868,6 @@
           "kardashev": "K1",
           "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
           "fuente": "BBC News"
-        },
-        {
-          "fecha": "2026-12-16",
-          "titulo": {
-            "es": "Corea del Sur lanza chatbot oficial gratuito de IA",
-            "en": "South Korea launches free official AI chatbot"
-          },
-          "impacto": 55,
-          "categoria": "tecnologia",
-          "kardashev": "K1",
-          "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC · Tecnología"
         }
       ]
     },
@@ -875,22 +878,17 @@
         "en": "Climate impact"
       },
       "color": "#3FA65C",
-      "n_nodos": 37,
-      "ultima_fecha": "2026-12-31",
+      "n_nodos": 39,
+      "ultima_fecha": "2027-01-01",
       "resumen": {
-        "es": "Durante este periodo, el impacto climático en diversas regiones ha estado marcado por el fenómeno de El Niño, causando lluvias intensas, olas de calor y graves inundaciones en América Latina, con Paraguay y Bolivia entre los países más afectados. En Estados Unidos, California y la costa este sufren tormentas invernales severas que generan evacuaciones, muertes y cortes de energía. Mientras tanto, otras áreas como Gaza y el Reino Unido enfrentan alertas debido a condiciones extremas, reflejando una tendencia de fenómenos meteorológicos extremos y daños humanitarios significativos atribuibles a condiciones climáticas adversas.",
-        "en": "Throughout this period, the climatic impact in various regions has been dominated by the El Niño phenomenon, leading to intense rains, heat waves, and severe flooding in Latin America, with Paraguay and Bolivia among the hardest hit. In the United States, California and the East Coast experience severe winter storms causing evacuations, deaths, and power outages. Meanwhile, other areas like Gaza and the UK face warnings due to extreme conditions, reflecting a trend of extreme weather events and significant humanitarian damage linked to adverse climatic conditions."
+        "es": "Durante el periodo analizado, el impacto climático se ha intensificado notablemente con múltiples eventos extremos vinculados mayormente al fenómeno de El Niño. Varias regiones, incluyendo Ecuador, Bolivia, Paraguay, y zonas de Estados Unidos e Indonesia, han sufrido inundaciones, tormentas severas y olas de calor que han causado pérdidas humanas y daños significativos. Aunque existen propuestas para revertir el calentamiento global hacia 2050, los eventos climáticos extremos continúan siendo una realidad urgente y creciente.",
+        "en": "During the analyzed period, climate impact has notably intensified with multiple extreme events primarily linked to the El Niño phenomenon. Regions including Ecuador, Bolivia, Paraguay, and parts of the United States and Indonesia have experienced floods, severe storms, and heatwaves resulting in human casualties and significant damage. Although proposals exist to reverse global warming by 2050, extreme climate events remain an urgent and growing reality."
       },
       "estado": {
-        "es": "A finales de diciembre de 2026, el fenómeno El Niño continúa provocando eventos climáticos extremos en América Latina, especialmente inundaciones históricas en Paraguay y Bolivia, mientras que California encara fuertes tormentas invernales bajo alertas de evacuación.",
-        "en": "By late December 2026, the El Niño phenomenon continues to trigger extreme weather events in Latin America, notably historic flooding in Paraguay and Bolivia, while California faces strong winter storms under evacuation alerts."
+        "es": "Actualmente, Ecuador enfrenta una emergencia nacional en Manabí por intensas inundaciones causadas por El Niño.",
+        "en": "Currently, Ecuador is facing a national emergency in Manabí due to intense flooding caused by El Niño."
       },
       "serie": [
-        {
-          "fecha": "2026-12-10",
-          "max": 80,
-          "n": 2
-        },
         {
           "fecha": "2026-12-11",
           "max": 75,
@@ -975,9 +973,62 @@
           "fecha": "2026-12-31",
           "max": 80,
           "n": 2
+        },
+        {
+          "fecha": "2027-01-01",
+          "max": 90,
+          "n": 4
         }
       ],
       "nodos": [
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Informe desde Guayaquil: Ecuador declara emergencia en Manabí por inundaciones",
+            "en": "Report from Guayaquil: Ecuador declares emergency in Manabí due to flooding"
+          },
+          "impacto": 90,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.france24.com/es/video/20261231-informe-desde-guayaquil-ecuador-declara-emergencia-en-manab%C3%AD-por-inundaciones",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "¿Podríamos solucionar la crisis climática para 2050? Esto es lo que se necesitaría",
+            "en": "Could we fix the climate crisis by 2050? This is what it would take"
+          },
+          "impacto": 85,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+          "fuente": "The Guardian · Medio ambiente"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Tornado impacta Los Ángeles mientras tormenta poderosa altera celebraciones de Año Nuevo en California",
+            "en": "Tornado hits LA as powerful storm upends California New Year celebrations"
+          },
+          "impacto": 80,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Al menos 4 muertos en inundaciones repentinas en Sulawesi, Indonesia",
+            "en": "At least 4 killed in flash flooding on Indonesia’s Sulawesi"
+          },
+          "impacto": 75,
+          "categoria": "clima",
+          "kardashev": "K1",
+          "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+          "fuente": "Al Jazeera"
+        },
         {
           "fecha": "2026-12-31",
           "titulo": {
@@ -1073,54 +1124,6 @@
           "kardashev": "K1",
           "url": "https://www.france24.com/es/video/20261226-el-fen%C3%B3meno-de-el-ni%C3%B1o-golpea-a-paraguay-y-ecuador-con-fuertes-lluvias",
           "fuente": "France 24"
-        },
-        {
-          "fecha": "2026-12-27",
-          "titulo": {
-            "es": "Emergencia en Paraguay: miles afectados por crecida histórica del río Paraguay",
-            "en": "Emergency in Paraguay: Thousands Affected by Historic Paraguay River Flood"
-          },
-          "impacto": 85,
-          "categoria": "recursos",
-          "kardashev": "K0",
-          "url": "https://www.france24.com/es/video/20261226-emergencia-en-paraguay-miles-de-afectados-en-asunci%C3%B3n-por-la-crecida-hist%C3%B3rica-del-r%C3%ADo-paraguay",
-          "fuente": "France 24"
-        },
-        {
-          "fecha": "2026-12-27",
-          "titulo": {
-            "es": "Alertas de inundación tras un día de Navidad cálido en Reino Unido",
-            "en": "Flood Warnings Announced After Warm Christmas Day in UK"
-          },
-          "impacto": 60,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-          "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-12-26",
-          "titulo": {
-            "es": "Efectos del fenómeno El Niño 'Godzilla' podrían reavivar el interés climático en EE. UU.",
-            "en": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say"
-          },
-          "impacto": 85,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-          "fuente": "The Guardian"
-        },
-        {
-          "fecha": "2026-12-26",
-          "titulo": {
-            "es": "Río Paraguay alcanza récord histórico en Asunción por El Niño",
-            "en": "Paraguay River reaches historic record in Asunción due to El Niño"
-          },
-          "impacto": 80,
-          "categoria": "clima",
-          "kardashev": "K1",
-          "url": "https://www.france24.com/es/video/20261226-informe-desde-asunci%C3%B3n-r%C3%ADo-paraguay-alcanza-r%C3%A9cord-hist%C3%B3rico-por-estragos-de-el-ni%C3%B1o",
-          "fuente": "France 24"
         }
       ]
     },
@@ -1131,15 +1134,15 @@
         "en": "Global economy"
       },
       "color": "#E4A11B",
-      "n_nodos": 24,
-      "ultima_fecha": "2026-12-31",
+      "n_nodos": 30,
+      "ultima_fecha": "2027-01-01",
       "resumen": {
-        "es": "Durante el periodo analizado, la economía global mostró una creciente tensión geopolítica y comercial impulsada por medidas arancelarias agresivas de Estados Unidos, particularmente en sectores como el cobre y vehículos canadienses. Al mismo tiempo, conflictos y sanciones afectaron la estabilidad de regiones como Irán, Cuba y Ucrania, incrementando la incertidumbre económica, mientras continuaban las negociaciones entre China y EE.UU. para mantener una tregua arancelaria, aunque persistían problemas en sectores tecnológicos y energéticos. Este contexto ha generado volatilidad en los mercados, con impactos importantes en precios de petróleo, acciones tecnológicas y la confianza global en el sistema financiero.",
-        "en": "During the analyzed period, the global economy experienced increasing geopolitical and trade tensions driven by aggressive U.S. tariffs, notably on copper and Canadian vehicles. Meanwhile, conflicts and sanctions affected the stability of regions such as Iran, Cuba, and Ukraine, heightening economic uncertainty, while China and the U.S. continued negotiations to maintain a tariff truce despite ongoing challenges in technology and energy sectors. This context caused market volatility, with significant impacts on oil prices, tech stocks, and global financial system confidence."
+        "es": "Durante el periodo se observa un aumento significativo en las tensiones geopolíticas y comerciales que afectan la economía global, especialmente con alzas en aranceles entre EE.UU. y socios como Canadá, así como problemas en regiones petroleras clave como Irán y el Mar Rojo. A la par, existen señales de crecimiento económico estable pero con riesgos asociados a conflictos y avances tecnológicos que podrían desestabilizar los mercados. Además, ciertos países como Cuba enfrentan crisis económicas profundas mientras otros, como España, se benefician de cambios arancelarios en mercados clave como China.",
+        "en": "During the period, there is a notable increase in geopolitical and trade tensions impacting the global economy, particularly with tariff hikes between the US and partners like Canada, as well as issues in key oil regions such as Iran and the Red Sea. Concurrently, there are signs of stable economic growth but with risks linked to conflicts and technological advances that could destabilize markets. Meanwhile, countries like Cuba face deep economic crises while others, like Spain, benefit from tariff changes in key markets such as China."
       },
       "estado": {
-        "es": "A finales de diciembre de 2026, la administración Trump aplica un arancel del 15 % al cobre y aumenta aranceles a vehículos canadienses, con el mercado reaccionando ante posibles nuevos ataques y la continuación de tensiones geopolíticas.",
-        "en": "At the end of December 2026, the Trump administration imposes a 15% tariff on copper and raises tariffs on Canadian vehicles, with markets reacting to potential new attacks and ongoing geopolitical tensions."
+        "es": "En el último reporte, los precios del petróleo continúan en alza debido a amenazas geopolíticas, y EE.UU. mantiene elevados aranceles comerciales, reflejando un entorno económico global marcado por la incertidumbre y tensiones comerciales.",
+        "en": "In the latest report, oil prices continue to rise due to geopolitical threats, and the US maintains high trade tariffs, reflecting a global economic environment marked by uncertainty and trade tensions."
       },
       "serie": [
         {
@@ -1216,9 +1219,86 @@
           "fecha": "2026-12-31",
           "max": 75,
           "n": 2
+        },
+        {
+          "fecha": "2027-01-01",
+          "max": 80,
+          "n": 6
         }
       ],
       "nodos": [
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Precios del petróleo registran mayor ganancia anual en 5 años ante posibles ataques a Irán",
+            "en": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
+          },
+          "impacto": 80,
+          "categoria": "recursos",
+          "kardashev": "K0",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Trump aumenta aranceles a autos canadienses al 35%",
+            "en": "Trump hikes Canada auto tariffs to 35%"
+          },
+          "impacto": 80,
+          "categoria": "cadenas",
+          "kardashev": "K0",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Houthis despliegan minas en punto crítico petrolero en el mar Rojo, dice ejército saudí",
+            "en": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+          },
+          "impacto": 75,
+          "categoria": "recursos",
+          "kardashev": "K0",
+          "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+          "fuente": "CNBC"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "Crecimiento estable o caída brusca? Predicciones para 2027 desde Wall Street y City",
+            "en": "Steady growth or rough landing? Wall Street and City analysts predict 2027"
+          },
+          "impacto": 75,
+          "categoria": "finanzas",
+          "kardashev": "K1",
+          "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+          "fuente": "The Guardian"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?",
+            "en": "What awaits Cuba in 2027 amid Donald Trump's maximum pressure policy?"
+          },
+          "impacto": 75,
+          "categoria": "geopolitica",
+          "kardashev": "K0",
+          "url": "https://www.france24.com/es/video/20261231-qu%C3%A9-le-espera-a-cuba-en-2027-ante-la-pol%C3%ADtica-de-m%C3%A1xima-presi%C3%B3n-de-donald-trump",
+          "fuente": "France 24"
+        },
+        {
+          "fecha": "2027-01-01",
+          "titulo": {
+            "es": "China reduce a la mitad los aranceles al aceite de oliva, beneficiando exportaciones españolas",
+            "en": "China reduces tariffs on olive oil by half, benefiting Spanish exports"
+          },
+          "impacto": 70,
+          "categoria": "cadenas",
+          "kardashev": "K0",
+          "url": "https://www.rtve.es/noticias/20270101/china-reduce-aranceles-aceite-oliva-espanol-2027/17380866.shtml",
+          "fuente": "RTVE · Mundo"
+        },
         {
           "fecha": "2026-12-31",
           "titulo": {
@@ -1290,78 +1370,6 @@
           "kardashev": "K0",
           "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
           "fuente": "CNBC"
-        },
-        {
-          "fecha": "2026-12-26",
-          "titulo": {
-            "es": "Guerra e inflación agravan incertidumbre económica en Irán",
-            "en": "War and inflation define uncertain economic prospects for Iranians"
-          },
-          "impacto": 65,
-          "categoria": "finanzas",
-          "kardashev": "K0",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-          "fuente": "Al Jazeera"
-        },
-        {
-          "fecha": "2026-12-25",
-          "titulo": {
-            "es": "Estados Unidos y China prorrogan tregua arancelaria hasta julio de 2027",
-            "en": "United States and China extend tariff truce until July 2027"
-          },
-          "impacto": 70,
-          "categoria": "cadenas",
-          "kardashev": "K0",
-          "url": "https://www.france24.com/es/video/20261224-estados-unidos-y-china-prorrogan-su-tregua-arancelaria-hasta-julio-de-2027",
-          "fuente": "France 24"
-        },
-        {
-          "fecha": "2026-12-24",
-          "titulo": {
-            "es": "Estados Unidos y China extienden su tregua arancelaria por seis meses",
-            "en": "United States and China extend tariff truce by six months"
-          },
-          "impacto": 80,
-          "categoria": "cadenas",
-          "kardashev": "K0",
-          "url": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278?maca=spa-rss-sp-all-1122-rdf",
-          "fuente": "Deutsche Welle"
-        },
-        {
-          "fecha": "2026-12-24",
-          "titulo": {
-            "es": "El polémico campo petrolero Rosebank en Gran Bretaña destaca la tensión energética global",
-            "en": "The controversial Rosebank oil field in Britain highlights a global energy tension"
-          },
-          "impacto": 60,
-          "categoria": "recursos",
-          "kardashev": "K1",
-          "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-          "fuente": "CNBC"
-        },
-        {
-          "fecha": "2026-12-23",
-          "titulo": {
-            "es": "FMI advierte que deuda de Ucrania es insostenible antes del alto el fuego",
-            "en": "IMF warns Ukraine’s debt unsustainable ahead of ceasefire"
-          },
-          "impacto": 80,
-          "categoria": "finanzas",
-          "kardashev": "K1",
-          "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-          "fuente": "CNBC"
-        },
-        {
-          "fecha": "2026-12-23",
-          "titulo": {
-            "es": "Fiscalía investiga a Anglo American por contaminación en río Mapocho en Santiago",
-            "en": "Prosecutor investigates Anglo American for contamination in Mapocho River, Santiago"
-          },
-          "impacto": 70,
-          "categoria": "recursos",
-          "kardashev": "K2",
-          "url": "https://www.france24.com/es/video/20261223-informe-desde-santiago-fiscal%C3%ADa-cita-a-anglo-american-por-contaminaci%C3%B3n-en-el-r%C3%ADo-mapocho",
-          "fuente": "France 24"
         }
       ]
     }

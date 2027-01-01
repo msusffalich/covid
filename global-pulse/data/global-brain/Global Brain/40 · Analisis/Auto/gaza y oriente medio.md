@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Gaza y Oriente Medio"
 tipo: tendencia-auto
 tema: gaza-om
-actualizado: 2026-12-31
-nodos: 11
+actualizado: 2027-01-01
+nodos: 10
 origen: global-pulse
 ---
 # Tendencia automatica — Gaza y Oriente Medio
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-31. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2027-01-01. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante diciembre de 2026, el conflicto en Gaza y la región de Oriente Medio muestra una dinámica compleja con intensos ataques militares israelíes en Gaza y Líbano, incluyendo la trágica muerte de cascos azules de la ONU. Simultáneamente, se observa un cambio político en Israel con la elección de Gadi Eisenkot como primer ministro, quien propone reducir la violencia de colonos y mantener la seguridad sin reconocer la soberanía palestina. En el terreno humanitario, agricultores en Gaza comienzan a restaurar tierras agrícolas tras extensos daños, mientras las autoridades advierten sobre graves riesgos de inundaciones debido a tormentas invernales.
+Durante el período, la situación en Gaza y Oriente Medio ha mostrado una compleja evolución marcada por intensos ataques militares de Israel en Gaza y Líbano, junto con tensiones crecientes que incluyen ataques a cascos azules de la ONU en la región. Paralelamente, se observan esfuerzos iniciales de recuperación en Gaza tras daños agrícolas y advertencias por condiciones climáticas adversas, mientras que movimientos estratégicos en Cisjordania y cambios diplomáticos israelíes apuntan a intentos de manejar la escalada regional. Asimismo, incidentes en el Mar Rojo vinculados a minas navales de los Houthis y fluctuaciones en el mercado petrolero reflejan la interconexión de conflictos que afectan la estabilidad regional.
 
 ## Trend summary (EN)
-During December 2026, the conflict in Gaza and the Middle East exhibits a complex dynamic with intense Israeli military attacks in Gaza and Lebanon, including the tragic death of UN peacekeepers. Simultaneously, a political shift occurs in Israel with Gadi Eisenkot elected prime minister, proposing to reduce settler violence and maintain security without recognizing Palestinian sovereignty. On the humanitarian front, Gaza farmers begin restoring damaged agricultural lands while authorities warn of serious flood risks due to winter storms.
+During the period, the situation in Gaza and the Middle East has exhibited a complex evolution marked by intense Israeli military strikes in Gaza and Lebanon, alongside rising tensions including attacks on UN peacekeepers in the area. Concurrently, initial recovery efforts in Gaza follow agricultural damages and severe weather warnings, while strategic moves in the West Bank and Israeli diplomatic changes suggest attempts to manage regional escalation. Additionally, incidents in the Red Sea involving Houthi-laid naval mines and fluctuations in the oil market reflect interconnected conflicts impacting regional stability.
 
 > [!note] Estado actual
-> Al cierre del mes, el conflicto continúa con tensiones militares activas y esfuerzos de reconstrucción en Gaza, bajo el nuevo gobierno de Gadi Eisenkot en Israel.
+> Actualmente, persisten los ataques militares en Gaza y Líbano, junto con alertas humanitarias en Gaza y operaciones estratégicas israelíes en la región.
 
-## Nodos recientes (11 en la ventana)
+## Nodos recientes (10 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2027-01-01 | 75 | K0 | Houthis despliegan minas en punto crítico petrolero en el mar Ro |
 | 2026-12-31 | 65 | K1 | La Franja de Gaza: agricultores inician restauración de tierras  |
 | 2026-12-29 | 60 | K1 | Inundaciones en tiendas de campaña en Gaza ante advertencia de t |
 | 2026-12-28 | 80 | K0 | Israel continúa ataques en Líbano tras muerte del jefe militar d |
@@ -33,7 +34,5 @@ During December 2026, the conflict in Gaza and the Middle East exhibits a comple
 | 2026-12-12 | 65 | K0 | Eisenkot propone reducir la violencia de colonos en Cisjordania |
 | 2026-12-12 | 65 | K0 | Eisenkot nombra a Ron Prosor como embajador de Israel en EE. UU. |
 | 2026-12-11 | 65 | K1 | Caída del precio del petróleo ante esperanza de desescalada del  |
-| 2026-12-10 | 75 | K0 | Gadi Eisenkot es elegido primer ministro de Israel y termina la  |
-| 2026-12-10 | 70 | K1 | El ascenso de Gadi Eisenkot a las puertas del poder en Israel |
 
 [[Global Brain — Inicio|← Inicio]]

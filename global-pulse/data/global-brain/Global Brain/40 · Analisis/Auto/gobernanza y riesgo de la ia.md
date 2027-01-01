@@ -2,28 +2,29 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2026-12-31
-nodos: 15
+actualizado: 2027-01-01
+nodos: 16
 origen: global-pulse
 ---
 # Tendencia automatica — Gobernanza y riesgo de la IA
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2026-12-31. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2027-01-01. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante las últimas semanas, la gobernanza y el riesgo relacionados con la inteligencia artificial han evolucionado hacia un escenario de creciente tensión geopolítica y preocupación técnica. Las medidas restrictivas de EE. UU. sobre la exportación de chips para IA a China han provocado amenazas de represalias económicas y políticas por parte de China, mientras que incidentes de seguridad como el robo de modelos de IA y debates sobre la seguridad criptográfica resaltan vulnerabilidades emergentes. Paralelamente, la opinión pública occidental muestra un aumento en la desconfianza y la demanda de regulación, reflejando un clima de cautela frente a la rápida expansión de esta tecnología.
+Durante el periodo, la gobernanza de la inteligencia artificial se ha vuelto más estricta, con la implementación de regulaciones como la Ley RAISE en Nueva York que exigen reportes obligatorios de seguridad. Al mismo tiempo, aumentan las preocupaciones globales sobre riesgos de seguridad, incluyendo el robo de modelos de IA, potencial debilitamiento del cifrado en internet y tensiones geopolíticas relacionadas con restricciones a la exportación de chips de IA entre EE.UU. y China. A nivel social, prevalece un clima de desconfianza hacia la IA en Occidente y temores laborales, mientras los mercados muestran volatilidad debido a estos factores de gobernanza y riesgo.
 
 ## Trend summary (EN)
-In recent weeks, governance and risks related to artificial intelligence have developed into a context of escalating geopolitical tension and technical concerns. U.S. export restrictions on AI chips to China have triggered threats of economic and political retaliation from China, while security incidents such as the theft of AI models and discussions on cryptographic vulnerabilities highlight emerging risks. At the same time, Western public opinion exhibits growing mistrust and calls for regulation, reflecting a cautious atmosphere amid the rapid expansion of AI technology.
+Throughout the period, AI governance has tightened with the enactment of regulations like New York's RAISE Act mandating security incident reporting. Concurrently, global concerns escalate regarding security risks such as the theft of AI models, potential weakening of internet encryption, and geopolitical tensions tied to US-China export restrictions on AI chips. Socially, skepticism and job displacement fears persist in the West, while markets reflect volatility driven by these governance and risk issues.
 
 > [!note] Estado actual
-> Actualmente, las restricciones estadounidenses a la exportación de chips para IA a China están vigentes y generan tensiones, mientras persisten preocupaciones significativas sobre la seguridad de los modelos de inteligencia artificial y la confianza pública en la tecnología.
+> La regulación de IA en Nueva York ha entrado en vigor, imponiendo requisitos estrictos a laboratorios importantes, en un contexto marcado por tensiones internacionales y preocupaciones sobre seguridad y confianza social.
 
-## Nodos recientes (15 en la ventana)
+## Nodos recientes (16 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2027-01-01 | 70 | K0 | Nueva regulación de IA entra en vigor en Nueva York bajo la Ley  |
 | 2026-12-31 | 70 | K1 | Los avances en IA podrían debilitar el cifrado en internet, advi |
 | 2026-12-30 | 50 | K1 | Google confirma el robo de dos modelos de inteligencia artificia |
 | 2026-12-28 | 80 | K0 | China advierte sobre contramedidas ante restricciones de EE. UU. |
@@ -35,6 +36,5 @@ In recent weeks, governance and risks related to artificial intelligence have de
 | 2026-12-22 | 60 | K0 | Caída de acciones de Nvidia y ASML tras restricciones de exporta |
 | 2026-12-22 | 55 | K1 | Inversores optimistas sobre retornos en inteligencia artificial |
 | 2026-12-21 | 70 | K1 | OpenAI cierra modelo de IA tras crear mundo virtual para una 'bo |
-| 2026-12-16 | 55 | K1 | Corea del Sur lanza chatbot oficial gratuito de IA |
 
 [[Global Brain — Inicio|← Inicio]]

@@ -1,77 +1,600 @@
 {
   "meta": {
     "schema": "2.0",
-    "fecha": "2026-12-31",
-    "generado": "2026-12-31T12:47:05.091690+00:00",
+    "fecha": "2027-01-01",
+    "generado": "2027-01-01T13:17:43.345340+00:00",
     "modo": "live",
     "motor_sintesis": "api",
     "metricas": {
-      "nodos": 15,
-      "verificados": 15,
-      "piezas_ingeridas": 197,
+      "nodos": 21,
+      "verificados": 21,
+      "piezas_ingeridas": 189,
       "canales_consultados": 49,
       "canales_disponibles": 41,
-      "canales_con_documentos_recientes": 17,
-      "documentos_recientes": 263
+      "canales_con_documentos_recientes": 16,
+      "documentos_recientes": 264
     },
     "descargo": "",
-    "corte": "2026-12-31T12:46:06.793866+00:00",
-    "reporte_sha256": "2617ff019ed56c3e88c96637469d168f03a526bd9a44b6f18ee4e2f24c869037",
+    "corte": "2027-01-01T13:16:13.897016+00:00",
+    "reporte_sha256": "5dd2358d45fd8427486fa59547d39c1867a549f65f9e5651ab5655825eed4b3e",
     "estado": "completo",
     "politica_fuentes": "mixta-v1",
-    "reporte_archivo": "2026-12-31 — Pulso.md"
+    "reporte_archivo": "2027-01-01 — Pulso.md"
   },
   "nodos": [
     {
       "titulo": {
-        "es": "\"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados",
-        "en": "\"Water filled houses up to the ceiling\": destruction caused by El Niño on Ecuador's coast with dozens dead and thousands displaced"
+        "es": "¿Podríamos solucionar la crisis climática para 2050? Esto es lo que se necesitaría",
+        "en": "Could we fix the climate crisis by 2050? This is what it would take"
       },
       "sintesis": {
-        "es": "La provincia ecuatoriana de Manabí fue fuertemente afectada por El Niño, con dos aluviones en menos de dos semanas que dejaron 29 muertos.",
-        "en": "Ecuador's Manabí province was heavily impacted by El Niño, with two landslides in less than two weeks causing 29 deaths."
+        "es": "La humanidad podría revertir el calentamiento y lograr que las temperaturas comiencen a caer para 2050, pero aún enfrentaría eventos climáticos extremos y consecuencias ambientales graves.",
+        "en": "Humanity could reverse warming and see temperatures start falling by 2050, yet would still face extreme weather and severe environmental consequences."
       },
       "categoria": "clima",
-      "actores": [],
+      "actores": [
+        "The Guardian"
+      ],
+      "geo": {
+        "lat": 32.4,
+        "lon": 53.7,
+        "region": "Oriente Medio"
+      },
+      "impacto": 85,
+      "fuentes": [
+        "ev_87e51ec435"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/bd35f9fa173c12e2f1397009de9cd342ddeb7049/1911_0_5670_4536/master/5670.jpg?width=140&quality=85&auto=format&fit=max&s=229a0c1466503147a63c6dcd1ab97364"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_87e51ec435",
+          "titulo": "Could we fix the climate crisis by 2050? This is what it would take",
+          "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+          "fuente": "The Guardian · Medio ambiente",
+          "fecha": "Fri, 01 Jan 2027 07:00:13 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0000",
+      "fecha": "2027-01-01",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2027-01-01_0002",
+        "nd_2027-01-01_0004",
+        "nd_2027-01-01_0007",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0011",
+        "nd_2027-01-01_0012",
+        "nd_2027-01-01_0015",
+        "nd_2027-01-01_0017",
+        "nd_2027-01-01_0019",
+        "nd_2027-01-01_0020"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "NASA celebra la aprobación de la Ley de Autorización Bipartidista 2026",
+        "en": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act"
+      },
+      "sintesis": {
+        "es": "La Ley de Autorización 2026, firmada por Trump, garantiza fondos y dirección legislativa para NASA en 2027 para liderazgo en exploración espacial y tecnología.",
+        "en": "The 2026 Authorization Act, signed by Trump, ensures funding and legislative direction for NASA in 2027 to lead space exploration and technology."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "NASA"
+      ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
         "region": "Global"
       },
-      "impacto": 85,
+      "impacto": 75,
       "fuentes": [
-        "ev_c52a0e149f"
+        "ev_3c7de0a81b"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_3c7de0a81b",
+          "titulo": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+          "url": "https://www.nasa.gov/news-release/nasa/",
+          "fuente": "NASA",
+          "fecha": "Fri, 01 Jan 2027 03:02:03 +0000",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0001",
+      "fecha": "2027-01-01",
+      "kardashev": "K2",
+      "relaciones": []
+    },
+    {
+      "titulo": {
+        "es": "Precios del petróleo registran mayor ganancia anual en 5 años ante posibles ataques a Irán",
+        "en": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
+      },
+      "sintesis": {
+        "es": "Los precios del petróleo suben tras reportes de que Trump considera ataques contra Irán, reflejando incertidumbre en mercados energéticos.",
+        "en": "Oil prices rise following reports of Trump considering strikes on Iran, reflecting uncertainty in energy markets."
+      },
+      "categoria": "recursos",
+      "actores": [
+        "CNBC"
+      ],
+      "geo": {
+        "lat": 32.4,
+        "lon": 53.7,
+        "region": "Oriente Medio"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_ebc8458163"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_ebc8458163",
+          "titulo": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "fuente": "CNBC",
+          "fecha": "Thu, 31 Dec 2026 20:07:56 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0002",
+      "fecha": "2027-01-01",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2027-01-01_0000",
+        "nd_2027-01-01_0006",
+        "nd_2027-01-01_0008",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0014",
+        "nd_2027-01-01_0019"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "China reduce a la mitad los aranceles al aceite de oliva, beneficiando exportaciones españolas",
+        "en": "China reduces tariffs on olive oil by half, benefiting Spanish exports"
+      },
+      "sintesis": {
+        "es": "China baja aranceles al aceite de oliva europeo, mejorando competitividad y favoreciendo exportaciones españolas que dominan el mercado chino.",
+        "en": "China lowers tariffs on European olive oil, boosting competitiveness and favoring Spanish exports that dominate Chinese market."
+      },
+      "categoria": "cadenas",
+      "actores": [
+        "RTVE"
+      ],
+      "geo": {
+        "lat": 35.9,
+        "lon": 104.2,
+        "region": "Asia Oriental"
+      },
+      "impacto": 70,
+      "fuentes": [
+        "ev_48dde445b8"
       ],
       "imagenes": [
-        "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bf3f/live/db36beb0-048b-11f2-b462-6bbda1ac84cb.jpg"
+        "https://img.rtve.es/imagenes/china-reduce-aranceles-aceite-oliva-espanol-2027/01793893867152.jpg"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_c52a0e149f",
-          "titulo": "\"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados",
-          "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC Mundo",
-          "fecha": "Wed, 30 Dec 2026 20:53:34 GMT",
+          "id": "ev_48dde445b8",
+          "titulo": "China reduce a la mitad los aranceles al aceite de oliva y beneficia especialmente a las exportaciones españolas",
+          "url": "https://www.rtve.es/noticias/20270101/china-reduce-aranceles-aceite-oliva-espanol-2027/17380866.shtml",
+          "fuente": "RTVE · Mundo",
+          "fecha": "Fri, 01 Jan 2027 07:42:00 GMT",
           "idioma": "es"
         }
       ],
-      "id": "nd_2026-12-31_0000",
-      "fecha": "2026-12-31",
+      "id": "nd_2027-01-01_0003",
+      "fecha": "2027-01-01",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2027-01-01_0010"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "República Democrática del Congo acuerda cese al fuego 'humanitario' por un mes con grupos rebeldes",
+        "en": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups"
+      },
+      "sintesis": {
+        "es": "El gobierno y grupos rebeldes del este del Congo pactan un cese al fuego humanitario para facilitar control de brote de Ébola en las provincias de Kivu.",
+        "en": "Government and rebel groups in eastern Congo agree on humanitarian ceasefire to aid Ebola containment in Kivu provinces."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "The Guardian"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_9a7ea0eb26"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_9a7ea0eb26",
+          "titulo": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+          "fuente": "The Guardian",
+          "fecha": "Fri, 01 Jan 2027 10:45:20 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0004",
+      "fecha": "2027-01-01",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2027-01-01_0000",
+        "nd_2027-01-01_0007",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0011",
+        "nd_2027-01-01_0012",
+        "nd_2027-01-01_0015",
+        "nd_2027-01-01_0017",
+        "nd_2027-01-01_0020"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Los recibos de energía suben para millones mientras el tope de precios aumenta un 26%",
+        "en": "Energy bills rise for millions as price cap jumps by 26%"
+      },
+      "sintesis": {
+        "es": "El costo de la electricidad y el gas aumenta significativamente, afectando a millones de hogares que recibirán un pago compensatorio de £100.",
+        "en": "Electricity and gas costs rise sharply, affecting millions of homes who will receive a £100 payment compensation."
+      },
+      "categoria": "finanzas",
+      "actores": [
+        "BBC"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 75,
+      "fuentes": [
+        "ev_eb1e67c883"
+      ],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_eb1e67c883",
+          "titulo": "Energy bills rise for millions as price cap jumps by 26%",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC · Economía",
+          "fecha": "Fri, 01 Jan 2027 10:43:50 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0005",
+      "fecha": "2027-01-01",
       "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Alboroto en el mundo literario mientras investigadores en línea buscan obras generadas por IA",
-        "en": "Upheaval in literary world as online sleuths hunt for AI-generated works"
+        "es": "El fenómeno de El Niño más fuerte en décadas aumentará precios de envío y alimentos en 2027",
+        "en": "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
       },
       "sintesis": {
-        "es": "Herramientas de detección de IA están señalando numerosos cuentos y poemas, generando divisiones en círculos literarios.",
-        "en": "AI detection tools flagging numerous short stories and poems, causing divisions in literary circles."
+        "es": "El Niño más fuerte desde 1950 podría elevar los costos de envío y los precios de alimentos en 2027 debido a interrupciones climáticas en la producción agrícola y rutas de transporte.",
+        "en": "Strongest El Niño since 1950 could increase shipping and food prices in 2027 due to climate disruptions in crop production and freight routes."
+      },
+      "categoria": "clima",
+      "actores": [
+        "CNBC"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_e317c51c84"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_e317c51c84",
+          "titulo": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+          "fuente": "CNBC",
+          "fecha": "Fri, 01 Jan 2027 05:01:01 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0006",
+      "fecha": "2027-01-01",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2027-01-01_0002",
+        "nd_2027-01-01_0008",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0014",
+        "nd_2027-01-01_0019"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Grupo escolar estadounidense que educa con IA se prepara para abrir sede en Londres",
+        "en": "US school group that educates children using AI prepares to open London branch"
+      },
+      "sintesis": {
+        "es": "Alpha School, cuyo método sustituye profesores por guías y usa IA para acelerar aprendizaje, abrirá sucursal en Londres en 2027.",
+        "en": "Alpha School, which replaces teachers with guides and uses AI to accelerate learning, will open a branch in London in 2027."
       },
       "categoria": "tecnologia",
-      "actores": [],
+      "actores": [
+        "The Guardian"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 65,
+      "fuentes": [
+        "ev_6aec54af16"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_6aec54af16",
+          "titulo": "US school group that educates children using AI prepares to open London branch",
+          "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+          "fuente": "The Guardian",
+          "fecha": "Fri, 01 Jan 2027 12:00:19 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0007",
+      "fecha": "2027-01-01",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2027-01-01_0000",
+        "nd_2027-01-01_0004",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0011",
+        "nd_2027-01-01_0012",
+        "nd_2027-01-01_0015",
+        "nd_2027-01-01_0017",
+        "nd_2027-01-01_0020"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Houthis despliegan minas en punto crítico petrolero en el mar Rojo, dice ejército saudí",
+        "en": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+      },
+      "sintesis": {
+        "es": "Coalición liderada por Arabia Saudí ha descubierto y removido 26 minas navales desplegadas por los Houthis en el Mar Rojo, afectando una ruta clave de petróleo.",
+        "en": "Saudi-led coalition discovered and removed 26 naval mines deployed by Houthis in Red Sea, affecting a key oil route."
+      },
+      "categoria": "recursos",
+      "actores": [
+        "CNBC"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 75,
+      "fuentes": [
+        "ev_c074b85e63"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_c074b85e63",
+          "titulo": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+          "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+          "fuente": "CNBC",
+          "fecha": "Thu, 31 Dec 2026 17:45:33 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0008",
+      "fecha": "2027-01-01",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2027-01-01_0002",
+        "nd_2027-01-01_0006",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0014",
+        "nd_2027-01-01_0019"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Trump aumenta aranceles a autos canadienses al 35%",
+        "en": "Trump hikes Canada auto tariffs to 35%"
+      },
+      "sintesis": {
+        "es": "Estados Unidos eleva aranceles a vehículos y partes automotrices canadienses al 35%, intensificando disputa comercial con Canadá.",
+        "en": "U.S. raises tariffs on Canadian vehicles and auto parts to 35%, escalating trade dispute with Canada."
+      },
+      "categoria": "cadenas",
+      "actores": [
+        "CNBC",
+        "The Guardian",
+        "Deutsche Welle"
+      ],
+      "geo": {
+        "lat": 56.1,
+        "lon": -106.3,
+        "region": "Norteamerica"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_064775143e"
+      ],
+      "imagenes": [],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_064775143e",
+          "titulo": "Trump hikes Canada auto tariffs to 35%",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "fuente": "CNBC",
+          "fecha": "Thu, 31 Dec 2026 23:22:08 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0009",
+      "fecha": "2027-01-01",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2027-01-01_0000",
+        "nd_2027-01-01_0002",
+        "nd_2027-01-01_0004",
+        "nd_2027-01-01_0006",
+        "nd_2027-01-01_0007",
+        "nd_2027-01-01_0008",
+        "nd_2027-01-01_0011",
+        "nd_2027-01-01_0012",
+        "nd_2027-01-01_0014",
+        "nd_2027-01-01_0015",
+        "nd_2027-01-01_0016",
+        "nd_2027-01-01_0017",
+        "nd_2027-01-01_0019",
+        "nd_2027-01-01_0020"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Rusia y Ucrania se acusan mutuamente de violar alto el fuego en tregua de Año Nuevo",
+        "en": "Russia and Ukraine accuse each other of violating New Year ceasefire"
+      },
+      "sintesis": {
+        "es": "Durante la tregua, Ucrania denuncia casi 6,000 violaciones y 6 muertos; Rusia acusa más de 400 ataques en región rusa de Kursk.",
+        "en": "During truce, Ukraine reports nearly 6,000 violations and 6 deaths; Russia accuses over 400 attacks in Russian Kursk region."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "RTVE"
+      ],
+      "geo": {
+        "lat": 48.4,
+        "lon": 31.2,
+        "region": "Europa del Este"
+      },
+      "impacto": 90,
+      "fuentes": [
+        "ev_e9f22fa447"
+      ],
+      "imagenes": [
+        "https://img.rtve.es/imagenes/rusia-ucrania-acusan-mutuamente-violar-alto-fuego-segundo-dia-tregua-ano-nuevo/01798801229980.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_e9f22fa447",
+          "titulo": "Rusia y Ucrania se acusan mutuamente de violar el alto el fuego en el segundo día de la tregua de Año Nuevo",
+          "url": "https://www.rtve.es/noticias/20270101/rusia-ucrania-acusan-mutuamente-violar-alto-fuego-segundo-dia-tregua-ano-nuevo/17380938.shtml",
+          "fuente": "RTVE · Mundo",
+          "fecha": "Fri, 01 Jan 2027 12:03:47 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2027-01-01_0010",
+      "fecha": "2027-01-01",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2027-01-01_0003"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Crecimiento estable o caída brusca? Predicciones para 2027 desde Wall Street y City",
+        "en": "Steady growth or rough landing? Wall Street and City analysts predict 2027"
+      },
+      "sintesis": {
+        "es": "Expertos anticipan crecimiento global estable y desinflación, pero advierten que tensiones geopolíticas y la IA pueden causar un desplome económico.",
+        "en": "Experts foresee steady global growth and disinflation but warn geopolitical tensions and AI could trigger an economic crash."
+      },
+      "categoria": "finanzas",
+      "actores": [
+        "The Guardian"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 75,
+      "fuentes": [
+        "ev_cf0b54f907"
+      ],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=140&quality=85&auto=format&fit=max&s=e761fe937f13686e827a5437b11d5314"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_cf0b54f907",
+          "titulo": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+          "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+          "fuente": "The Guardian",
+          "fecha": "Fri, 01 Jan 2027 05:00:10 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0011",
+      "fecha": "2027-01-01",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2027-01-01_0000",
+        "nd_2027-01-01_0004",
+        "nd_2027-01-01_0007",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0012",
+        "nd_2027-01-01_0015",
+        "nd_2027-01-01_0017",
+        "nd_2027-01-01_0020"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Conservacionistas esperan que los flamencos de Florida prosperen tras largo ausentismo",
+        "en": "Conservationists optimistic Florida flamingos can flourish after long absence"
+      },
+      "sintesis": {
+        "es": "Grupos de conservación esperan que la población estable de flamencos en Florida empiece a reproducirse exitosamente tras décadas de desaparición por caza.",
+        "en": "Conservation groups hope stable Florida flamingo population begins successful breeding after decades of disappearance due to hunting."
+      },
+      "categoria": "demografia",
+      "actores": [
+        "The Guardian"
+      ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
@@ -79,79 +602,91 @@
       },
       "impacto": 60,
       "fuentes": [
-        "ev_f1702d1b49"
+        "ev_e22c7677cf"
       ],
-      "imagenes": [],
+      "imagenes": [
+        "https://i.guim.co.uk/img/media/01c7aeb7156ba4cc90266874ce6bd4fe309eade5/377_348_2065_1651/master/2065.jpg?width=140&quality=85&auto=format&fit=max&s=316b2997dc56ec0c4b80f2e133da1eb5"
+      ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_f1702d1b49",
-          "titulo": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-          "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "fecha": "Thu, 31 Dec 2026 07:55:36 +0000",
+          "id": "ev_e22c7677cf",
+          "titulo": "Conservationists optimistic Florida flamingos can flourish after long absence",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+          "fuente": "The Guardian · Medio ambiente",
+          "fecha": "Thu, 31 Dec 2026 14:43:00 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-31_0001",
-      "fecha": "2026-12-31",
+      "id": "nd_2027-01-01_0012",
+      "fecha": "2027-01-01",
       "kardashev": "K0",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "La Franja de Gaza: agricultores inician restauración de tierras agrícolas dañadas tras destrucción generalizada, según evaluación FAO-UNOSAT",
-        "en": "Gaza Strip: Farmers begin restoring damaged farmland amid widespread agricultural destruction, FAO-UNOSAT assessment finds"
-      },
-      "sintesis": {
-        "es": "Tras destrucción agrícola en Gaza, agricultores comienzan a restaurar tierras dañadas según evaluación FAO-UNOSAT.",
-        "en": "Following agricultural destruction in Gaza, farmers start restoring damaged lands per FAO-UNOSAT evaluation."
-      },
-      "categoria": "recursos",
-      "actores": [
-        "FAO",
-        "UNOSAT"
-      ],
-      "geo": {
-        "lat": 31.4,
-        "lon": 34.4,
-        "region": "Oriente Medio"
-      },
-      "impacto": 65,
-      "fuentes": [
-        "ev_27b6489303"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_27b6489303",
-          "titulo": "Gaza Strip: Farmers begin restoring damaged farmland amid widespread agricultural destruction, FAO-UNOSAT assessment finds",
-          "url": "https://www.fao.org/newsroom/detail/gaza-strip--farmers-begin-restoring-damaged-farmland-amid-widespread-agricultural-destruction--fao-unosat-assessment-finds/en",
-          "fuente": "FAO",
-          "fecha": "Thu, 31 Dec 2026 12:00:00 Z",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-31_0002",
-      "fecha": "2026-12-31",
-      "kardashev": "K1",
       "relaciones": [
-        "nd_2026-12-31_0014"
+        "nd_2027-01-01_0000",
+        "nd_2027-01-01_0004",
+        "nd_2027-01-01_0007",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0011",
+        "nd_2027-01-01_0015",
+        "nd_2027-01-01_0017",
+        "nd_2027-01-01_0020"
       ]
     },
     {
       "titulo": {
-        "es": "Trump anuncia arancel del 15 % a las importaciones de cobre",
-        "en": "Trump announces 15% tariff on copper imports"
+        "es": "Informe desde Guayaquil: Ecuador declara emergencia en Manabí por inundaciones",
+        "en": "Report from Guayaquil: Ecuador declares emergency in Manabí due to flooding"
       },
       "sintesis": {
-        "es": "El arancel del 15 % entrará en vigor el 1 de enero de 2027 y se duplicará al 30 % en 2028 por razones de seguridad nacional, elevando los precios en Europa.",
-        "en": "15% tariff starts Jan 1, 2027 and doubles to 30% in 2028 for national security, boosting European prices."
+        "es": "En Ecuador, intensas lluvias vinculadas al fenómeno de El Niño causan una emergencia nacional, con 112 fallecidos y 396.000 afectados; Manabí es la provincia más afectada con 34 muertes y evacuaciones obligatorias en zonas de alto riesgo.",
+        "en": "In Ecuador, heavy rains linked to El Niño cause a national emergency with 112 dead and 396,000 affected; Manabí is most affected with 34 deaths and mandatory evacuations in high-risk areas."
       },
-      "categoria": "cadenas",
+      "categoria": "clima",
       "actores": [
-        "Trump"
+        "France 24"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 90,
+      "fuentes": [
+        "ev_a96cc92092"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/f1d76fa6-0572-11f2-957d-dda51d11c6f2/w:1024/p:16x9/ES-20261231-180533-180740-CS.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_a96cc92092",
+          "titulo": "Informe desde Guayaquil: Ecuador declara emergencia en Manabí por inundaciones",
+          "url": "https://www.france24.com/es/video/20261231-informe-desde-guayaquil-ecuador-declara-emergencia-en-manab%C3%AD-por-inundaciones",
+          "fuente": "France 24",
+          "fecha": "Thu, 31 Dec 2026 23:42:42 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2027-01-01_0013",
+      "fecha": "2027-01-01",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2027-01-01_0016"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Nueva regulación de IA entra en vigor en Nueva York bajo la Ley RAISE",
+        "en": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+      },
+      "sintesis": {
+        "es": "La Ley RAISE impone requisitos estrictos sobre reportes de incidentes de seguridad para seis grandes laboratorios de IA desde el 1 de enero.",
+        "en": "The RAISE Act imposes strict safety incident reporting requirements on six major AI labs starting Jan 1."
+      },
+      "categoria": "tecnologia",
+      "actores": [
+        "CNBC"
       ],
       "geo": {
         "lat": 0.0,
@@ -160,81 +695,138 @@
       },
       "impacto": 70,
       "fuentes": [
-        "ev_4da458728f"
+        "ev_0ebec4a5f9"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_4da458728f",
-          "titulo": "Trump anuncia arancel del 15 % a las importaciones de cobre",
-          "url": "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-rdf",
-          "fuente": "Deutsche Welle",
-          "fecha": "2026-12-31T11:41:00Z",
-          "idioma": "es"
+          "id": "ev_0ebec4a5f9",
+          "titulo": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "fuente": "CNBC",
+          "fecha": "Fri, 01 Jan 2027 11:00:01 GMT",
+          "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-31_0003",
-      "fecha": "2026-12-31",
+      "id": "nd_2027-01-01_0014",
+      "fecha": "2027-01-01",
       "kardashev": "K0",
       "relaciones": [
-        "nd_2026-12-31_0009",
-        "nd_2026-12-31_0010",
-        "nd_2026-12-31_0014"
+        "nd_2027-01-01_0002",
+        "nd_2027-01-01_0006",
+        "nd_2027-01-01_0008",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0019"
       ]
     },
     {
       "titulo": {
-        "es": "Rusia y Ucrania intercambian cientos de prisioneros mientras parece sostenerse tregua de Año Nuevo",
-        "en": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold"
+        "es": "Planta nuclear podría construirse en el sur de Gales sin aprobación del gobierno del Reino Unido",
+        "en": "Nuclear plant could be built in south Wales without UK government signoff"
       },
       "sintesis": {
-        "es": "La tregua de Año Nuevo se mantiene tras intercambios de prisioneros, tras ataques mortales de ambas partes.",
-        "en": "New year truce holds after prisoner exchanges following deadly attacks from both sides."
+        "es": "Plan para construir planta nuclear micro en Gales sin autorización gubernamental central genera preocupación por supervisión y seguridad.",
+        "en": "Plan to build micro nuclear plant in Wales without central government approval raises concerns about oversight and safety."
       },
-      "categoria": "geopolitica",
-      "actores": [],
+      "categoria": "recursos",
+      "actores": [
+        "The Guardian"
+      ],
       "geo": {
-        "lat": 48.4,
-        "lon": 31.2,
-        "region": "Europa del Este"
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
       },
-      "impacto": 85,
+      "impacto": 70,
       "fuentes": [
-        "ev_73d9ab708a"
+        "ev_d6688a181d"
       ],
       "imagenes": [
-        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+        "https://i.guim.co.uk/img/media/c5101cd4caab4acc339b5aa583c98bbfc750cdcb/93_35_2484_1985/master/2484.jpg?width=140&quality=85&auto=format&fit=max&s=e40ffe4da4e400025ea82ebc7623175f"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_73d9ab708a",
-          "titulo": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "fecha": "Thu, 31 Dec 2026 11:25:36 GMT",
+          "id": "ev_d6688a181d",
+          "titulo": "Nuclear plant could be built in south Wales without UK government signoff",
+          "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+          "fuente": "The Guardian",
+          "fecha": "Fri, 01 Jan 2027 13:00:20 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-31_0004",
-      "fecha": "2026-12-31",
+      "id": "nd_2027-01-01_0015",
+      "fecha": "2027-01-01",
       "kardashev": "K0",
       "relaciones": [
-        "nd_2026-12-31_0008"
+        "nd_2027-01-01_0000",
+        "nd_2027-01-01_0004",
+        "nd_2027-01-01_0007",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0011",
+        "nd_2027-01-01_0012",
+        "nd_2027-01-01_0017",
+        "nd_2027-01-01_0020"
       ]
     },
     {
       "titulo": {
-        "es": "Olvida la 'cruz de la muerte'. El mercado de valores acaba de enviar una señal de compra.",
-        "en": "Forget the ‘death cross.’ The stock market just flashed a buy signal."
+        "es": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?",
+        "en": "What awaits Cuba in 2027 amid Donald Trump's maximum pressure policy?"
       },
       "sintesis": {
-        "es": "El mercado de valores muestra señales de compra impulsadas por empresas beneficiadas por el comercio con IA.",
-        "en": "Stock market shows buy signals driven by AI-powered trading companies."
+        "es": "La política de máxima presión de Trump eleva tensiones con Cuba, con sanciones y acciones militares, mientras se debate la posibilidad de diálogo en 2027.",
+        "en": "Trump's maximum pressure policy raises tensions with Cuba amid sanctions and military actions, with dialogue prospects debated in 2027."
+      },
+      "categoria": "geopolitica",
+      "actores": [
+        "France 24"
+      ],
+      "geo": {
+        "lat": 38.9,
+        "lon": -77.0,
+        "region": "Norteamerica"
+      },
+      "impacto": 75,
+      "fuentes": [
+        "ev_6b904b2783"
+      ],
+      "imagenes": [
+        "https://s.france24.com/media/display/0d5b66fc-055e-11f2-ab02-c96e65c7c051/w:1024/p:16x9/ES-20261231-151019-151514-CS.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_6b904b2783",
+          "titulo": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?",
+          "url": "https://www.france24.com/es/video/20261231-qu%C3%A9-le-espera-a-cuba-en-2027-ante-la-pol%C3%ADtica-de-m%C3%A1xima-presi%C3%B3n-de-donald-trump",
+          "fuente": "France 24",
+          "fecha": "Thu, 31 Dec 2026 21:10:14 GMT",
+          "idioma": "es"
+        }
+      ],
+      "id": "nd_2027-01-01_0016",
+      "fecha": "2027-01-01",
+      "kardashev": "K0",
+      "relaciones": [
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0013"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Mujer de NSW acusada de desviar $1.1 millones de cuentas bancarias de amiga anciana",
+        "en": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts"
+      },
+      "sintesis": {
+        "es": "Una mujer en Nueva Gales del Sur enfrenta cargos por fraude tras vaciar cuentas bancarias de una amiga mayor por más de un millón de dólares.",
+        "en": "A woman in New South Wales faces fraud charges after emptying an elderly friend's bank accounts of over a million dollars."
       },
       "categoria": "finanzas",
-      "actores": [],
+      "actores": [
+        "The Guardian"
+      ],
       "geo": {
         "lat": 0.0,
         "lon": 0.0,
@@ -242,529 +834,272 @@
       },
       "impacto": 70,
       "fuentes": [
-        "ev_01cf95c760"
+        "ev_5e12421c1f"
       ],
       "imagenes": [
-        "https://images.mktw.net/im-40432293"
+        "https://i.guim.co.uk/img/media/e191199772cbebbae6991c4024aa2ed3987e0020/242_0_2480_1984/master/2480.jpg?width=140&quality=85&auto=format&fit=max&s=15ef5948faf91cecc50ac895b554fa3a"
       ],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_01cf95c760",
-          "titulo": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
-          "url": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
-          "fuente": "MarketWatch",
-          "fecha": "Thu, 31 Dec 2026 12:31:00 GMT",
+          "id": "ev_5e12421c1f",
+          "titulo": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+          "fuente": "The Guardian",
+          "fecha": "Fri, 01 Jan 2027 04:55:18 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-31_0005",
-      "fecha": "2026-12-31",
-      "kardashev": "K0",
-      "relaciones": []
+      "id": "nd_2027-01-01_0017",
+      "fecha": "2027-01-01",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2027-01-01_0000",
+        "nd_2027-01-01_0004",
+        "nd_2027-01-01_0007",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0011",
+        "nd_2027-01-01_0012",
+        "nd_2027-01-01_0015",
+        "nd_2027-01-01_0020"
+      ]
     },
     {
       "titulo": {
-        "es": "Entre lluvias torrenciales y olas de calor abrasadoras: los efectos de El Niño en América Latina",
-        "en": "Between torrential rains and scorching heat waves: the effects of El Niño in Latin America"
+        "es": "Al menos 4 muertos en inundaciones repentinas en Sulawesi, Indonesia",
+        "en": "At least 4 killed in flash flooding on Indonesia’s Sulawesi"
       },
       "sintesis": {
-        "es": "Lluvias, inundaciones y deslizamientos han causado muertos y miles de damnificados en varios países latinoamericanos afectados por El Niño.",
-        "en": "Rain, flooding, and landslides have caused deaths and thousands displaced in several Latin American countries affected by El Niño."
+        "es": "Inundaciones repentinas en Sulawesi han causado al menos 4 muertes; equipos de rescate buscan a 13 personas desaparecidas.",
+        "en": "Flash floods in Sulawesi caused at least 4 deaths; rescue teams search for 13 missing."
       },
       "categoria": "clima",
-      "actores": [],
-      "geo": {
-        "lat": -38.4,
-        "lon": -63.6,
-        "region": "Sudamerica"
-      },
-      "impacto": 80,
-      "fuentes": [
-        "ev_311e471327"
-      ],
-      "imagenes": [
-        "https://s.france24.com/media/display/cf66c9c6-0478-11f2-81db-c96e65c7c051/w:1024/p:16x9/2026-12-30T075657Z-30458202-RC25HPA9M9BM-RTRMADP-3-PARAGUAY-WEATHER.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_311e471327",
-          "titulo": "Entre lluvias torrenciales y olas de calor abrasadoras: los efectos de El Niño en América Latina",
-          "url": "https://www.france24.com/es/video/20261230-entre-lluvias-torrenciales-y-olas-de-calor-abrasadoras-los-efectos-de-el-ni%C3%B1o-en-am%C3%A9rica-latina",
-          "fuente": "France 24",
-          "fecha": "Wed, 30 Dec 2026 17:50:19 GMT",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-12-31_0006",
-      "fecha": "2026-12-31",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Woolworths anuncia mil millones de dólares en ventas perdidas por ciberataques mientras David Jones pausa tarjetas de regalo",
-        "en": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards"
-      },
-      "sintesis": {
-        "es": "Dos recientes ciberataques han costado a Woolworths alrededor de mil millones de dólares en ventas entre el 8 y el 30 de diciembre.",
-        "en": "Two recent cyber-attacks cost Woolworths about $1bn in sales from December 8 to 30."
-      },
-      "categoria": "tecnologia",
       "actores": [
-        "Woolworths",
-        "David Jones"
+        "Al Jazeera"
       ],
       "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
+        "lat": -0.8,
+        "lon": 113.9,
+        "region": "Sudeste Asiatico"
       },
       "impacto": 75,
       "fuentes": [
-        "ev_50ae36e11a"
+        "ev_92921f504c"
       ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/7feb6a68604e7250d7959a890a9b280ad394cddd/429_0_6463_5173/master/6463.jpg?width=140&quality=85&auto=format&fit=max&s=810da9bf5075c2b39fcb82d45fd6dadf"
-      ],
+      "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_50ae36e11a",
-          "titulo": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
-          "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
-          "fuente": "The Guardian",
-          "fecha": "Thu, 31 Dec 2026 05:37:00 GMT",
+          "id": "ev_92921f504c",
+          "titulo": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+          "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "fecha": "Fri, 01 Jan 2027 11:50:58 +0000",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-31_0007",
-      "fecha": "2026-12-31",
-      "kardashev": "K0",
+      "id": "nd_2027-01-01_0018",
+      "fecha": "2027-01-01",
+      "kardashev": "K1",
       "relaciones": []
     },
     {
       "titulo": {
-        "es": "Se espera que el tope del precio de la energía disminuya solo un 1 % en abril debido a costos de actualización de la red",
-        "en": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades"
+        "es": "¿Terminará la guerra en Irán en 2027? Expertos prevén estancamiento prolongado",
+        "en": "Will the Iran war end in 2027? Experts see prolonged standoff"
       },
       "sintesis": {
-        "es": "Expertos advierten que las facturas de energía permanecerán altas por al menos seis meses en Gran Bretaña debido a costos de actualización de la red eléctrica.",
-        "en": "Experts warn energy bills will remain high for at least six months in Great Britain due to grid upgrade costs."
-      },
-      "categoria": "recursos",
-      "actores": [],
-      "geo": {
-        "lat": 48.4,
-        "lon": 31.2,
-        "region": "Europa del Este"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_13f8be0941"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/bf895d419b661bb8e452da929fdd018e71fffbe0/1248_526_6163_4931/master/6163.jpg?width=140&quality=85&auto=format&fit=max&s=3673141d3f64e7cd239c543c90201651"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_13f8be0941",
-          "titulo": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
-          "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
-          "fuente": "The Guardian",
-          "fecha": "Thu, 31 Dec 2026 12:09:37 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-31_0008",
-      "fecha": "2026-12-31",
-      "kardashev": "K1",
-      "relaciones": [
-        "nd_2026-12-31_0004"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "Trump firma ley que prohíbe ventas de autos chinos en EE.UU. hasta al menos 2042",
-        "en": "Trump signs bill banning Chinese car sales in US until at least 2042"
-      },
-      "sintesis": {
-        "es": "Se prohíbe la fabricación, venta o importación de vehículos y piezas automotrices vinculadas a China, Rusia, Irán o Corea del Norte hasta 2042.",
-        "en": "Ban on manufacturing, selling, or importing vehicles and parts linked to China, Russia, Iran, or North Korea until 2042."
-      },
-      "categoria": "cadenas",
-      "actores": [
-        "Trump"
-      ],
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "region": "Rusia"
-      },
-      "impacto": 80,
-      "fuentes": [
-        "ev_18134c2d5b"
-      ],
-      "imagenes": [
-        "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_18134c2d5b",
-          "titulo": "Trump signs bill banning Chinese car sales in US until at least 2042",
-          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-          "fuente": "The Guardian",
-          "fecha": "Thu, 31 Dec 2026 10:27:05 GMT",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-31_0009",
-      "fecha": "2026-12-31",
-      "kardashev": "K0",
-      "relaciones": [
-        "nd_2026-12-31_0003",
-        "nd_2026-12-31_0010",
-        "nd_2026-12-31_0014"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "La CIA contradice a Trump y descarta que drones cubanos puedan alcanzar territorio de EE.UU.",
-        "en": "CIA contradicts Trump and rules out Cuban drones reaching US territory"
-      },
-      "sintesis": {
-        "es": "La CIA descarta que el supuesto programa militar cubano represente amenaza para EE.UU., contradiciendo afirmaciones de Trump.",
-        "en": "CIA rules out Cuban military program as threat to US, contradicting Trump's claims."
+        "es": "Un acuerdo de junio se deshizo; EE.UU. e Irán están en desacuerdo sobre sanciones y bloqueo naval, con perspectivas inciertas de alto al fuego en 2027.",
+        "en": "June deal collapsed; US and Iran at odds over sanctions and naval blockade, with uncertain ceasefire prospects in 2027."
       },
       "categoria": "geopolitica",
       "actores": [
-        "CIA",
-        "Trump"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 75,
-      "fuentes": [
-        "ev_ecb32f3805"
-      ],
-      "imagenes": [
-        "https://img.rtve.es/imagenes/cia-drones-cubanos-territorio-eeuu/01798715500059.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_ecb32f3805",
-          "titulo": "La CIA contradice a Trump y descarta que los drones cubanos puedan alcanzar territorio de EE.UU.",
-          "url": "https://www.rtve.es/noticias/20261231/cia-drones-cubanos-territorio-eeuu/17380158.shtml",
-          "fuente": "RTVE · Mundo",
-          "fecha": "Thu, 31 Dec 2026 12:14:22 GMT",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-12-31_0010",
-      "fecha": "2026-12-31",
-      "kardashev": "K0",
-      "relaciones": [
-        "nd_2026-12-31_0003",
-        "nd_2026-12-31_0009",
-        "nd_2026-12-31_0014"
-      ]
-    },
-    {
-      "titulo": {
-        "es": "90 vidas apagadas cada semana: más de 4.000 migrantes murieron en el mar en 2026, según ACNUR",
-        "en": "90 lives lost every week: over 4,000 migrants died at sea in 2026, UNHCR says"
-      },
-      "sintesis": {
-        "es": "ACNUR informa que más de 4,000 migrantes murieron intentando cruzar rutas marítimas en 2026, subrayando la crisis.",
-        "en": "UNHCR reports over 4,000 migrant deaths attempting sea crossings in 2026, highlighting crisis."
-      },
-      "categoria": "demografia",
-      "actores": [
-        "ACNUR"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 80,
-      "fuentes": [
-        "ev_4a769b1b1a"
-      ],
-      "imagenes": [
-        "https://s.france24.com/media/display/97e2e0e8-bced-11f1-9d0b-d367a0468893/w:1024/p:16x9/AP26271435063936.jpg"
-      ],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_4a769b1b1a",
-          "titulo": "90 vidas apagadas cada semana: más de 4.000 migrantes murieron en el mar en 2026, según ACNUR",
-          "url": "https://www.france24.com/es/europa/20261231-90-vidas-apagadas-cada-semana-m%C3%A1s-de-4-000-migrantes-murieron-en-el-mar-en-2026-seg%C3%BAn-acnur",
-          "fuente": "France 24",
-          "fecha": "Thu, 31 Dec 2026 01:01:50 GMT",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-12-31_0011",
-      "fecha": "2026-12-31",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Poderosa tormenta invernal azota California con alertas de evacuación",
-        "en": "Powerful winter storm hits California with evacuation alerts"
-      },
-      "sintesis": {
-        "es": "El Servicio Meteorológico advirtió sobre inundaciones repentinas y urbanas que representan amenaza para la vida en varias zonas de California.",
-        "en": "The Weather Service warned of flash and urban flooding posing life threats in parts of California."
-      },
-      "categoria": "clima",
-      "actores": [
-        "Servicio Meteorológico de California"
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_ca27c600db"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_ca27c600db",
-          "titulo": "Poderosa tormenta invernal azota California con alertas de evacuación",
-          "url": "https://www.dw.com/es/poderosa-tormenta-invernal-azota-california-con-alertas-de-evacuación/a-80323525?maca=spa-rss-sp-all-1122-rdf",
-          "fuente": "Deutsche Welle",
-          "fecha": "2026-12-31T01:28:00Z",
-          "idioma": "es"
-        }
-      ],
-      "id": "nd_2026-12-31_0012",
-      "fecha": "2026-12-31",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Los avances en IA podrían debilitar el cifrado en internet, advierten agencias de EE. UU.",
-        "en": "AI advances could weaken internet encryption, US agencies warn"
-      },
-      "sintesis": {
-        "es": "Agencias de EE. UU. alertan que avances en inteligencia artificial podrían comprometer la seguridad del cifrado en internet.",
-        "en": "US agencies warn AI advances could compromise internet encryption security."
-      },
-      "categoria": "tecnologia",
-      "actores": [
-        "Agencias de EE. UU."
-      ],
-      "geo": {
-        "lat": 0.0,
-        "lon": 0.0,
-        "region": "Global"
-      },
-      "impacto": 70,
-      "fuentes": [
-        "ev_220680a1a6"
-      ],
-      "imagenes": [],
-      "estado": "verificado",
-      "referencias": [
-        {
-          "id": "ev_220680a1a6",
-          "titulo": "AI advances could weaken internet encryption, US agencies warn",
-          "url": "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography",
-          "fuente": "CNN",
-          "fecha": "2026-12-31T00:40:47.252Z",
-          "idioma": "en"
-        }
-      ],
-      "id": "nd_2026-12-31_0013",
-      "fecha": "2026-12-31",
-      "kardashev": "K1",
-      "relaciones": []
-    },
-    {
-      "titulo": {
-        "es": "Los precios del petróleo suben 6 % ante reportes de posibles nuevos ataques de Trump en Irán",
-        "en": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran"
-      },
-      "sintesis": {
-        "es": "Los futuros del petróleo Brent y WTI subieron tras reportes de que Trump considera nuevos ataques en Irán.",
-        "en": "Brent and WTI crude futures rose after reports Trump is considering new strikes in Iran."
-      },
-      "categoria": "recursos",
-      "actores": [
-        "Trump"
+        "CNBC"
       ],
       "geo": {
         "lat": 32.4,
         "lon": 53.7,
         "region": "Oriente Medio"
       },
-      "impacto": 75,
+      "impacto": 70,
       "fuentes": [
-        "ev_5414683d0d"
+        "ev_69e600f98d"
       ],
       "imagenes": [],
       "estado": "verificado",
       "referencias": [
         {
-          "id": "ev_5414683d0d",
-          "titulo": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "id": "ev_69e600f98d",
+          "titulo": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+          "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
           "fuente": "CNBC",
-          "fecha": "Thu, 31 Dec 2026 10:34:24 GMT",
+          "fecha": "Fri, 01 Jan 2027 08:05:30 GMT",
           "idioma": "en"
         }
       ],
-      "id": "nd_2026-12-31_0014",
-      "fecha": "2026-12-31",
-      "kardashev": "K0",
+      "id": "nd_2027-01-01_0019",
+      "fecha": "2027-01-01",
+      "kardashev": "K1",
       "relaciones": [
-        "nd_2026-12-31_0002",
-        "nd_2026-12-31_0003",
-        "nd_2026-12-31_0009",
-        "nd_2026-12-31_0010"
+        "nd_2027-01-01_0000",
+        "nd_2027-01-01_0002",
+        "nd_2027-01-01_0006",
+        "nd_2027-01-01_0008",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0014"
+      ]
+    },
+    {
+      "titulo": {
+        "es": "Tornado impacta Los Ángeles mientras tormenta poderosa altera celebraciones de Año Nuevo en California",
+        "en": "Tornado hits LA as powerful storm upends California New Year celebrations"
+      },
+      "sintesis": {
+        "es": "Una tormenta invernal con potencial catastrófico azota el sur de California, causando tornados, lluvias intensas, vientos fuertes y riesgos de inundación.",
+        "en": "A potentially catastrophic winter storm hits Southern California, causing tornadoes, heavy rain, strong winds, and flooding risks."
+      },
+      "categoria": "clima",
+      "actores": [
+        "BBC News",
+        "The Guardian"
+      ],
+      "geo": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "region": "Global"
+      },
+      "impacto": 80,
+      "fuentes": [
+        "ev_0de88342ff"
+      ],
+      "imagenes": [
+        "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
+      ],
+      "estado": "verificado",
+      "referencias": [
+        {
+          "id": "ev_0de88342ff",
+          "titulo": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "fecha": "Fri, 01 Jan 2027 02:52:11 GMT",
+          "idioma": "en"
+        }
+      ],
+      "id": "nd_2027-01-01_0020",
+      "fecha": "2027-01-01",
+      "kardashev": "K1",
+      "relaciones": [
+        "nd_2027-01-01_0000",
+        "nd_2027-01-01_0004",
+        "nd_2027-01-01_0007",
+        "nd_2027-01-01_0009",
+        "nd_2027-01-01_0011",
+        "nd_2027-01-01_0012",
+        "nd_2027-01-01_0015",
+        "nd_2027-01-01_0017"
       ]
     }
   ],
-  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2026-12-31\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Australia\", \"Bolivia\", \"California\", \"China\", \"Colombia\", \"Cuba\", \"Ecuador\", \"Estados Unidos\", \"Europa\", \"Franja de Gaza\", \"Gran Bretaña\", \"Irán\", \"Manabí\", \"Paraguay\", \"Perú\", \"Rusia\", \"Ucrania\", \"noreste de Argentina\", \"seis rutas marítimas\"]\npaises: [\"Argentina\", \"Australia\", \"Bolivia\", \"China\", \"Colombia\", \"Cuba\", \"Ecuador\", \"Estados Unidos\", \"Irán\", \"Palestina\", \"Paraguay\", \"Perú\", \"Reino Unido\", \"Rusia\", \"Ucrania\"]\nentidades: [\"ACNUR\", \"Agencias de EE. UU.\", \"CIA\", \"David Jones\", \"FAO\", \"Servicio Meteorológico de California\", \"Trump\", \"UNOSAT\", \"Woolworths\"]\ntemas: [\"EE.UU.-Cuba\", \"El Niño\", \"agricultura\", \"alertas de evacuación\", \"aluviones\", \"aranceles\", \"automoción\", \"ciberataques\", \"ciberseguridad\", \"cifrado\", \"cobre\", \"comercio internacional\", \"conflicto\", \"conflicto geopolítico\", \"crisis humanitaria\", \"desastres naturales\", \"destrucción agrícola\", \"detección de IA\", \"drones\", \"energía\", \"finanzas\", \"infraestructura eléctrica\", \"inteligencia artificial\", \"intercambio de prisioneros\", \"inundaciones\", \"literatura\", \"mercado de valores\", \"migración\", \"muertes en el mar\", \"petróleo\", \"precios de energía\", \"precios del petróleo\", \"restauración\", \"seguridad cibernética\", \"seguridad nacional\", \"sequías\", \"tormentas\", \"tregua\", \"ventas perdidas\"]\nbucles_activos: [\"Escasez de Recursos\", \"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-31T12:46:06.793866+00:00\"\ninicio_ventana: \"2026-12-30T12:46:06.793866+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2026-12-31\n\n## Resumen del día\n\n- \"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados ([BBC Mundo](#ev_c52a0e149f))\n- Rusia y Ucrania intercambian cientos de prisioneros mientras parece sostenerse tregua de Año Nuevo ([BBC News](#ev_73d9ab708a))\n- Trump firma ley que prohíbe ventas de autos chinos en EE.UU. hasta al menos 2042 ([The Guardian](#ev_18134c2d5b))\n- 90 vidas apagadas cada semana: más de 4.000 migrantes murieron en el mar en 2026, según ACNUR ([France 24](#ev_4a769b1b1a))\n- Woolworths anuncia mil millones de dólares en ventas perdidas por ciberataques mientras David Jones pausa tarjetas de regalo ([The Guardian](#ev_50ae36e11a))\n\nVentana de 24 horas hasta 2026-12-31T12:46:06.793866+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar nasa, eia, imf, iom, unhcr, nasa-releases, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_c52a0e149f\"></a>\n1. \"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados — La provincia ecuatoriana de Manabí fue fuertemente afectada por El Niño, con dos aluviones en menos de dos semanas que dejaron 29 muertos. — [BBC Mundo, Wed, 30 Dec 2026 20:53:34 GMT](https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_311e471327\"></a>\n2. Entre lluvias torrenciales y olas de calor abrasadoras: los efectos de El Niño en América Latina — Lluvias, inundaciones y deslizamientos han causado muertos y miles de damnificados en varios países latinoamericanos afectados por El Niño. — [France 24, Wed, 30 Dec 2026 17:50:19 GMT](https://www.france24.com/es/video/20261230-entre-lluvias-torrenciales-y-olas-de-calor-abrasadoras-los-efectos-de-el-ni%C3%B1o-en-am%C3%A9rica-latina) · medio.\n\n<a id=\"ev_ca27c600db\"></a>\n3. Poderosa tormenta invernal azota California con alertas de evacuación — El Servicio Meteorológico advirtió sobre inundaciones repentinas y urbanas que representan amenaza para la vida en varias zonas de California. — [Deutsche Welle, 2026-12-31T01:28:00Z](https://www.dw.com/es/poderosa-tormenta-invernal-azota-california-con-alertas-de-evacuación/a-80323525?maca=spa-rss-sp-all-1122-rdf) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_f1702d1b49\"></a>\n1. Alboroto en el mundo literario mientras investigadores en línea buscan obras generadas por IA — Herramientas de detección de IA están señalando numerosos cuentos y poemas, generando divisiones en círculos literarios. — [Al Jazeera, Thu, 31 Dec 2026 07:55:36 +0000](https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss) · medio.\n\n<a id=\"ev_50ae36e11a\"></a>\n2. Woolworths anuncia mil millones de dólares en ventas perdidas por ciberataques mientras David Jones pausa tarjetas de regalo — Dos recientes ciberataques han costado a Woolworths alrededor de mil millones de dólares en ventas entre el 8 y el 30 de diciembre. — [The Guardian, Thu, 31 Dec 2026 05:37:00 GMT](https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks) · medio.\n\n<a id=\"ev_220680a1a6\"></a>\n3. Los avances en IA podrían debilitar el cifrado en internet, advierten agencias de EE. UU. — Agencias de EE. UU. alertan que avances en inteligencia artificial podrían comprometer la seguridad del cifrado en internet. — [CNN, 2026-12-31T00:40:47.252Z](https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_27b6489303\"></a>\n1. La Franja de Gaza: agricultores inician restauración de tierras agrícolas dañadas tras destrucción generalizada, según evaluación FAO-UNOSAT — Tras destrucción agrícola en Gaza, agricultores comienzan a restaurar tierras dañadas según evaluación FAO-UNOSAT. — [FAO, Thu, 31 Dec 2026 12:00:00 Z](https://www.fao.org/newsroom/detail/gaza-strip--farmers-begin-restoring-damaged-farmland-amid-widespread-agricultural-destruction--fao-unosat-assessment-finds/en) · oficial.\n\n<a id=\"ev_13f8be0941\"></a>\n2. Se espera que el tope del precio de la energía disminuya solo un 1 % en abril debido a costos de actualización de la red — Expertos advierten que las facturas de energía permanecerán altas por al menos seis meses en Gran Bretaña debido a costos de actualización de la red eléctrica. — [The Guardian, Thu, 31 Dec 2026 12:09:37 GMT](https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades) · medio.\n\n<a id=\"ev_5414683d0d\"></a>\n3. Los precios del petróleo suben 6 % ante reportes de posibles nuevos ataques de Trump en Irán — Los futuros del petróleo Brent y WTI subieron tras reportes de que Trump considera nuevos ataques en Irán. — [CNBC, Thu, 31 Dec 2026 10:34:24 GMT](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html) · medio.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_4da458728f\"></a>\n1. Trump anuncia arancel del 15 % a las importaciones de cobre — El arancel del 15 % entrará en vigor el 1 de enero de 2027 y se duplicará al 30 % en 2028 por razones de seguridad nacional, elevando los precios en Europa. — [Deutsche Welle, 2026-12-31T11:41:00Z](https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-rdf) · medio.\n\n<a id=\"ev_18134c2d5b\"></a>\n2. Trump firma ley que prohíbe ventas de autos chinos en EE.UU. hasta al menos 2042 — Se prohíbe la fabricación, venta o importación de vehículos y piezas automotrices vinculadas a China, Rusia, Irán o Corea del Norte hasta 2042. — [The Guardian, Thu, 31 Dec 2026 10:27:05 GMT](https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill) · medio.\n\n## 5. Geopolítica\n\n<a id=\"ev_73d9ab708a\"></a>\n1. Rusia y Ucrania intercambian cientos de prisioneros mientras parece sostenerse tregua de Año Nuevo — La tregua de Año Nuevo se mantiene tras intercambios de prisioneros, tras ataques mortales de ambas partes. — [BBC News, Thu, 31 Dec 2026 11:25:36 GMT](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_ecb32f3805\"></a>\n2. La CIA contradice a Trump y descarta que drones cubanos puedan alcanzar territorio de EE.UU. — La CIA descarta que el supuesto programa militar cubano represente amenaza para EE.UU., contradiciendo afirmaciones de Trump. — [RTVE · Mundo, Thu, 31 Dec 2026 12:14:22 GMT](https://www.rtve.es/noticias/20261231/cia-drones-cubanos-territorio-eeuu/17380158.shtml) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_01cf95c760\"></a>\n1. Olvida la 'cruz de la muerte'. El mercado de valores acaba de enviar una señal de compra. — El mercado de valores muestra señales de compra impulsadas por empresas beneficiadas por el comercio con IA. — [MarketWatch, Thu, 31 Dec 2026 12:31:00 GMT](https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_4a769b1b1a\"></a>\n1. 90 vidas apagadas cada semana: más de 4.000 migrantes murieron en el mar en 2026, según ACNUR — ACNUR informa que más de 4,000 migrantes murieron intentando cruzar rutas marítimas en 2026, subrayando la crisis. — [France 24, Thu, 31 Dec 2026 01:01:50 GMT](https://www.france24.com/es/europa/20261231-90-vidas-apagadas-cada-semana-m%C3%A1s-de-4-000-migrantes-murieron-en-el-mar-en-2026-seg%C3%BAn-acnur) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Con movimiento — El fenómeno climático El Niño ha causado graves impactos en América Latina, incluyendo inundaciones, deslizamientos y muertes en países como Ecuador y Paraguay, afectando recursos naturales como la agricultura y generando necesidad de restauración. Estos eventos climáticos extremos presionan la disponibilidad de recursos hídricos y agrícolas y demandan respuestas tecnológicas para mitigación y adaptación. [ev_c52a0e149f](#ev_c52a0e149f) [ev_27b6489303](#ev_27b6489303) [ev_311e471327](#ev_311e471327) [ev_13f8be0941](#ev_13f8be0941) [ev_ca27c600db](#ev_ca27c600db) [ev_5414683d0d](#ev_5414683d0d)\n- Palanca Geopolítica: Con movimiento — Se observan influencias geopolíticas mediante medidas comerciales y conflictos que afectan cadenas de suministro y recursos. Estados Unidos impone aranceles elevados a importaciones de cobre y vehículos vinculados a China, mientras persisten tensiones en regiones como Cuba e Irán, impactando el comercio y los precios de recursos críticos, además de intercambios y tensiones militares en Ucrania y Cuba. [ev_4da458728f](#ev_4da458728f) [ev_73d9ab708a](#ev_73d9ab708a) [ev_18134c2d5b](#ev_18134c2d5b) [ev_ecb32f3805](#ev_ecb32f3805) [ev_5414683d0d](#ev_5414683d0d)\n- Flujos de Recursos: Con movimiento — Los flujos físicos de recursos se ven afectados por el impacto de fenómenos climáticos y medidas arancelarias que alteran la cadena de suministros. Restauración agrícola en Gaza tras destrucción, aumentos y reducciones en precios y disponibilidad de energía y minerales, así como aranceles a cobre y medidas comerciales afectan estos movimientos físicos de recursos. [ev_27b6489303](#ev_27b6489303) [ev_4da458728f](#ev_4da458728f) [ev_13f8be0941](#ev_13f8be0941) [ev_18134c2d5b](#ev_18134c2d5b) [ev_5414683d0d](#ev_5414683d0d)\n- Flujos Cibernéticos y de Datos: Con movimiento — Se registran incidentes de ciberataques que impactan al comercio y la tecnología, además de alertas sobre amenazas a la seguridad nacional y regulación tecnológica. Woolworths y David Jones sufren pérdidas por ciberataques, mientras agencias de EE.UU. alertan sobre riesgos de la IA en la seguridad del cifrado en internet. [ev_f1702d1b49](#ev_f1702d1b49) [ev_4da458728f](#ev_4da458728f) [ev_73d9ab708a](#ev_73d9ab708a) [ev_50ae36e11a](#ev_50ae36e11a) [ev_18134c2d5b](#ev_18134c2d5b) [ev_ecb32f3805](#ev_ecb32f3805) [ev_220680a1a6](#ev_220680a1a6)\n\n### Bucles críticos\n\n- Escasez de Recursos: Con movimiento — La escasez generada por eventos climáticos extremos, como El Niño y sus efectos en recursos hídricos y agrícolas, impulsa la innovación tecnológica para mitigación y adaptación, pero también genera nuevas demandas de recursos. Eventos en Ecuador, Paraguay y Gaza muestran esta dinámica, mientras la presión sobre la infraestructura energética también persiste. [ev_c52a0e149f](#ev_c52a0e149f) [ev_27b6489303](#ev_27b6489303) [ev_311e471327](#ev_311e471327) [ev_13f8be0941](#ev_13f8be0941) [ev_ca27c600db](#ev_ca27c600db) [ev_220680a1a6](#ev_220680a1a6) [ev_5414683d0d](#ev_5414683d0d)\n- Armamentización de la Cadena de Suministro: Con movimiento — Existe una clara armamentización de las cadenas de suministro evidenciada por aranceles altos a productos estratégicos, restricciones a ventas y fabricación de vehículos vinculados a potencias geopolíticas, y ciberataques. Además, las tensiones militares en Ucrania y ataques contra Cuba indican uso de cadenas y tecnología en conflictos geopolíticos. [ev_f1702d1b49](#ev_f1702d1b49) [ev_4da458728f](#ev_4da458728f) [ev_73d9ab708a](#ev_73d9ab708a) [ev_50ae36e11a](#ev_50ae36e11a) [ev_18134c2d5b](#ev_18134c2d5b) [ev_ecb32f3805](#ev_ecb32f3805) [ev_220680a1a6](#ev_220680a1a6)\n- Impacto Societal y Financiero: Con movimiento — El impacto social y financiero es notable con migraciones masivas y pérdidas en mercados financieros influenciados por tecnología. Se reportan muertes masivas de migrantes y movimientos civiles, vinculado a tensiones geopolíticas, al tiempo que los mercados muestran señales de compra influenciadas por empresas tecnológicas y con riesgos de seguridad nacional. [ev_73d9ab708a](#ev_73d9ab708a) [ev_01cf95c760](#ev_01cf95c760) [ev_ecb32f3805](#ev_ecb32f3805) [ev_4a769b1b1a](#ev_4a769b1b1a)\n\n## Señales a vigilar\n\n- Seguimiento a los impactos prolongados del fenómeno El Niño en América Latina, especialmente en agricultura y recursos hídricos. [ev_c52a0e149f](#ev_c52a0e149f) [ev_27b6489303](#ev_27b6489303) [ev_311e471327](#ev_311e471327)\n- Nuevas regulaciones y medidas sobre exportación de tecnología y chips de inteligencia artificial, con repercusiones geopolíticas y comerciales. [ev_18134c2d5b](#ev_18134c2d5b)\n- Evolución de ciberataques que afectan a grandes superficies comerciales y sectores financieros. [ev_50ae36e11a](#ev_50ae36e11a) [ev_01cf95c760](#ev_01cf95c760)\n- Mercados financieros mostrando señales de compra impulsadas por tecnologías de inteligencia artificial y comercio asociado. [ev_01cf95c760](#ev_01cf95c760)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-29T16:26:57+00:00 |\n| OpenAI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T00:00:00+00:00 |\n| NASA | oficial | No disponible | 0 | Sin fecha verificable |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-30T12:00:00+00:00 |\n| EIA | oficial | No disponible | 0 | Sin fecha verificable |\n| FAO | oficial | Con publicaciones admitidas | 1 | 2026-12-31T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-22T00:00:00+00:00 |\n| ONU | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-30T12:00:00+00:00 |\n| Reserva Federal | oficial | Con publicaciones admitidas | 1 | 2026-12-30T19:00:00+00:00 |\n| BCE | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-24T07:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T15:22:31+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T12:01:51+00:00 |\n| ONU (inglés) | oficial | Con publicaciones admitidas | 1 | 2026-12-31T12:00:00+00:00 |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-29T15:00:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T12:00:02+00:00 |\n| Meta | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T20:20:58+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-30T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-28T12:30:00+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-31T12:40:06+00:00 |\n| NASA · Comunicados | oficial | No disponible | 0 | Sin fecha verificable |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-20T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-29T09:52:26+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-30T02:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T17:44:16+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 24 | 2026-12-31T11:25:36+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 9 | 2026-12-31T11:31:17+00:00 |\n| CNN | medio | Con publicaciones admitidas | 47 | 2026-12-31T12:41:25.314000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 11 | 2026-12-31T12:18:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2026-12-31T01:28:45+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 34 | 2026-12-31T12:09:37+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2026-12-31T12:29:02+00:00 |\n| El País | medio | Con publicaciones admitidas | 14 | 2026-12-31T11:58:28+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 21 | 2026-12-31T12:27:24+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 19 | 2026-12-31T12:14:22+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2026-12-31T12:31:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 9 | 2026-12-31T11:00:48+00:00 |\n| BBC · Tecnología | medio | Con publicaciones admitidas | 4 | 2026-12-31T07:20:23+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 9 | 2026-12-31T12:06:55+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2026-12-31\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"Australia\", \"Bolivia\", \"California\", \"China\", \"Colombia\", \"Cuba\", \"Ecuador\", \"Estados Unidos\", \"Europa\", \"Franja de Gaza\", \"Gran Bretaña\", \"Irán\", \"Manabí\", \"Paraguay\", \"Perú\", \"Rusia\", \"Ucrania\", \"noreste de Argentina\", \"seis rutas marítimas\"]\npaises: [\"Argentina\", \"Australia\", \"Bolivia\", \"China\", \"Colombia\", \"Cuba\", \"Ecuador\", \"Estados Unidos\", \"Irán\", \"Palestina\", \"Paraguay\", \"Perú\", \"Reino Unido\", \"Rusia\", \"Ucrania\"]\nentidades: [\"ACNUR\", \"Agencias de EE. UU.\", \"CIA\", \"David Jones\", \"FAO\", \"Servicio Meteorológico de California\", \"Trump\", \"UNOSAT\", \"Woolworths\"]\ntemas: [\"EE.UU.-Cuba\", \"El Niño\", \"agricultura\", \"alertas de evacuación\", \"aluviones\", \"aranceles\", \"automoción\", \"ciberataques\", \"ciberseguridad\", \"cifrado\", \"cobre\", \"comercio internacional\", \"conflicto\", \"conflicto geopolítico\", \"crisis humanitaria\", \"desastres naturales\", \"destrucción agrícola\", \"detección de IA\", \"drones\", \"energía\", \"finanzas\", \"infraestructura eléctrica\", \"inteligencia artificial\", \"intercambio de prisioneros\", \"inundaciones\", \"literatura\", \"mercado de valores\", \"migración\", \"muertes en el mar\", \"petróleo\", \"precios de energía\", \"precios del petróleo\", \"restauración\", \"seguridad cibernética\", \"seguridad nacional\", \"sequías\", \"tormentas\", \"tregua\", \"ventas perdidas\"]\nbucles_activos: [\"Escasez de Recursos\", \"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2026-12-31T12:46:06.793866+00:00\"\ninicio_ventana: \"2026-12-30T12:46:06.793866+00:00\"\nestado: \"completo\"\n```\n",
+  "reporte_markdown": "---\ntipo: \"pulso-global\"\nfecha: \"2027-01-01\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"California\", \"Canadá\", \"China\", \"Cuba\", \"España\", \"Estados Unidos\", \"Este del Congo\", \"Florida\", \"Gales\", \"Guayaquil\", \"Irán\", \"Kennedy Space Center, Florida\", \"Londres\", \"Los Ángeles\", \"Manabí\", \"Mar Rojo\", \"Nueva Gales del Sur\", \"Nueva York\", \"Región de Kursk, Rusia\", \"Reino Unido\", \"Sulawesi\", \"Ucrania\"]\npaises: [\"Arabia Saudí\", \"Australia\", \"Canadá\", \"China\", \"Cuba\", \"Ecuador\", \"España\", \"Estados Unidos\", \"Indonesia\", \"Irán\", \"Reino Unido\", \"República Democrática del Congo\", \"Rusia\", \"Ucrania\"]\nentidades: [\"Al Jazeera\", \"BBC\", \"BBC News\", \"CNBC\", \"Deutsche Welle\", \"France 24\", \"NASA\", \"RTVE\", \"The Guardian\"]\ntemas: [\"Ebola\", \"El Niño\", \"aceite de oliva\", \"alto el fuego\", \"aprendizaje\", \"aranceles\", \"automotriz\", \"calentamiento global\", \"cese al fuego\", \"comercio internacional\", \"conflicto\", \"conflicto armado\", \"conflicto armando Rusia-Ucrania\", \"conflicto en Yemen\", \"conservación\", \"costos de energía\", \"costos de envío\", \"crisis climática\", \"delito financiero\", \"desastres naturales\", \"disputa comercial\", \"diálogo\", \"economía global\", \"educación\", \"emergencia nacional\", \"energía nuclear\", \"especies en recuperación\", \"exploración espacial\", \"fraude\", \"geopolítica energética\", \"inteligencia artificial\", \"inundaciones\", \"inundaciones repentinas\", \"justicia\", \"legislación\", \"minas navales\", \"negociaciones\", \"pagos compensatorios\", \"población animal\", \"precios de alimentos\", \"precios del petróleo\", \"previsiones\", \"regulación de IA\", \"regulación energética\", \"rescate\", \"sanciones\", \"seguridad energética\", \"seguridad informática\", \"tecnología espacial\", \"temperatura global\", \"tensiones políticas\", \"tormenta invernal\", \"tornado\", \"vivienda\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2027-01-01T13:16:13.897016+00:00\"\ninicio_ventana: \"2026-12-31T13:16:13.897016+00:00\"\nestado: \"completo\"\n---\n\n# Pulso Global — 2027-01-01\n\n## Resumen del día\n\n- Rusia y Ucrania se acusan mutuamente de violar alto el fuego en tregua de Año Nuevo ([RTVE · Mundo](#ev_e9f22fa447))\n- Informe desde Guayaquil: Ecuador declara emergencia en Manabí por inundaciones ([France 24](#ev_a96cc92092))\n- Precios del petróleo registran mayor ganancia anual en 5 años ante posibles ataques a Irán ([CNBC](#ev_ebc8458163))\n- Trump aumenta aranceles a autos canadienses al 35% ([CNBC](#ev_064775143e))\n- NASA celebra la aprobación de la Ley de Autorización Bipartidista 2026 ([NASA](#ev_3c7de0a81b))\n\nVentana de 24 horas hasta 2027-01-01T13:16:13.897016+00:00. Fuentes oficiales, agencias y medios periodísticos; cada hecho identifica su procedencia.\n\nCobertura parcial: no se pudieron consultar eia, un, imf, iom, unhcr, un-en, reuters, efe. El silencio no demuestra ausencia de acontecimientos.\n\n## 1. Cambio Climático\n\n<a id=\"ev_87e51ec435\"></a>\n1. ¿Podríamos solucionar la crisis climática para 2050? Esto es lo que se necesitaría — La humanidad podría revertir el calentamiento y lograr que las temperaturas comiencen a caer para 2050, pero aún enfrentaría eventos climáticos extremos y consecuencias ambientales graves. — [The Guardian · Medio ambiente, Fri, 01 Jan 2027 07:00:13 GMT](https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take) · medio.\n\n<a id=\"ev_e317c51c84\"></a>\n2. El fenómeno de El Niño más fuerte en décadas aumentará precios de envío y alimentos en 2027 — El Niño más fuerte desde 1950 podría elevar los costos de envío y los precios de alimentos en 2027 debido a interrupciones climáticas en la producción agrícola y rutas de transporte. — [CNBC, Fri, 01 Jan 2027 05:01:01 GMT](https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html) · medio.\n\n<a id=\"ev_a96cc92092\"></a>\n3. Informe desde Guayaquil: Ecuador declara emergencia en Manabí por inundaciones — En Ecuador, intensas lluvias vinculadas al fenómeno de El Niño causan una emergencia nacional, con 112 fallecidos y 396.000 afectados; Manabí es la provincia más afectada con 34 muertes y evacuaciones obligatorias en zonas de alto riesgo. — [France 24, Thu, 31 Dec 2026 23:42:42 GMT](https://www.france24.com/es/video/20261231-informe-desde-guayaquil-ecuador-declara-emergencia-en-manab%C3%AD-por-inundaciones) · medio.\n\n<a id=\"ev_92921f504c\"></a>\n4. Al menos 4 muertos en inundaciones repentinas en Sulawesi, Indonesia — Inundaciones repentinas en Sulawesi han causado al menos 4 muertes; equipos de rescate buscan a 13 personas desaparecidas. — [Al Jazeera, Fri, 01 Jan 2027 11:50:58 +0000](https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss) · medio.\n\n<a id=\"ev_0de88342ff\"></a>\n5. Tornado impacta Los Ángeles mientras tormenta poderosa altera celebraciones de Año Nuevo en California — Una tormenta invernal con potencial catastrófico azota el sur de California, causando tornados, lluvias intensas, vientos fuertes y riesgos de inundación. — [BBC News, Fri, 01 Jan 2027 02:52:11 GMT](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss) · medio.\n\n## 2. Tecnología\n\n<a id=\"ev_3c7de0a81b\"></a>\n1. NASA celebra la aprobación de la Ley de Autorización Bipartidista 2026 — La Ley de Autorización 2026, firmada por Trump, garantiza fondos y dirección legislativa para NASA en 2027 para liderazgo en exploración espacial y tecnología. — [NASA, Fri, 01 Jan 2027 03:02:03 +0000](https://www.nasa.gov/news-release/nasa/) · oficial.\n\n<a id=\"ev_6aec54af16\"></a>\n2. Grupo escolar estadounidense que educa con IA se prepara para abrir sede en Londres — Alpha School, cuyo método sustituye profesores por guías y usa IA para acelerar aprendizaje, abrirá sucursal en Londres en 2027. — [The Guardian, Fri, 01 Jan 2027 12:00:19 GMT](https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london) · medio.\n\n<a id=\"ev_0ebec4a5f9\"></a>\n3. Nueva regulación de IA entra en vigor en Nueva York bajo la Ley RAISE — La Ley RAISE impone requisitos estrictos sobre reportes de incidentes de seguridad para seis grandes laboratorios de IA desde el 1 de enero. — [CNBC, Fri, 01 Jan 2027 11:00:01 GMT](https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html) · medio.\n\n## 3. Recursos Naturales\n\n<a id=\"ev_ebc8458163\"></a>\n1. Precios del petróleo registran mayor ganancia anual en 5 años ante posibles ataques a Irán — Los precios del petróleo suben tras reportes de que Trump considera ataques contra Irán, reflejando incertidumbre en mercados energéticos. — [CNBC, Thu, 31 Dec 2026 20:07:56 GMT](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html) · medio.\n\n<a id=\"ev_c074b85e63\"></a>\n2. Houthis despliegan minas en punto crítico petrolero en el mar Rojo, dice ejército saudí — Coalición liderada por Arabia Saudí ha descubierto y removido 26 minas navales desplegadas por los Houthis en el Mar Rojo, afectando una ruta clave de petróleo. — [CNBC, Thu, 31 Dec 2026 17:45:33 GMT](https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html) · medio.\n\n<a id=\"ev_d6688a181d\"></a>\n3. Planta nuclear podría construirse en el sur de Gales sin aprobación del gobierno del Reino Unido — Plan para construir planta nuclear micro en Gales sin autorización gubernamental central genera preocupación por supervisión y seguridad. — [The Guardian, Fri, 01 Jan 2027 13:00:20 GMT](https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff) · medio.\n\n## 4. Cadenas de Suministro\n\n<a id=\"ev_48dde445b8\"></a>\n1. China reduce a la mitad los aranceles al aceite de oliva, beneficiando exportaciones españolas — China baja aranceles al aceite de oliva europeo, mejorando competitividad y favoreciendo exportaciones españolas que dominan el mercado chino. — [RTVE · Mundo, Fri, 01 Jan 2027 07:42:00 GMT](https://www.rtve.es/noticias/20270101/china-reduce-aranceles-aceite-oliva-espanol-2027/17380866.shtml) · medio.\n\n<a id=\"ev_064775143e\"></a>\n2. Trump aumenta aranceles a autos canadienses al 35% — Estados Unidos eleva aranceles a vehículos y partes automotrices canadienses al 35%, intensificando disputa comercial con Canadá. — [CNBC, Thu, 31 Dec 2026 23:22:08 GMT](https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html) · medio.\n\n## 5. Geopolítica\n\n<a id=\"ev_9a7ea0eb26\"></a>\n1. República Democrática del Congo acuerda cese al fuego 'humanitario' por un mes con grupos rebeldes — El gobierno y grupos rebeldes del este del Congo pactan un cese al fuego humanitario para facilitar control de brote de Ébola en las provincias de Kivu. — [The Guardian, Fri, 01 Jan 2027 10:45:20 GMT](https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups) · medio.\n\n<a id=\"ev_e9f22fa447\"></a>\n2. Rusia y Ucrania se acusan mutuamente de violar alto el fuego en tregua de Año Nuevo — Durante la tregua, Ucrania denuncia casi 6,000 violaciones y 6 muertos; Rusia acusa más de 400 ataques en región rusa de Kursk. — [RTVE · Mundo, Fri, 01 Jan 2027 12:03:47 GMT](https://www.rtve.es/noticias/20270101/rusia-ucrania-acusan-mutuamente-violar-alto-fuego-segundo-dia-tregua-ano-nuevo/17380938.shtml) · medio.\n\n<a id=\"ev_6b904b2783\"></a>\n3. ¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump? — La política de máxima presión de Trump eleva tensiones con Cuba, con sanciones y acciones militares, mientras se debate la posibilidad de diálogo en 2027. — [France 24, Thu, 31 Dec 2026 21:10:14 GMT](https://www.france24.com/es/video/20261231-qu%C3%A9-le-espera-a-cuba-en-2027-ante-la-pol%C3%ADtica-de-m%C3%A1xima-presi%C3%B3n-de-donald-trump) · medio.\n\n<a id=\"ev_69e600f98d\"></a>\n4. ¿Terminará la guerra en Irán en 2027? Expertos prevén estancamiento prolongado — Un acuerdo de junio se deshizo; EE.UU. e Irán están en desacuerdo sobre sanciones y bloqueo naval, con perspectivas inciertas de alto al fuego en 2027. — [CNBC, Fri, 01 Jan 2027 08:05:30 GMT](https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html) · medio.\n\n## 6. Finanzas y Seguros\n\n<a id=\"ev_eb1e67c883\"></a>\n1. Los recibos de energía suben para millones mientras el tope de precios aumenta un 26% — El costo de la electricidad y el gas aumenta significativamente, afectando a millones de hogares que recibirán un pago compensatorio de £100. — [BBC · Economía, Fri, 01 Jan 2027 10:43:50 GMT](https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss) · medio.\n\n<a id=\"ev_cf0b54f907\"></a>\n2. Crecimiento estable o caída brusca? Predicciones para 2027 desde Wall Street y City — Expertos anticipan crecimiento global estable y desinflación, pero advierten que tensiones geopolíticas y la IA pueden causar un desplome económico. — [The Guardian, Fri, 01 Jan 2027 05:00:10 GMT](https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy) · medio.\n\n<a id=\"ev_5e12421c1f\"></a>\n3. Mujer de NSW acusada de desviar $1.1 millones de cuentas bancarias de amiga anciana — Una mujer en Nueva Gales del Sur enfrenta cargos por fraude tras vaciar cuentas bancarias de una amiga mayor por más de un millón de dólares. — [The Guardian, Fri, 01 Jan 2027 04:55:18 GMT](https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts) · medio.\n\n## 7. Demografía y Migraciones\n\n<a id=\"ev_e22c7677cf\"></a>\n1. Conservacionistas esperan que los flamencos de Florida prosperen tras largo ausentismo — Grupos de conservación esperan que la población estable de flamencos en Florida empiece a reproducirse exitosamente tras décadas de desaparición por caza. — [The Guardian · Medio ambiente, Thu, 31 Dec 2026 14:43:00 GMT](https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding) · medio.\n\n## El Nexo de hoy\n\nAnálisis de los hechos citados; no incorpora hechos nuevos.\n\n### Flujos\n\n- Presión Climática: Sin movimiento verificado hoy\n- Palanca Geopolítica: Con movimiento — Las tensiones geopolíticas en torno a Irán, Cuba y República Democrática del Congo están usando los recursos energéticos y rutas comerciales como instrumentos de presión y conflicto (ev_ebc8458163, ev_c074b85e63, ev_48dde445b8, ev_9a7ea0eb26, ev_064775143e, ev_6b904b2783, ev_69e600f98d). También se observa impacto de sanciones, controles y cese al fuego humanitario en zonas conflictivas. [ev_ebc8458163](#ev_ebc8458163) [ev_48dde445b8](#ev_48dde445b8) [ev_9a7ea0eb26](#ev_9a7ea0eb26) [ev_c074b85e63](#ev_c074b85e63) [ev_064775143e](#ev_064775143e) [ev_6b904b2783](#ev_6b904b2783) [ev_69e600f98d](#ev_69e600f98d)\n- Flujos de Recursos: Sin movimiento verificado hoy\n- Flujos Cibernéticos y de Datos: Con movimiento — Se reportaron varios casos relacionados con tecnología, comercio y geopolítica, incluyendo regulación de IA en Nueva York, ataques cibernéticos a empresas y controles en exportación de tecnología, así como tensiones políticas con uso de información digital en conflictos (ev_3c7de0a81b, ev_48dde445b8, ev_9a7ea0eb26, ev_6aec54af16, ev_064775143e, ev_e9f22fa447, ev_0ebec4a5f9, ev_6b904b2783, ev_69e600f98d). [ev_3c7de0a81b](#ev_3c7de0a81b) [ev_48dde445b8](#ev_48dde445b8) [ev_9a7ea0eb26](#ev_9a7ea0eb26) [ev_6aec54af16](#ev_6aec54af16) [ev_064775143e](#ev_064775143e) [ev_e9f22fa447](#ev_e9f22fa447) [ev_0ebec4a5f9](#ev_0ebec4a5f9) [ev_6b904b2783](#ev_6b904b2783) [ev_69e600f98d](#ev_69e600f98d)\n\n### Bucles críticos\n\n- Escasez de Recursos: Sin movimiento verificado hoy\n- Armamentización de la Cadena de Suministro: Con movimiento — Conflictos geopolíticos están afectando las cadenas de suministro, con despliegue de minas en rutas petroleras, aumento de aranceles y sanciones comerciales, además de tensiones militares que impactan la logística y comercio internacional (ev_3c7de0a81b, ev_48dde445b8, ev_9a7ea0eb26, ev_064775143e, ev_e9f22fa447, ev_0ebec4a5f9, ev_6b904b2783, ev_69e600f98d). [ev_3c7de0a81b](#ev_3c7de0a81b) [ev_48dde445b8](#ev_48dde445b8) [ev_9a7ea0eb26](#ev_9a7ea0eb26) [ev_064775143e](#ev_064775143e) [ev_e9f22fa447](#ev_e9f22fa447) [ev_0ebec4a5f9](#ev_0ebec4a5f9) [ev_6b904b2783](#ev_6b904b2783) [ev_69e600f98d](#ev_69e600f98d)\n- Impacto Societal y Financiero: Con movimiento — Las tensiones geopolíticas, junto con aumentos en costos de energía y problemas financieros en diversos países, afectan la estabilidad societal y financiera. Migraciones, crisis humanitarias y fraudes financieros incrementan la complejidad del impacto social y económico (ev_9a7ea0eb26, ev_eb1e67c883, ev_cf0b54f907, ev_e22c7677cf, ev_5e12421c1f, ev_6b904b2783, ev_69e600f98d). [ev_9a7ea0eb26](#ev_9a7ea0eb26) [ev_eb1e67c883](#ev_eb1e67c883) [ev_cf0b54f907](#ev_cf0b54f907) [ev_e22c7677cf](#ev_e22c7677cf) [ev_5e12421c1f](#ev_5e12421c1f) [ev_6b904b2783](#ev_6b904b2783) [ev_69e600f98d](#ev_69e600f98d)\n\n## Señales a vigilar\n\n- Incertidumbre sobre el final del conflicto en Irán y posibles nuevas acciones militares estadounidenses en la región (ev_ebc8458163, ev_69e600f98d). [ev_ebc8458163](#ev_ebc8458163) [ev_69e600f98d](#ev_69e600f98d)\n- Impacto económico y social del fenómeno climático El Niño sigue abriéndose paso en América Latina, con emergencias y daños crecientes (ev_87e51ec435, ev_a96cc92092). [ev_87e51ec435](#ev_87e51ec435) [ev_a96cc92092](#ev_a96cc92092)\n\n## Correcciones\n\nSin correcciones\n\n## Cobertura y frescura\n\n| Canal | Tipo | Estado | Documentos en 24 h | Última publicación recibida |\n|---|---|---|---:|---|\n| NOAA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-29T16:26:57+00:00 |\n| OpenAI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T00:00:00+00:00 |\n| NASA | oficial | Con publicaciones admitidas | 5 | 2027-01-01T05:05:00+00:00 |\n| CISA | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-31T12:00:00+00:00 |\n| EIA | oficial | No disponible | 0 | Sin fecha verificable |\n| FAO | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-31T12:00:00+00:00 |\n| OMC | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-22T00:00:00+00:00 |\n| ONU | oficial | No disponible | 0 | Sin fecha verificable |\n| Reserva Federal | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-30T19:00:00+00:00 |\n| BCE | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-24T07:00:00+00:00 |\n| FMI | oficial | No disponible | 0 | Sin fecha verificable |\n| OIM | oficial | No disponible | 0 | Sin fecha verificable |\n| ACNUR | oficial | No disponible | 0 | Sin fecha verificable |\n| ONU Ginebra · Sala de prensa | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T15:22:31+00:00 |\n| Consejo de Estabilidad Financiera | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-15T12:01:51+00:00 |\n| ONU (inglés) | oficial | No disponible | 0 | Sin fecha verificable |\n| Consejo de la Unión Europea | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| Google | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-29T15:00:00+00:00 |\n| Microsoft | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-08T12:00:02+00:00 |\n| Meta | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-21T20:20:58+00:00 |\n| Apple | oficial | Sin fecha verificable | 0 | Sin fecha verificable |\n| NIST | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-30T12:00:00+00:00 |\n| Agencia Espacial Europea | oficial | Con publicaciones admitidas | 1 | 2026-12-31T13:54:01+00:00 |\n| NOAA NCEI | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-09T16:00:00+00:00 |\n| NOAA · Centro Nacional de Huracanes | oficial | Sin publicaciones admitidas en 24 h | 0 | 2027-01-01T13:12:02+00:00 |\n| NASA · Comunicados | oficial | Con publicaciones admitidas | 5 | 2027-01-01T05:05:00+00:00 |\n| USDA · Estadísticas Agrícolas (NASS) | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-23T05:00:00+00:00 |\n| Comisión Europea · Comercio | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-20T23:00:00+00:00 |\n| Banco de Pagos Internacionales | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-18T00:00:00+00:00 |\n| Banco de Inglaterra | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-29T09:52:26+00:00 |\n| Banco de Japón | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-30T02:00:00+00:00 |\n| Oficina del Censo de EE. UU. | oficial | Sin publicaciones admitidas en 24 h | 0 | 2026-12-31T15:55:28+00:00 |\n| BBC News | medio | Con publicaciones admitidas | 18 | 2027-01-01T12:16:53+00:00 |\n| BBC Mundo | medio | Con publicaciones admitidas | 10 | 2027-01-01T11:38:14+00:00 |\n| CNN | medio | Con publicaciones admitidas | 63 | 2027-01-01T12:28:53.340000+00:00 |\n| Deutsche Welle | medio | Con publicaciones admitidas | 14 | 2027-01-01T11:21:00+00:00 |\n| France 24 | medio | Con publicaciones admitidas | 24 | 2027-01-01T01:33:37+00:00 |\n| The Guardian | medio | Con publicaciones admitidas | 30 | 2027-01-01T13:00:20+00:00 |\n| Al Jazeera | medio | Con publicaciones admitidas | 25 | 2027-01-01T12:01:22+00:00 |\n| El País | medio | Con publicaciones admitidas | 11 | 2027-01-01T12:41:23+00:00 |\n| CNBC | medio | Con publicaciones admitidas | 16 | 2027-01-01T11:00:01+00:00 |\n| Reuters | agencia | No disponible | 0 | Sin fecha verificable |\n| Reuters Best | agencia | Sin publicaciones admitidas en 24 h | 0 | 2026-11-04T09:13:55+00:00 |\n| RTVE · Mundo | medio | Con publicaciones admitidas | 15 | 2027-01-01T13:12:22+00:00 |\n| Agencia EFE | agencia | No disponible | 0 | Sin fecha verificable |\n| MarketWatch | medio | Con publicaciones admitidas | 10 | 2027-01-01T12:16:00+00:00 |\n| The Guardian · Medio ambiente | medio | Con publicaciones admitidas | 7 | 2027-01-01T10:00:45+00:00 |\n| BBC · Tecnología | medio | Sin publicaciones admitidas en 24 h | 0 | 2026-12-31T07:20:23+00:00 |\n| BBC · Economía | medio | Con publicaciones admitidas | 10 | 2027-01-01T10:43:50+00:00 |\n\n## Metadatos del reporte\n\n```yaml\ntipo: \"pulso-global\"\nfecha: \"2027-01-01\"\ndimensiones: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\ndimensiones_con_hechos: [\"clima\", \"tecnologia\", \"recursos\", \"cadenas\", \"geopolitica\", \"finanzas\", \"demografia\"]\nlugares: [\"California\", \"Canadá\", \"China\", \"Cuba\", \"España\", \"Estados Unidos\", \"Este del Congo\", \"Florida\", \"Gales\", \"Guayaquil\", \"Irán\", \"Kennedy Space Center, Florida\", \"Londres\", \"Los Ángeles\", \"Manabí\", \"Mar Rojo\", \"Nueva Gales del Sur\", \"Nueva York\", \"Región de Kursk, Rusia\", \"Reino Unido\", \"Sulawesi\", \"Ucrania\"]\npaises: [\"Arabia Saudí\", \"Australia\", \"Canadá\", \"China\", \"Cuba\", \"Ecuador\", \"España\", \"Estados Unidos\", \"Indonesia\", \"Irán\", \"Reino Unido\", \"República Democrática del Congo\", \"Rusia\", \"Ucrania\"]\nentidades: [\"Al Jazeera\", \"BBC\", \"BBC News\", \"CNBC\", \"Deutsche Welle\", \"France 24\", \"NASA\", \"RTVE\", \"The Guardian\"]\ntemas: [\"Ebola\", \"El Niño\", \"aceite de oliva\", \"alto el fuego\", \"aprendizaje\", \"aranceles\", \"automotriz\", \"calentamiento global\", \"cese al fuego\", \"comercio internacional\", \"conflicto\", \"conflicto armado\", \"conflicto armando Rusia-Ucrania\", \"conflicto en Yemen\", \"conservación\", \"costos de energía\", \"costos de envío\", \"crisis climática\", \"delito financiero\", \"desastres naturales\", \"disputa comercial\", \"diálogo\", \"economía global\", \"educación\", \"emergencia nacional\", \"energía nuclear\", \"especies en recuperación\", \"exploración espacial\", \"fraude\", \"geopolítica energética\", \"inteligencia artificial\", \"inundaciones\", \"inundaciones repentinas\", \"justicia\", \"legislación\", \"minas navales\", \"negociaciones\", \"pagos compensatorios\", \"población animal\", \"precios de alimentos\", \"precios del petróleo\", \"previsiones\", \"regulación de IA\", \"regulación energética\", \"rescate\", \"sanciones\", \"seguridad energética\", \"seguridad informática\", \"tecnología espacial\", \"temperatura global\", \"tensiones políticas\", \"tormenta invernal\", \"tornado\", \"vivienda\"]\nbucles_activos: [\"Armamentización de la Cadena de Suministro\", \"Impacto Societal y Financiero\"]\ncorte: \"2027-01-01T13:16:13.897016+00:00\"\ninicio_ventana: \"2026-12-31T13:16:13.897016+00:00\"\nestado: \"completo\"\n```\n",
   "nexo": {
     "flujos": {
       "Presión Climática": {
-        "estado": "Con movimiento",
-        "texto": "El fenómeno climático El Niño ha causado graves impactos en América Latina, incluyendo inundaciones, deslizamientos y muertes en países como Ecuador y Paraguay, afectando recursos naturales como la agricultura y generando necesidad de restauración. Estos eventos climáticos extremos presionan la disponibilidad de recursos hídricos y agrícolas y demandan respuestas tecnológicas para mitigación y adaptación.",
-        "hechos": [
-          "ev_c52a0e149f",
-          "ev_27b6489303",
-          "ev_311e471327",
-          "ev_13f8be0941",
-          "ev_ca27c600db",
-          "ev_5414683d0d"
-        ]
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
       },
       "Palanca Geopolítica": {
         "estado": "Con movimiento",
-        "texto": "Se observan influencias geopolíticas mediante medidas comerciales y conflictos que afectan cadenas de suministro y recursos. Estados Unidos impone aranceles elevados a importaciones de cobre y vehículos vinculados a China, mientras persisten tensiones en regiones como Cuba e Irán, impactando el comercio y los precios de recursos críticos, además de intercambios y tensiones militares en Ucrania y Cuba.",
+        "texto": "Las tensiones geopolíticas en torno a Irán, Cuba y República Democrática del Congo están usando los recursos energéticos y rutas comerciales como instrumentos de presión y conflicto (ev_ebc8458163, ev_c074b85e63, ev_48dde445b8, ev_9a7ea0eb26, ev_064775143e, ev_6b904b2783, ev_69e600f98d). También se observa impacto de sanciones, controles y cese al fuego humanitario en zonas conflictivas.",
         "hechos": [
-          "ev_4da458728f",
-          "ev_73d9ab708a",
-          "ev_18134c2d5b",
-          "ev_ecb32f3805",
-          "ev_5414683d0d"
+          "ev_ebc8458163",
+          "ev_48dde445b8",
+          "ev_9a7ea0eb26",
+          "ev_c074b85e63",
+          "ev_064775143e",
+          "ev_6b904b2783",
+          "ev_69e600f98d"
         ]
       },
       "Flujos de Recursos": {
-        "estado": "Con movimiento",
-        "texto": "Los flujos físicos de recursos se ven afectados por el impacto de fenómenos climáticos y medidas arancelarias que alteran la cadena de suministros. Restauración agrícola en Gaza tras destrucción, aumentos y reducciones en precios y disponibilidad de energía y minerales, así como aranceles a cobre y medidas comerciales afectan estos movimientos físicos de recursos.",
-        "hechos": [
-          "ev_27b6489303",
-          "ev_4da458728f",
-          "ev_13f8be0941",
-          "ev_18134c2d5b",
-          "ev_5414683d0d"
-        ]
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
       },
       "Flujos Cibernéticos y de Datos": {
         "estado": "Con movimiento",
-        "texto": "Se registran incidentes de ciberataques que impactan al comercio y la tecnología, además de alertas sobre amenazas a la seguridad nacional y regulación tecnológica. Woolworths y David Jones sufren pérdidas por ciberataques, mientras agencias de EE.UU. alertan sobre riesgos de la IA en la seguridad del cifrado en internet.",
+        "texto": "Se reportaron varios casos relacionados con tecnología, comercio y geopolítica, incluyendo regulación de IA en Nueva York, ataques cibernéticos a empresas y controles en exportación de tecnología, así como tensiones políticas con uso de información digital en conflictos (ev_3c7de0a81b, ev_48dde445b8, ev_9a7ea0eb26, ev_6aec54af16, ev_064775143e, ev_e9f22fa447, ev_0ebec4a5f9, ev_6b904b2783, ev_69e600f98d).",
         "hechos": [
-          "ev_f1702d1b49",
-          "ev_4da458728f",
-          "ev_73d9ab708a",
-          "ev_50ae36e11a",
-          "ev_18134c2d5b",
-          "ev_ecb32f3805",
-          "ev_220680a1a6"
+          "ev_3c7de0a81b",
+          "ev_48dde445b8",
+          "ev_9a7ea0eb26",
+          "ev_6aec54af16",
+          "ev_064775143e",
+          "ev_e9f22fa447",
+          "ev_0ebec4a5f9",
+          "ev_6b904b2783",
+          "ev_69e600f98d"
         ]
       }
     },
     "bucles": {
       "Escasez de Recursos": {
-        "estado": "Con movimiento",
-        "texto": "La escasez generada por eventos climáticos extremos, como El Niño y sus efectos en recursos hídricos y agrícolas, impulsa la innovación tecnológica para mitigación y adaptación, pero también genera nuevas demandas de recursos. Eventos en Ecuador, Paraguay y Gaza muestran esta dinámica, mientras la presión sobre la infraestructura energética también persiste.",
-        "hechos": [
-          "ev_c52a0e149f",
-          "ev_27b6489303",
-          "ev_311e471327",
-          "ev_13f8be0941",
-          "ev_ca27c600db",
-          "ev_220680a1a6",
-          "ev_5414683d0d"
-        ]
+        "estado": "Sin movimiento verificado hoy",
+        "texto": "",
+        "hechos": []
       },
       "Armamentización de la Cadena de Suministro": {
         "estado": "Con movimiento",
-        "texto": "Existe una clara armamentización de las cadenas de suministro evidenciada por aranceles altos a productos estratégicos, restricciones a ventas y fabricación de vehículos vinculados a potencias geopolíticas, y ciberataques. Además, las tensiones militares en Ucrania y ataques contra Cuba indican uso de cadenas y tecnología en conflictos geopolíticos.",
+        "texto": "Conflictos geopolíticos están afectando las cadenas de suministro, con despliegue de minas en rutas petroleras, aumento de aranceles y sanciones comerciales, además de tensiones militares que impactan la logística y comercio internacional (ev_3c7de0a81b, ev_48dde445b8, ev_9a7ea0eb26, ev_064775143e, ev_e9f22fa447, ev_0ebec4a5f9, ev_6b904b2783, ev_69e600f98d).",
         "hechos": [
-          "ev_f1702d1b49",
-          "ev_4da458728f",
-          "ev_73d9ab708a",
-          "ev_50ae36e11a",
-          "ev_18134c2d5b",
-          "ev_ecb32f3805",
-          "ev_220680a1a6"
+          "ev_3c7de0a81b",
+          "ev_48dde445b8",
+          "ev_9a7ea0eb26",
+          "ev_064775143e",
+          "ev_e9f22fa447",
+          "ev_0ebec4a5f9",
+          "ev_6b904b2783",
+          "ev_69e600f98d"
         ]
       },
       "Impacto Societal y Financiero": {
         "estado": "Con movimiento",
-        "texto": "El impacto social y financiero es notable con migraciones masivas y pérdidas en mercados financieros influenciados por tecnología. Se reportan muertes masivas de migrantes y movimientos civiles, vinculado a tensiones geopolíticas, al tiempo que los mercados muestran señales de compra influenciadas por empresas tecnológicas y con riesgos de seguridad nacional.",
+        "texto": "Las tensiones geopolíticas, junto con aumentos en costos de energía y problemas financieros en diversos países, afectan la estabilidad societal y financiera. Migraciones, crisis humanitarias y fraudes financieros incrementan la complejidad del impacto social y económico (ev_9a7ea0eb26, ev_eb1e67c883, ev_cf0b54f907, ev_e22c7677cf, ev_5e12421c1f, ev_6b904b2783, ev_69e600f98d).",
         "hechos": [
-          "ev_73d9ab708a",
-          "ev_01cf95c760",
-          "ev_ecb32f3805",
-          "ev_4a769b1b1a"
+          "ev_9a7ea0eb26",
+          "ev_eb1e67c883",
+          "ev_cf0b54f907",
+          "ev_e22c7677cf",
+          "ev_5e12421c1f",
+          "ev_6b904b2783",
+          "ev_69e600f98d"
         ]
       }
     },
     "senales": [
       {
-        "texto": "Seguimiento a los impactos prolongados del fenómeno El Niño en América Latina, especialmente en agricultura y recursos hídricos.",
+        "texto": "Incertidumbre sobre el final del conflicto en Irán y posibles nuevas acciones militares estadounidenses en la región (ev_ebc8458163, ev_69e600f98d).",
         "hechos": [
-          "ev_c52a0e149f",
-          "ev_27b6489303",
-          "ev_311e471327"
+          "ev_ebc8458163",
+          "ev_69e600f98d"
         ]
       },
       {
-        "texto": "Nuevas regulaciones y medidas sobre exportación de tecnología y chips de inteligencia artificial, con repercusiones geopolíticas y comerciales.",
+        "texto": "Impacto económico y social del fenómeno climático El Niño sigue abriéndose paso en América Latina, con emergencias y daños crecientes (ev_87e51ec435, ev_a96cc92092).",
         "hechos": [
-          "ev_18134c2d5b"
-        ]
-      },
-      {
-        "texto": "Evolución de ciberataques que afectan a grandes superficies comerciales y sectores financieros.",
-        "hechos": [
-          "ev_50ae36e11a",
-          "ev_01cf95c760"
-        ]
-      },
-      {
-        "texto": "Mercados financieros mostrando señales de compra impulsadas por tecnologías de inteligencia artificial y comercio asociado.",
-        "hechos": [
-          "ev_01cf95c760"
+          "ev_87e51ec435",
+          "ev_a96cc92092"
         ]
       }
     ],
     "correcciones": [],
     "resumen": [
-      "- \"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados ([BBC Mundo](#ev_c52a0e149f))",
-      "- Rusia y Ucrania intercambian cientos de prisioneros mientras parece sostenerse tregua de Año Nuevo ([BBC News](#ev_73d9ab708a))",
-      "- Trump firma ley que prohíbe ventas de autos chinos en EE.UU. hasta al menos 2042 ([The Guardian](#ev_18134c2d5b))",
-      "- 90 vidas apagadas cada semana: más de 4.000 migrantes murieron en el mar en 2026, según ACNUR ([France 24](#ev_4a769b1b1a))",
-      "- Woolworths anuncia mil millones de dólares en ventas perdidas por ciberataques mientras David Jones pausa tarjetas de regalo ([The Guardian](#ev_50ae36e11a))"
+      "- Rusia y Ucrania se acusan mutuamente de violar alto el fuego en tregua de Año Nuevo ([RTVE · Mundo](#ev_e9f22fa447))",
+      "- Informe desde Guayaquil: Ecuador declara emergencia en Manabí por inundaciones ([France 24](#ev_a96cc92092))",
+      "- Precios del petróleo registran mayor ganancia anual en 5 años ante posibles ataques a Irán ([CNBC](#ev_ebc8458163))",
+      "- Trump aumenta aranceles a autos canadienses al 35% ([CNBC](#ev_064775143e))",
+      "- NASA celebra la aprobación de la Ley de Autorización Bipartidista 2026 ([NASA](#ev_3c7de0a81b))"
     ]
   },
   "cobertura": {
@@ -787,13 +1122,13 @@
       "recientes": 0
     },
     "nasa": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 10,
       "fuente": "NASA",
       "tipo": "oficial",
-      "error": "HTTP Error 429: Too Many Requests",
-      "ultima_publicacion": null,
-      "recientes": 0
+      "error": "",
+      "ultima_publicacion": "2027-01-01T05:05:00+00:00",
+      "recientes": 5
     },
     "cisa": {
       "ok": true,
@@ -801,7 +1136,7 @@
       "fuente": "CISA",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-30T12:00:00+00:00",
+      "ultima_publicacion": "2026-12-31T12:00:00+00:00",
       "recientes": 0
     },
     "eia": {
@@ -815,12 +1150,12 @@
     },
     "fao": {
       "ok": true,
-      "piezas": 16,
+      "piezas": 15,
       "fuente": "FAO",
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-31T12:00:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "wto": {
       "ok": true,
@@ -832,12 +1167,12 @@
       "recientes": 0
     },
     "un": {
-      "ok": true,
-      "piezas": 30,
+      "ok": false,
+      "piezas": 0,
       "fuente": "ONU",
       "tipo": "oficial",
-      "error": "",
-      "ultima_publicacion": "2026-12-30T12:00:00+00:00",
+      "error": "not well-formed (invalid token): line 1, column 0",
+      "ultima_publicacion": null,
       "recientes": 0
     },
     "fed": {
@@ -847,7 +1182,7 @@
       "tipo": "oficial",
       "error": "",
       "ultima_publicacion": "2026-12-30T19:00:00+00:00",
-      "recientes": 1
+      "recientes": 0
     },
     "ecb": {
       "ok": true,
@@ -904,13 +1239,13 @@
       "recientes": 0
     },
     "un-en": {
-      "ok": true,
-      "piezas": 30,
+      "ok": false,
+      "piezas": 0,
       "fuente": "ONU (inglés)",
       "tipo": "oficial",
-      "error": "",
-      "ultima_publicacion": "2026-12-31T12:00:00+00:00",
-      "recientes": 1
+      "error": "not well-formed (invalid token): line 1, column 0",
+      "ultima_publicacion": null,
+      "recientes": 0
     },
     "consilium": {
       "ok": true,
@@ -972,8 +1307,8 @@
       "fuente": "Agencia Espacial Europea",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-28T12:30:00+00:00",
-      "recientes": 0
+      "ultima_publicacion": "2026-12-31T13:54:01+00:00",
+      "recientes": 1
     },
     "noaa-ncei": {
       "ok": true,
@@ -990,17 +1325,17 @@
       "fuente": "NOAA · Centro Nacional de Huracanes",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-31T12:40:06+00:00",
+      "ultima_publicacion": "2027-01-01T13:12:02+00:00",
       "recientes": 0
     },
     "nasa-releases": {
-      "ok": false,
-      "piezas": 0,
+      "ok": true,
+      "piezas": 10,
       "fuente": "NASA · Comunicados",
       "tipo": "oficial",
-      "error": "HTTP Error 429: Too Many Requests",
-      "ultima_publicacion": null,
-      "recientes": 0
+      "error": "",
+      "ultima_publicacion": "2027-01-01T05:05:00+00:00",
+      "recientes": 5
     },
     "usda": {
       "ok": true,
@@ -1040,7 +1375,7 @@
     },
     "boj": {
       "ok": true,
-      "piezas": 49,
+      "piezas": 47,
       "fuente": "Banco de Japón",
       "tipo": "oficial",
       "error": "",
@@ -1053,44 +1388,44 @@
       "fuente": "Oficina del Censo de EE. UU.",
       "tipo": "oficial",
       "error": "",
-      "ultima_publicacion": "2026-12-23T17:44:16+00:00",
+      "ultima_publicacion": "2026-12-31T15:55:28+00:00",
       "recientes": 0
     },
     "bbc-world": {
       "ok": true,
-      "piezas": 32,
+      "piezas": 38,
       "fuente": "BBC News",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T11:25:36+00:00",
-      "recientes": 24
+      "ultima_publicacion": "2027-01-01T12:16:53+00:00",
+      "recientes": 18
     },
     "bbc-mundo": {
       "ok": true,
-      "piezas": 34,
+      "piezas": 33,
       "fuente": "BBC Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T11:31:17+00:00",
-      "recientes": 9
+      "ultima_publicacion": "2027-01-01T11:38:14+00:00",
+      "recientes": 10
     },
     "cnn": {
       "ok": true,
-      "piezas": 115,
+      "piezas": 531,
       "fuente": "CNN",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T12:41:25.314000+00:00",
-      "recientes": 47
+      "ultima_publicacion": "2027-01-01T12:28:53.340000+00:00",
+      "recientes": 63
     },
     "dw-es": {
       "ok": true,
-      "piezas": 13,
+      "piezas": 16,
       "fuente": "Deutsche Welle",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T12:18:00+00:00",
-      "recientes": 11
+      "ultima_publicacion": "2027-01-01T11:21:00+00:00",
+      "recientes": 14
     },
     "france24": {
       "ok": true,
@@ -1098,7 +1433,7 @@
       "fuente": "France 24",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T01:28:45+00:00",
+      "ultima_publicacion": "2027-01-01T01:33:37+00:00",
       "recientes": 24
     },
     "guardian": {
@@ -1107,8 +1442,8 @@
       "fuente": "The Guardian",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T12:09:37+00:00",
-      "recientes": 34
+      "ultima_publicacion": "2027-01-01T13:00:20+00:00",
+      "recientes": 30
     },
     "aljazeera": {
       "ok": true,
@@ -1116,7 +1451,7 @@
       "fuente": "Al Jazeera",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T12:29:02+00:00",
+      "ultima_publicacion": "2027-01-01T12:01:22+00:00",
       "recientes": 25
     },
     "elpais": {
@@ -1125,8 +1460,8 @@
       "fuente": "El País",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T11:58:28+00:00",
-      "recientes": 14
+      "ultima_publicacion": "2027-01-01T12:41:23+00:00",
+      "recientes": 11
     },
     "cnbc": {
       "ok": true,
@@ -1134,8 +1469,8 @@
       "fuente": "CNBC",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T12:27:24+00:00",
-      "recientes": 21
+      "ultima_publicacion": "2027-01-01T11:00:01+00:00",
+      "recientes": 16
     },
     "reuters": {
       "ok": false,
@@ -1161,15 +1496,15 @@
       "fuente": "RTVE · Mundo",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T12:14:22+00:00",
-      "recientes": 19
+      "ultima_publicacion": "2027-01-01T13:12:22+00:00",
+      "recientes": 15
     },
     "efe": {
       "ok": false,
       "piezas": 0,
       "fuente": "Agencia EFE",
       "tipo": "agencia",
-      "error": "HTTP Error 429: Too Many Requests",
+      "error": "HTTP Error 500: Internal Server Error",
       "ultima_publicacion": null,
       "recientes": 0
     },
@@ -1179,7 +1514,7 @@
       "fuente": "MarketWatch",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T12:31:00+00:00",
+      "ultima_publicacion": "2027-01-01T12:16:00+00:00",
       "recientes": 10
     },
     "guardian-environment": {
@@ -1188,8 +1523,8 @@
       "fuente": "The Guardian · Medio ambiente",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T11:00:48+00:00",
-      "recientes": 9
+      "ultima_publicacion": "2027-01-01T10:00:45+00:00",
+      "recientes": 7
     },
     "bbc-tech": {
       "ok": true,
@@ -1198,16 +1533,16 @@
       "tipo": "medio",
       "error": "",
       "ultima_publicacion": "2026-12-31T07:20:23+00:00",
-      "recientes": 4
+      "recientes": 0
     },
     "bbc-business": {
       "ok": true,
-      "piezas": 49,
+      "piezas": 51,
       "fuente": "BBC · Economía",
       "tipo": "medio",
       "error": "",
-      "ultima_publicacion": "2026-12-31T12:06:55+00:00",
-      "recientes": 9
+      "ultima_publicacion": "2027-01-01T10:43:50+00:00",
+      "recientes": 10
     }
   }
 }
