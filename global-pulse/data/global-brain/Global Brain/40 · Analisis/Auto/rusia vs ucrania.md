@@ -2,26 +2,26 @@
 titulo: "Tendencia automatica — Rusia vs. Ucrania"
 tipo: tendencia-auto
 tema: rusia-ucrania
-actualizado: 2027-01-01
-nodos: 22
+actualizado: 2027-01-02
+nodos: 21
 origen: global-pulse
 ---
 # Tendencia automatica — Rusia vs. Ucrania
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2027-01-01. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2027-01-02. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, el conflicto entre Rusia y Ucrania mostró un patrón de alto el fuego temporalmente sostenido durante las festividades navideñas y de Año Nuevo, seguido de intensos ataques y acusaciones mutuas de violaciones. A pesar de estos enfrentamientos, hubo intentos diplomáticos, como el intercambio de prisioneros y solicitudes para extender las treguas, mientras Ucrania también avanzó en temas de energía renovable y enfrentó desafíos relacionados con la guerra tecnológica y la recepción de refugiados.
+Durante el periodo analizado, el conflicto entre Rusia y Ucrania mostró una dinámica de treguas temporales que son seguidas por violaciones y ataques mutuos. A pesar de intentos de alto el fuego en Navidad y Año Nuevo, ambas partes se acusan reciprocamente de incumplimientos, mientras Ucrania avanza en proyectos de energías renovables y se producen movimientos políticos y militares relacionados con el conflicto. La situación parece mantenerse en un estado de tensión, con intercambios de prisioneros y solicitudes para extender treguas, pero sin un cese definitivo de hostilidades.
 
 ## Trend summary (EN)
-During this period, the conflict between Russia and Ukraine exhibited a pattern of ceasefires temporarily maintained during the Christmas and New Year holidays, followed by intense attacks and mutual accusations of violations. Despite these confrontations, diplomatic efforts were made, including prisoner exchanges and requests to extend ceasefires, while Ukraine also progressed in renewable energy and faced challenges related to technological warfare and refugee reception.
+During the analyzed period, the conflict between Russia and Ukraine exhibited a pattern of temporary ceasefires followed by mutual breaches and attacks. Despite attempts at Christmas and New Year truces, both sides accuse each other of violations, while Ukraine progresses in renewable energy projects and political and military maneuvers related to the conflict persist. The situation remains tense, with prisoner exchanges and calls to extend ceasefires, but no definitive end to hostilities.
 
 > [!note] Estado actual
-> A inicios de 2027, el alto el fuego de Año Nuevo se sostiene de forma precaria pero sigue siendo objeto de denuncias cruzadas sobre violaciones y ataques.
+> Las tensiones permanecen altas tras una tregua de Año Nuevo marcada por acusaciones mutuas de violaciones del alto el fuego.
 
-## Nodos recientes (22 en la ventana)
+## Nodos recientes (21 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
 | 2027-01-01 | 90 | K0 | Rusia y Ucrania se acusan mutuamente de violar alto el fuego en  |

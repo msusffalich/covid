@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Gobernanza y riesgo de la IA"
 tipo: tendencia-auto
 tema: ia
-actualizado: 2027-01-01
+actualizado: 2027-01-02
 nodos: 16
 origen: global-pulse
 ---
@@ -10,20 +10,21 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2027-01-01. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2027-01-02. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo, la gobernanza de la inteligencia artificial se ha vuelto más estricta, con la implementación de regulaciones como la Ley RAISE en Nueva York que exigen reportes obligatorios de seguridad. Al mismo tiempo, aumentan las preocupaciones globales sobre riesgos de seguridad, incluyendo el robo de modelos de IA, potencial debilitamiento del cifrado en internet y tensiones geopolíticas relacionadas con restricciones a la exportación de chips de IA entre EE.UU. y China. A nivel social, prevalece un clima de desconfianza hacia la IA en Occidente y temores laborales, mientras los mercados muestran volatilidad debido a estos factores de gobernanza y riesgo.
+Durante este período, la gobernanza y el riesgo de la IA han evolucionado desde preocupaciones crecientes sobre la seguridad y el impacto económico, con advertencias sobre el debilitamiento del cifrado y riesgos de seguridad tras el robo de modelos. Simultáneamente, han surgido tensiones internacionales relacionadas con restricciones en la exportación de chips para IA entre EE.UU. y China, y una opinión pública cada vez más escéptica y exigente de regulación. Finalmente, se ha implementado la ley RAISE en Nueva York, estableciendo normas estrictas para la gestión de riesgos en laboratorios de IA, marcando un paso significativo en la regulación formal de esta tecnología.
 
 ## Trend summary (EN)
-Throughout the period, AI governance has tightened with the enactment of regulations like New York's RAISE Act mandating security incident reporting. Concurrently, global concerns escalate regarding security risks such as the theft of AI models, potential weakening of internet encryption, and geopolitical tensions tied to US-China export restrictions on AI chips. Socially, skepticism and job displacement fears persist in the West, while markets reflect volatility driven by these governance and risk issues.
+During this period, AI governance and risk have evolved from growing concerns about security and economic impact, including warnings about encryption weakening and security risks after model theft. At the same time, international tensions arose over export restrictions of AI chips between the U.S. and China, alongside increasingly skeptical public opinion demanding regulation. Ultimately, the RAISE law was enacted in New York, imposing strict rules on risk management for AI labs, marking a significant step in formal regulation of this technology.
 
 > [!note] Estado actual
-> La regulación de IA en Nueva York ha entrado en vigor, imponiendo requisitos estrictos a laboratorios importantes, en un contexto marcado por tensiones internacionales y preocupaciones sobre seguridad y confianza social.
+> La ley RAISE comenzó a aplicarse en Nueva York, imponiendo requisitos estrictos de reporte de incidentes a los principales laboratorios de IA.
 
 ## Nodos recientes (16 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2027-01-02 | 80 | K0 | Nueva regulación de IA bajo la ley RAISE en Nueva York entra en  |
 | 2027-01-01 | 70 | K0 | Nueva regulación de IA entra en vigor en Nueva York bajo la Ley  |
 | 2026-12-31 | 70 | K1 | Los avances en IA podrían debilitar el cifrado en internet, advi |
 | 2026-12-30 | 50 | K1 | Google confirma el robo de dos modelos de inteligencia artificia |
@@ -35,6 +36,5 @@ Throughout the period, AI governance has tightened with the enactment of regulat
 | 2026-12-23 | 85 | K0 | China considera prohibición de exportación de tierras raras tras |
 | 2026-12-22 | 60 | K0 | Caída de acciones de Nvidia y ASML tras restricciones de exporta |
 | 2026-12-22 | 55 | K1 | Inversores optimistas sobre retornos en inteligencia artificial |
-| 2026-12-21 | 70 | K1 | OpenAI cierra modelo de IA tras crear mundo virtual para una 'bo |
 
 [[Global Brain — Inicio|← Inicio]]

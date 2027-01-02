@@ -2,7 +2,7 @@
 titulo: "Tendencia automatica — Impacto climatico"
 tipo: tendencia-auto
 tema: clima
-actualizado: 2027-01-01
+actualizado: 2027-01-02
 nodos: 39
 origen: global-pulse
 ---
@@ -10,20 +10,21 @@ origen: global-pulse
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2027-01-01. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2027-01-02. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, el impacto climático se ha intensificado notablemente con múltiples eventos extremos vinculados mayormente al fenómeno de El Niño. Varias regiones, incluyendo Ecuador, Bolivia, Paraguay, y zonas de Estados Unidos e Indonesia, han sufrido inundaciones, tormentas severas y olas de calor que han causado pérdidas humanas y daños significativos. Aunque existen propuestas para revertir el calentamiento global hacia 2050, los eventos climáticos extremos continúan siendo una realidad urgente y creciente.
+Durante el periodo analizado, el impacto climático muestra un aumento en fenómenos extremos como olas de calor récord en Australia, inundaciones severas en Ecuador y Bolivia, y tormentas invernales destructivas en Estados Unidos y California. La influencia de El Niño se refleja claramente en América Latina con eventos recurrentes de lluvias intensas y olas de calor, evidenciando una tendencia hacia mayor frecuencia y gravedad de desastres naturales ligados al cambio climático. Aunque se considera posible revertir la crisis climática para 2050, los impactos extremos continuarán manifestándose en el corto plazo.
 
 ## Trend summary (EN)
-During the analyzed period, climate impact has notably intensified with multiple extreme events primarily linked to the El Niño phenomenon. Regions including Ecuador, Bolivia, Paraguay, and parts of the United States and Indonesia have experienced floods, severe storms, and heatwaves resulting in human casualties and significant damage. Although proposals exist to reverse global warming by 2050, extreme climate events remain an urgent and growing reality.
+Throughout the analyzed period, climatic impacts have increased with extreme events such as record heatwaves in Australia, severe floods in Ecuador and Bolivia, and destructive winter storms in the United States and California. The influence of El Niño is evident in Latin America with recurrent intense rains and heatwaves, showing a trend towards higher frequency and severity of natural disasters related to climate change. Although it is considered possible to reverse the climate crisis by 2050, extreme impacts will continue to manifest in the short term.
 
 > [!note] Estado actual
-> Actualmente, Ecuador enfrenta una emergencia nacional en Manabí por intensas inundaciones causadas por El Niño.
+> El estado más reciente muestra temperaturas extremas en Perth superiores a 44°C, acompañadas de alertas de ola de calor en el oeste y norte de Australia.
 
 ## Nodos recientes (39 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2027-01-02 | 85 | K1 | Temperatura en Perth supera los 44°C durante ola de calor extrem |
 | 2027-01-01 | 90 | K1 | Informe desde Guayaquil: Ecuador declara emergencia en Manabí po |
 | 2027-01-01 | 85 | K1 | ¿Podríamos solucionar la crisis climática para 2050? Esto es lo  |
 | 2027-01-01 | 80 | K1 | Tornado impacta Los Ángeles mientras tormenta poderosa altera ce |
@@ -35,6 +36,5 @@ During the analyzed period, climate impact has notably intensified with multiple
 | 2026-12-29 | 30 | K1 | Perspectiva meteorológica tropical del Atlántico |
 | 2026-12-28 | 75 | K1 | Mueren 22 personas en Bolivia por ola de calor y fuertes lluvias |
 | 2026-12-28 | 40 | K1 | Perspectiva Especial sobre el Clima Tropical en el Atlántico Nor |
-| 2026-12-27 | 90 | K1 | El fenómeno de El Niño golpea a Paraguay y Ecuador con fuertes l |
 
 [[Global Brain — Inicio|← Inicio]]

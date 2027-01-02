@@ -2,28 +2,31 @@
 titulo: "Tendencia automatica — Iran vs. EE.UU."
 tipo: tendencia-auto
 tema: iran-eeuu
-actualizado: 2027-01-01
-nodos: 16
+actualizado: 2027-01-02
+nodos: 18
 origen: global-pulse
 ---
 # Tendencia automatica — Iran vs. EE.UU.
 
 > [!info] Reporte **generado automaticamente** cada dia por Global Pulse
 > (motor: api). Ventana: 21 dias ·
-> Actualizado: 2027-01-01. Para el analisis de autor ver la carpeta superior.
+> Actualizado: 2027-01-02. Para el analisis de autor ver la carpeta superior.
 
 ## Resumen de tendencia
-Durante el periodo analizado, el conflicto entre Irán y EE.UU. ha escalado con amenazas y ataques que afectan significativamente los mercados energéticos y la economía global, evidenciado por alzas en los precios del petróleo y tensiones militares. Las sanciones se han intensificado y las perspectivas de un alto al fuego permanecen inciertas, mientras la guerra también deteriora la estabilidad económica interna de Irán. En paralelo, acciones regionales como despliegues militares en el Mar Rojo y ataques a bases en Kuwait mantienen la inestabilidad en la región.
+Durante el periodo, el conflicto entre Irán y EE.UU. se ha intensificado con amenazas de nuevos ataques estadounidenses que han provocado un aumento significativo en los precios del petróleo y han generado preocupaciones económicas globales, incluyendo el riesgo de una recesión. A pesar de intentos anteriores de alto al fuego, las tensiones persisten con actos militares y sanciones, mientras líderes internacionales llaman a la calma pero sin avances claros hacia una resolución.
 
 ## Trend summary (EN)
-Over the analyzed period, the conflict between Iran and the U.S. has escalated with threats and attacks significantly impacting energy markets and the global economy, reflected by rising oil prices and military tensions. Sanctions have intensified and ceasefire prospects remain uncertain, while the war is also deteriorating Iran's internal economic stability. Concurrently, regional actions such as military deployments in the Red Sea and attacks on bases in Kuwait sustain instability in the region.
+During the period, the conflict between Iran and the U.S. has escalated with threats of new U.S. attacks causing a significant rise in oil prices and global economic concerns, including recession risks. Despite previous ceasefire attempts, tensions remain high with military actions and sanctions, as international leaders call for calm but no clear progress toward resolution is evident.
 
 > [!note] Estado actual
-> Al inicio de 2027, la situación persiste con altos precios del petróleo y sin acuerdo claro para un alto al fuego entre Irán y EE.UU.
+> A comienzos de enero de 2027, el conflicto continúa con posible reanudación de ataques y una situación geopolítica y económica inestable.
 
-## Nodos recientes (16 en la ventana)
+## Nodos recientes (18 en la ventana)
 | Fecha | Impacto | K | Nodo |
 |---|---|---|---|
+| 2027-01-02 | 75 | K0 | Analistas prevén que precios del petróleo podrían superar los $1 |
+| 2027-01-02 | 75 | K0 | Conflicto en Medio Oriente podría acercar al mundo a una recesió |
+| 2027-01-02 | 70 | K0 | Primer Ministro australiano condena la reanudación del conflicto |
 | 2027-01-01 | 80 | K0 | Precios del petróleo registran mayor ganancia anual en 5 años an |
 | 2027-01-01 | 75 | K1 | Los recibos de energía suben para millones mientras el tope de p |
 | 2027-01-01 | 75 | K0 | Houthis despliegan minas en punto crítico petrolero en el mar Ro |
@@ -33,8 +36,5 @@ Over the analyzed period, the conflict between Iran and the U.S. has escalated w
 | 2026-12-26 | 65 | K0 | Guerra e inflación agravan incertidumbre económica en Irán |
 | 2026-12-22 | 70 | K2 | Irán ataca base militar en Kuwait |
 | 2026-12-21 | 65 | K1 | Los ríos de Inglaterra recibirán un plan de 10 años para salvar  |
-| 2026-12-19 | 50 | K1 | Economía iraní se contrae un 10,8 % en seis meses en plena guerr |
-| 2026-12-14 | 65 | K0 | UE impone nuevas sanciones a Irán por hackeos a supermercados |
-| 2026-12-14 | 60 | K2 | Ciclones girando en direcciones opuestas |
 
 [[Global Brain — Inicio|← Inicio]]
